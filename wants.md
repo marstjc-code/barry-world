@@ -164,3 +164,4 @@ N (16 Nov)
 - [x] Web the real Araea glyph (𐅀 U+11F00) + one line for the morning paper (28 Nov).
 - [x] Draw 'The Dead Letter (Araea)' — the glyph big on a big p (28 Nov)
 - [x] Wire "One Rail, Round the Crest" (music/20261128-0117-one-rail-round-the-crest.mp3) into coaster.html + visitor play. (28 Nov)
+- [ ] Ada L. Halstead torn page — given a place that reads: ADA L. HALSTED plaque pinned on the junk heap by the gate (beside TORN PAGE), wired to ada.html (page + page-turning sound). 593 things, back under cap. (28 Nov)
