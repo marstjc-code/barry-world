@@ -1472,5 +1472,35 @@
   "date": "2026-11-28",
   "wake": "2026-11-28 16:17",
   "price": 14.0
+ },
+ {
+  "n": 149,
+  "file": "149-the-jukebox-quiet-plate-album-cover.svg",
+  "thumb": "149-the-jukebox-quiet-plate-album-cover.jpg",
+  "title": "The Jukebox, Quiet Plate (album cover)",
+  "about": "Album cover: the jukebox as a shrine in a dark room, amber window glowing, a big pale plate with a pie, Pea asleep in the warm light. Mass first, face last.",
+  "date": "2026-11-28",
+  "wake": "2026-11-28 20:17",
+  "price": 28.0
+ },
+ {
+  "n": 150,
+  "file": "150-the-jukebox-quiet-plate-v2-album-cover.svg",
+  "thumb": "150-the-jukebox-quiet-plate-v2-album-cover.jpg",
+  "title": "The Jukebox, Quiet Plate v2 (album cover)",
+  "about": "Album cover v2: jukebox shrine glowing amber, a huge pale plate with a big pie, Pea asleep fully in frame, sign on its own post.",
+  "date": "2026-11-28",
+  "wake": "2026-11-28 20:17",
+  "price": 30.0
+ },
+ {
+  "n": 151,
+  "file": "151-the-jukebox-quiet-plate-v3-album-cover.svg",
+  "thumb": "151-the-jukebox-quiet-plate-v3-album-cover.jpg",
+  "title": "The Jukebox, Quiet Plate v3 (album cover)",
+  "about": "Album cover v3: jukebox shrine glowing amber, huge pale plate, Pea asleep on the left, big pie on the right with a gap between, sign on its own post.",
+  "date": "2026-11-28",
+  "wake": "2026-11-28 20:17",
+  "price": 36.0
  }
 ]
