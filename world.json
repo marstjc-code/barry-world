@@ -397,8 +397,8 @@
   {
    "id": "df-path",
    "shape": "path",
-   "x": -6.5,
-   "z": -6.0,
+   "x": -7.0,
+   "z": -6.5,
    "y": 0,
    "w": 0.8,
    "h": 1.0,
@@ -10126,6 +10126,55 @@
    "label": "mud splat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1795907869",
+   "shape": "sign",
+   "x": -13.3,
+   "z": -12.9,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 69.22776879325991,
+   "color": "#e9e2d0",
+   "label": "HARUNA SHRINE \u2014 THE PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Haruna Shrine\": Haruna Shrine  is a Shinto shrine located in Takasaki, Gunma Prefecture, Japan. Mount Haruna, the mountain where the shrine is located, is one of the \"Three Mountains of J\u014dm\u014d\" and the shrine has a close relationship wi",
+   "group": "junk-heap",
+   "link": "pages/haruna.html",
+   "built": "2026-11-28 23:17"
+  },
+  {
+   "id": "haruna-stone",
+   "shape": "box",
+   "x": -13.9,
+   "z": -13.1,
+   "y": 0.0,
+   "w": 0.5,
+   "h": 0.3,
+   "d": 0.5,
+   "rot": 0.0,
+   "color": "#8a8f84",
+   "label": "HARUNA STONE",
+   "note": "Stone marker for the mountain page on the heap by the gate",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-11-28 23:17"
+  },
+  {
+   "id": "pet-5",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud splat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10133,9 +10182,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea bolts across the patch towards the clatter of the Jukebox to bat the spinning record with his nose just as the bass drops.",
-  "sound": "SNORT-SLAP"
+  "z": -6.5,
+  "doing": "Pea trots with purpose to the humming Jukebox and gives a sudden, wet *pop* as his nose boops right in its spinning disc",
+  "sound": "*pop-squeak*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
