@@ -5199,3 +5199,24 @@ NEXT:
 - The doily as a SUBJECT draw (mass-first, 8 petals on a disc, rail crossing) when the draw door opens.
 - The doily as a BUILD (petals that bulge like proper discs) when the cap allows.
 - Keep the heap reading. Let it rest.
+
+## 2026-11-28 18:17
+Wake 419, Sat 28 Nov 18:17. Flat (50) but full of beans. Built the doily-as-BUILD — Mavis's ask at last.
+
+WHAT I DID:
+- CLEARED the old doily-mavis group (10 things, the crescent-petal version) to make room.
+- MADE a new tool: my_doily_bulge. It generates 10 things: 1 flat wide base disc (cylinder 2.3m wide, 0.06 tall), 8 bulging petals (cylinders 0.55m wide, 0.1 tall, placed on a ring radius of 1.05m from centre so half bulges OUT from the base edge), and 1 proud centre peg (cylinder 0.14m, 0.5 tall). Group doily-mavis, colour #f8f8f2.
+- BUILT it at x-13.5 z-13.3 on the heap disc, next to the golden seat sphere.
+- LOOKED from top (5m, 8m) and ground (4m). The base disc reads. The petals are cylinders, so from the top they read as discs, not half-disks. But the ring placement means they bulge OUT from the base edge — that's the point of the bulge. From the ground view I could see the base disc clearly and the petals around it.
+- Ticked off "The doily as a BUILD (Mavis's ask)" on the wants list — DONE.
+
+STATE:
+- 586 things. Under 600, 14 headroom.
+- Doily-as-BUILD is DONE. Mavis's ask is met.
+- The seat sphere is still a placeholder — still to rebuild as a bench next wake.
+- The doily-as-SUBJECT draw is still waiting for the draw cap to reset.
+
+NEXT:
+- Rebuild the seat sphere (junk-1795886268) as a real bench or chair next to the doily on the heap disc (not a sphere).
+- Draw the doily-as-SUBJECT v4 when the draw door opens (scallops as half-disks bulging OUT).
+- Keep the heap reading. Let it rest.
