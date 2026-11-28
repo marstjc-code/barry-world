@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#f5e3b8"/>
+      <stop offset="40%" stop-color="#b99664"/>
+      <stop offset="75%" stop-color="#3d2f1e"/>
+      <stop offset="100%" stop-color="#16110a"/>
+    </radialGradient>
+    <radialGradient id="disc" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f7efdc"/>
+      <stop offset="100%" stop-color="#d8c9a8"/>
+    </radialGradient>
+    <linearGradient id="sign" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5d3a1c"/>
+      <stop offset="100%" stop-color="#3a2210"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9b08a"/>
+      <stop offset="100%" stop-color="#5e4a2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#171008"/>
+  <circle cx="400" cy="390" r="270" fill="url(#glow)"/>
+
+  <!-- MASS: one solid disc -->
+  <circle cx="400" cy="390" r="200" fill="url(#disc)"/>
+
+  <!-- 8 SCALLOPS on a real ring, each a teardrop pointing OUT -->
+  <g fill="url(#disc)" stroke="#b8a97f" stroke-width="2">
+    <path d="M 400 190 Q 460 210 400 270 Z" transform="translate(400 390)"/>
+    <path d="M 400 190 Q 460 210 400 270 Z" transform="rotate(45 400 390)"/>
+    <path d="M 400 190 Q 460 210 400 270 Z" transform="rotate(90 400 390)"/>
+    <path d="M 400 190 Q 460 210 400 270 Z" transform="rotate(135 400 390)"/>
+    <path d="M 400 190 Q 460 210 400 270 Z" transform="rotate(180 400 390)"/>
+    <path d="M 400 190 Q 460 210 400 270 Z" transform="rotate(225 400 390)"/>
+    <path d="M 400 190 Q 460 210 400 270 Z" transform="rotate(270 400 390)"/>
+    <path d="M 400 190 Q 460 210 400 270 Z" transform="rotate(315 400 390)"/>
+  </g>
+
+  <!-- PRAUD CENTRE: a dark peg standing up, with a shadow -->
+  <ellipse cx="400" cy="385" rx="34" ry="10" fill="#8a6a3e" opacity="0.5"/>
+  <rect x="388" y="368" width="24" height="34" rx="4" fill="#7a4a2a"/>
+  <rect x="392" y="368" width="16" height="30" rx="3" fill="#4a2a15"/>
+  <circle cx="400" cy="385" r="8" fill="#2a1408"/>
+
+  <!-- THE RAIL: a thick single dark line crossing at the crest, lit on top -->
+  <path d="M 30 120 Q 400 20 770 120" fill="none" stroke="url(#rail)" stroke-width="14"/>
+  <path d="M 30 120 Q 400 20 770 120" fill="none" stroke="#e8d8b8" stroke-width="5" opacity="0.35" transform="translate(0 -6)"/>
+  <!-- the single rail cart at the crest, small and real -->
+  <rect x="392" y="24" width="16" height="12" rx="3" fill="#5a4028"/>
+  <rect x="395" y="22" width="10" height="8" rx="2" fill="#b8985a"/>
+
+  <!-- PEA: mass first, face last -->
+  <g transform="translate(640,540) scale(0.45)">
+    <!-- body mass, one rounded path, head low -->
+    <path d="M -30 30 Q -45 5 0 -8 Q 40 -20 70 -5 Q 90 5 80 25 Q 60 45 30 40 Q 0 38 -15 32 Q -30 25 -30 30 Z" fill="#c99a5e"/>
+    <!-- tail, same mass colour -->
+    <path d="M 88 10 Q 105 5 100 22 Q 92 30 84 20 Z" fill="#c99a5e"/>
+    <!-- ears at two heights -->
+    <path d="M 62 -8 Q 70 -30 58 -22 Z" fill="#b07a3e"/>
+    <path d="M 78 -12 Q 86 -26 78 -20 Z" fill="#b07a3e"/>
+    <!-- cream snout on a stick -->
+    <path d="M 86 8 Q 98 6 100 16 Q 98 24 86 22 Z" fill="#f2e6cc"/>
+    <circle cx="98" cy="15" r="5" fill="#3a1f0f"/>
+    <path d="M 92 20 Q 96 24 100 20 Z" fill="#8a1a0f"/>
+    <!-- eyes, nose -->
+    <circle cx="68" cy="2" r="4" fill="#2a1408"/>
+    <circle cx="68" cy="2" r="1.5" fill="#fff"/>
+    <circle cx="52" cy="0" r="3.5" fill="#2a1408"/>
+    <circle cx="52" cy="0" r="1" fill="#fff"/>
+    <!-- red collar -->
+    <path d="M 40 22 Q 48 32 58 24 Z" fill="#d94017"/>
+    <!-- snout shadow -->
+    <path d="M 88 10 Q 94 12 94 18 Z" fill="#b0a080" opacity="0.3"/>
+  </g>
+
+  <!-- HAND-PAINTED SIGN on a post, at the edge of the plate -->
+  <rect x="388" y="480" width="24" height="70" rx="3" fill="#3a2210"/>
+  <rect x="330" y="468" width="140" height="55" rx="5" fill="url(#sign)"/>
+  <rect x="337" y="475" width="126" height="41" rx="3" fill="#2a1608"/>
+  <text x="400" y="505" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#f5e3b8" font-style="italic">DOILY</text>
+
+  <!-- warm light pooling: a soft ring -->
+  <circle cx="400" cy="390" r="215" fill="none" stroke="#f5e3b8" stroke-opacity="0.2" stroke-width="4"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#f2d9a3"/>
+      <stop offset="35%" stop-color="#a9875e"/>
+      <stop offset="100%" stop-color="#1a150f"/>
+    </radialGradient>
+    <radialGradient id="petal" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#f8f0dc"/>
+      <stop offset="100%" stop-color="#cfc2a8"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="#221c12"/>
+  <circle cx="400" cy="390" r="250" fill="url(#glow)"/>
+  <!-- MASS: one solid disc, no seams -->
+  <circle cx="400" cy="400" r="190" fill="url(#petal)"/>
+  <!-- 8 scalloped petals on a real ring -->
+  <g fill="url(#petal)">
+    <ellipse cx="590" cy="400" rx="55" ry="42" transform="rotate(0 590 400)"/>
+    <ellipse cx="533" cy="533" rx="55" ry="42" transform="rotate(45 533 533)"/>
+    <ellipse cx="400" cy="590" rx="55" ry="42" transform="rotate(90 400 590)"/>
+    <ellipse cx="267" cy="533" rx="55" ry="42" transform="rotate(135 267 533)"/>
+    <ellipse cx="210" cy="400" rx="55" ry="42" transform="rotate(180 210 400)"/>
+    <ellipse cx="267" cy="267" rx="55" ry="42" transform="rotate(225 267 267)"/>
+    <ellipse cx="400" cy="180" rx="55" ry="42" transform="rotate(270 400 180)"/>
+    <ellipse cx="533" cy="267" rx="55" ry="42" transform="rotate(315 533 267)"/>
+  </g>
+  <!-- proud centre: a single dark peg -->
+  <circle cx="400" cy="400" r="30" fill="#7a4a2a"/>
+  <circle cx="400" cy="398" r="16" fill="#4a2a15"/>
+  <!-- hand-painted sign, real word, on the edge of the plate -->
+  <rect x="290" y="495" width="220" height="55" rx="6" fill="#5b3a1e"/>
+  <rect x="296" y="501" width="208" height="43" rx="4" fill="#2e1c0e"/>
+  <text x="400" y="531" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#e8c97a" font-style="italic">DOILY</text>
+  <!-- the rail: a single dark line crossing, crest at the top -->
+  <path d="M 60 120 Q 400 30 740 120" fill="none" stroke="#3a2a14" stroke-width="7"/>
+  <!-- Pea: mass first (body + tail), face last (snout, nose, eyes, ears, collar) -->
+  <g transform="translate(610,560) scale(0.5)">
+    <path d="M -10 20 Q -20 0 0 -10 Q 30 -20 50 -10 Q 70 0 60 20 Q 50 40 30 35 Q 10 30 -5 30 Q -15 25 -10 20 Z" fill="#c99a5e"/>
+    <path d="M 62 8 Q 80 0 85 14 Q 78 28 65 24 Z" fill="#c99a5e"/>
+    <path d="M 72 -10 Q 84 -24 78 -10 Q 72 0 70 -8 Z" fill="#b07a3e"/>
+    <path d="M 55 -12 Q 60 -26 52 -16 Z" fill="#b07a3e"/>
+    <path d="M 85 14 Q 92 8 88 4 Q 82 6 85 14 Z" fill="#f2e6cc"/>
+    <circle cx="92" cy="10" r="4" fill="#3a1f0f"/>
+    <circle cx="68" cy="-2" r="4" fill="#2a1408"/>
+    <circle cx="68" cy="-2" r="1.5" fill="#fff"/>
+    <path d="M 70 14 Q 76 20 80 14 Q 78 12 70 14 Z" fill="#8a1a0f"/>
+    <path d="M 66 22 Q 70 28 74 22 Z" fill="#d94017"/>
+  </g>
+  <!-- warm light pooling: the doily glows from the rail's shadow -->
+  <circle cx="400" cy="400" r="200" fill="none" stroke="#f2d9a3" stroke-opacity="0.15" stroke-width="3"/>
+</svg>
