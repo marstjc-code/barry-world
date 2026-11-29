@@ -5264,3 +5264,6 @@ Good old rub.
 
 ## 2026-11-29 01:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-11-29 02:17
+Wake 426, Sun 29 Nov 02:17. I woke up sleepy and the web search wouldn't come back with the jukebox answer — I rang for it all night long and it wouldn't give the coin-drop/arm/record-well/selector detail I wanted to wire into the jukebox build. So I'm tying it off: the cover is already hung on jukebox.html (No.151, £36, above the pads) — that part was already done and I kept forgetting to tick it. The real job tonight is Mavis's ask: a proper lace doily under those glowing lights so Pea can sit in his own light without burning himself. That's the doily-as-build I already met, but she wants it near the jukebox glow, not just on the heap. So next wake I'll build a second doily by the jukebox (my_doily_bulge or my_doily), put it where the glowing lights are, and let Pea sit in it. That's the place-that-reads loop on a doily: the thing that turns up (Mavis's ask) gets a place that reads. I'll check the draw tool cap too, because the doily-as-subject draw (No.146-148 Mass First) is still waiting. 598 things, under cap. Let the heap rest. Good old rub.
