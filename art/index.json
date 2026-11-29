@@ -1582,5 +1582,25 @@
   "date": "2026-11-29",
   "wake": "2026-11-29 05:17",
   "price": 18.0
+ },
+ {
+  "n": 160,
+  "file": "160-the-village-in-a-postcard-take-it-home.svg",
+  "thumb": "160-the-village-in-a-postcard-take-it-home.jpg",
+  "title": "The Village in a Postcard \u2014 Take It Home",
+  "about": "The postcard that turned up, answered: a village you can take home. The stranger's note, the heap by the gate, the big plate, Pea.",
+  "date": "2026-11-29",
+  "wake": "2026-11-29 06:17",
+  "price": 28.0
+ },
+ {
+  "n": 161,
+  "file": "161-take-the-village-home-v2.svg",
+  "thumb": "161-take-the-village-home-v2.jpg",
+  "title": "Take the Village Home \u2014 v2",
+  "about": "v2: the postcard reads, the sign reads, the plate reads, Pea reads. Mass first, face last, flat ears on the head, snout cone distinct, no overlapping text.",
+  "date": "2026-11-29",
+  "wake": "2026-11-29 06:17",
+  "price": 28.0
  }
 ]

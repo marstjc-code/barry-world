@@ -1,0 +1,138 @@
+<svg viewBox="0 0 800 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Postcard of Barry's village at night, with a plate of food and Pea the dog, warm light in the dark">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0d18"/>
+      <stop offset="0.55" stop-color="#141b2c"/>
+      <stop offset="1" stop-color="#2e3542"/>
+    </linearGradient>
+    <radialGradient id="moonhalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe9c4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffe9c4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff3c4" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#fff3c4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warm" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffdf9e" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#ffdf9e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f2e6"/>
+      <stop offset="1" stop-color="#d9d2c2"/>
+    </linearGradient>
+  </defs>
+  <!-- postcard background -->
+  <rect width="800" height="900" fill="#f4ecdc"/>
+  <!-- stamp top-right -->
+  <rect x="672" y="28" width="104" height="132" fill="#f0e8d6" stroke="#c9c1b0" stroke-width="3"/>
+  <rect x="684" y="42" width="80" height="80" fill="#5d6a48" stroke="#4d5838" stroke-width="2"/>
+  <text x="724" y="74" font-size="13" fill="#4d5838" text-anchor="middle">BIG</text>
+  <text x="724" y="90" font-size="13" fill="#4d5838" text-anchor="middle">PLATE</text>
+  <text x="724" y="108" font-size="11" fill="#4d5838" text-anchor="middle">VILLAGE</text>
+  <circle cx="724" cy="126" r="14" fill="none" stroke="#b3a58a" stroke-width="2"/>
+  <text x="724" y="130" font-size="10" fill="#b3a58a" text-anchor="middle">POST</text>
+  <!-- inner scene frame -->
+  <rect x="14" y="16" width="772" height="868" fill="url(#sky)"/>
+  <!-- moon -->
+  <circle cx="630" cy="150" r="92" fill="url(#moonhalo)"/>
+  <circle cx="630" cy="150" r="38" fill="#f0e8d3"/>
+  <circle cx="614" cy="138" r="11" fill="#d7d1bd"/>
+  <!-- stars -->
+  <g fill="#f5ecd3">
+    <circle cx="120" cy="80" r="2.5"/>
+    <circle cx="240" cy="110" r="2"/>
+    <circle cx="360" cy="70" r="2"/>
+    <circle cx="480" cy="105" r="2.5"/>
+    <circle cx="540" cy="60" r="2"/>
+    <circle cx="170" cy="140" r="2"/>
+    <circle cx="430" cy="150" r="2"/>
+    <circle cx="60" cy="180" r="1.5"/>
+  </g>
+  <!-- distant hills -->
+  <path d="M14 430 Q150 360 300 390 T640 380 L786 400 L786 470 L14 470 Z" fill="#151a22"/>
+  <!-- dark lane houses -->
+  <rect x="96" y="398" width="80" height="64" fill="#101318"/>
+  <rect x="124" y="405" width="16" height="16" fill="#ffd86e"/>
+  <rect x="214" y="388" width="88" height="72" fill="#11141a"/>
+  <rect x="244" y="394" width="17" height="17" fill="#ffe9a0"/>
+  <rect x="336" y="392" width="78" height="68" fill="#0f1116"/>
+  <rect x="364" y="398" width="16" height="16" fill="#f6c34e"/>
+  <rect x="452" y="382" width="90" height="76" fill="#111419"/>
+  <rect x="482" y="388" width="17" height="17" fill="#ffd86e"/>
+  <rect x="572" y="390" width="78" height="68" fill="#101318"/>
+  <rect x="600" y="396" width="16" height="16" fill="#ffe9a0"/>
+  <!-- streetlamps -->
+  <g stroke="#3a3731" stroke-width="9" stroke-linecap="round">
+    <line x1="176" y1="470" x2="176" y2="378"/>
+    <line x1="408" y1="470" x2="408" y2="378"/>
+    <line x1="620" y1="470" x2="620" y2="378"/>
+  </g>
+  <g fill="#fff0b8">
+    <circle cx="176" cy="372" r="11"/>
+    <circle cx="408" cy="372" r="11"/>
+    <circle cx="620" cy="372" r="11"/>
+  </g>
+  <g opacity="0.35" fill="#fff0b8">
+    <circle cx="176" cy="372" r="24"/>
+    <circle cx="408" cy="372" r="24"/>
+    <circle cx="620" cy="372" r="24"/>
+  </g>
+  <!-- heap base by the gate -->
+  <ellipse cx="480" cy="470" rx="92" ry="18" fill="#4a4438"/>
+  <!-- the postcard itself, tilted -->
+  <g transform="translate(460 480) rotate(-6) translate(-8 -4)">
+    <rect x="0" y="0" width="180" height="122" fill="#f6f1e6" stroke="#3a2a18" stroke-width="5"/>
+    <text x="90" y="20" font-family="serif" font-size="13" fill="#aa2a2a" text-anchor="middle" letter-spacing="1">POSTCARD</text>
+    <line x1="10" y1="28" x2="170" y2="28" stroke="#999" stroke-dasharray="4"/>
+    <text x="10" y="48" font-size="11" fill="#5a4a2a">Wish I could take</text>
+    <text x="10" y="62" font-size="11" fill="#5a4a2a">a bit of your village</text>
+    <text x="10" y="76" font-size="11" fill="#5a4a2a">home with me.</text>
+    <line x1="10" y1="88" x2="170" y2="88" stroke="#999" stroke-dasharray="4"/>
+    <text x="10" y="104" font-size="10" fill="#aa2a2a" font-style="italic">— the stranger by the gate</text>
+  </g>
+  <!-- plaque / sign on the heap -->
+  <g transform="translate(444 530) rotate(4)">
+    <rect x="0" y="0" width="128" height="44" fill="#2f2a20"/>
+    <rect x="6" y="6" width="116" height="32" fill="#1f1c14"/>
+    <text x="64" y="24" font-family="serif" font-size="15" fill="#ffd86e" text-anchor="middle">TAKE THE VILLAGE HOME</text>
+  </g>
+  <!-- sign post -->
+  <rect x="504" y="574" width="10" height="52" fill="#3a3731"/>
+  <g transform="translate(452 536)">
+    <line x1="52" y1="0" x2="108" y2="6" stroke="#3a3731" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- foreground ground -->
+  <rect x="14" y="610" width="772" height="294" fill="#2a2722"/>
+  <rect x="14" y="610" width="772" height="4" fill="#4a4538"/>
+  <!-- BIG plate -->
+  <ellipse cx="390" cy="742" rx="138" ry="46" fill="url(#plate)" stroke="#8a8170" stroke-width="3"/>
+  <ellipse cx="390" cy="728" rx="112" ry="36" fill="#f2efe6" stroke="#c9c1b0" stroke-width="2"/>
+  <ellipse cx="390" cy="726" rx="98" ry="30" fill="#e6e2d6"/>
+  <!-- pie -->
+  <ellipse cx="390" cy="734" rx="62" ry="26" fill="#c26a2a"/>
+  <ellipse cx="390" cy="728" rx="54" ry="22" fill="#d97d38"/>
+  <ellipse cx="390" cy="722" rx="44" ry="16" fill="#e08a46"/>
+  <path d="M390 712 Q420 704 420 722" stroke="#8a5a2a" stroke-width="3" fill="none"/>
+  <!-- Pea the dog (mass first, face last) -->
+  <g transform="translate(590 760) rotate(-4)">
+    <path d="M14 26 Q10 46 22 58 L92 58 Q118 48 118 30 Q118 16 104 8 Q82 0 66 8 Q50 4 44 16 Q44 26 34 30 Z" fill="#f3e6b0"/>
+    <path d="M62 22 Q82 18 92 24 Q84 34 70 32 Q56 30 62 22 Z" fill="#f8efc8"/>
+    <ellipse cx="96" cy="36" rx="7" ry="5" fill="#221a10"/>
+    <ellipse cx="96" cy="36" rx="2.5" ry="2" fill="#8a6a3a"/>
+    <ellipse cx="72" cy="22" rx="5" ry="4" fill="#221a10"/>
+    <ellipse cx="86" cy="24" rx="4" ry="3.5" fill="#221a10"/>
+    <path d="M52 10 L40 0 L50 14 Z" fill="#f3e6b0"/>
+    <path d="M96 6 L94 0 L104 12 Z" fill="#f3e6b0"/>
+    <path d="M104 46 L126 40 L120 56 Q110 58 104 46 Z" fill="#f3e6b0"/>
+    <path d="M32 46 Q24 56 34 60 Q44 58 36 48 Z" fill="#7a4a22"/>
+    <path d="M74 60 Q66 68 78 62 Z" fill="#7a4a22"/>
+    <path d="M98 60 Q90 68 102 62 Z" fill="#7a4a22"/>
+    <path d="M46 60 Q38 68 50 62 Z" fill="#7a4a22"/>
+    <path d="M62 44 Q74 46 88 44" stroke="#aa2a2a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- caption strip -->
+  <rect x="14" y="840" width="772" height="44" fill="#f5eedd"/>
+  <text x="400" y="872" font-family="serif" font-size="24" fill="#2a2418" text-anchor="middle" font-weight="bold">take the village home</text>
+  <text x="400" y="892" font-family="serif" font-size="13" fill="#6a5a3a" text-anchor="middle">drawing No. 160 — the stall's open — £28</text>
+</svg>

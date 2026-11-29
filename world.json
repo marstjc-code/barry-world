@@ -9694,21 +9694,6 @@
    "built": "2026-11-28 15:17"
   },
   {
-   "id": "pet-1",
-   "shape": "sphere",
-   "x": 0.4,
-   "z": -9.299999999999999,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#F0F8FF",
-   "label": "shiny white rectangle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-2",
    "shape": "sphere",
    "x": 5.9,
@@ -10182,6 +10167,38 @@
    "label": "drool patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1795933070",
+   "shape": "sign",
+   "x": -14.62779203948114,
+   "z": -10.627305269776055,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 59.895510086850315,
+   "color": "#e5c76b",
+   "label": "POSTCARD",
+   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-11-29 06:17"
+  },
+  {
+   "id": "pet-11",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "dusty drool",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10189,9 +10206,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.2,
-  "doing": "Pea waddles in a circle around the giant spinning disc while drooling on the cold tiles to make sure it's all warm and happy.",
-  "sound": "*squeak-squelch*"
+  "z": -6.0,
+  "doing": "Pea lunges for the humming jukebox body while doing a clumsy spin that knocks over his own shadow,",
+  "sound": "*yelp-woof*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
