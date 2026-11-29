@@ -10175,6 +10175,21 @@
    "label": "mud splat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-6",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud splat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10182,9 +10197,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea trots with purpose to the humming Jukebox and gives a sudden, wet *pop* as his nose boops right in its spinning disc",
-  "sound": "*pop-squeak*"
+  "z": -6.0,
+  "doing": "Pea scrambles up with a yelp and belly-slides across the polished floor to give the heavy Jukebox body a wet, muddy *pop* of his nose right where the spinning disc spins lazily in the cool air.",
+  "sound": "*thwump-pop*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
