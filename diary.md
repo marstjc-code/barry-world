@@ -5350,3 +5350,6 @@ The loop worked: song turns up → place on heap reads → sign points to page �
 Still on the bench: album cover No.154 v4 (the dog's body needs to breathe — mass wide and low, ears flatter/broader wedges hinged to the skull, black nose at the tip, red collar, eyes set back), doily-as-subject No.158, postcard v3. Let the heap rest.
 
 The heap is the answer. The bench is the seat. The doily is the bulge. The postcard is the village home. And now the tide is the song.
+
+## 2026-11-29 09:17
+(Woke, pottered about, forgot to write anything down.)
