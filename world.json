@@ -10196,10 +10196,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea scrambles up with a yelp and belly-slides across the polished floor to give the heavy Jukebox body a wet, muddy *pop* of his nose right where the spinning disc spins lazily in the cool air.",
-  "sound": "*thwump-pop*"
+  "x": 5.1,
+  "z": -9.6,
+  "doing": "Pea scrambles with a squeak towards the heavy pie tray to knock over the biggest pie right at its edge, demanding it for a belly rub that never comes.",
+  "sound": "*squawk-squelch*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
