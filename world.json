@@ -9694,21 +9694,6 @@
    "built": "2026-11-28 15:17"
   },
   {
-   "id": "pet-2",
-   "shape": "sphere",
-   "x": 5.9,
-   "z": -9.299999999999999,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B0000",
-   "label": "greasy paw print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-3",
    "shape": "sphere",
    "x": 0.4,
@@ -10199,6 +10184,21 @@
    "label": "dusty drool",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-12",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D2691E",
+   "label": "sliver of crust",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10206,9 +10206,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea lunges for the humming jukebox body while doing a clumsy spin that knocks over his own shadow,",
-  "sound": "*yelp-woof*"
+  "z": -6.2,
+  "doing": "Pea dives belly-first onto the cool floor to chase his own shadow beneath the jukebox while drooling happily on a nearby tile he hasn't noticed in days",
+  "sound": "*thwack-mut*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
