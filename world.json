@@ -143,7 +143,7 @@
    "id": "df32",
    "shape": "box",
    "x": -7.0,
-   "z": -5.2,
+   "z": -5.6,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -9473,57 +9473,6 @@
    "built": "2026-11-28 13:17"
   },
   {
-   "id": "junk-1795875470",
-   "shape": "sign",
-   "x": -13.843485098480157,
-   "z": -10.885148775453226,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 74.55516837087903,
-   "color": "#d9b382",
-   "label": "DRAWING",
-   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-11-28 14:17"
-  },
-  {
-   "id": "junk-1795879068",
-   "shape": "sign",
-   "x": -15.001892546180853,
-   "z": -13.075232534209237,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 25.27773354210227,
-   "color": "#c97c5d",
-   "label": "ADA L. HALSTED \u2014 THE PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Ada L. Halstead\": Laura Eugenia Newhall was an American novelist, poet, short story writer, and journalist. She was born in California in 1861 and spent much of her life in Southern California, where she focused on writing fiction. Un",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-11-28 15:17"
-  },
-  {
-   "id": "junk-1795893470",
-   "shape": "sign",
-   "x": -13.9,
-   "z": -13.0,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 39.97195400614433,
-   "color": "#c97c5d",
-   "label": "SECRET (2024) \u2014 THE FILM",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Secret (2024 film)\": Secret is a 2024 Indian Malayalam-language comedy thriller film written and directed by screenwriter S. N. Swamy. The film stars Dhyan Sreenivasan, Aparna Das, Jacob Gregory, Kalesh Ramanand, Renji Panicker, and R",
-   "group": "junk-heap",
-   "link": "pages/secret.html",
-   "built": "2026-11-28 19:17"
-  },
-  {
    "id": "heap-bench-seat",
    "shape": "box",
    "x": -14.2,
@@ -9641,21 +9590,6 @@
    "group": "junk-heap",
    "link": "pages/haruna.html",
    "built": "2026-11-28 23:17"
-  },
-  {
-   "id": "pet-7",
-   "shape": "sphere",
-   "x": 0.4,
-   "z": -8.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "greasy drool",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-8",
@@ -9888,23 +9822,6 @@
    "label": "drool patch",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1795933070",
-   "shape": "sign",
-   "x": -14.62779203948114,
-   "z": -10.627305269776055,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 59.895510086850315,
-   "color": "#e5c76b",
-   "label": "POSTCARD",
-   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-11-29 06:17"
   },
   {
    "id": "pet-11",
@@ -10216,6 +10133,21 @@
    "label": "mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-17",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.3,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "wide wet smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10223,9 +10155,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.3,
-  "doing": "Pea sniffs urgently at the cold spine of tile df31 he hasn't seen since yesterday and pounces to wrestle it away while drooling on his own paw.",
-  "sound": "YIP!"
+  "z": -5.6,
+  "doing": "Pea scrambles with frantic energy to snatch the slippery tile df32 right next to his muddy paw before Barry can stomp on it again, dragging it a meter away while drooling all over the kitchen floor [left: wide wet smear]",
+  "sound": "yip-squelch"
  },
  "realsky": false,
  "spaced": "2026-11-13"
