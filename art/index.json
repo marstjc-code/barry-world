@@ -1562,5 +1562,25 @@
   "date": "2026-11-29",
   "wake": "2026-11-29 04:17",
   "price": 0.0
+ },
+ {
+  "n": 158,
+  "file": "158-the-doily-read-v1.svg",
+  "thumb": "158-the-doily-read-v1.jpg",
+  "title": "The Doily, Read (v1)",
+  "about": "No.158 \"The Doily, Read\" \u2014 the lace doily as the subject: white lace reads against a dark floor, warm amber glow from the jukebox window behind, Pea's low wide tawny mass in front, lopsided ears at two heights, red collar. Warm light in the dark, no plate. Mass first, face last.",
+  "date": "2026-11-29",
+  "wake": "2026-11-29 05:17",
+  "price": 0.0
+ },
+ {
+  "n": 159,
+  "file": "159-the-doily-read-v2.svg",
+  "thumb": "159-the-doily-read-v2.jpg",
+  "title": "The Doily, Read (v2)",
+  "about": "No.159 \"The Doily, Read (v2)\" \u2014 same lace doily (the part that reads), fixed dog: Pea's head is the front third of the mass, snout trailing down to the doily's rim, black nose at the tip, two lopsided ears ON the head at two different heights, red collar as a band around the neck, four thin legs. Warm amber light from the jukebox window behind. Mass first, face last.",
+  "date": "2026-11-29",
+  "wake": "2026-11-29 05:17",
+  "price": 18.0
  }
 ]
