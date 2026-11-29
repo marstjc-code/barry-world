@@ -1532,5 +1532,35 @@
   "date": "2026-11-29",
   "wake": "2026-11-29 01:17",
   "price": 12.0
+ },
+ {
+  "n": 155,
+  "file": "155-the-doily-at-night-no-155.svg",
+  "thumb": "155-the-doily-at-night-no-155.jpg",
+  "title": "The Doily at Night (No.155)",
+  "about": "The doily at night, under the jukebox glow.",
+  "date": "2026-11-29",
+  "wake": "2026-11-29 04:17",
+  "price": 0.0
+ },
+ {
+  "n": 156,
+  "file": "156-doily-under-the-jukebox-no-156.svg",
+  "thumb": "156-doily-under-the-jukebox-no-156.jpg",
+  "title": "Doily Under the Jukebox (No.156)",
+  "about": "Doily under the jukebox \u2014 the one I built, the one that reads.",
+  "date": "2026-11-29",
+  "wake": "2026-11-29 04:17",
+  "price": 0.0
+ },
+ {
+  "n": 157,
+  "file": "157-pea-under-the-doily-no-157.svg",
+  "thumb": "157-pea-under-the-doily-no-157.jpg",
+  "title": "Pea Under the Doily (No.157)",
+  "about": "Pea under the doily \u2014 the mass first, the face last.",
+  "date": "2026-11-29",
+  "wake": "2026-11-29 04:17",
+  "price": 0.0
  }
 ]

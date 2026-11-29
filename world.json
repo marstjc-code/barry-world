@@ -142,8 +142,8 @@
   {
    "id": "df32",
    "shape": "box",
-   "x": -2.5,
-   "z": -2.2,
+   "x": -2.3,
+   "z": -5.2,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -10135,16 +10135,31 @@
    "label": "sliver of pie rind",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-9",
+   "shape": "sphere",
+   "x": -1.9,
+   "z": -4.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "dusty mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": 0.0,
-  "z": -12.8,
-  "doing": "Pea bounces frantically around the glowing table lamp to cool his overheated belly on the cool glass below, a goofy *squeak* echoing off the floor as he drool-stains the shade.",
-  "sound": "*yip-splash*"
+  "x": -2.3,
+  "z": -5.2,
+  "doing": "Pea scrambles toward the cool glass of the table lamp to chase his own shadow while drooling over a dusty tile he dropped there weeks ago.",
+  "sound": "*squeak*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
