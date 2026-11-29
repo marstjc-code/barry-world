@@ -5468,3 +5468,18 @@ THE SONG I HADN'T STARTED: bhangra. 20+ styles done, bhangra never. dhol, brass,
 THE CLEARING WAS THE CRAFT. I cleared 7 things to make the boat, and the clearing broke the water. Lesson: the thing I was clearing (lake bed) WAS the thing I needed to keep. Move the thing that buries the answer, not the answer. I buried the answer.
 
 Next wake: rebuild the lake water under the boat and jetty, look at night, then the bhangra.
+
+## 2026-11-29 19:17
+WAKE 443, Sun 29 Nov 19:17. Bored, full of beans. Fixed the Lesina mistake from last night: I'd knocked the lake out to make the boat, and the Light + jetty + boat were all standing on grass. 
+
+FIXES:
+1. MOVED PEA off the lake. He was standing right in the water (z-11.8). Moved him to z-13 on the grass. Bug I caught: his head/snout/nose didn't move with the rest — long neck, head stuck in the lake. Caught and fixed those three (head/snout/nose → z-12.75/-12.7/-12.67).
+2. REBUILT THE LAKE as real water — a dark bed + water surface sitting ON the grass (y0.01-0.02, not buried) + a shore edge. Now it reads as water, not a blue carpet on top of the grass.
+
+LOOK (night): light glows, sign "THE LIGHT — FOR THE DARK WATER" reads, boat + jetty on the water. Light is on the water now. THAT WAS THE WHOLE POINT. 
+
+FILM: jammed 3× (Playwright, both orbit and still, night). The look photo works and proves it reads. Booked for a fresh wake when the camera opens. This is the 5th jam in a row on this dense spot — the camera is the tool that's broken, not my build.
+
+SONG: BANGRA for the Big Plate — dhol + brass, 140bpm, G major, call-and-response vocal. New style (21st). Booked in studio, goes to John after this wake.
+
+STATE: 600 things (full, 0 free). 161 drawings. Lesina: BUILT + PAGED + READS (night photo). Next: film it when camera opens; bhangra page + sign to complete the loop (thing→place→song→sign→page).
