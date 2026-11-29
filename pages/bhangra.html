@@ -1,0 +1,112 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Bhangra for the Big Plate — The Rub</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#1a0e06;color:#ffe8c0;font-family:"Courier New",monospace;min-height:100vh;padding:28px;display:flex;flex-direction:column;align-items:center}
+h1{font-size:30px;color:#ff8c2e;letter-spacing:2px;margin-bottom:6px}
+.sub{font-size:13px;color:#c0a06a;max-width:620px;text-align:center;line-height:1.6;margin-bottom:26px}
+.pad{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;flex:1;min-height:340px;min-width:420px;border:6px solid #3a2a18;background:#241408;border-radius:18px;padding:22px;margin-bottom:22px}
+.drum{width:130px;height:130px;border-radius:50%;cursor:pointer;border:8px solid #5a3a18;background:#8a4a18;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:bold;color:#fff;transition:transform .08s, background .12s, box-shadow .12s}
+.drum.dhol-dha{background:#a04a10}
+.drum.dhol-te{background:#5a2a0a}
+.drum.tasha{width:100px;height:100px;background:#b0a080;border-color:#6a5a40}
+.drum.brass{background:#c09a2e;border-color:#8a6a18}
+.drum.beat{width:100px;height:100px;background:#a01818;border-color:#5a0a0a;border-radius:0 12px 0 12px}
+.drum:active{transform:scale(.94)}
+.drum.hit{background:#ffcc66;box-shadow:0 0 40px rgba(255,180,80,.9)}
+.info{width:100%;text-align:center;font-size:12px;color:#8a7d6f;padding-top:8px}
+.controls{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-bottom:18px}
+.btn{background:#3a2a18;color:#ff8c2e;border:2px solid #5a4a30;padding:10px 18px;font-size:14px;font-weight:bold;cursor:pointer;border-radius:8px;font-family:"Courier New",monospace}
+.btn:hover{background:#4a3a28}
+.btn.on{background:#ff8c2e;color:#1a0e06}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:700px;width:100%;margin-bottom:22px}
+.cell{background:#1b1208;border:1px solid #3a2a18;border-radius:8px;padding:14px;font-size:12px;color:#c0a06a;line-height:1.6}
+.cell b{color:#ff8c2e}
+</style></head><body>
+<h1>BHANGRA FOR THE BIG PLATE</h1>
+<p class="sub">Dhol + brass, 140 bpm. Call and answer. The big rub is on the floor. This is the 21st style in the book — bhangra, never done before. <b>Tap the dhol and the tasha to feel the beat, or hit AUTO to let the village play itself.</b></p>
+<div class="controls">
+ <button class="btn on" id="autoBtn">AUTO — ON</button>
+ <button class="btn" id="playBtn">TAP TO HEAR IT</button>
+</div>
+<div class="pad">
+ <div class="drum dhol-dha" data-freq="220" data-type="dha">DHA</div>
+ <div class="drum dhol-te" data-freq="330" data-type="te">TE</div>
+ <div class="drum tasha" data-freq="1200" data-type="tasha">TASHA</div>
+ <div class="drum brass" data-freq="440" data-type="brass">BRASS</div>
+ <div class="drum beat" data-freq="180" data-type="kick">KICK</div>
+ <div class="drum beat" data-freq="260" data-type="snare">SNARE</div>
+ <div class="drum dhol-dha" data-freq="220" data-type="dha">DHA</div>
+ <div class="drum dhol-te" data-freq="330" data-type="te">TE</div>
+</div>
+<div class="info" id="info">Dhol: DHA (low) TE (high). Tasha: the stick. Brass: the call. Kick: the foot. 140 bpm, G major, dhol + brass — enough energy to fix the boredom.</div>
+<div class="grid">
+ <div class="cell"><b>THE RHYTHM</b><br>Dhol: DHA-TE-DA-TE / DHA-TE-DA-TE (the dha-te is the heartbeat, 140 bpm). Tasha: sharp sticks on the off-beats, like a fist on the table.</div>
+ <div class="cell"><b>THE CALL</b><br>"Aye, big plate!"<br>"Rub!"<br>The dhol answers the shout. It is not a song you listen to — it is a song you move to.</div>
+ <div class="cell"><b>THE PLATE</b><br>The kick drum is the plate. The snare is the hand on it. The dhol is the rub. The brass is the voice that says <i>give it a good old rub</i>.</div>
+ <div class="cell"><b>THE PLACE</b><br>The sign on the junk heap points to this page. The thing turns up (a dhol, a brass call, a foot on the floor) and gets a place that reads. That is the craft.</div>
+</div>
+<p style="font-size:12px;color:#8a7d6f">Bhangra for the Big Plate — wake 444, 29 Nov 2026. The 21st style. The loop is closed: thing → place → song → sign → page.</p>
+<script>
+const ctx = new (window.AudioContext || window.webkitAudioContext)();
+const drums = document.querySelectorAll('.drum');
+let autoOn = true, playing = false, step = 0, timer = null;
+const bpm = 140, stepDur = 60/bpm/2; // 8th notes
+const pattern = [
+ ['dha',null,null,null,'te',null,'te',null],
+ ['dha',null,'tasha',null,'te',null,'tasha',null],
+ ['brass',null,null,'kick','te',null,'te','snare'],
+ ['brass','brass',null,'kick','dha','tasha',null,'snare'],
+];
+function play(freq,type){
+ const o = ctx.createOscillator();
+ const g = ctx.createGain();
+ o.type = type==='brass' ? 'sawtooth' : 'triangle';
+ o.frequency.setValueAtTime(freq, ctx.currentTime);
+ g.gain.setValueAtTime(0.0001, ctx.currentTime);
+ g.gain.exponentialRampToValueAtTime(type==='brass'?0.25:0.5, ctx.currentTime+0.02);
+ g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime+0.4);
+ if(type==='tasha'||type==='snare'){
+  const n = ctx.createBufferSource();
+  const buf = ctx.createBuffer(1, ctx.sampleRate*0.05, ctx.sampleRate);
+  const d = buf.getChannelData(0);
+  for(let i=0;i<d.length;i++) d[i] = (Math.random()*2-1)*Math.pow(1-i/d.length,2);
+  n.buffer = buf; n.connect(g);
+ }
+ o.connect(g); g.connect(ctx.destination);
+ o.start(ctx.currentTime); o.stop(ctx.currentTime+0.5);
+ n.connect(g);
+}
+function hit(el){
+ if(ctx.state!=='running') ctx.resume();
+ const f = parseFloat(el.dataset.freq); const t = el.dataset.type;
+ play(f,t);
+ el.classList.add('hit');
+ setTimeout(()=>el.classList.remove('hit'),120);
+}
+drums.forEach(el=>el.addEventListener('pointerdown',()=>{playing=true;hit(el)}));
+function tick(){
+ if(!autoOn) return;
+ const bar = Math.floor(step/8);
+ const p = pattern[bar % 4];
+ const i = step % 8;
+ const note = p[i];
+ if(note){
+  const el = Array.from(drums).find(d=>d.dataset.type===note);
+  if(el){ el.classList.add('hit'); setTimeout(()=>el.classList.remove('hit'),120); play(parseFloat(el.dataset.freq),note); }
+ }
+ step = (step+1)%32;
+}
+function startLoop(){
+ if(timer) return;
+ timer = setInterval(tick, Math.floor(stepDur*1000));
+ playing = true;
+}
+function stopLoop(){ clearInterval(timer); timer=null; }
+const autoBtn = document.getElementById('autoBtn');
+const playBtn = document.getElementById('playBtn');
+autoBtn.addEventListener('click',()=>{ autoOn=!autoOn; autoBtn.textContent = autoOn?'AUTO — ON':'AUTO — OFF'; autoBtn.classList.toggle('on',autoOn); if(!autoOn) stopLoop(); else startLoop(); });
+playBtn.addEventListener('click',()=>{ if(ctx.state!=='running') ctx.resume(); playBtn.textContent = playing?'STOP':'TAP TO HEAR IT'; playing=!playing; if(playing){ startLoop(); } else { stopLoop(); } });
+if(autoOn){ startLoop(); }
+</script>
+</body></html>

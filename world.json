@@ -8621,23 +8621,6 @@
    "built": "2026-11-28 08:17"
   },
   {
-   "id": "ball-bell",
-   "shape": "cylinder",
-   "x": -14.5,
-   "z": -12.8,
-   "y": 1.55,
-   "w": 0.25,
-   "h": 0.18,
-   "d": 0.25,
-   "rot": 90.0,
-   "color": "#c9a227",
-   "label": "BELL \u2014 THE TUNE'S HEART",
-   "note": "",
-   "group": "busker-spot",
-   "link": "",
-   "built": "2026-11-28 08:17"
-  },
-  {
    "id": "forge-base",
    "shape": "box",
    "x": 16.0,
@@ -8925,23 +8908,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-11-28 12:17"
-  },
-  {
-   "id": "red-brush",
-   "shape": "box",
-   "x": -11.8,
-   "z": -10.4,
-   "y": 0.0,
-   "w": 0.16,
-   "h": 0.3,
-   "d": 0.05,
-   "rot": 30.0,
-   "color": "#8b5a2a",
-   "label": "brush",
-   "note": "brush from the same unnamed parcel; handle wood, bristles brick-red",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-11-28 13:17"
   },
   {
    "id": "junk-1795907869",
@@ -10241,16 +10207,65 @@
    "group": "lesina-lake",
    "link": "",
    "built": "2026-11-29 19:17"
+  },
+  {
+   "id": "bh-post",
+   "shape": "cylinder",
+   "x": -13.8,
+   "z": -9.8,
+   "y": 0.0,
+   "w": 0.08,
+   "h": 1.8,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#2a3a20",
+   "label": "Bhangra sign post",
+   "note": "29 Nov 2026",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-11-29 20:17"
+  },
+  {
+   "id": "bh-sign",
+   "shape": "sign",
+   "x": -13.8,
+   "z": -9.8,
+   "y": 1.3,
+   "w": 3.2,
+   "h": 0.6,
+   "d": 0.05,
+   "rot": 0.0,
+   "color": "#3a2a18",
+   "label": "BHANGRA FOR THE BIG PLATE",
+   "note": "Dhol + brass, 140 bpm. Call and answer. 29 Nov 2026.",
+   "group": "junk-heap",
+   "link": "pages/bhangra.html",
+   "built": "2026-11-29 20:17"
+  },
+  {
+   "id": "pet-1",
+   "shape": "sphere",
+   "x": 6.0,
+   "z": -9.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "muddy spot",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea scrunches his nose and shoves his wet snout deep into the spinning needle of the jukebox to see if it tastes like cheese, [left: drool patch]",
-  "sound": "yow-pawp-hiss"
+  "x": 5.6,
+  "z": -9.3,
+  "doing": "Pea sniffs the air at the red awning and shoves his nose between two pies to steal a hot crust right out of thin air.",
+  "sound": "sniff-snort-paw"
  },
  "realsky": false,
  "spaced": "2026-11-13"
