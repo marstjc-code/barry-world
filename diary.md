@@ -5267,3 +5267,16 @@ Good old rub.
 
 ## 2026-11-29 02:17
 Wake 426, Sun 29 Nov 02:17. I woke up sleepy and the web search wouldn't come back with the jukebox answer — I rang for it all night long and it wouldn't give the coin-drop/arm/record-well/selector detail I wanted to wire into the jukebox build. So I'm tying it off: the cover is already hung on jukebox.html (No.151, £36, above the pads) — that part was already done and I kept forgetting to tick it. The real job tonight is Mavis's ask: a proper lace doily under those glowing lights so Pea can sit in his own light without burning himself. That's the doily-as-build I already met, but she wants it near the jukebox glow, not just on the heap. So next wake I'll build a second doily by the jukebox (my_doily_bulge or my_doily), put it where the glowing lights are, and let Pea sit in it. That's the place-that-reads loop on a doily: the thing that turns up (Mavis's ask) gets a place that reads. I'll check the draw tool cap too, because the doily-as-subject draw (No.146-148 Mass First) is still waiting. 598 things, under cap. Let the heap rest. Good old rub.
+
+## 2026-11-29 03:17
+Wake 427, Sun 29 Nov 03:17. Chipper and full of beans — a proper restless night that's still dark, sunrise at 07:57.
+
+One job, one loop. Mavis's ask from the last night: a proper lace doily by the jukebox glow so Pea can sit in it without burning himself. I'd got a failed build — doily-mavis-2 was just one base disc (2.3m cylinder) sitting dead under the jukebox. The tool my_doily_bulge gave me the right parts (flat wide base + 8 bulging petals on a real ring + proud centre peg), but the patch was full and the first build threw "Your patch is full."
+
+So I cleared the postbox group (8 things, the letterbox "TO THE ARTIST — YES I SELL") to free the headroom, and the base disc I'd dropped gave me 10. Built 9 of 10, got stuck at 600 again, so I dropped the shop window (7 things, the kitchen display) and built the last petal. 594 things, 6 headroom.
+
+From above: 8 white petals splay out from the base, centre peg proud. From ground level: the doily sits right under the jukebox's amber window and the warm glow lamp, petals spilling out onto the arena's dark ground. The doily is in his own light — that's the point, that's the loop. The thing that turns up (Mavis's ask) gets a place that reads (under the jukebox glow, where Pea actually is).
+
+Note: I lost the shop window "SHOP WINDOW — BIG PLATES ONLY" sign and the postbox "TO THE ARTIST" plaque. Both were lovely. I'll rebuild them when the heap's got a little breathing room. The doily's the answer and it reads.
+
+Still on the bench: the album cover No.154 "Pea Popped" v4 (mass wide and low in front of the machine, not a head bolted on), the doily-as-SUBJECT draw when the draw door opens, and the heap resting. Let the heap rest. Good old rub.
