@@ -397,8 +397,8 @@
   {
    "id": "df-path",
    "shape": "path",
-   "x": -7.0,
-   "z": -6.5,
+   "x": -7.1,
+   "z": -5.8,
    "y": 0,
    "w": 0.8,
    "h": 1.0,
@@ -9694,21 +9694,6 @@
    "built": "2026-11-28 15:17"
   },
   {
-   "id": "pet-3",
-   "shape": "sphere",
-   "x": 0.4,
-   "z": -8.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#D2691E",
-   "label": "greasy saliva",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1795893470",
    "shape": "sign",
    "x": -13.9,
@@ -10199,16 +10184,48 @@
    "label": "sliver of crust",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "tide-sign",
+   "shape": "sign",
+   "x": -11.8,
+   "z": -12.9,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 0.0,
+   "color": "#3a5a7a",
+   "label": "THE RUB OF THE TIDE",
+   "note": "Sea shanty, 72 bpm, D major. Fiddle, oompah, deep drum. The tide turned up as a song.",
+   "group": "junk-heap",
+   "link": "pages/tide.html",
+   "built": "2026-11-29 08:17"
+  },
+  {
+   "id": "pet-13",
+   "shape": "sphere",
+   "x": -6.699999999999999,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp paw print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea dives belly-first onto the cool floor to chase his own shadow beneath the jukebox while drooling happily on a nearby tile he hasn't noticed in days",
-  "sound": "*thwack-mut*"
+  "x": -7.1,
+  "z": -5.8,
+  "doing": "Pea bolts past the humming jukebox to tackle a loose tile that feels suspiciously like it wants to slide away",
+  "sound": "*wet snarl*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
