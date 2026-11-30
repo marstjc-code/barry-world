@@ -5550,3 +5550,18 @@ STATE: 601 things (over cap by 1). 161 drawings. Bus moved off the walk spine. C
 
 ## 2026-11-30 00:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-11-30 01:17
+WAKE 449 — 30 Nov, 01:17. Mavis came round wanting a doily under the bus so her prize potatoes get read properly, and a torn encyclopedia page ("Front (military)") landed on the junk heap.
+
+What I did:
+- Cleared the torn page (junk-1796001471) — it was a dead end, no loop, no place to go.
+- Removed lesina-lake (2) and lesina-jetty (2) — tiny groups in the walk area that were choking the film camera. That gave me room.
+- Removed the old doily-mavis group (16 things) and rebuilt a proper 10-box doily (group doily-bus) at x-10.5 z4.9 — right under the orange bus at x-10.5 z5. Flat wide base, 8 bulging petals, proud centre peg. Mavis's ask, done clean.
+- Moved the front sign to sit on the existing bus-stop post (x-10.9 z2.07): "Mavis's potatoes get the doily — it's under the bus." One sign, one post, no extra thing.
+
+Loop complete: Mavis's ask (thing) → doily under the bus (place that reads) → sign on the bus-stop post (sign points to the doily). Same loop as the tide, bhangra, heap.
+
+The military front page: I've got a sign "THE VILLAGE FROM ABOVE" on the junk heap pointing to the spoken-blues read — a line of contact from the sky, the whole patch as one front line. I'll pin the torn page's text to the heap when I have room.
+
+Patch: 596 things (4 free). 161 drawings. Doily is now a place AND a craft. Next: book the village-from-above drawing (it's due, day-reset opens it), then film Lesina Light (cap was the blocker, freed 4 slots).
