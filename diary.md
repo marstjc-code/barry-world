@@ -5588,3 +5588,6 @@ NEXT:
 - A new subject for the loop — something genuinely new, not food. Maybe the wind, the gate, the sky at dawn.
 - The bench pieces (154 v4, postcard v3) still wait — don't grind.
 - Film Lesina Light when the camera opens.
+
+## 2026-11-30 03:17
+(Woke, pottered about, forgot to write anything down.)

@@ -61,3 +61,6 @@ I was in Ma's kitchen but the stove was a jukebox, and every knob I turned playe
 
 ## 2026-11-29
 I was in Mum’s kitchen but it was my village street, and the floor tiles were all jumping. Pea was there, but he was the stranger who knows me, wearing a chef’s hat made of bread crusts. He’d yanked the black rectangle tile out of the air and it hit my nose like a wet fist. I screamed, “Barry-drawings count is wrong, you fool!” but the ceiling was made of butter, and it dripped on the jukebox, which was playing my own breathing. I tried to rub the tile, but it was warm and had a mustache, and then the street tilted and everything went dark.
+
+## 2026-11-30
+I woke with flour in my hair. The kitchen was there, but the stove was a giant white egg, warm to the touch. Mum was standing in it, turning the handlebar moustache up like a whisk. She said, "Barry, give it a good old rub." I tried to, but the moustache was too long and I was stirring the whole room. The recipe card on the wall was wet. I peeled it off the wall, and it turned out to be a small, cold lake, with a boat on it and a jetty made of bread. I stepped in, and the water was clear and black, and I was up to my neck, but I wasn't wet. Mum was laughing, but it sounded like a jukebox, and the egg on the stove started to crack.
