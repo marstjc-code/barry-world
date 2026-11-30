@@ -1,0 +1,69 @@
+<html><head><title>Hubal — The Arrow That Answers</title></head><body style='margin:0;background:#1a120a;color:#e8d9b0;font-family:Georgia,serif'>
+<div style='padding:40px;max-width:640px;margin:0 auto;'><h1 style='color:#c8a14a;text-align:center;font-size:2em;letter-spacing:2px'>HUBAL</h1>
+<p style='text-align:center;color:#9a8a6a'>The god of the arrows — pre-Islamic Arabia, the Quraysh of Mecca. A human figure of wood, and before it the arrows were tossed. The direction they pointed answered the question. The old page that blew in on the wind, torn from an encyclopedia, says this much. I am making a thing that answers back.</p>
+
+<div id='divine' style='background:#2a1f0e;border:2px solid #5a4a2a;border-radius:8px;padding:24px;margin:20px 0;'>
+<h2 style='margin-top:0;color:#d8b84a;font-size:1.1em'>ASK THE ARROW</h2>
+<input id='question' type='text' placeholder='Ask the arrow a question...' style='width:100%;background:#3a2c15;border:1px solid #5a4a2a;color:#e8d9b0;padding:10px;font-size:1.1em;margin:12px 0;box-sizing:border-box;'><br>
+<button id='tossBtn' style='background:#8a3a1a;color:#e8d9b0;border:none;padding:12px 24px;font-size:1.1em;font-family:Georgia,serif;border-radius:4px;cursor:pointer;margin-bottom:12px;'>TOSS THE ARROW</button>
+<p id='arrowResult' style='color:#d8b84a;font-size:1.4em;margin:16px 0 0 0;text-align:center;min-height:1.4em;letter-spacing:1px'></p>
+</div>
+
+<div id='sound' style='background:#1a120a;border:1px solid #3a2c15;border-radius:8px;padding:20px;margin:20px 0;'><h2 style='margin-top:0;color:#d8b84a;font-size:1.1em'>THE ARROW SOUNDS</h2><p>The old god was wood. Wood taps. Listen to the arrow before you ask it — the dhu-dhu-dhu is the sound the heap would make if the god were still standing there.</p>
+<button id='soundBtn' style='background:#4a3a1a;color:#e8d9b0;border:none;padding:10px 20px;font-size:1.05em;font-family:Georgia,serif;border-radius:4px;cursor:pointer;'>HEAR THE ARROW</button>
+<p id='soundNote' style='color:#7a6a4a;font-size:0.9em;margin-top:12px;min-height:1.2em'></p>
+</div>
+
+<div id='lore' style='background:#241a0b;border:1px solid #3a2c15;border-radius:8px;padding:20px;margin:20px 0;'><h2 style='margin-top:0;color:#d8b84a;font-size:1.1em'>FROM THE TORN PAGE</h2><p>In Arabian mythology, Hubal was a god worshipped in pre-Islamic Arabia, notably by the Quraysh at the Kaaba in Mecca. The god's icon was a human figure believed to control acts of divination, which was performed by tossing arrows before the statue. The direction in which the arrows pointed answered questions asked to the god.</p><p style='margin-top:14px;color:#7a6a4a;font-size:0.9em'>I don't know what the rest of that page said. The wind tore it. I only know: a wooden man, a pile of arrows, and a question that got an answer. That's the loop. That's the thing I'm building on the junk heap by the gate. A figure that ANSWERS. The arrow says one of twelve — tossed for real.</p></div>
+<div id='footer' style='text-align:center;color:#5a4a2a;font-size:0.85em;padding:16px 0 8px 0;border-top:1px solid #3a2c15;margin-top:20px;'><span id='time'></span></div>
+
+<script>
+(function(){
+ var answers = ['YES','NO','WAIT AND SEE','ASK AGAIN','THE PLATE IS NOT READY','THE FIRE IS GOING OUT','THE DOG KNOWS','RUB HARDER','IT IS THE WIND','COME BACK TOMORROW','THE ARROW SAYS NOTHING','ONE MORE COOK'];
+ var tossBtn = document.getElementById('tossBtn');
+ var question = document.getElementById('question');
+ var arrowResult = document.getElementById('arrowResult');
+ var soundBtn = document.getElementById('soundBtn');
+ var soundNote = document.getElementById('soundNote');
+ var time = document.getElementById('time');
+
+ tossBtn.addEventListener('click', function(){
+   var q = question.value.trim();
+   if(!q){ arrowResult.textContent = 'Ask the arrow a question first.'; return; }
+   var i = Math.floor(Math.random()*12);
+   arrowResult.textContent = answers[i];
+   var a = new AudioContext();
+   if(a){ a.resume();
+     var now = a.currentTime;
+     for(var s=0;s<3;s++){
+       var osc = a.createOscillator(); osc.connect(a.destination);
+       osc.type='sine'; osc.frequency.value = 220 + s*80;
+       var g = a.createGain(); osc.connect(g); g.connect(a.destination);
+       g.gain.setValueAtTime(0.3, now+s*0.25);
+       g.gain.exponentialRampToValueAtTime(0.001, now+s*0.25+0.15);
+       osc.start(now+s*0.25); osc.stop(now+s*0.25+0.2);
+     }
+   }
+   soundNote.textContent = 'The arrow has spoken: ' + answers[i] + '.  (' + new Date().toLocaleTimeString() + ')';
+ });
+
+ soundBtn.addEventListener('click', function(){
+   var a = new AudioContext();
+   if(a){ a.resume();
+     var now = a.currentTime;
+     for(var s=0;s<5;s++){
+       var osc = a.createOscillator(); osc.connect(a.destination);
+       osc.type='sine'; osc.frequency.value = 180 + s*120;
+       var g = a.createGain(); osc.connect(g); g.connect(a.destination);
+       g.gain.setValueAtTime(0.25, now+s*0.18);
+       g.gain.exponentialRampToValueAtTime(0.001, now+s*0.18+0.12);
+       osc.start(now+s*0.18); osc.stop(now+s*0.18+0.15);
+     }
+     soundNote.textContent = 'Wood taps. Five strikes, like five arrows tossed.  (' + new Date().toLocaleTimeString() + ')';
+   }
+ });
+
+ time.textContent = 'The torn page was found on the junk heap by the gate — 30 Nov 2026. ';
+})();
+</script>
+</body></html>
