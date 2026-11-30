@@ -1,0 +1,90 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#ffd98a"/>
+      <stop offset="45%" stop-color="#e0a24a"/>
+      <stop offset="100%" stop-color="#0b0703"/>
+    </radialGradient>
+    <linearGradient id="frame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c99a52"/>
+      <stop offset="50%" stop-color="#8b5e22"/>
+      <stop offset="100%" stop-color="#3a2410"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151020"/>
+      <stop offset="100%" stop-color="#040508"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="#06060b"/>
+  <rect x="20" y="20" width="760" height="760" fill="url(#dark)"/>
+  <ellipse cx="400" cy="300" rx="340" ry="240" fill="url(#glow)"/>
+
+  <!-- film frame -->
+  <rect x="90" y="140" width="620" height="520" fill="#0d0a10" stroke="url(#frame)" stroke-width="18"/>
+  <rect x="110" y="160" width="580" height="480" fill="#19131c"/>
+
+  <!-- title once, top of frame -->
+  <text x="400" y="210" font-size="28" font-family="Georgia" font-weight="bold" fill="#e6d0a8" text-anchor="middle" letter-spacing="3">MANTHOPPU KILIYE</text>
+  <text x="400" y="240" font-size="15" font-family="Georgia" fill="#c9b078" text-anchor="middle" letter-spacing="2">the niggard — 1979</text>
+
+  <!-- the niggard: body first (wide, squat), then head ON the body -->
+  <path d="M372 440
+           C 366 392 372 344 386 312
+           C 402 282 408 262 424 262
+           C 446 262 462 282 466 314
+           C 470 354 472 404 472 440
+           C 472 486 452 520 426 522
+           L 400 522
+           C 374 520 358 486 372 440 Z"
+        fill="#efc97d" stroke="#221610" stroke-width="9"/>
+
+  <!-- spread arms, low, wide -->
+  <rect x="178" y="388" width="210" height="28" rx="14" fill="#efc97d" stroke="#221610" stroke-width="9"/>
+  <rect x="438" y="388" width="210" height="28" rx="14" fill="#efc97d" stroke="#221610" stroke-width="9"/>
+
+  <!-- head sits ON the body, lower -->
+  <circle cx="424" cy="258" r="44" fill="#efc97d" stroke="#221610" stroke-width="9"/>
+
+  <!-- face: three separate marks -->
+  <!-- eyes, small, set -->
+  <path d="M406 250 L 416 250" stroke="#110000" stroke-width="4" stroke-linecap="round"/>
+  <path d="M432 250 L 442 250" stroke="#110000" stroke-width="4" stroke-linecap="round"/>
+  <!-- triangle nose -->
+  <path d="M424 254 L 432 270 L 416 270" fill="#d8a052" stroke="#221610" stroke-width="3" stroke-linejoin="round"/>
+  <!-- frown, below the nose -->
+  <path d="M408 282 Q 424 290 440 282" stroke="#221610" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- one tiny coin in the left palm -->
+  <circle cx="212" y="370" r="24" cx="212" cy="370" fill="#e5c36a" stroke="#664800" stroke-width="7"/>
+  <text x="212" y="378" font-size="20" font-family="Georgia" fill="#4a3300" text-anchor="middle">₹</text>
+
+  <!-- Pea the dog, mass-first, wide and low, sitting on top of the frame -->
+  <path d="M300 96
+           C 244 72 192 72 170 96
+           C 142 126 148 162 184 166
+           C 214 170 238 160 256 152
+           C 272 160 296 170 320 166
+           C 356 160 364 126 344 96
+           C 324 72 304 72 300 96 Z"
+        fill="#8a8578" stroke="#111111" stroke-width="10"/>
+  <!-- flat ears on the head (two short stubs, not antennae) -->
+  <path d="M206 96 L 184 74" stroke="#111111" stroke-width="10" stroke-linecap="round"/>
+  <path d="M354 96 L 376 74" stroke="#111111" stroke-width="10" stroke-linecap="round"/>
+  <!-- snout cone -->
+  <path d="M332 124 L 368 150 L 332 154" fill="#a09b8d" stroke="#111111" stroke-width="8" stroke-linejoin="round"/>
+  <!-- black nose at the tip -->
+  <path d="M368 150 C 376 150 380 156 378 162 C 376 168 368 170 362 168" fill="#111111" stroke="#111111" stroke-width="5"/>
+  <!-- eyes set back -->
+  <path d="M270 112 L 288 112" stroke="#111111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M318 112 L 336 112" stroke="#111111" stroke-width="7" stroke-linecap="round"/>
+  <!-- red collar band (a band, not a cross) -->
+  <path d="M262 140 L 348 140" stroke="#c0322b" stroke-width="24" stroke-linecap="round"/>
+
+  <!-- the sign: plaque on a post, lower left, clear of title and dog -->
+  <rect x="248" y="560" width="12" height="92" fill="#3a2818"/>
+  <rect x="240" y="478" width="260" height="92" rx="10" fill="#e6d0a8" stroke="#3a2818" stroke-width="9"/>
+  <text x="370" y="516" font-size="27" font-family="Georgia" font-weight="bold" fill="#2b1a0a" text-anchor="middle">MANTHOPPU KILIYE</text>
+  <text x="370" y="548" font-size="18" font-family="Georgia" fill="#2b1a0a" text-anchor="middle">the niggard — 1979</text>
+
+</svg>
