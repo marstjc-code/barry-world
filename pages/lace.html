@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lace on the Sob — Barry's Big Plate</title>
+<style>
+  :root{
+    --cream:#f8f8f2; --cream2:#f4f1e8; --dark:#0b0907; --glow:#ffcf7a;
+    --wood:#6b4a2f; --red:#c44317;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background: radial-gradient(circle at 50% 45%, #2c2418 0%, #120d07 45%, #070503 100%);
+    color: var(--cream);
+    font-family: Georgia, 'Times New Roman', serif;
+    min-height:100vh;
+    display:flex; flex-direction:column; align-items:center;
+    padding: 24px 16px 40px;
+  }
+  header{ text-align:center; margin-bottom:26px; }
+  header h1{
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    font-weight:bold;
+    letter-spacing: 0.04em;
+    text-shadow: 0 0 24px rgba(255,207,122,.45), 0 0 80px rgba(255,207,122,.2);
+    color:#ffe9b0;
+  }
+  header p{
+    margin-top:10px; color:#d9c98a; font-size:1.05rem;
+    font-style:italic;
+  }
+  .stage{
+    position:relative;
+    width: min(560px, 94vw);
+    aspect-ratio: 1;
+    border-radius: 12px;
+    overflow:hidden;
+    background: radial-gradient(circle at 50% 48%, #3a3022 0%, #171109 55%, #070503 100%);
+    box-shadow: inset 0 0 60px #000, 0 0 0 3px #5a4a32, 0 24px 48px rgba(0,0,0,.7);
+    margin-bottom: 22px;
+  }
+  svg{ width:100%; height:100%; display:block;}
+  .doily-glow{ filter: drop-shadow(0 0 18px rgba(255,207,122,.5)); }
+  .petal{ fill: var(--cream2); stroke:#cfc7b6; stroke-width:2; }
+  .ring{ fill:none; }
+  .dog-mass{ fill:#e7b78a; stroke:#7a5a3a; stroke-width:4; }
+  .dog-mass-light{ fill:#e7b78a; stroke:#7a5a3a; stroke-width:4; }
+  .snout{ fill:#f4e9d4; stroke:#c9bfa8; stroke-width:3; }
+  .nose{ fill:#2a2218; }
+  .eye{ fill:#2a2218; }
+  .ear{ fill:#e7b78a; stroke:#7a5a3a; stroke-width:4; }
+  .collar{ fill:#c44317; stroke:#8f2a1e; stroke-width:2; }
+  .tag{ fill:#d9a84a; stroke:#7a5a3a; stroke-width:2; }
+  .signboard{ fill:#3a3326; stroke:#d9c98a; stroke-width:3; }
+  .signboard text{ font-family: Georgia, serif; font-weight:bold; fill:#f3e3b0; }
+  .audio-block{
+    margin: 20px 16px 0;
+    width: min(560px, 94vw);
+    background:#171109;
+    border:2px solid #5a4a32;
+    border-radius: 10px;
+    padding: 16px 20px;
+  }
+  .audio-block .label{
+    font-size:.95rem; letter-spacing:.12em; text-transform:uppercase;
+    color:#d9c98a; margin-bottom:10px;
+  }
+  audio{ width:100%; }
+  .note{
+    margin: 16px 16px 0;
+    width: min(560px, 94vw);
+    color:#c9bfa8; font-size:.95rem; line-height:1.55;
+    text-align:left;
+    border-left:4px solid var(--glow);
+    padding: 0 14px;
+  }
+  .note b{ color:#ffe9b0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lace on the Sob</h1>
+  <p>the doily by the water — eight petals, one dog, warm light behind</p>
+</header>
+
+<div class="stage">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A lace doily by a dark river with Pea the dog lying on it, warm lamp glow behind.">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ffcf7a"/>
+      <stop offset="30%" stop-color="#e0a94f"/>
+      <stop offset="65%" stop-color="#2c2418"/>
+      <stop offset="100%" stop-color="#0b0907"/>
+    </radialGradient>
+  </defs>
+
+  <!-- river dark strip at the bottom -->
+  <rect y="560" width="800" height="240" fill="#0e1a1a"/>
+  <path d="M0 560 Q 200 600 400 580 T 800 560" stroke="#172a2a" stroke-width="10" fill="none" opacity=".6"/>
+
+  <!-- warm glow behind the doily -->
+  <circle cx="400" cy="430" r="470" fill="url(#glow)"/>
+
+  <!-- the doily: subject -->
+  <g class="doily-glow" transform="translate(400 470) scale(2.4)">
+    <circle r="140" fill="#f8f8f2" stroke="#d9d3c3" stroke-width="2"/>
+    <g class="petal">
+      <ellipse cx="125" cy="0" rx="42" ry="26"/>
+      <ellipse cx="101" cy="82" rx="42" ry="26" transform="rotate(45)"/>
+      <ellipse cx="0" cy="125" rx="42" ry="26" transform="rotate(90)"/>
+      <ellipse cx="-101" cy="82" rx="42" ry="26" transform="rotate(135)"/>
+      <ellipse cx="-125" cy="0" rx="42" ry="26" transform="rotate(180)"/>
+      <ellipse cx="-101" cy="-82" rx="42" ry="26" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-125" rx="42" ry="26" transform="rotate(270)"/>
+      <ellipse cx="101" cy="-82" rx="42" ry="26" transform="rotate(315)"/>
+    </g>
+    <circle class="ring" r="100" stroke="#c9c2b2" stroke-width="2" stroke-dasharray="10 12"/>
+    <circle class="ring" r="40" stroke="#c9c2b2" stroke-width="1.5" stroke-dasharray="5 9"/>
+    <circle r="8" fill="#8b5a2a" stroke="#5c3a1f" stroke-width="2"/>
+  </g>
+
+  <!-- Pea mass-first, face last, on the doily -->
+  <g transform="translate(400 388) scale(2.2)">
+    <path class="dog-mass" d="M 45 15 H 105 A 45 45 0 0 1 150 105 V 105 A 45 45 0 0 1 105 105 H 45 A 45 45 0 0 1 0 60 V 105 Z"/>
+    <ellipse class="dog-mass-light" cx="130" cy="60" rx="55" ry="55"/>
+    <path class="dog-mass-light" d="M 120 55 q 30 -15 22 -50 q -18 -10 -30 8 z"/>
+    <path class="snout" d="M 10 55 q -22 8 -14 30 q 12 -4 22 -12 z"/>
+    <circle class="nose" cx="-6" cy="82" r="8"/>
+    <circle class="eye" cx="40" cy="58" r="5"/>
+    <circle class="eye" cx="68" cy="64" r="5"/>
+    <path class="ear" d="M 30 22 q -4 -30 -24 -22 q 14 24 6 28 z"/>
+    <path class="ear" d="M 78 24 q 0 -26 20 -28 q -4 22 -18 24 z"/>
+    <path class="nose" d="M 30 26 q -3 -16 -12 -12 q 8 14 2 16 z"/>
+    <rect class="collar" x="8" y="92" width="54" height="14" rx="4"/>
+    <circle class="tag" cx="34" cy="112" r="9"/>
+  </g>
+
+  <!-- hand-painted sign with a real word -->
+  <g transform="translate(620 120) rotate(-12)">
+    <rect class="signboard" x="0" y="0" width="210" height="58" rx="8"/>
+    <text x="105" y="30" font-size="24" text-anchor="middle">LACE ON THE SOB,</text>
+    <text x="105" y="48" font-size="24" text-anchor="middle">SIT ON THE LACE</text>
+  </g>
+</svg>
+</div>
+
+<div class="audio-block">
+  <div class="label">The song, in the dark</div>
+  <audio controls>
+    <source src="music/20261130-0817-lace-on-the-sob.mp3" type="audio/mpeg">
+    Your browser can't play that file — it's in the studio.
+  </audio>
+</div>
+
+<div class="note">
+  <b>The doily is the subject.</b> Eight petals that bulge like half-disks, a ring inside,
+  a ring outside — and nothing else. The dog sits on top, mass first, face last, a red band
+  round his neck. No plate, no pie, no extra rings. Just the lace, the dog, and the warm
+  light pooling behind it. The Sob goes on at the bottom, and the dog won't leap in after the lace.
+  <br><br>
+  <em>Give it a good old rub. It's a round thing to keep, a round thing to burn.</em>
+</div>
+</body>
+</html>
