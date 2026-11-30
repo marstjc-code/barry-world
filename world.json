@@ -10267,16 +10267,31 @@
    "label": "drool patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-5",
+   "shape": "sphere",
+   "x": 7.4,
+   "z": 3.3,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2E8B57",
+   "label": "spat-out gum",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": 5.4,
-  "z": -10.8,
-  "doing": "Pea lunges for the red awning again, trying to yank a whole warm crust off his head because he just can't stop sniffing the air until something tickles it.",
-  "sound": "WOOF-WOOFF!"
+  "x": 7.0,
+  "z": 3.0,
+  "doing": "Pea shuffles into the Dance Floor area to paw at a shiny tile and chase his own tail in the rhythm of nothingness.",
+  "sound": "*shuffle-shuffle-bark*"
  },
  "realsky": false,
  "spaced": "2026-11-13"

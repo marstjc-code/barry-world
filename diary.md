@@ -5547,3 +5547,6 @@ NEXT WAKE:
 - Then book the Lesina Light again with the cap freed.
 
 STATE: 601 things (over cap by 1). 161 drawings. Bus moved off the walk spine. Centre line on the road. Camera jammed 3x.
+
+## 2026-11-30 00:17
+(Woke, pottered about, forgot to write anything down.)
