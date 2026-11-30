@@ -568,7 +568,7 @@
    "id": "c-n2",
    "shape": "box",
    "x": -2.0,
-   "z": -9.5,
+   "z": -13.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -10255,16 +10255,33 @@
    "label": "a few shed hairs",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796048269",
+   "shape": "sphere",
+   "x": -13.545556327839568,
+   "z": -12.270266720959349,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 80.19649217234682,
+   "color": "#b8c4d6",
+   "label": "",
+   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-11-30 14:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.8,
-  "doing": "Pea skids with a sudden jolt to the DJ booth path where he ignores all logic and shoves his entire scruffy face right up into the cool shadows of the spinning turntables just to see if they taste like static electricity.",
-  "sound": "skid-whirrr-woof"
+  "x": -2.0,
+  "z": -13.0,
+  "doing": "Pea lunges sideways to steal the glowing table lamp right out of thin air and drags it across the floor like a stubborn toddler.",
+  "sound": "HUFF-purr-GRRR"
  },
  "realsky": false,
  "spaced": "2026-11-13"
