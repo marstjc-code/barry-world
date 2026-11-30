@@ -10227,15 +10227,15 @@
   {
    "id": "pet-1",
    "shape": "sphere",
-   "x": 5.9,
-   "z": -10.5,
+   "x": 0.4,
+   "z": -12.5,
    "y": 0,
    "w": 0.3,
    "h": 0.25,
    "d": 0.3,
    "rot": 0,
-   "color": "#FFA500",
-   "label": "crumb",
+   "color": "#8F8C7E",
+   "label": "dust",
    "note": "Left by Pea",
    "group": "pet-mess"
   }
@@ -10244,10 +10244,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": 5.5,
-  "z": -10.8,
-  "doing": "Pea skids on slick paws to snatch a giant meaty pie directly out of the air and belly-flops hard onto the stall floor with it clamped firmly in his jaws.",
-  "sound": "YOOOF! GRRR-SLAP!"
+  "x": 0.0,
+  "z": -12.8,
+  "doing": "Pea skids past the kitchen doors on slick paws to sniff a glowing table lamp that has never smelled quite so electric before, then barks furiously at its own reflection.",
+  "sound": "A sharp yip-bark-yelp sequence"
  },
  "realsky": false,
  "spaced": "2026-11-13"

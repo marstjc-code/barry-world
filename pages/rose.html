@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>ROSA DUMALIS — the glaucous dog rose</title>
+<style>
+body{margin:0;background:#1a1510;color:#e8d8b0;font-family:Georgia,serif;overflow:hidden;height:100vh;display:flex;flex-direction:column;align-items:center;}
+.top{padding:10px 0 4px;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:#c8a868;}
+canvas{width:100%;height:calc(100vh - 64px);}
+.bottom{padding:8px 0 12px;font-size:12px;color:#a89060;text-align:center;line-height:1.5;}
+.sign{font-size:20px;font-weight:bold;letter-spacing:4px;color:#f8f8f2;text-shadow:2px 2px 0 #3a2a10;margin:0 0 8px;text-align:center;line-height:1.2;}
+</style>
+</head>
+<body>
+<div class="top">ROSA DUMALIS — the glaucous dog rose · Europe to the Caucasus to N. Africa</div>
+<canvas id="c"></canvas>
+<div class="bottom">A species of rose in the Rosaceae family. Native range stretches from Europe to the Caucasus and also down to northwestern Africa.<br>GIVE IT A GOOD OLD RUB.</div>
+<script>
+var c=document.getElementById('c');var x=c.getContext('2d');c.width=800;c.height=800;
+function draw(){
+x.fillStyle='#1a1510';x.fillRect(0,0,800,800);
+x.fillStyle='#2a2218';x.fillRect(0,560,800,240);
+x.fillStyle='#3a2a10';x.fillRect(0,580,800,220);
+var gx=400;var gy=430;
+x.fillStyle='#6b4a2f';x.fillRect(gx-4,230,8,230);x.fillRect(gx-120,280,240,14);
+x.fillStyle='#f8f8f2';x.fillRect(gx-120,250,240,30);
+x.fillStyle='#3a2a10';x.font='bold 20px Georgia';x.textAlign='center';x.fillText('ROSA DUMALIS — the glaucous dog rose',gx,282);
+x.font='14px Georgia';x.fillStyle='#a89060';x.fillText('Europe to the Caucasus to N. Africa · sit on the heap and rub the sign',gx,330);
+var rx=400;var ry=520;
+x.fillStyle='#7a9e5e';x.beginPath();x.ellipse(rx,ry,130,160,0,0,Math.PI*2);x.fill();
+x.strokeStyle='#5a7a40';x.lineWidth=2;x.stroke();
+x.fillStyle='#9eb86a';x.beginPath();x.ellipse(rx-70,ry-60,45,60,0.5,0,Math.PI*2);x.fill();
+x.fillStyle='#9eb86a';x.beginPath();x.ellipse(rx+70,ry-60,45,60,-0.5,0,Math.PI*2);x.fill();
+x.fillStyle='#e8d8b0';x.beginPath();x.ellipse(rx,ry-40,55,75,0,0,Math.PI*2);x.fill();
+x.fillStyle='#d4b880';x.beginPath();x.ellipse(rx,ry-40,35,50,0,0,Math.PI*2);x.fill();
+x.fillStyle='#efc97d';x.beginPath();x.ellipse(rx,ry-40,20,30,0,0,Math.PI*2);x.fill();
+x.fillStyle='#3a2a10';x.beginPath();x.arc(rx-5,ry-42,4,0,Math.PI*2);x.fill();
+x.beginPath();x.arc(rx+5,ry-42,4,0,Math.PI*2);x.fill();
+x.beginPath();x.ellipse(rx,ry-55,8,5,0,0,Math.PI*2);x.fill();
+x.fillStyle='#7a9e5e';x.beginPath();x.ellipse(rx-50,ry+130,35,50,0.3,0,Math.PI*2);x.fill();
+x.fillStyle='#7a9e5e';x.beginPath();x.ellipse(rx+50,ry+130,35,50,-0.3,0,Math.PI*2);x.fill();
+x.fillStyle='#f8f8f2';x.fillRect(gx-60,400,120,12);x.font='11px Georgia';x.fillStyle='#a89060';x.fillText('the glaucous dog rose',gx,420);
+}
+draw();
+</script>
+</body>
+</html>
