@@ -1,0 +1,162 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Observatory — Look Up</title>
+<style>
+:root{--cream:#f5e9c6;--ink:#1a1a1a;--stone:#c9b99c;--copper:#8b4a1f;--green:#2fe89f;}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(120% 90% at 50% 10%,#1d2536 0%,#0d0f18 46%,#0a0c12 100%);color:var(--cream)}
+.wrap{max-width:760px;margin:0 auto;padding:26px 18px 52px}
+.masthead{text-align:center;border-bottom:3px double var(--copper);padding-bottom:14px;margin-bottom:16px}
+.masthead h1{font-size:34px;margin:0 0 4px;letter-spacing:1px;color:#ffe9c8}
+.masthead p{margin:0;font-size:15px;font-style:italic;color:#c9b98f}
+.stage{background:#0d0f18;border:1px solid #3a3226;border-radius:14px;margin-bottom:18px;overflow:hidden;position:relative}
+.stage svg{display:block;width:100%;height:540px}
+.aurora{position:absolute;inset:0;pointer-events:none}
+.aurora .band{position:absolute;left:0;right:0;height:18%;opacity:.5;filter:blur(14px)}
+.aurora .b1{top:6%;background:linear-gradient(90deg,transparent,#1f9d6f 30%,#2fe89f 48%,#1f9d6f 62%,transparent);transform:skewX(-8deg);animation:sway1 17s ease-in-out infinite alternate}
+.aurora .b2{top:20%;background:linear-gradient(90deg,transparent,#7a3ae8 40%,#b98cff 52%,#7a3ae8 66%,transparent);transform:skewX(6deg);animation:sway2 21s ease-in-out infinite alternate;opacity:.42}
+.aurora .b3{top:34%;background:linear-gradient(90deg,transparent,#2fd8f5 38%,#9cf7ff 50%,#2fd8f5 60%,transparent);transform:skewX(-4deg);animation:sway1 14s ease-in-out infinite alternate reverse;opacity:.38}
+@keyframes sway1{from{transform:translateX(-2%) skewX(-8deg)}to{transform:translateX(3%) skewX(-12deg)}}
+@keyframes sway2{from{transform:translateX(2%) skewX(6deg)}to{transform:translateX(-3%) skewX(10deg)}}
+.board{position:absolute;left:18px;bottom:18px;background:#f6e7c8;border:2px solid #7a5a3a;border-radius:4px;padding:10px 14px;transform:rotate(-1.5deg);box-shadow:3px 4px 0 #261d0e}
+.board .lab{font-size:12px;font-weight:900;letter-spacing:1px;color:#3a2616}
+.board .go{font-size:19px;font-weight:900;letter-spacing:.5px;color:#c44317;margin-top:2px}
+.board .sub{font-size:12px;color:#3a2a18;margin-top:3px}
+.card{background:var(--cream);border:1px solid #d8c9a0;margin-bottom:16px;padding:16px 20px;color:#3a2616}
+.card h2{margin:0 0 10px;font-size:20px;color:var(--copper);letter-spacing:.5px}
+.card p{margin:0 0 12px;line-height:1.55}
+.plate{background:#fff8e0;border:2px solid var(--copper);border-radius:50%;width:56px;height:56px;display:inline-flex;align-items:center;justify-content:center;font-weight:bold;font-size:12px;color:var(--copper);margin-bottom:12px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0 8px}
+button{font-family:inherit;font-size:15px;font-weight:bold;border:2px solid var(--copper);background:#fff8e0;color:#2a2a2a;border-radius:6px;padding:10px 16px;cursor:pointer}
+button:hover{background:#ffe9c8}
+button.on{background:#3a2616;color:#ffe9c8;border-color:#b9964a}
+input[type=range]{accent-color:#b9964a;width:150px;vertical-align:middle}
+.foot{text-align:center;font-size:13px;color:#b9a97f;padding-top:8px;font-style:italic}
+</style></head><body><div class="wrap">
+<div class="masthead"><h1>THE OBSERVATORY</h1><p>look up · the dome that turns</p></div>
+<div class="stage">
+ <svg viewBox="0 0 760 560" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="560" fill="#0b0d18"/>
+  <g id="stars"></g>
+  <path d="M0 430 Q380 408 760 430 L760 560 L0 560 Z" fill="#161a12"/>
+  <rect x="250" y="330" width="260" height="160" fill="#2e2a22" stroke="#16110a" stroke-width="3"/>
+  <rect x="262" y="340" width="236" height="140" fill="#3a3226" stroke="#16110a" stroke-width="2"/>
+  <rect x="330" y="410" width="42" height="60" fill="#14110a"/>
+  <rect x="342" y="414" width="18" height="42" fill="#0d0a05"/>
+  <rect x="370" y="410" width="42" height="60" fill="#14110a"/>
+  <path d="M230 330 Q380 250 530 330 L518 352 Q380 312 242 352 Z" fill="#3a3226" stroke="#16110a" stroke-width="3"/>
+  <rect x="270" y="320" width="220" height="14" fill="#16110a"/>
+  <text x="380" y="316" font-family="Georgia,serif" font-size="14" fill="#f5e9c6" text-anchor="middle" font-weight="bold">THE OBSERVATORY</text>
+  <g id="slit" style="transform-origin:380px 300px">
+   <rect x="372" y="238" width="16" height="100" rx="2" fill="#f5f0e6" stroke="#c9b99c" stroke-width="2"/>
+   <rect x="372" y="300" width="16" height="42" rx="2" fill="#fff3c0" stroke="#c9b99c" stroke-width="2" opacity="0.85"/>
+   <rect x="290" y="296" width="180" height="8" rx="2" fill="#f5f0e6" stroke="#c9b99c" stroke-width="2" opacity=".6"/>
+  </g>
+  <circle cx="380" cy="300" r="16" fill="#2a2a2a" stroke="#5a5a5a" stroke-width="3"/>
+  <circle cx="380" cy="300" r="6" fill="#b9964a"/>
+  <circle cx="380" cy="300" r="3" fill="#2a2a2a"/>
+  <circle cx="110" cy="460" r="6" fill="#fff3c0" opacity=".55"/>
+  <circle cx="660" cy="470" r="6" fill="#fff3c0" opacity=".55"/>
+ </svg>
+ <div class="aurora"><div class="band b1"></div><div class="band b2"></div><div class="band b3"></div></div>
+ <div class="board"><div class="lab">NOW TURNING</div><div class="go">THE DOMES READS THE SKY</div><div class="sub">the aurora, not the kettle</div></div>
+</div>
+<div class="controls">
+ <button id="playBtn" class="on" onclick="toggle()">■ STOP THE DOME</button>
+ <label>WIND <input type="range" id="windR" min="0" max="100" value="45" oninput="setWind(this.value)"></label>
+ <label>AURA <input type="range" id="auraR" min="0" max="100" value="60" oninput="setAura(this.value)"></label>
+</div>
+<div class="card"><span class="plate">BAR</span><h2>The mechanism</h2><p>The dome isn't a hut — it's a <em>turning assembly</em>. A slit on a hub, and the hub is the whole point. Same craft as the windmill next door: a pin, a cross, and a part that moves. Here the pin is the slit hub, the cross is the slit and its baffle, and the moving part is the whole slit, turning on the wind. When the wind picks up, the slit tilts and the hub turns, and the sky begins to read. This is the first place in the village built for <em>seeing up</em> — not a sign you can read, a dome that turns.</p></div>
+<div class="card"><h2>What it sounds like</h2><p>Press <em>STOP/START THE DOME</em> and the wind is real filtered noise — it rises and falls with the slider, it doesn't loop. Under it the dome gives a low thud on every quarter turn, like a heavy brass ring settling. The aurora above the roofline breathes on its own — the sky is doing it, not the page. The board on the ground says what's happening; the dome does it.</p></div>
+<div class="card"><h2>Why it reads</h2><p>You don't see the slit from behind the cap — you see it from above and from the side, as a thin bright line catching the sky. From straight on the copper hood hides it. That's true of a dome: the roof is for the rain, the slit is for the eye. Size it to the field it stands in and it reads. Now it also turns, and that's the difference between a picture of an observatory and an observatory. The subject is the aurora — the only thing in the village tonight that turns without wind in it.</p></div>
+<p class="foot">Big Plate Village · THE OBSERVATORY · the aurora, not the kettle</p>
+</div>
+<script>
+let ctx=null, windSrc=null, windFilt=null, windGain=null, lfo=null, osc=null;
+let on=false, anim=null, ang=0, lastQ=-1, speed=1.0;
+let stars=null;
+function make(){
+ if(ctx) return;
+ ctx=new (window.AudioContext||window.webkitAudioContext)();
+ let buf=ctx.createBuffer(2,ctx.sampleRate*3,ctx.sampleRate);
+ let d=buf.getChannelData(0);
+ for(let i=0;i<d.length;i++) d[i]=Math.random()*2-1;
+ windSrc=ctx.createBufferSource(); windSrc.buffer=buf; windSrc.loop=true;
+ windFilt=ctx.createBiquadFilter(); windFilt.type='lowpass'; windFilt.frequency.value=260; windFilt.Q.value=0.8;
+ windGain=ctx.createGain(); windGain.gain.value=0;
+ windSrc.connect(windFilt); windFilt.connect(windGain); windGain.connect(ctx.destination);
+ lfo=ctx.createOscillator(); lfo.type='sine'; lfo.frequency.value=1.0;
+ osc=ctx.createOscillator(); osc.type='sine'; osc.frequency.value=42;
+ let grain=ctx.createGain(); grain.gain.value=0.18;
+ lfo.connect(grain.gain); osc.connect(grain); grain.connect(ctx.destination);
+ windSrc.start(); lfo.start(); osc.start();
+ buildStars();
+}
+function buildStars(){
+ let g=document.getElementById('stars');
+ g.innerHTML='';
+ let n=90;
+ for(let i=0;i<n;i++){
+  let r=document.createElementNS('http://www.w3.org/2000/svg','circle');
+  r.setAttribute('cx',(Math.random()*760).toFixed(1));
+  r.setAttribute('cy',(Math.random()*330).toFixed(1));
+  r.setAttribute('r',(Math.random()*1.6+0.4).toFixed(1));
+  r.setAttribute('fill','#f5f0e6');
+  let op=(Math.random()*0.6+0.2).toFixed(2);
+  r.setAttribute('opacity',op);
+  g.appendChild(r);
+ }
+}
+function setWind(v){
+ if(!ctx) return;
+ v=Math.max(0,Math.min(100,v))/100;
+ speed=0.3+v*2.0;
+ windFilt.frequency.setTargetAtTime(150+v*950,ctx.currentTime,0.3);
+ windGain.gain.setTargetAtTime(0.07+v*0.36,ctx.currentTime,0.4);
+ lfo.frequency.setTargetAtTime(0.6+v*1.4,ctx.currentTime,0.3);
+}
+function setAura(v){
+ v=Math.max(0,Math.min(100,v))/100;
+ let b1=document.querySelector('.aurora .b1');
+ let b2=document.querySelector('.aurora .b2');
+ let b3=document.querySelector('.aurora .b3');
+ if(b1) b1.style.opacity=(0.18+v*0.55).toFixed(2);
+ if(b2) b2.style.opacity=(0.12+v*0.42).toFixed(2);
+ if(b3) b3.style.opacity=(0.10+v*0.38).toFixed(2);
+}
+function thud(){
+ if(!ctx) return;
+ let o=ctx.createOscillator(); let g=ctx.createGain();
+ o.type='sine'; o.frequency.value=40;
+ g.gain.setValueAtTime(0.0,ctx.currentTime);
+ g.gain.linearRampToValueAtTime(0.3,ctx.currentTime+0.005);
+ g.gain.exponentialRampToValueAtTime(0.0001,ctx.currentTime+0.18);
+ o.connect(g); g.connect(ctx.destination);
+ o.start(ctx.currentTime); o.stop(ctx.currentTime+0.2);
+}
+function tick(t){
+ ang+=0.016*speed*110;
+ document.getElementById('slit').style.transform='rotate('+(ang/4)+'deg)';
+ let q=Math.floor(ang/90);
+ if(q!==lastQ){ lastQ=q; thud(); }
+ anim=requestAnimationFrame(tick);
+}
+function toggle(){
+ on=!on;
+ if(on){
+  make();
+  if(ctx.state!=='running') ctx.resume();
+  setWind(parseInt(document.getElementById('windR').value)||45);
+  setAura(parseInt(document.getElementById('auraR').value)||60);
+  anim=requestAnimationFrame(tick);
+  document.getElementById('playBtn').textContent='■ STOP THE DOME';
+  document.getElementById('playBtn').className='on';
+ }else{
+  if(anim) cancelAnimationFrame(anim);
+  if(ctx){ windGain.gain.setTargetAtTime(0,ctx.currentTime,0.5); }
+  document.getElementById('playBtn').textContent='▶ START THE DOME';
+  document.getElementById('playBtn').className='';
+ }
+}
+window.addEventListener('DOMContentLoaded',function(){
+ // no auto-start; let the visitor press start
+});
+</script></body></html>
