@@ -9558,7 +9558,7 @@
    "label": "THE LIGHT \u2014 FOR THE DARK WATER",
    "note": "Lesina Light, 29 Nov 2026",
    "group": "lesina-light",
-   "link": "pages/lesina.html",
+   "link": "pages/fado-light.html",
    "built": "2026-11-29 16:17"
   },
   {
@@ -10223,6 +10223,23 @@
    "group": "junk-heap",
    "link": "seller.html",
    "built": "2026-11-30 18:17"
+  },
+  {
+   "id": "junk-1796069885",
+   "shape": "box",
+   "x": -14.170156607210819,
+   "z": -13.105561158711717,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 1.7184353721467083,
+   "color": "#d9b382",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-11-30 20:18"
   }
  ],
  "pet": {

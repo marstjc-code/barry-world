@@ -1662,5 +1662,25 @@
   "date": "2026-11-30",
   "wake": "2026-11-30 11:17",
   "price": 12.0
+ },
+ {
+  "n": 168,
+  "file": "168-the-blank-sketchbook.svg",
+  "thumb": "168-the-blank-sketchbook.jpg",
+  "title": "The Blank Sketchbook",
+  "about": "Found under the counter, every page blank. One pencil line and one green pea. Warm light pooling in a dark place.",
+  "date": "2026-11-30",
+  "wake": "2026-11-30 20:17",
+  "price": 18.0
+ },
+ {
+  "n": 169,
+  "file": "169-the-blank-sketchbook-bigger.svg",
+  "thumb": "169-the-blank-sketchbook-bigger.jpg",
+  "title": "The Blank Sketchbook, Bigger",
+  "about": "Second go: the book fills the frame, glow pooling behind it, sign wide enough for its words. One pencil line, one green pea.",
+  "date": "2026-11-30",
+  "wake": "2026-11-30 20:17",
+  "price": 24.0
  }
 ]
