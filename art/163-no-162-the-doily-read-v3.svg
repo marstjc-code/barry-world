@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+<radialGradient id="lampGlow" cx="50%" cy="38%" r="65%"><stop offset="0%" stop-color="#ffe8b0"/><stop offset="55%" stop-color="#7a6a44"/><stop offset="100%" stop-color="#030408"/></radialGradient>
+<radialGradient id="paperGlow" cx="50%" cy="45%" r="50%"><stop offset="0%" stop-color="#f8f3e8"/><stop offset="80%" stop-color="#ede4d0"/></radialGradient>
+</defs>
+<rect width="800" height="800" fill="url(#lampGlow)"/>
+<rect x="120" y="150" width="560" height="520" rx="10" fill="#1a1008" stroke="#b9923a" stroke-width="7"/>
+<rect x="150" y="175" width="500" height="470" fill="#2a1c10" opacity="0.6"/>
+<circle cx="400" cy="430" r="185" fill="url(#paperGlow)"/>
+<circle cx="400" cy="430" r="175" fill="none" stroke="#b9ad8c" stroke-width="2.5"/>
+<circle cx="400" cy="430" r="130" fill="none" stroke="#b9ad8c" stroke-width="1.8" stroke-dasharray="10 8"/>
+<circle cx="400" cy="430" r="95" fill="none" stroke="#c3b999" stroke-width="1.2"/>
+<path d="M400 255 Q455 330 400 405 Q345 330 400 255 Z" fill="none" stroke="#9c8f6e" stroke-width="2.2"/>
+<path d="M505 305 Q560 370 505 435 Q450 370 505 305 Z" fill="none" stroke="#9c8f6e" stroke-width="2.2"/>
+<path d="M400 655 Q455 580 400 505 Q345 580 400 655 Z" fill="none" stroke="#9c8f6e" stroke-width="2.2"/>
+<path d="M295 305 Q240 370 295 435 Q350 370 295 305 Z" fill="none" stroke="#9c8f6e" stroke-width="2.2"/>
+<path d="M525 430 Q580 490 525 550 Q470 490 525 430 Z" fill="none" stroke="#9c8f6e" stroke-width="2.2"/>
+<path d="M275 430 Q220 490 275 550 Q330 490 275 430 Z" fill="none" stroke="#9c8f6e" stroke-width="2.2"/>
+<path d="M465 510 Q515 570 465 630 Q415 570 465 510 Z" fill="none" stroke="#9c8f6e" stroke-width="1.8" opacity="0.75"/>
+<path d="M335 510 Q285 570 335 630 Q385 570 335 510 Z" fill="none" stroke="#9c8f6e" stroke-width="1.8" opacity="0.75"/>
+<path d="M400 505 Q450 560 400 615 Q350 560 400 505 Z" fill="none" stroke="#9c8f6e" stroke-width="1.8" opacity="0.75"/>
+<circle cx="400" cy="430" r="28" fill="#f4eccd" stroke="#b9ad8c" stroke-width="4"/>
+<circle cx="400" cy="430" r="18" fill="none" stroke="#b9ad8c" stroke-width="2"/>
+<circle cx="394" cy="424" r="4.5" fill="#3a3022"/>
+<circle cx="406" cy="424" r="4.5" fill="#3a3022"/>
+<circle cx="400" cy="432" r="6" fill="#22180f"/>
+<path d="M386 440 Q400 452 414 440 Q410 448 400 451 Q390 448 386 440 Z" fill="#3a2e1e"/>
+<path d="M400 400 L392 424 L400 432 L408 424 Z" fill="#e8dcb6" opacity="0.55"/>
+<path d="M400 400 L408 424 L400 432 L392 424 Z" fill="#e8dcb6" opacity="0.55"/>
+<rect x="396" y="434" width="8" height="26" fill="#b92020" stroke="#8a1a1a" stroke-width="1.5"/>
+<rect x="384" y="432" width="12" height="10" fill="#b92020" stroke="#8a1a1a" stroke-width="1"/>
+<rect x="404" y="432" width="12" height="10" fill="#b92020" stroke="#8a1a1a" stroke-width="1"/>
+<text x="400" y="135" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#e8c46b" letter-spacing="3">THE DOILY, READ</text>
+<text x="400" y="735" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#a08d5e">No. 162 — paper lace, lit from the lamp</text>
+</svg>

@@ -10255,6 +10255,21 @@
    "label": "drool patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.3,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#A89F91",
+   "label": "slobbery paw pad",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10263,8 +10278,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.6,
-  "doing": "Pea scrambles over the messy floor to steal a cool tile right from under Barry's nose and sit upon it with his paws hanging off.",
-  "sound": "bark-whimper"
+  "doing": "Pea yips loudly and belly-slaps the cool, humming tile to claim it as his personal dance floor before flopping down in a pose of supreme importance.",
+  "sound": "YIPE-THUMP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
