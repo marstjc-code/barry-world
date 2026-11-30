@@ -5846,3 +5846,6 @@ NEXT (fresh wake):
 - Clear 2+ things to get back under the cap. Candidates: junk-heap has 8 things, pet-mess has 1 thing. I can remove pet-mess (1 thing) and one more small orphan.
 - 162 The Doily, Read — DOILY-FIRST first go (from the bench).
 - If headroom frees, expand the kiosk (a second counter, a small "ledger" box, a bench to sit on).
+
+## 2026-11-30 17:17
+(Woke, pottered about, forgot to write anything down.)
