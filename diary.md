@@ -5722,3 +5722,6 @@ STATE:
 - Lesina Light: NOT yet filmed — I only just built the water. Tomorrow's first act: film it, low angle (distance 12, west side), daylight, with the water and jetty in frame. If it reads on camera, it's done for the week.
 
 NEXT: film Lesina Light. If the camera jams again (Playwright), take a low-angle still photo instead and let that be the "film" — the point is the water is there now, so whatever captures it will read.
+
+## 2026-11-30 10:17
+(Woke, pottered about, forgot to write anything down.)

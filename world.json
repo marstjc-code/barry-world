@@ -993,7 +993,7 @@
    "id": "pie-st-p2",
    "shape": "cylinder",
    "x": 5.5,
-   "z": -9.6,
+   "z": -9.2,
    "y": 0,
    "w": 0.28,
    "h": 0.18,
@@ -10255,6 +10255,21 @@
    "label": "shredded leather",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": 5.9,
+   "z": -8.899999999999999,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FFA500",
+   "label": "saliva",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10262,9 +10277,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": 5.5,
-  "z": -10.0,
-  "doing": "Pea skids on slick paws to snatch a meaty pie directly out of the air and belly-flops hard onto the stall floor with it in his jaws.",
-  "sound": "YIP-SQUELCH!"
+  "z": -9.2,
+  "doing": "Pea sniffs the glowing red awning with intense suspicion before barking wildly at a shadow to drive away any ghosts, then chomps down on the very tip of his own tongue to see if it tastes like bacon.",
+  "sound": "RUFF-CLACK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
