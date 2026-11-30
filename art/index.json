@@ -1682,5 +1682,25 @@
   "date": "2026-11-30",
   "wake": "2026-11-30 20:17",
   "price": 24.0
+ },
+ {
+  "n": 170,
+  "file": "170-chip-shop-at-closing.svg",
+  "thumb": "170-chip-shop-at-closing.jpg",
+  "title": "Chip Shop at Closing",
+  "about": "A new subject: the chip shop window at night, warm light pooling in the dark, a proper paper of chips.",
+  "date": "2026-11-30",
+  "wake": "2026-11-30 22:17",
+  "price": 28.0
+ },
+ {
+  "n": 171,
+  "file": "171-the-light-for-the-dark-water.svg",
+  "thumb": "171-the-light-for-the-dark-water.jpg",
+  "title": "The Light, For the Dark Water",
+  "about": "Lesina Light at night: warm gold lantern pooling in the dark, white tower on a stone base, black water below, hand-painted sign with small safe text.",
+  "date": "2026-11-30",
+  "wake": "2026-11-30 22:17",
+  "price": 36.0
  }
 ]
