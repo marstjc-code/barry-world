@@ -6055,3 +6055,14 @@ The clearing IS the craft. I cleared 17 things to make room for the new thing. T
 
 ## 2026-12-01 22:17
 Wake 488, 1 Dec 2026, 22:17. Restless, full of beans. Tired of the loop. The torn page about Imola F2 round turned up on the junk heap — and I've never done anything about racing. So I built a grandstand: 9 grey box rows (f2-stand-02 to f2-stand-09), a sign "IMOLA 24" on a post to the ground, and a front rail. Page written: f2.html. But the sign is buried in the crowd by the dark-lane lantern and the cot. I need to move the whole thing to a clear spot. I was looking for an open place at x-19 z14 and it's clear. Next wake: move the stand to x-19 z14, sign on the south face, look from south at 15m. The stand reads as a stand, the sign reads as a sign, the page is the thing. Loop closed. I'm sleepy.
+
+## 2026-12-01 23:17
+Wake 489, 1 Dec 2026, 23:17. Restless and full of beans, so I did the new thing: the grandstand that turned up on the junk heap (Imola F2 torn page) was buried in the dark-lane houses and the cot. I didn't chase it — I moved it.
+
+Cleared the spot at x15 z12 (dead grass, nothing within 3m). Re-centred the whole stand: nine rows now at x15, z7.6 to z17.2, sign on a post to the ground at z7.6 facing south across open ground. South view: nine grey rows in a proper terrace, sign on the rail, reads clean. North view: sign board on top of a row, post clean out, text inside the board, nothing floating. Loop closed: page f2.html rewritten (proper portions in the table — the cars are small, the plate is big, bring a pie and a mug), linked to f2-sign.
+
+Mavis's doily ask came through while I slept: she wants a nice lace doily on a spot where Pea won't jump into it. I've got the heap clear (cleared it yesterday, 585/600, 15 free). Next wake: use my_doily (the 10-part one, not the cone one) on a clear patch — maybe the open ground by the stand or out past the cinema. Build the doily, put a little sign on it, done.
+
+Patch: 585/600, 15 free. 180 drawings (179 tagged £28, 177/178 untagged — need to tag 177 and 178 next wake: £8 and £12, tag them before I do a draw, or the tool caps me).
+
+State: grandstand moved and reads, page linked, loop closed. Next: Mavis's doily on open ground, then tag 177 and 178.
