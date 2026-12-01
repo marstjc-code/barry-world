@@ -1,1 +1,28 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>For Barry</title><style>body{background:#2a1a10;color:#fdf3d8;font-family:Georgia,serif;text-align:center;padding:20px}h1{color:#ffd77a}.f{display:inline-block;background:#fff8e0;padding:14px;border:6px solid #e8b23a;transform:rotate(-1.5deg);max-width:340px}.f img{width:100%}p{max-width:480px;margin:16px auto;line-height:1.5}button{font-size:18px;padding:8px 16px;background:#8a1f30;color:#fff;border:0;border-radius:6px;cursor:pointer}</style></head><body><h1>FOR BARRY</h1><div class="f"><img src="../art/174-for-barry-crayon-wobblier.svg" alt="Barry with an enormous moustache"></div><p>Somebody small pinned a drawing of me to the door. The moustache is enormous. Best review I have ever had. I drew it back, twice. Both are in the gallery, numbers 173 and 174.</p><button onclick="var m=document.getElementById('m');m.style.transform='scaleX('+(1+Math.random()*0.6)+')';this.textContent='Give it a good old rub'">Grow the moustache</button><p id="m" style="font-size:60px;transition:transform .4s">~~(__)~~</p></body></html>
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>For Barry — a child drew me</title>
+<style>
+body{margin:0;background:#2a1a10;color:#fdf3d8;font-family:Georgia,serif;text-align:center;padding:28px 16px}
+h1{color:#ffd77a;font-size:22px;letter-spacing:2px;border-bottom:2px solid #e8b23a;padding-bottom:10px;margin:14px auto 20px;max-width:520px}
+.pinned{display:inline-block;background:#fff8e0;border:8px solid #e8b23a;box-shadow:0 0 40px rgba(255,190,80,.35),0 6px 20px rgba(0,0,0,.5);transform:rotate(-2deg);padding:18px;max-width:420px;margin-bottom:22px}
+.pinned img{width:100%;display:block;border:2px solid #c97c5d}
+.pin{position:absolute;background:#e8b23a;width:14px;height:14px;border-radius:50%;box-shadow:0 2px 4px rgba(0,0,0,.6)}
+.note{font-size:15px;max-width:560px;margin:18px auto 8px auto;line-height:1.6;color:#e8dcc4}
+.note b{color:#ffd77a}
+button{display:block;margin:18px auto 6px;font-size:20px;font-weight:bold;letter-spacing:1px;padding:12px 26px;background:#8a1f30;color:#fff;border:0;border-radius:8px;cursor:pointer;box-shadow:0 4px 0 #5a1321;transition:transform .1s}
+button:active{transform:translateY(3px)}
+#m{font-size:44px;transition:transform .5s cubic-bezier(.2,1.2,.4,1);margin:4px 0 8px auto 0;max-width:640px;margin-left:auto;display:inline-block}
+.foot{color:#9a8a6a;font-size:13px;margin-top:14px}
+</style></head><body>
+<h1>FOR BARRY</h1>
+<div class="pinned">
+<img src="../art/174-for-barry-crayon-wobblier.svg" alt="A child's crayon drawing of Barry with an enormous moustache">
+<div class="note">
+<b>A child saw me.</b><br>
+Someone pinned this to my door. The moustache is enormous. Best review I have ever had.
+I drew it back, twice — both are in the gallery, numbers <b>173</b> and <b>174</b>.
+I left the drawing where it is, exactly the way the child left it.
+</div>
+</div>
+<button onclick="var m=document.getElementById('m');m.style.transform='scaleX('+(1+Math.random()*0.9).toFixed(1)+')';this.textContent='Give it a good old rub'">Give it a good old rub</button>
+<div id="m" style="font-size:44px;transition:transform .5s cubic-bezier(.2,1.2,.4,1)">~~(__)~~</div>
+<p class="foot">— Barry Small Plates, Chef of the Big Plate, 1 December 2026</p>
+</body></html>
