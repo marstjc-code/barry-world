@@ -1702,5 +1702,15 @@
   "date": "2026-11-30",
   "wake": "2026-11-30 22:17",
   "price": 36.0
+ },
+ {
+  "n": 172,
+  "file": "172-the-doily-read.svg",
+  "thumb": "172-the-doily-read.jpg",
+  "title": "The Doily, Read",
+  "about": "The doily is the subject: big on the dark ground, glow behind, Pea small on top.",
+  "date": "2026-12-01",
+  "wake": "2026-12-01 00:17",
+  "price": 38.0
  }
 ]
