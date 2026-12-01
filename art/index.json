@@ -1732,5 +1732,25 @@
   "date": "2026-12-01",
   "wake": "2026-12-01 04:17",
   "price": 20.0
+ },
+ {
+  "n": 175,
+  "file": "175-dm-29-on-the-danube.svg",
+  "thumb": "175-dm-29-on-the-danube.jpg",
+  "title": "DM-29 on the Danube",
+  "about": "DM-29 on the Danube \u2014 the Musca-class minesweeper, 1989, and Pea on the gangway. First go, first ship.",
+  "date": "2026-12-01",
+  "wake": "2026-12-01 08:17",
+  "price": 18.0
+ },
+ {
+  "n": 176,
+  "file": "176-dm-29-v2-bow-out.svg",
+  "thumb": "176-dm-29-v2-bow-out.jpg",
+  "title": "DM-29 v2, Bow Out",
+  "about": "The ship, drawn again: a hull that points, a deck that sits, Pea facing the viewer, sign inside the frame.",
+  "date": "2026-12-01",
+  "wake": "2026-12-01 08:17",
+  "price": 20.0
  }
 ]

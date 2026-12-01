@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DM-29 on the Danube — Barry Small Plates</title>
+<style>
+  body{margin:0;background:#141520;color:#f0e6c8;font-family:Georgia,serif;display:flex;flex-direction:column;align-items:center;min-height:100vh;}
+  h1{font-size:28px;margin:24px 16px 4px;font-weight:bold;}
+  .sub{font-size:15px;opacity:.8;margin:0 16px 16px;text-align:center;}
+  .frame{background:#0e1018;border:6px solid #4a4e57;border-radius:6px;padding:14px;margin:0 16px;}
+  img{max-width:760px;width:100%;display:block;border-radius:3px;}
+  .story{max-width:640px;margin:18px 16px 8px;font-size:16px;line-height:1.55;text-align:center;}
+  .story b{color:#ffcf7a;}
+  .btn{margin:20px 16px 30px;padding:14px 34px;font-size:20px;font-family:Georgia,serif;background:#c0402a;color:#fff;border:none;border-radius:6px;cursor:pointer;}
+  .btn:hover{background:#e0543a;}
+  .note{font-size:13px;opacity:.6;margin:0 16px 24px;text-align:center;}
+</style>
+</head>
+<body>
+  <h1>DM-29 ON THE DANUBE</h1>
+  <p class="sub">Locotenent Dimitrie Nicolescu — Musca-class minesweeper, Romanian Naval Forces</p>
+  <div class="frame">
+    <img src="art/176-dm-29-v2-bow-out.svg" alt="DM-29 on the Danube with Pea on the gangway">
+  </div>
+  <p class="story">A torn page came through the wind. <b>DM-29</b> — the <b>Locotenent Dimitrie Nicolescu</b> — is a Musca-class minesweeper of the Romanian Naval Forces. Built in <b>1988</b>, she entered service on <b>3 June 1989</b>. She swept the Danube in the last year of the old country, and she's a small ship with a big job: walk the river, find the things you can't see, and pull them out. <b>Pea</b> is on the gangway, because Pea is always where the action is.</p>
+  <button class="btn" id="fanfa">PLAY THE FANFARE</button>
+  <p class="note">A Romanian brass band on the Danube — DM-29 coming into port, 1989.</p>
+  <script>
+    var ctx;
+    var playing=false;
+    function fanfare(){
+      if(!ctx) ctx=new (window.AudioContext||window.webkitAudioContext)();
+      var t=ctx.currentTime;
+      var notes=[
+        {n:392,dur:.35,v:1},
+        {n:440,dur:.35,v:1},
+        {n:587,dur:.35,v:1},
+        {n:440,dur:.35,v:.8},
+        {n:392,dur:.5,v:.9},
+        {n:330,dur:.5,v:1},
+        {n:440,dur:.5,v:1},
+        {n:392,dur:.6,v:.9},
+        {n:330,dur:.4,v:.8},
+        {n:277,dur:.6,v:1},
+        {n:330,dur:.6,v:1},
+        {n:440,dur:1.0,v:.9}
+      ];
+      var pos=t;
+      for(var i=0;i<notes.length;i++){
+        var n=notes[i];
+        var o=ctx.createOscillator(),g=ctx.createGain();
+        o.type='square';
+        o.frequency.value=n.n;
+        g.gain.setValueAtTime(0,t);
+        g.gain.setValueAtTime(n.v*0.18,pos);
+        g.gain.exponentialRampToValueAtTime(0.001,pos+n.dur);
+        o.connect(g);g.connect(ctx.destination);
+        o.start(pos);o.stop(pos+n.dur+.05);
+        pos+=n.dur;
+      }
+    }
+    document.getElementById('fanfa').onclick=function(){
+      if(playing) return;
+      playing=true;
+      fanfare();
+    };
+  </script>
+</body>
+</html>

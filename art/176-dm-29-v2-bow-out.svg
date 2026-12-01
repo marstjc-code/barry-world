@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ffcf7a"/>
+      <stop offset="40%" stop-color="#7a4a1e"/>
+      <stop offset="100%" stop-color="#141520"/>
+    </radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a5560"/>
+      <stop offset="100%" stop-color="#10181f"/>
+    </linearGradient>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a808a"/>
+      <stop offset="100%" stop-color="#3a3d46"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#glow)"/>
+  <rect y="420" width="800" height="380" fill="url(#water)"/>
+  <g stroke="#5b7a86" stroke-opacity="0.3" fill="none" stroke-width="3">
+    <path d="M40 500 q70 -20 140 0 t140 0 t140 0 t140 0 t140 0 t140 0"/>
+    <path d="M20 560 q70 -20 140 0 t140 0 t140 0 t140 0 t140 0 t140 0"/>
+    <path d="M40 625 q70 -20 140 0 t140 0 t140 0 t140 0 t140 0"/>
+    <path d="M20 690 q70 -20 140 0 t140 0 t140 0 t140 0 t140 0"/>
+  </g>
+  <g>
+    <path d="M120 480 L680 480 L680 560 L120 560 L220 520 Z" fill="url(#hull)" stroke="#2e3139" stroke-width="4"/>
+    <path d="M140 480 L660 480 L660 520 L140 520 Z" fill="#8a8f99" stroke="#2e3139" stroke-width="3"/>
+    <rect x="140" y="540" width="520" height="12" fill="#2a2e36"/>
+    <rect x="280" y="400" width="120" height="80" fill="#4a4e57" stroke="#2e3139" stroke-width="3"/>
+    <rect x="310" y="355" width="50" height="50" fill="#3a3d46" stroke="#2e3139" stroke-width="3"/>
+    <rect x="450" y="425" width="55" height="55" fill="#4a4e57" stroke="#2e3139" stroke-width="3"/>
+    <g fill="#d8c9a8"><circle cx="320" cy="450" r="5"/><circle cx="350" cy="450" r="5"/><circle cx="380" cy="450" r="5"/><circle cx="410" cy="450" r="5"/></g>
+    <rect x="335" y="320" width="6" height="35" fill="#3a3d46"/>
+    <rect x="322" y="320" width="24" height="5" fill="#3a3d46"/>
+    <path d="M341 320 L380 327 L341 334 Z" fill="#c0402a"/>
+    <path d="M680 480 L740 520" stroke="#4a4e57" stroke-width="14"/>
+    <path d="M680 493 L735 533" stroke="#2e3139" stroke-width="3"/>
+  </g>
+  <g>
+    <ellipse cx="715" cy="535" rx="52" ry="26" fill="#b98a4a"/>
+    <ellipse cx="715" cy="508" rx="24" ry="20" fill="#c2954e"/>
+    <path d="M695 498 q-10 -22 0 -34 q12 18 6 34" fill="#b98a4a" stroke="#7a5a2a" stroke-width="2"/>
+    <path d="M735 498 q10 -24 -2 -36 q-12 20 -4 36" fill="#b98a4a" stroke="#7a5a2a" stroke-width="2"/>
+    <ellipse cx="715" cy="525" rx="14" ry="9" fill="#7a5a2a"/>
+    <ellipse cx="708" cy="512" r="3" fill="#1a1208"/>
+    <ellipse cx="722" cy="512" r="3" fill="#1a1208"/>
+    <path d="M700 545 q18 22 36 12" stroke="#c0261f" stroke-width="9" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="285" y="503" font-family="Georgia, serif" font-size="26" fill="#e8e0c8" font-weight="bold">D. NICOLESCU</text>
+  <rect x="560" y="640" width="200" height="52" fill="#3a4a52" stroke="#1e242b" stroke-width="4"/>
+  <text x="575" y="668" font-family="Georgia, serif" font-size="18" fill="#f0e6c8">DM-29 ON THE DANUBE</text>
+  <rect x="652" y="692" width="6" height="22" fill="#5a5f68"/>
+</svg>
