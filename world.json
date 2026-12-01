@@ -2899,24 +2899,6 @@
    "model": "bench"
   },
   {
-   "id": "kit-bench2",
-   "shape": "model",
-   "x": -12.7,
-   "z": 16.7,
-   "y": 0.0,
-   "w": 0.78,
-   "h": 0.9,
-   "d": 0.39,
-   "rot": 0.0,
-   "color": "#cccccc",
-   "label": "Cushioned bench, yard gate",
-   "note": "",
-   "group": "kit-house",
-   "link": "",
-   "built": "2026-11-12 21:50",
-   "model": "benchCushion"
-  },
-  {
    "id": "bf-lamp",
    "shape": "lamp",
    "x": 8.0,
@@ -8059,23 +8041,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-heap-base",
-   "shape": "cylinder",
-   "x": -14,
-   "z": -12,
-   "y": 0,
-   "w": 4.5,
-   "h": 0.5,
-   "d": 4.5,
-   "rot": 0,
-   "color": "#7b6a55",
-   "label": "",
-   "note": "The junk heap. Things that turn up land here.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "outside"
-  },
-  {
    "id": "forge-base",
    "shape": "box",
    "x": 16.0,
@@ -10253,16 +10218,48 @@
    "label": "muddy hump",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "dc00-seat",
+   "shape": "box",
+   "x": -13.8,
+   "z": -11.5,
+   "y": 0.45,
+   "w": 0.45,
+   "h": 0.05,
+   "d": 0.55,
+   "rot": 0.0,
+   "color": "#3a6b4f",
+   "label": "deckchair 00",
+   "note": "",
+   "group": "deck-row",
+   "link": "",
+   "built": "2026-12-01 12:17"
+  },
+  {
+   "id": "pet-3",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#d4a017",
+   "label": "dropped a shiny tile he found under a ch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea shuffles excitedly to the jukebox's dusty feet and devours the damp tile he dragged home earlier, guarding it with one paw while Barry fusses nearby.",
-  "sound": "Wooof-chew!"
+  "x": -13.5,
+  "z": -16.0,
+  "doing": "Pea skitters wildly toward the arena's giant glowing screen to paw at his own reflection until a giant barking face scares him away again.",
+  "sound": "WOOOF-BATHTUB-CLACK"
  },
  "realsky": false,
  "spaced": "2026-11-13"
