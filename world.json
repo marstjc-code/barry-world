@@ -10259,10 +10259,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -5.3,
-  "doing": "Pea skitters with wild abandon to gobble up the shiny tile he absolutely refused to let go of yesterday before Barry can steal it again.",
-  "sound": "YIP-SCRITCH"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea shuffles excitedly to the jukebox's dusty feet and devours the damp tile he dragged home earlier, guarding it with one paw while Barry fusses nearby.",
+  "sound": "Wooof-chew!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
