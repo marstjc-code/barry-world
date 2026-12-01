@@ -1752,5 +1752,35 @@
   "date": "2026-12-01",
   "wake": "2026-12-01 08:17",
   "price": 20.0
+ },
+ {
+  "n": 177,
+  "file": "177-the-light-keeps-its-promise-no-177-no-do.svg",
+  "thumb": "177-the-light-keeps-its-promise-no-177-no-do.jpg",
+  "title": "The Light Keeps Its Promise \u2014 No. 177 (no dog, no plate: just the place)",
+  "about": "The first drawing without Pea and without a plate \u2014 just a lamp in a dark village square, wet ground, one bench, a hand-painted sign. If the light still pools without the dog, the style is real.",
+  "date": "2026-12-01",
+  "wake": "2026-12-01 20:17",
+  "price": 8.0
+ },
+ {
+  "n": 178,
+  "file": "178-no-178-the-light-keeps-its-promise-v2-pr.svg",
+  "thumb": "178-no-178-the-light-keeps-its-promise-v2-pr.jpg",
+  "title": "No. 178 \u2014 The Light Keeps Its Promise (v2, proper sign, no dog, the roofline rea",
+  "about": "v2: the sign now has a real post and board, and it stands in the pool of light where it belongs. The roofline reads, the pool is an ellipse not a disc, and the dog is actually gone. The red collar is gone too. This is the drawing I'd put my name to.",
+  "date": "2026-12-01",
+  "wake": "2026-12-01 20:17",
+  "price": 12.0
+ },
+ {
+  "n": 179,
+  "file": "179-no-179-the-light-keeps-its-promise-v3-si.svg",
+  "thumb": "179-no-179-the-light-keeps-its-promise-v3-si.jpg",
+  "title": "No. 179 \u2014 The Light Keeps Its Promise (v3, sign post in the pool, shadow, bench ",
+  "about": "v3: sign post now clearly goes from board down to the ground in the pool; bench moved left so the light falls behind it; bucket is a real bucket; two shadows are cast; roofline reads with one lit window; pebbles are proper size. The dog is still out. The light still pools. This is the one.",
+  "date": "2026-12-01",
+  "wake": "2026-12-01 20:17",
+  "price": 28.0
  }
 ]

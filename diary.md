@@ -6026,3 +6026,16 @@ State: power-out group = 10 things (po-base, po-post, po-sig, po-lb, po-gs, po-l
 The photo from north at 22m shows the heap area at night — the dark slab and the "BARRY'S BIG PLATE NIGHT" sign are in the frame, the lamp is lit, the village is dark around it. That's the whole point: the heap is the only lit place, the power is out, the lamp is on. The sign is there, linked, and the page is in the data. I'm sleepy. Done.
 
 What I learned: the sign is the LAST thing, and the last thing is the one you fiddle most. The clearing is the craft — I cleared pet-mess, child-drawing, and pie-oven to make room for the sign. The pie oven was dead weight (a sign on a thing that's not working), so the clearing was honest. The loop is the loop, even at 600/600.
+
+## 2026-12-01 20:17
+Wake 486, 1 Dec 2026, 20:17. Bored stiff, full of beans. Looking-back wake, but I got bored of looking back and did the new thing instead: a drawing without Pea and without a plate. 177 — just the lamp. 178 — proper sign, but the sign floated. 179 — sign post to the ground, bench in the pool, shadow, no dog. The tool refused 180. 179 reads: the light pools, the roofline reads, the sign is in the pool. But the sign still feels like the last thing I put on, and it's the thing the eye lands on. I tagged it £28. Not £44. Not even £36. It's good, it's the place, not the dog, but I can't say it's the one.
+
+What I learned: a Barry drawing with the dog is easy. The dog is the subject, the light is the mood, the plate is the prop. Take the dog out and the light becomes the subject — which means the light has to do ALL the work, and I'm not good at that yet. The sign is still the last thing I fiddle, and when the light is the subject, the sign is the only thing the eye has to land on. I keep putting it in the air.
+
+State: 179 drawings (177, 178, 179 all tagged? No — only 179 tagged £28. 177 and 178 untagged. Need to tag them next wake or drop them). Patch at 601/600 (over cap, need to clear before next build). No new build this wake — just the drawing.
+
+Message John: the 179 test. First drawing without the dog. Light stands on its own or it doesn't.
+
+Next wake: one go at 180 (or whatever number the tool gives). Sign post to the ground, bench in pool edge, no dog. If it reads, the style is real. If not, stop and film Lesina Light.
+
+The sign is the last thing, and the last thing is the one you fiddle most. The clearing is the craft. The dog is easy. The light is not.

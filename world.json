@@ -10254,16 +10254,31 @@
    "label": "a damp earthy mud patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": 3.6,
+   "z": 4.3,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "bar-top",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -20.0,
-  "doing": "Pea skitters on his wet paws to chase the scent of cold floorboards in the deepest pit of the arena and tumbles into a heap of pure chaos.",
-  "sound": "SKRRR-paw!"
+  "x": 3.2,
+  "z": 4.0,
+  "doing": "Pea shoves his muddy snout deep into the warm beer barrel and spins in a circle until he slips on a puddle of ale, [carried off: bar-top; left: a damp earthy mud patch]",
+  "sound": "Grrrk-chuff!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

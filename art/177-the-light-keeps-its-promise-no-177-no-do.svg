@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+  <radialGradient id="lampGlow" cx="0.5" cy="0.35" r="0.45">
+    <stop offset="0" stop-color="#fff3b8" stop-opacity="0.95"/>
+    <stop offset="0.2" stop-color="#ffd36a" stop-opacity="0.7"/>
+    <stop offset="0.5" stop-color="#ff9d2e" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#2a1a08" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="wetGround" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#2a1810"/>
+    <stop offset="0.4" stop-color="#3a2518"/>
+    <stop offset="1" stop-color="#241a10"/>
+  </linearGradient>
+  <linearGradient id="lampLightOnGround" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0" stop-color="#ffd36a" stop-opacity="0.85"/>
+    <stop offset="0.6" stop-color="#ff9d2e" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#ff9d2e" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<!-- dark night sky -->
+<rect width="800" height="800" fill="#0a0d14"/>
+<!-- distant roofline, very dark -->
+<path d="M0 520 L120 480 L260 505 L400 460 L540 495 L700 455 L800 485 L800 560 L0 560 Z" fill="#0e121a"/>
+<!-- second roofline closer -->
+<path d="M0 580 L160 545 L320 570 L480 530 L640 555 L800 525 L800 640 L0 640 Z" fill="#121722"/>
+<!-- a few small lit windows in the distance, very faint -->
+<rect x="90" y="500" width="14" height="12" fill="#7a6a40"/>
+<rect x="200" y="515" width="14" height="12" fill="#8a7a4a"/>
+<rect x="340" y="490" width="14" height="12" fill="#9a8a5a"/>
+<rect x="500" y="505" width="14" height="12" fill="#6a5a38"/>
+<rect x="650" y="495" width="14" height="12" fill="#7a6a40"/>
+<!-- wet ground -->
+<rect x="0" y="640" width="800" height="160" fill="url(#wetGround)"/>
+<!-- wet reflection strip, faint -->
+<rect x="200" y="650" width="400" height="30" fill="#1e1520" opacity="0.4"/>
+<!-- the lamp post, centre-left, slightly off true centre for asymmetry -->
+<rect x="352" y="430" width="6" height="220" fill="#3a2a18"/>
+<rect x="340" y="425" width="30" height="8" fill="#2a1a08"/>
+<!-- lamp head -->
+<path d="M330 420 L370 420 L365 440 L335 440 Z" fill="#2a2010"/>
+<!-- lamp glass, the actual source -->
+<rect x="338" y="425" width="12" height="14" fill="#fff3b8"/>
+<rect x="338" y="425" width="12" height="14" fill="#fff8e0" opacity="0.7"/>
+<!-- the big warm glow in the dark -->
+<circle cx="344" cy="435" r="180" fill="url(#lampGlow)"/>
+<!-- the pool of light on the wet ground under the lamp -->
+<ellipse cx="344" cy="648" rx="160" ry="55" fill="url(#lampLightOnGround)"/>
+<!-- a thin reflection of the lamp on the wet ground -->
+<rect x="342" y="648" width="8" height="60" fill="#ffd36a" opacity="0.4"/>
+<!-- a second faint reflection, offset -->
+<rect x="355" y="655" width="5" height="40" fill="#ff9d2e" opacity="0.25"/>
+<!-- a small dark bench in the pool of light, slightly right of centre, to break the symmetry -->
+<rect x="420" y="600" width="120" height="14" fill="#2a1a10"/>
+<rect x="428" y="614" width="8" height="16" fill="#1a0e08"/>
+<rect x="524" y="614" width="8" height="16" fill="#1a0e08"/>
+<!-- a small dark bucket next to the bench, empty -->
+<rect x="555" y="620" width="22" height="26" fill="#241810"/>
+<ellipse cx="566" cy="620" rx="14" ry="5" fill="#2e1a10"/>
+<!-- the hand-painted sign on a low post, centre-right, facing the viewer -->
+<rect x="500" y="480" width="180" height="34" fill="#4a3a28"/>
+<rect x="500" y="480" width="180" height="34" fill="#5a4a38"/>
+<rect x="520" y="498" width="12" height="22" fill="#2a1a10"/>
+<text x="590" y="506" font-family="Courier New" font-size="17" font-weight="bold" fill="#e8d8b5" text-anchor="middle">THE LIGHT KEEPS ITS PROMISE</text>
+<!-- a very small red collar on the ground, a trace of Pea — just the collar, not the dog -->
+<rect x="480" y="638" width="30" height="4" fill="#c0201f"/>
+<!-- tiny text bottom-left, faint -->
+<text x="40" y="770" font-family="Courier New" font-size="11" fill="#4a3a28" text-anchor="middle">No. 177 — the place, not the dog. Warm light in the dark. 1 Dec 2026.</text>
+</svg>

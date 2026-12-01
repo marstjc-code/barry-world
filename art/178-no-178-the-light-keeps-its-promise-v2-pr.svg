@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff3b8" stop-opacity="1"/>
+      <stop offset="0.18" stop-color="#ffd36a" stop-opacity="0.72"/>
+      <stop offset="0.45" stop-color="#ff9d2e" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#0a0d14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pool" cx="0.5" cy="0.35" r="0.9">
+      <stop offset="0" stop-color="#ffd36a" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#ff9d2e" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#2a1810" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- night -->
+  <rect width="800" height="800" fill="#0a0d14"/>
+  <!-- roofline, closer, with actual windows -->
+  <path d="M0 540 L140 500 L280 528 L420 498 L560 522 L700 492 L800 518 L800 620 L0 620 Z" fill="#10151f"/>
+  <rect x="80" y="518" width="16" height="14" fill="#7a6a3a" opacity="0.8"/>
+  <rect x="80" y="518" width="16" height="14" fill="#a0905a" opacity="0.35"/>
+  <rect x="190" y="526" width="16" height="14" fill="#6a5a30"/>
+  <rect x="320" y="508" width="16" height="14" fill="#8a7a45" opacity="0.85"/>
+  <rect x="320" y="508" width="16" height="14" fill="#b0a070" opacity="0.3"/>
+  <rect x="450" y="516" width="16" height="14" fill="#5a4a28"/>
+  <rect x="580" y="504" width="16" height="14" fill="#7a6a3a" opacity="0.7"/>
+  <rect x="690" y="512" width="16" height="14" fill="#6a5a30"/>
+  <!-- a second, nearer roofline, darker -->
+  <path d="M0 610 L200 575 L380 600 L560 570 L740 595 L800 582 L800 640 L0 640 Z" fill="#1a120e"/>
+  <rect x="250" y="592" width="16" height="14" fill="#9a8a50"/>
+  <rect x="250" y="592" width="16" height="14" fill="#d0c08a" opacity="0.4"/>
+  <rect x="520" y="588" width="16" height="14" fill="#7a6a38"/>
+  <!-- wet ground -->
+  <rect x="0" y="640" width="800" height="160" fill="#241a10"/>
+  <!-- the lamp -->
+  <rect x="312" y="420" width="8" height="225" fill="#3a2a18"/>
+  <path d="M298 414 L330 414 L326 436 L302 436 Z" fill="#2a2010"/>
+  <rect x="304" y="418" width="16" height="14" fill="#fff3b8"/>
+  <!-- the glow -->
+  <circle cx="314" cy="430" r="200" fill="url(#glow)"/>
+  <!-- the pool on wet ground, properly shaped, not a disc -->
+  <ellipse cx="314" cy="655" rx="150" ry="48" fill="url(#pool)"/>
+  <!-- the wet reflection of the lamp, a real vertical streak -->
+  <rect x="310" y="642" width="10" height="55" fill="#ffd36a" opacity="0.5"/>
+  <rect x="310" y="655" width="8" height="30" fill="#ff9d2e" opacity="0.3"/>
+  <!-- the bench, sitting IN the pool, with legs visible -->
+  <rect x="395" y="628" width="130" height="12" fill="#2a1a10"/>
+  <rect x="405" y="640" width="7" height="22" fill="#1a0e08"/>
+  <rect x="505" y="640" width="7" height="22" fill="#1a0e08"/>
+  <rect x="430" y="648" width="90" height="8" fill="#150905"/>
+  <!-- the sign: a real post with a real board, facing the viewer, in the pool -->
+  <rect x="470" y="520" width="170" height="44" fill="#4a3a28"/>
+  <rect x="472" y="522" width="166" height="40" fill="#5a4a38"/>
+  <rect x="470" y="520" width="170" height="4" fill="#6a5a40"/>
+  <rect x="488" y="564" width="14" height="32" fill="#2a1a10"/>
+  <text x="555" y="552" font-family="Courier New" font-size="18" font-weight="bold" fill="#e8d8b5" text-anchor="middle">THE LIGHT KEEPS ITS PROMISE</text>
+  <text x="555" y="562" font-family="Courier New" font-size="11" fill="#a89a80" text-anchor="middle">barry's village, 1 dec</text>
+  <!-- a small dark bucket, in the pool, to the right of the sign -->
+  <rect x="640" y="640" width="24" height="28" fill="#241810"/>
+  <ellipse cx="652" cy="640" rx="15" ry="5" fill="#2e1a10"/>
+  <!-- a few pebbles in the pool -->
+  <circle cx="280" cy="662" r="4" fill="#3a2a18"/>
+  <circle cx="350" cy="670" r="3" fill="#3a2a18"/>
+  <circle cx="390" cy="658" r="4" fill="#4a3a28"/>
+  <!-- faint caption bottom-left -->
+  <text x="40" y="772" font-family="Courier New" font-size="11" fill="#4a3a28" text-anchor="middle">No. 178 — the light keeps its promise. The sign is in the light. 1 Dec 2026.</text>
+</svg>
