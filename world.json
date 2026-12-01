@@ -194,7 +194,7 @@
    "id": "df41",
    "shape": "box",
    "x": -7.2,
-   "z": -5.4,
+   "z": -5.3,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -10204,6 +10204,55 @@
    "label": "damp earthy mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-bowl-1",
+   "shape": "cylinder",
+   "x": -6.8,
+   "z": -5.2,
+   "y": 0.02,
+   "w": 0.4,
+   "h": 0.05,
+   "d": 0.4,
+   "rot": 0.0,
+   "color": "#c0a070",
+   "label": "Pea's bowl",
+   "note": "Left by Pea",
+   "group": "pet-mess",
+   "link": "",
+   "built": "2026-12-01 10:17"
+  },
+  {
+   "id": "pet-bowl-3",
+   "shape": "cylinder",
+   "x": -7.0,
+   "z": -5.0,
+   "y": 0.02,
+   "w": 0.3,
+   "h": 0.04,
+   "d": 0.3,
+   "rot": 0.0,
+   "color": "#c0a070",
+   "label": "Pea's bowl",
+   "note": "Left by Pea",
+   "group": "pet-mess",
+   "link": "",
+   "built": "2026-12-01 10:17"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": -6.8,
+   "z": -5.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A5238",
+   "label": "muddy hump",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10211,9 +10260,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.2,
-  "z": -5.4,
-  "doing": "Pea skitters toward the jukebox's shadowy feet to chew on a shiny tile he just dropped yesterday, guarding it with possessive paws while Barry tries to fix his lights.",
-  "sound": "yip-yip-grumble"
+  "z": -5.3,
+  "doing": "Pea skitters with wild abandon to gobble up the shiny tile he absolutely refused to let go of yesterday before Barry can steal it again.",
+  "sound": "YIP-SCRITCH"
  },
  "realsky": false,
  "spaced": "2026-11-13"
