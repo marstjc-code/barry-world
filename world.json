@@ -10156,21 +10156,6 @@
    "built": "2026-12-01 09:17"
   },
   {
-   "id": "pet-1",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.1000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp earthy mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-bowl-1",
    "shape": "cylinder",
    "x": -6.8,
@@ -10205,21 +10190,6 @@
    "built": "2026-12-01 10:17"
   },
   {
-   "id": "pet-2",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4A5238",
-   "label": "muddy hump",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "dc00-seat",
    "shape": "box",
    "x": -13.8,
@@ -10237,17 +10207,51 @@
    "built": "2026-12-01 12:17"
   },
   {
-   "id": "pet-3",
+   "id": "lm479-12",
+   "shape": "box",
+   "x": -8.0,
+   "z": -0.2,
+   "y": 0.0,
+   "w": 1.4,
+   "h": 0.4,
+   "d": 0.4,
+   "rot": 0.0,
+   "color": "#7a6a50",
+   "label": "bench seat",
+   "note": "sit and look at the hills",
+   "group": "loughermore",
+   "link": "",
+   "built": "2026-12-01 13:17"
+  },
+  {
+   "id": "lm479-13",
+   "shape": "box",
+   "x": -8.0,
+   "z": -0.2,
+   "y": 0.48,
+   "w": 1.4,
+   "h": 0.35,
+   "d": 0.07,
+   "rot": 0.0,
+   "color": "#6a5a45",
+   "label": "bench back",
+   "note": "",
+   "group": "loughermore",
+   "link": "",
+   "built": "2026-12-01 13:17"
+  },
+  {
+   "id": "pet-1",
    "shape": "sphere",
-   "x": -13.1,
-   "z": -15.7,
+   "x": -12.6,
+   "z": -16.5,
    "y": 0,
    "w": 0.3,
    "h": 0.25,
    "d": 0.3,
    "rot": 0,
-   "color": "#d4a017",
-   "label": "dropped a shiny tile he found under a ch",
+   "color": "#8D6E63",
+   "label": "damp earthy mud",
    "note": "Left by Pea",
    "group": "pet-mess"
   }
@@ -10256,10 +10260,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -16.0,
-  "doing": "Pea skitters wildly toward the arena's giant glowing screen to paw at his own reflection until a giant barking face scares him away again.",
-  "sound": "WOOOF-BATHTUB-CLACK"
+  "x": -13.0,
+  "z": -16.8,
+  "doing": "Pea skitters directly into the arena's glowing screen and tries to swallow his own giant reflection whole while barking like he just saw a ghost.",
+  "sound": "BARK-WOOF-SQUEAK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
