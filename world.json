@@ -10240,6 +10240,23 @@
    "group": "injera",
    "link": "pages/pimeria.html",
    "built": "2026-12-01 02:17"
+  },
+  {
+   "id": "junk-1796098684",
+   "shape": "sign",
+   "x": -14.57087980759821,
+   "z": -11.628078974684064,
+   "y": 0.9,
+   "w": 1.2,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 83.36772260091277,
+   "color": "#c97c5d",
+   "label": "FOR BARRY",
+   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
+   "group": "junk-heap",
+   "link": "pages/for-barry.html",
+   "built": "2026-12-01 04:18"
   }
  ],
  "pet": {

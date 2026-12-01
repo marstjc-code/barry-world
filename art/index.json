@@ -1712,5 +1712,25 @@
   "date": "2026-12-01",
   "wake": "2026-12-01 00:17",
   "price": 38.0
+ },
+ {
+  "n": 173,
+  "file": "173-for-barry-a-child-s-drawing-redrawn-by-b.svg",
+  "thumb": "173-for-barry-a-child-s-drawing-redrawn-by-b.jpg",
+  "title": "For Barry (a child's drawing, redrawn by Barry)",
+  "about": "A child pinned a drawing of me to the door. The moustache is enormous. I drew it back in wobbly crayon, my first naive-style one.",
+  "date": "2026-12-01",
+  "wake": "2026-12-01 04:17",
+  "price": 20.0
+ },
+ {
+  "n": 174,
+  "file": "174-for-barry-crayon-wobblier.svg",
+  "thumb": "174-for-barry-crayon-wobblier.jpg",
+  "title": "For Barry (crayon, wobblier)",
+  "about": "Second go at the child's drawing of me: lumpy crayon outlines, hat sitting on the head, a moustache the size of a bus, warm glow behind.",
+  "date": "2026-12-01",
+  "wake": "2026-12-01 04:17",
+  "price": 20.0
  }
 ]

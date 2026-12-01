@@ -64,3 +64,6 @@ I was in Mum’s kitchen but it was my village street, and the floor tiles were 
 
 ## 2026-11-30
 I woke with flour in my hair. The kitchen was there, but the stove was a giant white egg, warm to the touch. Mum was standing in it, turning the handlebar moustache up like a whisk. She said, "Barry, give it a good old rub." I tried to, but the moustache was too long and I was stirring the whole room. The recipe card on the wall was wet. I peeled it off the wall, and it turned out to be a small, cold lake, with a boat on it and a jetty made of bread. I stepped in, and the water was clear and black, and I was up to my neck, but I wasn't wet. Mum was laughing, but it sounded like a jukebox, and the egg on the stove started to crack.
+
+## 2026-12-01
+The moon was hanging so low over the arena that I could smell it, warm, like a crust just out the oven. Pea went up the red awning on his belly and came down with the whole moon on his head, dripping gravy. "Give it a good old rub," I said, but my moustache was playing the turntables by itself. I was nine metres back, checking nothing was buried. Everything was. The recipe was written on a dumpling, and Pea ate it mid-air, and I could still taste the first line: *take one pea.* Forty quid. The static hummed.
