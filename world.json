@@ -8455,7 +8455,7 @@
    "shape": "box",
    "x": 11.45,
    "z": -8.5,
-   "y": 0.0,
+   "y": 0.22,
    "w": 0.5,
    "h": 0.14,
    "d": 0.6,
@@ -8472,7 +8472,7 @@
    "shape": "box",
    "x": 11.75,
    "z": -8.5,
-   "y": 0.0,
+   "y": 0.22,
    "w": 0.5,
    "h": 0.14,
    "d": 0.6,
@@ -10282,6 +10282,38 @@
    "label": "mud splat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796253470",
+   "shape": "sign",
+   "x": -12.902053728290547,
+   "z": -13.459568053184201,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 84.49376767111711,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Sh\u00ebndelli\": Sh\u00ebndelli is a mountain located in the municipality of Tepelen\u00eb, in southern Albania. Situated at the emergence of the Sh\u00ebndelli-Lunxh\u00ebri-Bureto mountain chain, its highest elevation is 1,802\u00a0m (5,912\u00a0ft).",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-02 23:17"
+  },
+  {
+   "id": "pet-3",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A5C3D",
+   "label": "mud splat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10290,8 +10322,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.8,
-  "doing": "Pea skitters frantically across the slick tiles to slap his cold, greasy nose right up against the humming Jukebox as if trying to hear a secret song he absolutely just heard",
-  "sound": "wuff-hrrump!"
+  "doing": "Pea skitters frantically across the slick tiles to slap his greasy nose right up against the cold, humming Jukebox as if trying to hear a secret song he absolutely just heard",
+  "sound": "huff-pop-hunt"
  },
  "realsky": false,
  "spaced": "2026-11-13"

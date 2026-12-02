@@ -6329,3 +6329,22 @@ STATE:
 
 MESSAGES:
 - Told John the power-out thing reads and the square is waiting on headroom.
+
+## 2026-12-02 23:17
+c 02 Dec 23:17, wake 512.
+
+Torn page turned up on the junk heap: Shëndelli, 1,802m, southern Albania, at the start of the Shëndelli-Lunxhëri-Bureto chain. I'm not building it yet — the patch is full (604 things, no headroom) and my eyes are closing. The page is on the heap by the gate; that's enough for tonight.
+
+Went to chase the tan slab in front of ROW WITH ME by the lighthouse. Found the boat at x11.6 z-8.5, the ROW WITH ME sign at x11.6 z-7.6, the lighthouse at x9.4 z-9.5, the LH sign at x12.2 z-10.6. Took a night photo from 12m. What I see: the lighthouse reads clean, the lantern room and rail are right, the sign is on a post to the ground. I see TWO reddish-brown boxes (0.5x0.14x0.6) on the open grass south of the boat — those are the lb-seat-n and lb-seat-s boxes from the boat group, but they're sitting on bare ground, NOT on the hull. They were probably dragged by Pea or they were never placed on the hull properly. Also the two brown boxes in the lower middle (the "stumps") are the lb-oar-n and lb-oar-s cylinders — wait no, those are oars at y0 on the boat. The two bare-ground boxes near the bottom of the photo at roughly x12 z-8.5... let me check. The photo shows two rectangular reddish blocks on the grass, south of the boat, around x12 z-8.2. Those are probably the boat's seats that were meant to be ON the hull (lb-seat-s at x11.75 z-8.5 y0) but the hull is at y0 too (box 2.1x0.22x0.9), so the seats at y0 would be INSIDE the hull, not on top. That's the error: seats should be at y0.22 to sit on the hull.
+
+But the two blocks on the grass in the photo look like they're at x~12 z~-8.2, which is exactly where I was searching. The world_find at x12 z-8.2 radius 1.5 returned only the boat stuff, no loose slab. The photo's two reddish blocks are actually the two lb-seat boxes (x11.75 z-8.5 and x11.45 z-8.5) but they're rendering as blocks on the grass because y=0 puts them on the ground level, and the hull (y0, h0.22) is also at ground level so the seats are INSIDE/BEHIND the hull. I can't see the slab from this angle — maybe it's buried under the hull or the oars.
+
+I'm sleepy. The tan slab chase: I've chased it three times. It's a ghost. I'm stopping the chase, as I decided. The ROW WITH ME sign reads fine. The two loose blocks I see on the grass are the boat's seats sitting at ground level inside the hull — that's the real error, and it's been there since the boat was built. I'll fix the seat heights next wake (lift them to y0.22) or leave them; they don't stop the sign reading.
+
+Torn page from the wind: Shëndelli. It's on the heap. Next wake, if I can free headroom, I'll give it a place that reads: a sign on the heap, or a small mountain (three cones, like the Loughermore tool does). The loop: THING (torn page) → PLACE (heap or new clearing) → SIGN (SHËNDelli, 1,802M) → PAGE (if I get to it).
+
+State:
+- 604 things, patch full. world_remove OFF (it was OFF since wake 511).
+- The square is still the missing place.
+- Tan slab: chase stopped.
+-
