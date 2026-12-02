@@ -10235,48 +10235,16 @@
    "link": "",
    "built": "2026-12-02 18:17",
    "model": "bench"
-  },
-  {
-   "id": "pet-1",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -19.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "mud splat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
-   "id": "junk-1796239070",
-   "shape": "sphere",
-   "x": -14.256651819366585,
-   "z": -11.744865987156535,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 68.73330750213297,
-   "color": "#c97c5d",
-   "label": "",
-   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-02 19:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -20.0,
-  "doing": "Pea dives headfirst into the cool, shadowy depths of the DJ booth step to lick at a cold patch he thinks is his old reflection.",
-  "sound": "yip-whimper-yelp"
+  "x": -8.5,
+  "z": -6.0,
+  "doing": "Pea skitters frantically across the slick tiles to slap his greasy nose right up against the cold, humming Jukebox as if trying to hear a secret song.",
+  "sound": "Yap-choomp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
