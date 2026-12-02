@@ -9668,8 +9668,8 @@
    "d": 0.5,
    "rot": 87.14793557153138,
    "color": "#b8c4d6",
-   "label": "BUSKER'S TUNE - STILL WARM",
-   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
+   "label": "THE TUNE THE BUSKER LEFT",
+   "note": "White sphere on the junk heap by the gate. Busker played one tune I never heard and left before I could ask. The ball is still warm.",
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-02 14:17"
@@ -10250,6 +10250,23 @@
    "label": "mud splat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796239070",
+   "shape": "sphere",
+   "x": -14.256651819366585,
+   "z": -11.744865987156535,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 68.73330750213297,
+   "color": "#c97c5d",
+   "label": "",
+   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-02 19:17"
   }
  ],
  "pet": {
@@ -10258,8 +10275,8 @@
   "color": "#8a5a2b",
   "x": -13.5,
   "z": -20.0,
-  "doing": "Pea bolts with reckless abandon toward the low step of the DJ booth to pounce straight into the cool shadows where the mud finally feels safe and still!",
-  "sound": "BORK-HONK"
+  "doing": "Pea dives headfirst into the cool, shadowy depths of the DJ booth step to lick at a cold patch he thinks is his old reflection.",
+  "sound": "yip-whimper-yelp"
  },
  "realsky": false,
  "spaced": "2026-11-13"
