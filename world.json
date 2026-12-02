@@ -5700,23 +5700,6 @@
    "built": "2026-11-20 22:17"
   },
   {
-   "id": "fg-flag-1",
-   "shape": "box",
-   "x": -9.2,
-   "z": 23.0,
-   "y": 11.0,
-   "w": 0.5,
-   "h": 0.5,
-   "d": 0.04,
-   "rot": -20.0,
-   "color": "#ffcc44",
-   "label": "flag wave 1",
-   "note": "",
-   "group": "fairground",
-   "link": "",
-   "built": "2026-11-20 22:17"
-  },
-  {
    "id": "fg-flag-2",
    "shape": "box",
    "x": -8.7,
@@ -9998,21 +9981,6 @@
    "built": "2026-12-02 15:17"
   },
   {
-   "id": "pet-1",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -15.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp mud splat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "wb-frame-1",
    "shape": "box",
    "x": 11.0,
@@ -10247,16 +10215,48 @@
    "label": "damp mud splat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "mv-sign-doily",
+   "shape": "sign",
+   "x": -16.2,
+   "z": 24.3,
+   "y": 0.0,
+   "w": 1.4,
+   "h": 0.5,
+   "d": 1.0,
+   "rot": 90.0,
+   "color": "#7a4a22",
+   "label": "PROPER DOILY \u2014 MAVIS, NEXT DOOR",
+   "note": "",
+   "group": "",
+   "link": "",
+   "built": "2026-12-02 17:17"
+  },
+  {
+   "id": "pet-3",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp mud splat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea shoves a muddy nose directly into the Jukebox's cold wooden leg to chase a phantom beetle, completely ignoring the slick tiles beneath his paws.",
-  "sound": "THWACK-WOOF!"
+  "x": -13.5,
+  "z": -16.0,
+  "doing": "Pea skitters frantically over the slick tiles to bury his wet snout deep in the damp floor right beneath the giant glowing screen while chasing a phantom beetle.",
+  "sound": "skitter-thwack-woof"
  },
  "realsky": false,
  "spaced": "2026-11-13"
