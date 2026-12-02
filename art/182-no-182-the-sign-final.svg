@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="g1" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#2a3a5c"/>
+      <stop offset="100%" stop-color="#0a0e1a"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8dc"/>
+      <stop offset="50%" stop-color="#ffdf8a"/>
+      <stop offset="100%" stop-color="#ff9d2e"/>
+    </radialGradient>
+    <radialGradient id="ground" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a1e2e"/>
+      <stop offset="100%" stop-color="#0a0e1a"/>
+    </radialGradient>
+  </defs>
+  <!-- Sky -->
+  <rect x="0" y="0" width="800" height="800" fill="url(#g1)"/>
+  <!-- Ground -->
+  <rect x="0" y="500" width="800" height="300" fill="url(#ground)"/>
+  <!-- Very soft horizon: a gradient band -->
+  <rect x="0" y="485" width="800" height="30" fill="#0c1425"/>
+  <!-- Stars: few, sparse -->
+  <circle cx="120" cy="60" r="1.5" fill="#fff" opacity="0.5"/>
+  <circle cx="200" cy="90" r="1" fill="#fff" opacity="0.35"/>
+  <circle cx="600" cy="50" r="1.5" fill="#fff" opacity="0.45"/>
+  <circle cx="700" cy="100" r="1" fill="#fff" opacity="0.3"/>
+  <circle cx="450" cy="70" r="1.2" fill="#fff" opacity="0.4"/>
+  <circle cx="320" cy="110" r="0.8" fill="#fff" opacity="0.25"/>
+  <circle cx="80" cy="140" r="0.9" fill="#fff" opacity="0.3"/>
+  <circle cx="750" cy="160" r="1.1" fill="#fff" opacity="0.35"/>
+  <!-- The glow ball: small, soft, high -->
+  <circle cx="400" cy="290" r="20" fill="url(#g2)" opacity="0.12"/>
+  <circle cx="400" cy="290" r="10" fill="url(#g2)" opacity="0.25"/>
+  <circle cx="400" cy="290" r="4" fill="#fff8dc" opacity="0.5"/>
+  <!-- Rain lines: very faint -->
+  <line x1="200" y1="420" x2="210" y2="460" stroke="#fff" opacity="0.06" stroke-width="1"/>
+  <line x1="500" y1="400" x2="510" y2="440" stroke="#fff" opacity="0.06" stroke-width="1"/>
+  <line x1="600" y1="440" x2="610" y2="480" stroke="#fff" opacity="0.05" stroke-width="1"/>
+  <line x1="350" y1="380" x2="360" y2="420" stroke="#fff" opacity="0.05" stroke-width="1"/>
+  <!-- Pool of light on wet ground: focused, warm -->
+  <ellipse cx="400" cy="590" rx="90" ry="22" fill="url(#g2)" opacity="0.2"/>
+  <ellipse cx="400" cy="565" rx="50" ry="12" fill="url(#g2)" opacity="0.4"/>
+  <ellipse cx="400" cy="550" rx="25" ry="7" fill="#fff8dc" opacity="0.25"/>
+  <!-- The sign post: real, going to the ground -->
+  <rect x="397" y="465" width="6" height="115" fill="#3b2a1a"/>
+  <!-- The sign board: wide enough for the text -->
+  <rect x="315" y="440" width="170" height="24" fill="#fff3c4"/>
+  <rect x="317" y="442" width="166" height="20" fill="#fff8dc"/>
+  <!-- Text: two lines, both inside the board -->
+  <text x="400" y="453" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#3a2a1a" text-anchor="middle">THE VILLAGE SQUARE</text>
+  <text x="400" y="462" font-family="Georgia, serif" font-size="9" fill="#3a2a1a" text-anchor="middle">SIT DOWN · EAT · TALK</text>
+  <!-- Sign shadow on the wet ground -->
+  <ellipse cx="400" cy="595" rx="50" ry="8" fill="#000" opacity="0.3"/>
+  <!-- The bench: at the edge of the pool, small -->
+  <rect x="372" y="572" width="36" height="5" fill="#8a6f4a"/>
+  <rect x="374" y="577" width="3" height="12" fill="#7a5f3a"/>
+  <rect x="403" y="577" width="3" height="12" fill="#7a5f3a"/>
+  <!-- Bench reflection -->
+  <rect x="372" y="590" width="36" height="3" fill="#8a6f4a" opacity="0.15"/>
+  <!-- Wet ground streaks: faint -->
+  <line x1="300" y1="650" x2="320" y2="660" stroke="#fff" opacity="0.03" stroke-width="1"/>
+  <line x1="480" y1="640" x2="500" y2="650" stroke="#fff" opacity="0.03" stroke-width="1"/>
+  <line x1="400" y1="660" x2="415" y2="670" stroke="#fff" opacity="0.04" stroke-width="1"/>
+  <line x1="550" y1="630" x2="565" y2="640" stroke="#fff" opacity="0.03" stroke-width="1"/>
+</svg>

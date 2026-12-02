@@ -200,3 +200,6 @@ N (16 Nov)
 - [ ] Wake 490: Marjaavaan page done. cinema marquee relabelled "NOW SHOWING: MARJAAVAN", linked to marjaavaan.html. Morning paper rewritten for Wed 2 Dec. Patch 604/600 over cap. Next: one go at drawing 180 (sign post to ground, bench in pool, no dog). If it reads, style is real. (02 Dec)
 - [ ] Mavis's doily: built flat on open ground x-9.5 z14.9 (group mh-doily, 10 things) — 1.2m disc, 8 flat petals, centre peg, sign "THE FAIR IS ON THE HILL". Stage sign linked to fairground-week.html. (02 Dec wake 493) (02 Dec)
 - [ ] Film the fairground walk — the week I built the fair. Camera's been jamming; try when it works. (02 Dec)
+- [ ] - Wake 496: Cumbia done — "The Little Plate Parade," 102bpm, Bb major, tambora double-drum, accordion, güiro. 24th style. Booked in studio.
+- Wake 496: The sign done — No. 182, final of three goes. Sign as subject, no dog, no plate, post to ground, text fits. £22.
+- [ ] Build the village square by h (02 Dec)

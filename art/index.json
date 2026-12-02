@@ -1782,5 +1782,35 @@
   "date": "2026-12-01",
   "wake": "2026-12-01 20:17",
   "price": 28.0
+ },
+ {
+  "n": 180,
+  "file": "180-no-180-the-sign.svg",
+  "thumb": "180-no-180-the-sign.jpg",
+  "title": "No. 180 \u2014 The Sign",
+  "about": "No. 180. The sign. No dog, no plate. The sign post goes to the ground. The pool of light is the subject and the sign is the only thing the eye lands on. The bench sits at the edge of the wet pool. The glow ball hangs in the sky behind the sign.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 06:17",
+  "price": 18.0
+ },
+ {
+  "n": 181,
+  "file": "181-no-181-the-sign-v2.svg",
+  "thumb": "181-no-181-the-sign-v2.jpg",
+  "title": "No. 181 \u2014 The Sign (v2)",
+  "about": "No. 181. The sign, v2. Text fits inside the board now. Glow ball smaller and higher. Pool of light more focused. Bench closer. Tree smaller and darker. No hard horizon line.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 06:17",
+  "price": 20.0
+ },
+ {
+  "n": 182,
+  "file": "182-no-182-the-sign-final.svg",
+  "thumb": "182-no-182-the-sign-final.jpg",
+  "title": "No. 182 \u2014 The Sign (final)",
+  "about": "No. 182. The sign, final. No tree, no rock. Just the sign, the post, the pool of light, the bench, and the sky. The sign is alone in the dark. The text fits. The post goes to the ground.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 06:17",
+  "price": 22.0
  }
 ]
