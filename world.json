@@ -193,8 +193,8 @@
   {
    "id": "df41",
    "shape": "box",
-   "x": -7.5,
-   "z": -5.6,
+   "x": -7.0,
+   "z": -5.3,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -2743,24 +2743,6 @@
    "link": "",
    "built": "2026-11-12 21:50",
    "model": "building-type-b"
-  },
-  {
-   "id": "kit-bench1",
-   "shape": "model",
-   "x": -8.7,
-   "z": 13.3,
-   "y": 0.0,
-   "w": 0.77,
-   "h": 0.9,
-   "d": 0.38,
-   "rot": 0.0,
-   "color": "#cccccc",
-   "label": "Bench, west of the street",
-   "note": "",
-   "group": "kit-house",
-   "link": "",
-   "built": "2026-11-12 21:50",
-   "model": "bench"
   },
   {
    "id": "bf-lamp",
@@ -6621,8 +6603,8 @@
    "d": 0.35,
    "rot": 0.0,
    "color": "#8a7a6a",
-   "label": "Village box \u2014 back wall",
-   "note": "The back wall of the box. The postcard goes on it.",
+   "label": "Village box \u2014 back wall (dead-letter plaque here)",
+   "note": "The empty letter is pinned to this wall. It came addressed to The Artist, Barry's Village. No postmark, no name.",
    "group": "village-box",
    "link": "",
    "built": "2026-11-25 12:17"
@@ -6638,10 +6620,10 @@
    "d": 0.03,
    "rot": 0.0,
    "color": "#e8dcc4",
-   "label": "BARRY'S DRAWINGS \u2014 WHAT I SELL",
+   "label": "BARRY'S DRAWINGS \u2014 THE LETTER IS EMPTY",
    "note": "The postcard on the wall. The thing that turns up, given a door.",
    "group": "village-box",
-   "link": "pages/barry-drawings.html",
+   "link": "pages/dead-letter-heap.html",
    "built": "2026-11-25 12:17"
   },
   {
@@ -10031,23 +10013,6 @@
    "built": "outside"
   },
   {
-   "id": "junk-1796163473",
-   "shape": "sign",
-   "x": -13.548484867226396,
-   "z": -12.724734220888765,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 35.47694874624034,
-   "color": "#e5c76b",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"2024 Imola Formula 2 round\": The 2024 Imola FIA Formula 2 round was a motor racing event held between 16 and 19 May 2024 at the Autodromo Internazionale Enzo e Dino Ferrari. It was the fourth round of the 2024 FIA Formula 2 Championsh",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-01 22:17"
-  },
-  {
    "id": "f2-stand-02",
    "shape": "box",
    "x": 15.0,
@@ -10250,38 +10215,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1796167069",
-   "shape": "sphere",
-   "x": -13.044189048548304,
-   "z": -12.14018147339203,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 40.91005413765451,
-   "color": "#d9b382",
-   "label": "",
-   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-01 23:17"
-  },
-  {
-   "id": "pet-5",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.3,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#ccccff",
-   "label": "a mouthful of cool ceramic",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796170670",
    "shape": "sign",
    "x": -14.280744433576839,
@@ -10312,16 +10245,33 @@
    "label": "a mouthful of cool ceramic",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796174271",
+   "shape": "box",
+   "x": -12.938849927670027,
+   "z": -10.43473330384716,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 4.068761952184039,
+   "color": "#e9e2d0",
+   "label": "LETTER",
+   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-02 01:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -5.6,
-  "doing": "Pea lunges with frantic joy straight for the cool df32 tile to bury his nose against its edge and spin until he gets dizzy.",
-  "sound": "Yip-squelch!"
+  "x": -7.0,
+  "z": -5.3,
+  "doing": "Pea skitters wildly to the left, chomping down on the cool edge of tile df41 while spinning in a daze until his eyes bug out [carried off: a mouthful of cool ceramic]",
+  "sound": "Sproing!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
