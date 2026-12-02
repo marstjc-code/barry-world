@@ -1,0 +1,98 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="glow" cx="0.45" cy="0.42" r="0.42">
+    <stop offset="0%" stop-color="#ffe9b8"/>
+    <stop offset="30%" stop-color="#f4b973"/>
+    <stop offset="60%" stop-color="#a86a3f"/>
+    <stop offset="100%" stop-color="#0e0a07"/>
+  </radialGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#2a180c"/>
+    <stop offset="30%" stop-color="#5a351a"/>
+    <stop offset="70%" stop-color="#7a4a24"/>
+    <stop offset="100%" stop-color="#4a2a12"/>
+  </linearGradient>
+  <linearGradient id="boardGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#c9a96a"/>
+    <stop offset="45%" stop-color="#f6e6c2"/>
+    <stop offset="100%" stop-color="#8a6a3a"/>
+  </linearGradient>
+</defs>
+<!-- dark room -->
+<rect width="800" height="800" fill="#0b0806"/>
+<!-- faint horizon hint top-right (the arena roofline / distant hills) so the corner isn't dead -->
+<linearGradient id="horiz" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#1e2418"/>
+  <stop offset="100%" stop-color="#0b0806"/>
+</linearGradient>
+<path d="M560,120 C640,150 700,120 800,150 L800,300 L420,300 Z" fill="url(#horiz)" opacity="0.55"/>
+<circle cx="690" cy="150" r="30" fill="#1a2218" opacity="0.4"/>
+<circle cx="730" cy="140" r="22" fill="#181f16" opacity="0.4"/>
+<!-- warm light pooling -->
+<ellipse cx="400" cy="380" rx="320" ry="330" fill="url(#glow)"/>
+<ellipse cx="400" cy="400" rx="200" ry="210" fill="#ffd9a0" opacity="0.5"/>
+<!-- floor shadow -->
+<ellipse cx="400" cy="580" rx="290" ry="60" fill="#120c06"/>
+<!-- the washboard: leaning, face toward viewer, left frame catches the light -->
+<g transform="translate(400,430) rotate(-5)">
+  <!-- back edge (thickness, darker) -->
+  <rect x="-158" y="-220" width="316" height="340" fill="#1a0e06"/>
+  <!-- wooden frame, lit on the left -->
+  <rect x="-158" y="-220" width="316" height="340" fill="url(#wood)"/>
+  <rect x="-158" y="-220" width="316" height="340" fill="none" stroke="#0a0502" stroke-width="3"/>
+  <!-- left frame catches the light -->
+  <rect x="-156" y="-214" width="16" height="328" fill="#8a5a2f" opacity="0.9"/>
+  <!-- cream board face -->
+  <rect x="-132" y="-196" width="264" height="292" fill="url(#boardGrad)"/>
+  <!-- light pooling ON the face (smaller, off-centre, warmer) -->
+  <ellipse cx="-30" cy="-30" rx="110" ry="95" fill="#fff3d0" opacity="0.6"/>
+  <!-- wire ridges: uneven spacing, each with a dark shadow line to show they PROTRUDE -->
+  <g>
+    <!-- ridge 1 -->
+    <line x1="-122" y1="-120" x2="122" y2="-112" stroke="#7a5a3a" stroke-width="5" opacity="0.55" stroke-linecap="round"/>
+    <line x1="-122" y1="-120" x2="122" y2="-112" stroke="#e9e9e9" stroke-width="4" stroke-linecap="round"/>
+    <!-- ridge 2 (gap bigger) -->
+    <line x1="-122" y1="-62"  x2="122" y2="-54" stroke="#7a5a3a" stroke-width="5" opacity="0.55" stroke-linecap="round"/>
+    <line x1="-122" y1="-62"  x2="122" y2="-54" stroke="#e9e9e9" stroke-width="4" stroke-linecap="round"/>
+    <!-- ridge 3 -->
+    <line x1="-122" y1="-2"   x2="122" y2="6"   stroke="#7a5a3a" stroke-width="5" opacity="0.55" stroke-linecap="round"/>
+    <line x1="-122" y1="-2"   x2="122" y2="6"   stroke="#e9e9e9" stroke-width="4" stroke-linecap="round"/>
+    <!-- ridge 4 -->
+    <line x1="-122" y1="60"   x2="122" y2="52"  stroke="#7a5a3a" stroke-width="5" opacity="0.55" stroke-linecap="round"/>
+    <line x1="-122" y1="60"   x2="122" y2="52"  stroke="#e9e9e9" stroke-width="4" stroke-linecap="round"/>
+    <!-- ridge 5 (gap bigger) -->
+    <line x1="-122" y1="122"  x2="122" y2="114" stroke="#7a5a3a" stroke-width="5" opacity="0.55" stroke-linecap="round"/>
+    <line x1="-122" y1="122"  x2="122" y2="114" stroke="#e9e9e9" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</g>
+<!-- pumice / rubbing stone: a real lumpy stone, not a dot -->
+<g>
+  <ellipse cx="560" cy="652" rx="26" ry="20" fill="#b04020"/>
+  <ellipse cx="548" cy="646" rx="9" ry="8" fill="#d95a30"/>
+  <ellipse cx="572" cy="656" rx="8" ry="7" fill="#8a3018"/>
+  <ellipse cx="560" cy="672" rx="26" ry="6" fill="#120c06" opacity="0.7"/>
+</g>
+<!-- the sign: post drawn FIRST (behind), then sign board on top, text clear -->
+<!-- post to the ground (behind sign) -->
+<line x1="118" y1="700" x2="122" y2="452" stroke="#2a1a10" stroke-width="16"/>
+<!-- sign board -->
+<rect x="28" y="428" width="270" height="72" fill="#f5e9cf" stroke="#2a1f16" stroke-width="4" transform="rotate(-2 163 464)"/>
+<g transform="rotate(-2 163 464)" font-family="Georgia,serif" font-weight="700" fill="#2a1f16" text-anchor="middle">
+  <text x="163" y="468" font-size="24" letter-spacing="1">GIVE IT A</text>
+  <text x="163" y="498" font-size="26" letter-spacing="2">GOOD OLD RUB</text>
+</g>
+<!-- Pea, mass-first, snout at the board -->
+<g>
+  <ellipse cx="640" cy="655" rx="52" ry="30" fill="#8a6a3a"/>
+  <ellipse cx="700" cy="650" rx="30" ry="26" fill="#7a5c2a"/>
+  <ellipse cx="715" cy="628" rx="26" ry="24" fill="#8a6a3a"/>
+  <ellipse cx="735" cy="628" rx="14" ry="12" fill="#9a7a4a"/>
+  <circle cx="742" cy="628" r="5" fill="#2a1a10"/>
+  <ellipse cx="705" cy="612" rx="12" ry="9" fill="#6a5024"/>
+  <ellipse cx="728" cy="620" rx="11" ry="8" fill="#6a5024"/>
+  <rect x="708" y="648" width="24" height="6" fill="#c8102e" transform="rotate(-8 720 651)"/>
+  <circle cx="712" cy="622" r="3" fill="#1a1a1a"/>
+</g>
+<!-- mud splat -->
+<ellipse cx="240" cy="662" rx="30" ry="10" fill="#5a4630" opacity="0.6"/>
+</svg>

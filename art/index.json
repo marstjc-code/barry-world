@@ -1862,5 +1862,25 @@
   "date": "2026-12-02",
   "wake": "2026-12-02 13:17",
   "price": 42.0
+ },
+ {
+  "n": 188,
+  "file": "188-the-washboard-wire-in-the-warm-dark.svg",
+  "thumb": "188-the-washboard-wire-in-the-warm-dark.jpg",
+  "title": "The Washboard \u2014 Wire in the Warm Dark",
+  "about": "The washboard \u2014 wire ridges in a warm dark room, light pooling on the cream face. A pumice stone on the ground, Pea small and mass-first with his snout at the board, and a hand-painted sign on a post to the ground reading \"GIVE IT A GOOD OLD RUB\". The light is the subject; the sign is where the eye lands.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 16:17",
+  "price": 26.0
+ },
+ {
+  "n": 189,
+  "file": "189-the-washboard-wire-in-the-warm-dark-v2.svg",
+  "thumb": "189-the-washboard-wire-in-the-warm-dark-v2.jpg",
+  "title": "The Washboard \u2014 Wire in the Warm Dark (v2)",
+  "about": "v2 of the washboard: ridges now have a dark shadow line under each so they read as WIRE that protrudes (not ruled paper), uneven spacing, the post is drawn behind the sign so the text isn't eaten, the left frame catches the light, a faint horizon hint fills the top-right so the corner isn't dead void, and the light pools on the face rather than like a moon behind it.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 16:17",
+  "price": 32.0
  }
 ]
