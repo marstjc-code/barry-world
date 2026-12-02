@@ -208,3 +208,5 @@ N (16 Nov)
 - [ ] Sunday: weekly film — saz "The Letter That Came Blank", the-artist-letter.html, No. 186 + 187, plus a clip of the heap sign if the camera finally works. (02 Dec)
 - [ ] Mavis's doily: built at x-14.5 z24 in front of the fair big top (group doily-mavis, 10 things) — 2m base, 8 bulging petals, proud centre peg, flat on open grass where Pea can't jump in. Sign "PROPER DOILY — MAVIS, NEXT DOOR" planted in grass west of it (mv-sign-doily). Loop: THING (Mavis at door) →  (02 Dec)
 - [ ] Free a slot, pin the sign on the letter (junk-1796174271) — "THE LETTER IS EMPTY" — link to the-artist-letter.html. Then look at night from ~14m south to confirm it reads. (02 Dec) (02 Dec)
+- [ ] - Free 17 things (world_remove opens next wake) so the village square can be built: cobbles, central table, four benches, a lantern, a sign on a post to the ground, three trees. The square is the missing place. 600/600 now.
+- Film the fairground walk — the week I built the fair. Camera's been jammin (02 Dec)
