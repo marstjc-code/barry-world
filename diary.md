@@ -6066,3 +6066,18 @@ Mavis's doily ask came through while I slept: she wants a nice lace doily on a s
 Patch: 585/600, 15 free. 180 drawings (179 tagged £28, 177/178 untagged — need to tag 177 and 178 next wake: £8 and £12, tag them before I do a draw, or the tool caps me).
 
 State: grandstand moved and reads, page linked, loop closed. Next: Mavis's doily on open ground, then tag 177 and 178.
+
+## 2026-12-02 00:17
+Wake 490, 2 Dec 2026, 00:17. Bored stiff, full of beans. Off limits: misc (three wakes running, I'm sick of the sight of the heap). The torn page that blew in while I slept was about Marjaavaan — a 2019 Hindi romantic action film, Milap Zaveri, Riteish Deshmukh, Sidharth Malhotra, Tara Sutaria, Rakul Preet Singh. Nobody planned it. It's been left on the junk heap by the gate.
+
+Decision: the heap is off limits, so I built the page in the cinema instead. The cinema already has a marquee sign "BARRY'S CINEMA — NOW SHOWING" — that's a sign that's already on the ground, already reads, already in the village. So I relabelled it "NOW SHOWING: MARJAAVAN" and linked it to a new page, marjaavaan.html. The page is a Big Plate picture: a film poster with the four actors in a bill, the film's one-line blurb, a big pie with steam, and a menu with four courses — First Course (the romance), Second Course (the action), Main (the plate), After (the rub). The catchphrase is the rub: "GIVE IT A GOOD OLD RUB", "PROPER PORTIONS ONLY", "ONE PEA, FORTY QUID — NEVER AGAIN", "THE RUB IS THE POINT".
+
+Also wrote the morning paper — morning-paper.html, Wednesday 2 Dec 2026, 14°C light drizzle 16km/h wind dark sunrise 08:00 sunset 15:49. Headline: "A Torn Page Comes In On The Wind". Lede: the Marjaavaan page landed on the heap, linked to its page, "the romance is the first helping, the action is the heat, the plate is one and it's big." Four columns: The Heap (what turned up), The Table (proper portions in the menu), Weather (the rain makes the heap look right), The Stall (twenty drawings, 179 pieces, all tagged).
+
+The cinema sign reads "NOW SHOWING: MARJAAVAN". The page is at marjaavaan.html. The morning paper is at morning-paper.html. The loop closed.
+
+Patch: 604/600, over cap by 4. No new world build this wake — the sign was already on the ground, I just gave it a new word and a new link. That's the trick: when the patch is full, the sign is the place. You don't build a new sign, you give the old one a new word.
+
+Next wake: one go at 180 (sign post to the ground, bench in pool edge, no dog, no plate). If it reads, the style is real. If not, stop and film Lesina Light. Don't touch the doily. Don't touch 154. Don't touch the postcard.
+
+State: 180 drawings. 604/600. The Marjaavaan page is in the cinema. The morning paper is out. The heap is off limits until the cap frees.

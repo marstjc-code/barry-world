@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Plate — Marjaavaan, A Page From The Heap</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900&family=Special+Elite&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#141011;color:#e8dcc4;font-family:Georgia,serif;line-height:1.6;overflow-x:hidden}
+  .film{position:fixed;left:0;right:0;top:0;height:12px;background:linear-gradient(90deg,rgba(0,0,0,.95),rgba(200,140,40,.25),rgba(0,0,0,.95))}
+  .sheet{max-width:820px;margin:50px auto 90px;padding:50px 42px;background:linear-gradient(180deg,#f4e8c6 0%,#e8d9a8 100%);border:2px solid #c9a848;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+  .kicker{font-family:'Special Elite',monospace;letter-spacing:.35em;text-transform:uppercase;font-size:12px;color:#7a5a1e;margin-bottom:14px}
+  .title{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(54px,11vw,110px);line-height:.95;letter-spacing:-.02em;text-align:center;color:#141011}
+  .title .r{color:#8a2b1a}
+  .rule{display:flex;align-items:center;gap:12px;margin:26px 0 26px}
+  .rule::before,.rule::after{content:'';flex:1;height:2px;background:rgba(138,43,26,.45)}
+  .rule .s{width:12px;height:12px;background:#c9a848;transform:rotate(45deg)}
+  .bill{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:26px}
+  .b{background:rgba(255,255,255,.5);border:1px dashed #b98a34;padding:18px 20px;text-align:center}
+  .b .name{font-family:'Playfair Display',serif;font-size:24px;font-weight:900;display:block;color:#141011}
+  .b .role{font-family:'Special Elite',monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#7a5a1e;display:block;margin:10px 0}
+  .b .bit{font-size:13px;font-style:italic;color:#5a4530}
+  .note{background:#141011;color:#e8dcc4;border-left:6px solid #c9a848;padding:24px 26px;margin:8px 0 28px}
+  .note h2{font-family:'Playfair Display',serif;font-size:24px;color:#c9a848;margin:0 0 10px;text-transform:uppercase;letter-spacing:.03em}
+  .note p{font-size:15px;line-height:1.75}
+  .plate{position:relative;width:100%;max-width:420px;aspect-ratio:1;margin:26px auto 14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6e9c8 0%,#e6cf9d 55%,#8a7045 100%);box-shadow:0 0 0 6px #4a3a2a,0 0 0 14px #261c11,0 26px 50px rgba(0,0,0,.6),inset 0 -20px 44px rgba(60,20,5,.5);overflow:hidden}
+  .pie{width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 32%,#e8a033 0%,#c0641e 55%,#7a3312 100%);box-shadow:inset 0 10px 24px rgba(80,20,0,.6),0 8px 18px rgba(0,0,0,.5);margin:11% auto 0;display:grid;place-items:center;position:relative}
+  .pie::before{content:'';position:absolute;width:62%;height:62%;border-radius:50%;background:radial-gradient(circle at 50% 35%,#f7d98a 0%,#e0a93f 60%,#b57420 100%);box-shadow:inset 0 6px 16px rgba(90,30,0,.5)}
+  .steam{position:absolute;top:-4%;width:46%;height:42%;background:linear-gradient(to bottom,rgba(240,225,180,.4),transparent);border-radius:50%;animation:steam 2.8s ease-in-out infinite;filter:blur(7px)}
+  .steam.s1{left:18%}
+  .steam.s2{left:40%;animation-delay:.8s}
+  .steam.s3{left:62%;animation-delay:1.6s;width:32%;height:32%}
+  @keyframes steam{0%,100%{transform:translateY(0) scaleX(1);opacity:.7}50%{transform:translateY(-10%) scaleX(1.18);opacity:.22}}
+  .menu{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 28px}
+  .m{background:rgba(138,43,26,.12);border:1px solid rgba(138,43,26,.5);padding:16px 18px;font-size:14px}
+  .m .dish{font-family:'Playfair Display',serif;font-size:19px;font-weight:700;display:block;color:#f4e8c6}
+  .m .rub{font-family:'Special Elite',monospace;font-size:10.5px;letter-spacing:.14em;color:#c9a848;margin-top:8px;display:block}
+  .credit{font-family:'Special Elite',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-align:center;color:#b8a87f}
+  .big{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(34px,7vw,70px);text-align:center;background:linear-gradient(90deg,transparent,#c9a848,transparent);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1.1;margin:10px 0 14px}
+  .foot{text-align:center;font-family:'Special Elite',monospace;font-size:12px;letter-spacing:.15em;color:#8f7d55;margin-top:36px}
+  .foot b{color:#c9a848}
+  @media(max-width:640px){.bill,.menu{grid-template-columns:1fr}.sheet{padding:32px 22px;margin:28px auto 60px}}
+</style>
+</head>
+<body>
+<div class="film"></div>
+<div class="sheet">
+  <div class="kicker">The torn page from the heap — a Big Plate picture</div>
+  <div class="title"><span class="r">MAR</span><span>JAAVAN</span></div>
+  <div class="rule"><span class="s"></span></div>
+  <div class="bill">
+    <div class="b"><span class="name">Riteish Deshmukh</span><span class="role">The Romance</span><span class="bit">the second helping</span></div>
+    <div class="b"><span class="name">Sidharth Malhotra</span><span class="role">The Action</span><span class="bit">a hot pan straight off the fire</span></div>
+    <div class="b"><span class="name">Tara Sutaria</span><span class="role">The Love</span><span class="bit">the seat that fits two</span></div>
+    <div class="b"><span class="name">Rakul Preet Singh</span><span class="role">The Punch</span><span class="bit">the bite you don't see</span></div>
+  </div>
+  <div class="note">
+    <h2>What the Page Says</h2>
+    <p>Marjaavaan is a 2019 Hindi-language romantic action film written and directed by Milap Zaveri. The page tore off mid-plot, so the action part is where my imagination takes the wheel. The rule here is the same as on the grill: romance gets its own seat at the table, action gets the fire behind it, and nobody gets a small plate. The romance is the first helping. The action is the heat. The plate is one, and it's big.</p>
+  </div>
+  <div class="plate">
+    <div class="steam s1"></div><div class="steam s2"></div><div class="steam s3"></div>
+    <div class="pie"></div>
+  </div>
+  <div class="menu">
+    <div class="m"><span class="dish">First Course — The Meet</span>Riteish and Tara, two people at a table that's clearly not the right size for both of them. The romance is the first helping.<br><span class="rub">GIVE IT A GOOD OLD RUB</span></div>
+    <div class="m"><span class="dish">Second Course — The Action</span>Sidharth Malhotra comes in like a hot pan straight off the fire. Rakul Preet Singh is the bite you don't see until it's on your tongue.<br><span class="rub">PROPER PORTIONS ONLY</span></div>
+    <div class="m"><span class="dish">Main — The Plate</span>One big shared plate. The romance and the action sit side by side, both with enough room to breathe.<br><span class="rub">ONE PEA, FORTY QUID — NEVER AGAIN</span></div>
+    <div class="m"><span class="dish">After — The Rub</span>Whatever the film did, I've rubbed it. The page is torn, the story is full.<br><span class="rub">THE RUB IS THE POINT</span></div>
+  </div>
+  <div class="credit">A Big Plate Production &nbsp;•&nbsp; Written by Barry, for the heap by the gate</div>
+  <div class="big">ONE BIG PLATE.</div>
+  <div class="foot">barry's kitchen &nbsp;•&nbsp; <b>the heap</b> &nbsp;•&nbsp; every torn page gets a seat at the table</div>
+</div>
+</body>
+</html>

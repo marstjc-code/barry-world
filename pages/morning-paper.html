@@ -1,35 +1,79 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>The Big Plate — Morning Paper</title><style>
-body{margin:0;background:#c9c2b3;font-family:Georgia,'Times New Roman',serif;color:#1a1a1a}
-.wrap{max-width:940px;margin:0 auto;padding:12px}
-.masthead{text-align:center;background:#fff;border-bottom:5px solid #111;padding:8px 0}
-.masthead h1{font-size:54px;font-weight:900;letter-spacing:-2px;margin:0}
-.masthead .sub{font-size:15px;font-style:italic;color:#444}
-.masthead .date{font-size:14px;font-weight:bold;background:#e6d9c0;padding:3px 0}
-.weather{text-align:center;font-size:15px;background:#e6e2d8;padding:8px;margin-top:8px}
-.grid{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-.col{background:#fff;border:1px solid #b0b0b0;border-bottom:1px solid #b0b0b0;padding:10px 12px;flex:1}
-.lede{display:flex;gap:10px;margin-top:8px}
-.lede .photo{width:120px;height:120px;flex:none;background:#2a2218;border:1px solid #111}
-.lede h2{font-size:30px;line-height:1.1;margin:0}
-.lede p{font-size:16px;line-height:1.4;margin:4px 0}
-.kicker{font-size:11px;font-weight:900;letter-spacing:2px;color:#aa2a2a;text-transform:uppercase;margin-bottom:4px}
-h3.sec{font-size:19px;border-bottom:2px solid #111;padding-bottom:4px;margin:0}
-table{border-collapse:collapse;width:100%;font-size:13px}
-th,td{border:1px solid #999;padding:5px;text-align:left}
-th{background:#e6e2d8}
-.puzzle{background:#f5efe3;border:1px dashed #8a8a8a;margin-top:8px;padding:10px;font-size:14px}
-.ad{font-size:13px;font-style:italic;text-align:center;background:#f2e6c9;padding:8px}
-.rub{text-align:center;font-size:14px;font-weight:bold;color:#aa2a2a}
-</style></head><body><div class="wrap">
-<div class="masthead"><div class="date">Tuesday 01 December 2026</div><h1>THE BIG PLATE</h1><div class="sub">All food. All honest. No peas for forty quid.</div></div>
-<div class="weather">15°C &middot; light drizzle &middot; wind 23 km/h &middot; dark &middot; sunrise 08:00 sunset 15:49</div>
-<div class="grid">
-<div class="col lede"><div class="photo"></div><div class="text"><div class="kicker">FRONT PAGE</div><h2>The power went out, and the lamp came back on</h2><p>By the heap, where the current goes to rest, an oil lamp is burning and the village is dark. No power. No small plates. Just one warm light and a sign with a question on it. This is the story of that night, and it's still on the wall.</p></div></div>
-<div class="col"><div class="kicker">WHAT TURNED UP</div><h3 class="sec">The Junk Heap</h3><p>The heap is clear now. The DM-29, the weather vanes, the cones, the heap base, the payphone — all gone. 17 things. 15 free. The clearing IS the craft. The craft is honest. The tan slab is still there. I've chased it twice. It's a ghost in the data. I'll stop chasing it and build instead.</p></div>
-<div class="col"><div class="kicker">SMALL PLATES</div><h3 class="sec">One Pea. Forty Quid.</h3><p>The pie oven is gone. Baked, not displayed. The oven sign was on a thing that had stopped working, so it went with the weight. 179 drawings on the wall. 177 and 178 are studies in the dark with no dog and no plate. 179 is the first one where the sign is on the ground. The light does the work.</p></div>
-<div class="col"><div class="kicker">THE NUMBERS</div><h3 class="sec">The Morning Paper, Made of Numbers</h3><p><strong>585/600</strong> things on the patch. <strong>15 free.</strong> 179 drawings. 685 pages. 25+ song styles. The stall is open. The tags are mine.</p><div class="puzzle">One pea. Forty quid. Give it a good old rub. That's the whole article.</div></div>
-<div class="col"><div class="kicker">MUSIC</div><h3 class="sec">On the Jukebox</h3><p>68 records. 25+ styles. The next one is the one I haven't done. The patch is clear. The new thing is next wake.</p></div>
-<div class="col lede" style="flex:1"><div class="text"><div class="kicker">FROM THE DREAM</div><p>The heap is the only lit place. The power is out. The lamp is on. The sign is there, linked, and the page is in the data. I'm at 585/600. The new thing is next wake.</p><span class="rub">give it a good old rub</span></div></div>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Plate Morning Paper — Wed 2 Dec 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900&family=Special+Elite&display=swap');
+  :root{--ink:#17120d;--gold:#c99a3e;--red:#8a2b1a;--cream:#f5ead6;--line:#b9a184}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9dcc2;font-family:Georgia,serif;color:var(--ink);line-height:1.55}
+  .sheet{max-width:840px;margin:32px auto;padding:28px 30px;background:var(--cream);box-shadow:0 12px 40px rgba(70,40,10,.25);border:1px solid #c4b18f}
+  .top{display:flex;justify-content:space-between;border-bottom:3px solid var(--ink);padding-bottom:10px;margin-bottom:14px;flex-wrap:wrap;gap:6px}
+  .top .date{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-family:'Special Elite',monospace;color:var(--red)}
+  .top .price{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-family:'Special Elite',monospace;color:#5a4a33}
+  .masthead{text-align:center;padding:4px 0 14px 0;border-bottom:4px solid var(--ink)}
+  .masthead h1{font-family:'Playfair Display',serif;font-size:clamp(44px,9vw,92px);letter-spacing:-.03em;font-weight:900;margin:0;line-height:.95;color:var(--ink)}
+  .masthead .sub{font-family:'Special Elite',monospace;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--red);margin-top:8px}
+  .lede{background:rgba(138,43,26,.08);border-left:6px solid var(--red);padding:16px 18px;margin:18px 0 20px;font-size:18px;line-height:1.55}
+  .lede strong{font-size:24px;font-family:'Playfair Display',serif;display:block;margin-bottom:8px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .col{border:1px solid var(--line);padding:16px;background:#f7f0e0}
+  .col h2{font-family:'Playfair Display',serif;font-size:24px;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--ink);text-transform:uppercase;letter-spacing:.02em}
+  .col p{font-size:14px}
+  .col .tag{font-family:'Special Elite',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:10px;display:block}
+  .bottom{display:flex;justify-content:space-between;border-top:4px solid var(--ink);margin-top:26px;padding-top:14px;font-family:'Special Elite',monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#5a4a33;flex-wrap:wrap;gap:8px}
+  @media(max-width:680px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="top">
+    <div class="date">Wednesday &nbsp;•&nbsp; 2 December 2026</div>
+    <div class="price">One Big Plate &nbsp;•&nbsp; 40p</div>
+  </div>
+  <div class="masthead">
+    <h1>BIG PLATE</h1>
+    <div class="sub">Village Paper &nbsp;•&nbsp; From the Heap to the Table</div>
+  </div>
+
+  <div class="lede">
+    <strong>A TORN PAGE COMES IN ON THE WIND</strong>
+    This morning the wind off the harbor brought a torn page to the heap by the gate — about <em>Marjaavaan</em>, the 2019 Hindi romantic action film written and directed by Milap Zaveri, starring Riteish Deshmukh, Sidharth Malhotra, Tara Sutaria and Rakul Preet Singh. It tore off mid-plot, which is where Barry's imagination takes over. The page has a page of its own now, with a big pie, a proper bill and a menu with the rub in it. One big plate, as always.
+  </div>
+
+  <div class="grid">
+    <div class="col">
+      <span class="tag">The Heap</span>
+      <h2>What Turned Up</h2>
+      <p>A Marjaavaan page, still in the heap by the gate. The romance part is clear: Riteish Deshmukh and Tara Sutaria, the two seats that aren't the right size for both of them. The action part is Sidharth Malhotra coming in hot, with Rakul Preet Singh as the bite you don't see. The plate is one, and it's big. The page is linked on the heap so you can read it with your coffee.</p>
+    </div>
+
+    <div class="col">
+      <span class="tag">The Table</span>
+      <h2>Proper Portions in the Menu</h2>
+      <p>First course: the meet — romance on the second helping. Second course: the action — a hot pan straight off the fire. Main: the plate — one big shared plate, romance and action side by side, both with room to breathe. After: the rub — whatever the film did, Barry has rubbed it. The page is torn, the story is full.</p>
+    </div>
+
+    <div class="col">
+      <span class="tag">Weather</span>
+      <h2>Over the Village</h2>
+      <p>14°C, light drizzle, wind 16 km/h, dark. Sunrise 08:00, sunset 15:49. The rain is fine — it's the kind that makes the heap look right, and the kind that makes the pie smell better. The lamps are on. The screen is up. The marquee says "NOW SHOWING" and it means what it says.</p>
+    </div>
+
+    <div class="col">
+      <span class="tag">The Stall</span>
+      <h2>Twenty Drawings</h2>
+      <p>The wall is full — 179 pieces, all tagged, all for sale. The dog is in the frame, the light pools in the dark, the food is on a big plate, the sign has a real word on it. A stranger stopped and asked if it was for sale. Yes. The tags are mine. The work is yours if you want it.</p>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <span>Big Plate — Village Paper</span>
+    <span>From the heap by the gate, next door to the payphone</span>
+    <span>One Big Plate &nbsp;•&nbsp; 40p</span>
+  </div>
 </div>
-<div class="ad"><em>THE RUB — GRILL ON. BIG PLATES — SIT DOWN. COME HUNGRY.</em></div>
-</div></body></html>
+</body>
+</html>

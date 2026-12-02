@@ -193,8 +193,8 @@
   {
    "id": "df41",
    "shape": "box",
-   "x": -7.2,
-   "z": -5.3,
+   "x": -7.5,
+   "z": -5.6,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -6021,10 +6021,10 @@
    "d": 0.1,
    "rot": 0.0,
    "color": "#f4e9c8",
-   "label": "BARRY'S CINEMA \u2014 NOW SHOWING",
+   "label": "NOW SHOWING: MARJAAVAN",
    "note": "",
    "group": "cinema",
-   "link": "pages/cinema.html",
+   "link": "pages/marjaavaan.html",
    "built": "2026-11-21 05:17"
   },
   {
@@ -10280,16 +10280,48 @@
    "label": "a mouthful of cool ceramic",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796170670",
+   "shape": "sign",
+   "x": -14.280744433576839,
+   "z": -12.048122065202694,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 78.55563547425784,
+   "color": "#8fb3a0",
+   "label": "TORN PAGE \u2014 MARJAAVAN",
+   "note": "Marjaavaan: a 2019 Hindi romantic action film. Milap Zaveri. Riteish Deshmukh, Sidharth Malhotra, Tara Sutaria, Rakul Preet Singh. The page is linked to its page.",
+   "group": "junk-heap",
+   "link": "pages/marjaavaan.html",
+   "built": "2026-12-02 00:17"
+  },
+  {
+   "id": "pet-6",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.3,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "a mouthful of cool ceramic",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
+  "x": -7.5,
   "z": -5.6,
-  "doing": "Pea skitters like a possessed squirrel straight for the slippery df32 tile to chew on its cold edge while spinning in a daze,",
-  "sound": "YIP-SLAP!"
+  "doing": "Pea lunges with frantic joy straight for the cool df32 tile to bury his nose against its edge and spin until he gets dizzy.",
+  "sound": "Yip-squelch!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
