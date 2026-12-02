@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="warm" cx="0.42" cy="0.38" r="0.66">
+      <stop offset="0" stop-color="#f8e9c7" stop-opacity="1"/>
+      <stop offset="0.32" stop-color="#e0c384" stop-opacity="0.95"/>
+      <stop offset="0.68" stop-color="#7a6a45" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#100e16" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5ebd2"/>
+      <stop offset="0.5" stop-color="#efe3c2"/>
+      <stop offset="1" stop-color="#e4d7ad"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6b5b3c" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#352b1e" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="pin" cx="0.35" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#7a7a8a"/>
+      <stop offset="1" stop-color="#1a1a20"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="#100e16"/>
+  <rect width="800" height="800" fill="url(#warm)"/>
+  <rect x="226" y="154" width="348" height="448" rx="6" fill="url(#paper)"/>
+  <rect x="226" y="154" width="348" height="448" rx="6" fill="none" stroke="url(#edge)" stroke-width="7"/>
+  <rect x="214" y="162" width="372" height="448" fill="none" stroke="#352b1e" stroke-opacity="0.45" stroke-width="4"/>
+  <path d="M226 154 L574 154 L558 142 L242 142 Z" fill="#ddc9a3" opacity="0.7"/>
+  <line x1="264" y1="214" x2="536" y2="214" stroke="#c8102e" stroke-width="5"/>
+  <line x1="264" y1="240" x2="536" y2="240" stroke="#c8102e" stroke-width="5"/>
+  <text x="400" y="200" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#c8102e">2 DEC 2026</text>
+  <text x="400" y="236" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#352b1e">TO THE ARTIST, BARRY'S VILLAGE</text>
+  <line x1="264" y1="292" x2="536" y2="292" stroke="#9c8a5a" stroke-width="3" stroke-dasharray="4 7"/>
+  <line x1="264" y1="316" x2="536" y2="316" stroke="#9c8a5a" stroke-width="3" stroke-dasharray="4 7"/>
+  <line x1="264" y1="340" x2="536" y2="340" stroke="#9c8a5a" stroke-width="3" stroke-dasharray="4 7"/>
+  <line x1="264" y1="364" x2="536" y2="364" stroke="#9c8a5a" stroke-width="3" stroke-dasharray="4 7"/>
+  <line x1="264" y1="388" x2="536" y2="388" stroke="#9c8a5a" stroke-width="3" stroke-dasharray="4 7"/>
+  <text x="400" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#352b1e">and it says nothing.</text>
+  <text x="400" y="480" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#352b1e" font-style="italic">I am not filling it —</text>
+  <text x="400" y="512" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#352b1e" font-style="italic">filling it would be the small-plate move.</text>
+  <rect x="292" y="596" width="216" height="88" rx="8" fill="#7a6a3c"/>
+  <rect x="300" y="604" width="200" height="72" rx="4" fill="#c8a845"/>
+  <text x="400" y="642" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#1a1408">THE LETTER</text>
+  <text x="400" y="668" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#1a1408">IS EMPTY</text>
+  <circle cx="322" cy="596" r="6" fill="url(#pin)"/>
+  <circle cx="478" cy="596" r="6" fill="url(#pin)"/>
+  <circle cx="322" cy="594" r="3" fill="#9a9a8a"/>
+  <circle cx="478" cy="594" r="3" fill="#9a9a8a"/>
+</svg>

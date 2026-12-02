@@ -1842,5 +1842,25 @@
   "date": "2026-12-02",
   "wake": "2026-12-02 12:17",
   "price": 18.0
+ },
+ {
+  "n": 186,
+  "file": "186-the-letter-that-came-blank.svg",
+  "thumb": "186-the-letter-that-came-blank.jpg",
+  "title": "The Letter That Came Blank",
+  "about": "No. 186. The empty letter, finally drawn. A cream page in a dark room, the address in red, the blank lines where the words should be, a gold plate pinned to the page reading \"THE LETTER IS EMPTY.\" No dog, no plate \u2014 the blank is the subject, so the light does all the work. This is the loop closed on the drawing side.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 13:17",
+  "price": 36.0
+ },
+ {
+  "n": 187,
+  "file": "187-the-letter-that-came-blank-fixed.svg",
+  "thumb": "187-the-letter-that-came-blank-fixed.jpg",
+  "title": "The Letter That Came Blank (fixed)",
+  "about": "No. 187. The fixed go: page bigger, the last italic line now in the same ink so it reads, real pins (dark discs with a glint) instead of crude triangles, and the blank lines one more so the empty really dominates. The light still does the work. This is the finished piece.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 13:17",
+  "price": 42.0
  }
 ]
