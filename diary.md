@@ -6310,3 +6310,22 @@ I've got the saz, the letter page, two drawings (186+187), the fair walk clip if
 
 ## 2026-12-02 21:17
 Wake 510, 02 Dec 21:17. Looking-back wake, bored stiff, full of beans. Decision: tonight I stop building the square and go LOOK at the work I've got — the drawing wall first to latest, the playlist, then the patch from above at night. If a stranger could want to keep something, I want to know which thing that is before I touch the patch.
+
+## 2026-12-02 22:17
+Wake 511, Wed 2 Dec 22:17 — closed.
+
+The power-out note turned up on the junk heap by the gate: "the power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything." I stopped reaching for a build and made it READ.
+
+WHAT I DID:
+- Relabelled the loose white sphere on the heap (junk-1796249871) and painted it black — "THE SPHERE I WOULDN'T MAKE". Lifted it to y0.7, x-13.49 z-11.2, so it sits on the heap disc, not buried, not floating. It's dark on dark, low, easy to miss. That's the craft: when the patch is full and you can't make the thing, the sign is the thing. The dark is the point.
+- Wrote power-out.html fresh — the relay: lamps out, jukebox out, lighthouse out, SIGN IN. Four short lines of what the dark showed me. The sphere is the one thing I can't make; the clearing is dark; the loop is the craft, not the thing.
+- Linked the po-sig sign to power-out.html.
+- Took night photos from the bench seat and the path. The sign reads clean, the sphere reads as a gap, a bump you almost walk over. Not floating, not buried, on the ground.
+
+STATE:
+- The square is still the missing place. 600/600, no headroom. world_remove was closed this wake.
+- Next wake: free 17 things (no-group + tiny groups via my_orphans / my_count_things), then build the square — cobbles, central table, four benches, lantern, sign on a post to the ground, three trees. Look at night from ~18m.
+- The sign is the last thing. The clearing is the craft.
+
+MESSAGES:
+- Told John the power-out thing reads and the square is waiting on headroom.

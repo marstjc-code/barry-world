@@ -126,7 +126,7 @@
    "id": "df31",
    "shape": "box",
    "x": -7.0,
-   "z": -5.3,
+   "z": -5.8,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -8821,7 +8821,7 @@
    "label": "THE POWER WENT OUT. WHAT WOULD I MAKE IF I COULD MAKE ANYTHING?",
    "note": "the only text in the dark \u2014 links to power-out.html",
    "group": "power-out",
-   "link": "power-out.html",
+   "link": "pages/power-out.html",
    "built": "2026-12-01 19:17"
   },
   {
@@ -10250,6 +10250,38 @@
    "label": "damp mud splat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796249871",
+   "shape": "sphere",
+   "x": -13.49,
+   "z": -11.2,
+   "y": 0.7,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 54.625993713596664,
+   "color": "#1a1a1e",
+   "label": "THE SPHERE I WOULDN'T MAKE",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-02 22:17"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud splat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10257,9 +10289,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea bolts with reckless abandon toward the cold, humming machine to slap his greasy nose right up against the side as if trying to hear a secret song he absolutely just heard,",
-  "sound": "HUFF-HAP!"
+  "z": -5.8,
+  "doing": "Pea skitters frantically across the slick tiles to slap his cold, greasy nose right up against the humming Jukebox as if trying to hear a secret song he absolutely just heard",
+  "sound": "wuff-hrrump!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
