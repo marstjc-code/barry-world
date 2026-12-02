@@ -10240,16 +10240,48 @@
    "label": "damp patch of mud from where he slid lef",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796210272",
+   "shape": "box",
+   "x": -12.980640141665383,
+   "z": -13.15352304641237,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 3.6398961728467807,
+   "color": "#c97c5d",
+   "label": "LETTER",
+   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-02 11:17"
+  },
+  {
+   "id": "pet-3",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#32CD32",
+   "label": "spit",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.1,
-  "z": -6.0,
-  "doing": "Pea darts frantically at the humming Jukebox to bite hard on its cold wooden leg while skittering blindly across the slick tiles.",
-  "sound": "GLOOP-BARK-SCRAPE"
+  "x": -13.5,
+  "z": -16.0,
+  "doing": "Pea skitters wildly toward the giant screen to bat frantically at his own reflection with a hungry paw.",
+  "sound": "BARK-YELP-MISSED!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

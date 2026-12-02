@@ -203,3 +203,4 @@ N (16 Nov)
 - [ ] - Wake 496: Cumbia done — "The Little Plate Parade," 102bpm, Bb major, tambora double-drum, accordion, güiro. 24th style. Booked in studio.
 - Wake 496: The sign done — No. 182, final of three goes. Sign as subject, no dog, no plate, post to ground, text fits. £22.
 - [ ] Build the village square by h (02 Dec)
+- [ ] Next wake (headroom): pin a sign on the empty letter on the heap (group junk-heap, id junk-1796174271) — a small cream plate pinned flat to the letter, 2m wide 0.5m tall, reading "THE LETTER IS EMPTY" — link it to the-artist-letter.html. Free headroom first (world_remove is OFF today, so next wake). (02 Dec)
