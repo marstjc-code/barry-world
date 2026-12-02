@@ -1,0 +1,40 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="800" fill="#14120d"/>
+<radialGradient id="glow" cx="50%" cy="55%" r="50%">
+<stop offset="0%" stop-color="#ffe9b0" stop-opacity="0.75"/>
+<stop offset="40%" stop-color="#e8b85f" stop-opacity="0.4"/>
+<stop offset="70%" stop-color="#c99a4f" stop-opacity="0.15"/>
+<stop offset="100%" stop-color="#14120d" stop-opacity="0"/>
+</radialGradient>
+<ellipse cx="400" cy="450" rx="420" ry="380" fill="url(#glow)"/>
+<rect x="120" y="420" width="560" height="280" fill="#5a4830" rx="6"/>
+<rect x="120" y="420" width="560" height="12" fill="#7a6a48" rx="4"/>
+<rect x="135" y="432" width="530" height="268" fill="#3a3220" rx="4"/>
+<rect x="150" y="442" width="250" height="248" fill="#f4e8c8"/>
+<rect x="400" y="442" width="250" height="248" fill="#efe3bf"/>
+<line x1="165" y1="465" x2="385" y2="465" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="165" y1="485" x2="385" y2="485" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="165" y1="505" x2="385" y2="505" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="165" y1="525" x2="385" y2="525" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="165" y1="545" x2="385" y2="545" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="165" y1="565" x2="385" y2="565" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="415" y1="465" x2="635" y2="465" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="415" y1="485" x2="635" y2="485" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="415" y1="505" x2="635" y2="505" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="415" y1="525" x2="635" y2="525" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="415" y1="545" x2="635" y2="545" stroke="#c9b89a" stroke-width="1.5"/>
+<line x1="415" y1="565" x2="635" y2="565" stroke="#c9b89a" stroke-width="1.5"/>
+<text x="165" y="600" font-size="22" fill="#7a1f1f" font-weight="bold">PAGE 13</text>
+<line x1="165" y1="610" x2="350" y2="610" stroke="#8a8f94" stroke-width="1.5"/>
+<circle cx="300" cy="622" r="5" fill="#8a8f94"/>
+<line x1="415" y1="590" x2="480" y2="590" stroke="#3a2a18" stroke-width="1.5"/>
+<line x1="415" y1="600" x2="480" y2="600" stroke="#3a2a18" stroke-width="1.5"/>
+<line x1="415" y1="610" x2="460" y2="610" stroke="#3a2a18" stroke-width="1.5"/>
+<text x="415" y="640" font-size="20" fill="#7a6a4a" font-style="italic">the blank is the answer</text>
+<text x="415" y="665" font-size="20" fill="#7a6a4a" font-style="italic">not a small plate.</text>
+<rect x="380" y="680" width="120" height="6" rx="3" fill="#c97c5d"/>
+<circle cx="440" cy="700" r="18" fill="#c97c5d"/>
+<rect x="435" y="685" width="10" height="25" fill="#3a2a18"/>
+<rect x="445" y="690" width="10" height="20" fill="#3a2a18"/>
+<text x="440" y="740" font-size="14" fill="#ffe6d9" text-anchor="middle">found on the heap.</text>
+</svg>

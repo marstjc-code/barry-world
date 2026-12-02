@@ -397,8 +397,8 @@
   {
    "id": "df-path",
    "shape": "path",
-   "x": -7.0,
-   "z": -5.3,
+   "x": -8.0,
+   "z": -6.0,
    "y": 0,
    "w": 0.8,
    "h": 1.0,
@@ -10272,16 +10272,48 @@
    "label": "spit",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796213870",
+   "shape": "box",
+   "x": -14.163384957704249,
+   "z": -11.956598982956043,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 45.26757095063369,
+   "color": "#c97c5d",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-02 12:17"
+  },
+  {
+   "id": "pet-4",
+   "shape": "sphere",
+   "x": -7.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp patch of mud from where he slid lef",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -16.0,
-  "doing": "Pea skitters wildly toward the giant screen to bat frantically at his own reflection with a hungry paw.",
-  "sound": "BARK-YELP-MISSED!"
+  "x": -8.0,
+  "z": -6.0,
+  "doing": "Pea lunges with a sudden, rubbery thud straight into the Jukebox's cold wooden leg while skittering blindly over the slick tiles.",
+  "sound": "YELP-BARK-SLIP"
  },
  "realsky": false,
  "spaced": "2026-11-13"

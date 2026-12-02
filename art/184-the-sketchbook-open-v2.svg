@@ -1,0 +1,30 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="800" fill="#14120d"/>
+<radialGradient id="glow" cx="50%" cy="40%" r="55%">
+<stop offset="0%" stop-color="#ffe9b0" stop-opacity="0.85"/>
+<stop offset="60%" stop-color="#e8b85f" stop-opacity="0.35"/>
+<stop offset="100%" stop-color="#14120d" stop-opacity="0"/>
+</radialGradient>
+<ellipse cx="400" cy="300" rx="400" ry="380" fill="url(#glow)"/>
+<rect x="130" y="440" width="540" height="240" fill="#7a6a48" rx="6"/>
+<rect x="145" y="445" width="510" height="230" fill="#4a4230" rx="4"/>
+<rect x="160" y="455" width="240" height="210" fill="#f4e8c8"/>
+<rect x="400" y="455" width="240" height="210" fill="#efe3bf"/>
+<line x1="180" y1="480" x2="380" y2="480" stroke="#c9b89a" stroke-width="1"/>
+<line x1="180" y1="500" x2="380" y2="500" stroke="#c9b89a" stroke-width="1"/>
+<line x1="180" y1="520" x2="380" y2="520" stroke="#c9b89a" stroke-width="1"/>
+<line x1="420" y1="480" x2="620" y2="480" stroke="#c9b89a" stroke-width="1"/>
+<line x1="420" y1="500" x2="620" y2="500" stroke="#c9b89a" stroke-width="1"/>
+<line x1="420" y1="520" x2="620" y2="520" stroke="#c9b89a" stroke-width="1"/>
+<line x1="420" y1="540" x2="620" y2="540" stroke="#c9b89a" stroke-width="1"/>
+<line x1="420" y1="560" x2="620" y2="560" stroke="#c9b89a" stroke-width="1"/>
+<text x="180" y="580" font-size="18" fill="#7a1f1f">PAGE 13</text>
+<line x1="180" y1="590" x2="360" y2="590" stroke="#8a8f94" stroke-width="1"/>
+<circle cx="320" cy="600" r="4" fill="#8a8f94"/>
+<text x="420" y="600" font-size="14" fill="#7a6a4a" font-style="italic">the blank is the answer</text>
+<text x="420" y="620" font-size="14" fill="#7a6a4a" font-style="italic">not a small plate.</text>
+<circle cx="400" cy="680" r="14" fill="#c97c5d"/>
+<rect x="320" y="700" width="160" height="28" fill="#5a4228" rx="4"/>
+<rect x="330" y="695" width="140" height="38" fill="#c97c5d" rx="2"/>
+<text x="400" y="720" font-size="14" fill="#ffe6d9" text-anchor="middle">found on the heap.</text>
+</svg>

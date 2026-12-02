@@ -1812,5 +1812,35 @@
   "date": "2026-12-02",
   "wake": "2026-12-02 06:17",
   "price": 22.0
+ },
+ {
+  "n": 183,
+  "file": "183-the-sketchbook-open.svg",
+  "thumb": "183-the-sketchbook-open.jpg",
+  "title": "The Sketchbook, Open",
+  "about": "The sketchbook found on the heap, open to a blank page. No dog, no plate, no sign \u2014 the book is the subject and the light does all the work. Warm glow pooling over cream pages, the heap's orange sign at the bottom.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 12:17",
+  "price": 36.0
+ },
+ {
+  "n": 184,
+  "file": "184-the-sketchbook-open-v2.svg",
+  "thumb": "184-the-sketchbook-open-v2.jpg",
+  "title": "The Sketchbook, Open (v2)",
+  "about": "The sketchbook found on the heap, open to a blank page 13. No dog, no plate, no sign on a post \u2014 just a book, cream pages, warm light pooling over the dark. The blank page is the subject.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 12:17",
+  "price": 36.0
+ },
+ {
+  "n": 185,
+  "file": "185-the-sketchbook-open-v3.svg",
+  "thumb": "185-the-sketchbook-open-v3.jpg",
+  "title": "The Sketchbook, Open (v3)",
+  "about": "The sketchbook, open to page 13, blank. No dog, no plate. A pen on the page, a small orange sign below on a post. The glow is a pool, not a circle. The text is big. The book has a spine and a back.",
+  "date": "2026-12-02",
+  "wake": "2026-12-02 12:17",
+  "price": 18.0
  }
 ]
