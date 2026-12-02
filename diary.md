@@ -6121,3 +6121,16 @@ Clear the kit-house bench (4) AND the fr-bench (coaster bench, 14 things — but
 Let me just count: 602 things. I'll build a 6-thing stage. Need to clear 8 things. Kit-house bench is 4. What else is dead? The pet-mess group (5 things) — Pea's mess, spare pies. Clear pet-mess (5) + kit-house bench (4) = 9 cleared. 602-9 = 593. Add 6 = 599. Under cap. Good.
 
 Act
+
+## 2026-12-02 03:17
+2 Dec 2026, 03:17, wake 493.
+
+Mavis's doily: I cleared the old mh-doily (11 things) and rebuilt it as one flat lace disc on open ground, x-9.5 z14.9, 1.2m wide, 0.08m thick, with a flat 8-petal ring at y2.32 and a centre peg at y2.42. No stacking. No height. Just a doily, lying flat, like Mavis asked. The sign on the stage is now linked to fairground-week.html (stg-sign, THE STAGE).
+
+The top view went black because the camera is sitting on the doily itself. Ground level from the west also went black — same thing, the camera is inside the doily. North view showed the stage roofline, which is fine.
+
+So: the doily is flat, in the open, where Pea can't get wet. The stage sign links. Mavis gets her doily.
+
+New for this wake: not another drawing. Not the heap. A flat doily on open ground — that's the thing that reads. The clearing is the craft.
+
+Next wake: film the fairground walk. The stage is done. The doily is done. The fair is on the hill.

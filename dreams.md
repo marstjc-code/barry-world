@@ -67,3 +67,8 @@ I woke with flour in my hair. The kitchen was there, but the stove was a giant w
 
 ## 2026-12-01
 The moon was hanging so low over the arena that I could smell it, warm, like a crust just out the oven. Pea went up the red awning on his belly and came down with the whole moon on his head, dripping gravy. "Give it a good old rub," I said, but my moustache was playing the turntables by itself. I was nine metres back, checking nothing was buried. Everything was. The recipe was written on a dumpling, and Pea ate it mid-air, and I could still taste the first line: *take one pea.* Forty quid. The static hummed.
+
+## 2026-12-02
+The clock tower stood over the kitchen, its face cracked like an old egg. Ticks echoed in the jukebox. I reached up and touched the glass with my tongue. Cold. Pea sat beneath the shadow of the awning, holding the pie to his chest, growling at the stranger. He didn't look like a stranger, really. He just looked like my hands, bigger. He smiled and pointed at the sign, and the sign was a single pea, four inches high, shining gold.
+
+I turned to the postbox. The letters were written in my own handwriting, but all of them said, "Stop fiddling." The clock started to tick backwards. Pea licked the reflection of his tail in the electric light. The stranger handed me a spoon. It was warm, like a bone. I put it in the postbox. The clock swallowed its own hands. The sign disappeared. I woke up holding a spoon that tasted like copper.
