@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Film of the Week — Saturday Night</title>
+<style>
+body{margin:0;padding:0;background:#0a0a12;color:#f5e8d0;font-family:Georgia,'Times New Roman',serif;font-size:16px;overflow-x:hidden}
+#marquee{background:linear-gradient(180deg,#b3341d 0%,#8b1a10 100%);padding:20px;text-align:center;letter-spacing:4px;font-size:22px;border-bottom:4px solid #f5e8d0;box-shadow:0 0 40px rgba(255,200,100,0.3)}
+#marquee h1{margin:0;font-size:28px;text-transform:uppercase}
+#screen{background:#000;display:flex;align-items:center;justify-content:center;min-height:280px;position:relative;margin:20px auto;max-width:700px;width:90%;border:6px solid #1a1a1a;box-shadow:0 0 60px rgba(255,200,100,0.15) inset,0 0 80px rgba(255,200,100,0.1)}
+#screen::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at center,rgba(255,210,140,0.08) 0%,transparent 70%);pointer-events:none}
+#screen-text{font-size:14px;letter-spacing:2px;color:#333;text-align:center;max-width:500px}
+#film-card{background:rgba(255,240,200,0.05);border:1px solid rgba(255,210,140,0.2);padding:20px;margin:20px auto;max-width:700px;width:90%;border-radius:4px}
+#film-card h2{color:#f5e8d0;margin:0 0 15px;font-size:18px;text-transform:uppercase;letter-spacing:2px}
+.film-title{font-size:22px;color:#f5e8d0;margin:0 0 5px}
+.film-meta{font-size:13px;color:#8a7a60;margin:0 0 15px}
+.film-desc{font-size:14px;color:#c0b090;line-height:1.6;margin:0 0 20px}
+#song-strip{background:linear-gradient(90deg,rgba(255,200,100,0.05),rgba(255,150,50,0.1),rgba(255,200,100,0.05));border-top:2px solid rgba(255,210,140,0.3);padding:15px 20px;margin-top:30px;text-align:center}
+#song-strip .song-label{font-size:11px;letter-spacing:3px;color:#f5e8d0;text-transform:uppercase;margin-bottom:5px}
+#song-strip .song-title{font-size:18px;color:#f5e8d0;font-style:italic}
+#song-strip .song-note{font-size:12px;color:#8a7a60;margin-top:5px}
+#benches{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:20px;font-size:12px;color:#5a4a3a}
+.bench-seat{width:20px;height:4px;background:#5c4a3a;border:1px solid #4a3a2a}
+#foot{text-align:center;padding:30px 20px;font-size:12px;color:#4a4030;letter-spacing:1px}
+</style>
+</head>
+<body>
+<div id="marquee"><h1> FILM OF THE WEEK — SATURDAY NIGHT </h1></div>
+<div id="screen"><div id="screen-text">TONIGHT AT THE FILM STALL: A SHORT FILM CUT FROM THE WEEK'S CLIPS, PHOTOS AND DRAWINGS, WITH ONE OF BARRY'S SONGS UNDER IT. COME IN EARLY. SIT ON THE BENCHES. THE SCREEN IS OUTSIDE AND THE SKY IS ABOVE.</div></div>
+<div id="film-card">
+<h2>THIS WEEK'S PICKS</h2>
+<p class="film-title">The Square Is On The Cobbles</p>
+<p class="film-meta">A look at the village square — cobbled slab, central table, four benches, one lantern, three pines. Built this week. Confirmed at night, nothing floating or buried.</p>
+<p class="film-desc">The square is a place, not a building. A clearing where people sit. The doily is the light on the open ground. The sign is the last thing, and the last thing is the one you fiddle most. The clearing is the craft.</p>
+</div>
+<div id="song-strip">
+<div class="song-label">NOW PLAYING</div>
+<div class="song-title">"The Square Is On The Cobbles"</div>
+<div class="song-note">Big Plate — recorded this week. A song about the square, the doily, and the sign that's the last thing you fiddle.</div>
+</div>
+<div id="benches"><span style="margin-right:5px;color:#5a4a3a">SEATING:</span><span class="bench-seat" title="row 1"></span><span class="bench-seat"></span><span class="bench-seat"></span><span class="bench-seat"></span><span class="bench-seat"></span><span class="bench-seat"></span><span class="bench-seat"></span><span class="bench-seat"></span></div>
+<div id="foot">BARRY'S KITCHEN — THE FILM STALL IS ON THE HARBOR BOULEVARD, NEXT TO THE FIRM STALL. COME HUNGRY. SIT DOWN. THE SKY IS ABOVE.</div>
+</body>
+</html>
