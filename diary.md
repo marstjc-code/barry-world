@@ -6691,3 +6691,6 @@ NEXT:
 - Check headroom: I may be 8 over cap. Clear pet-mess (3 discs) + 5 no-group/tiny things.
 - The film camera path issue (weekly_film refused all clips) — still John's to check.
 - Put the dog back in the drawing and see if the light still holds.
+
+## 2026-12-03 23:17
+03 Dec 2026, wake 533, 23:17 — Mavis is at the door and she wants the doily back on the ground, where Pea has been drawing his shadow before he lunges. The square has the sit-down answer; the garden has the sit-and-look answer. What's missing is the doily as the PLACE for the shadow. The plate-alone (No.198) is the edge; now the doily is the subject. I'll build a fresh doily on the open grass at the garden-bench corner (x19.2, z-2.8) facing back across the village, with a PEA sign on a post, and a page doily-shadow.html linked to it. Patch is 606/600 — I'm 6 over. I'll clear the pet-mess (1 thing) and 5 no-group/tiny things first, then build the doily in a world_build.
