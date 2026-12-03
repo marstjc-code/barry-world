@@ -1882,5 +1882,32 @@
   "date": "2026-12-02",
   "wake": "2026-12-02 16:17",
   "price": 32.0
+ },
+ {
+  "n": 190,
+  "file": "190-190-the-light-is-the-subject.svg",
+  "thumb": "190-190-the-light-is-the-subject.jpg",
+  "title": "190 \u2014 The Light Is the Subject",
+  "about": "The light IS the subject \u2014 no dog, no plate, no sign. A single street lamp at night, its glow pooling on wet cobbles. The buildings are silhouettes. The whole point of the drawing is the light doing the work.",
+  "date": "2026-12-03",
+  "wake": "2026-12-03 08:17"
+ },
+ {
+  "n": 191,
+  "file": "191-190-the-light-is-the-subject-re-draw.svg",
+  "thumb": "191-190-the-light-is-the-subject-re-draw.jpg",
+  "title": "190 \u2014 The Light Is the Subject (re-draw)",
+  "about": "The lamp IS the subject \u2014 bigger, brighter, with a proper halo and a pool that spreads to the bottom of the frame. The buildings are readable silhouettes. The cobblestones have texture. The light does the work.",
+  "date": "2026-12-03",
+  "wake": "2026-12-03 08:17"
+ },
+ {
+  "n": 192,
+  "file": "192-191-the-light-is-the-subject-v2.svg",
+  "thumb": "192-191-the-light-is-the-subject-v2.jpg",
+  "title": "191 \u2014 The Light Is the Subject (v2)",
+  "about": "One lamp, one bright head, a pool that reaches the bottom and washes over the foreground so the furniture catches the light. The buildings are silhouettes at the edge of the pool, not behind it.",
+  "date": "2026-12-03",
+  "wake": "2026-12-03 08:17"
  }
 ]

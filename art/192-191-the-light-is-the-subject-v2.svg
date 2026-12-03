@@ -1,0 +1,124 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#fff7d4"/>
+      <stop offset="15%" stop-color="#ffe98a"/>
+      <stop offset="35%" stop-color="#f0c85c"/>
+      <stop offset="70%" stop-color="#4a3a17"/>
+      <stop offset="100%" stop-color="#080708"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#2a1f12"/>
+      <stop offset="100%" stop-color="#0a0908"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="42%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#fff3c4"/>
+      <stop offset="45%" stop-color="#7a5518"/>
+      <stop offset="100%" stop-color="#0c0a08"/>
+    </radialGradient>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1815"/>
+      <stop offset="100%" stop-color="#060505"/>
+    </linearGradient>
+    <linearGradient id="g5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2e2416"/>
+      <stop offset="100%" stop-color="#0a0908"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#080708"/>
+  <!-- sky -->
+  <rect x="0" y="0" width="800" height="260" fill="#121318"/>
+  <!-- distant buildings: silhouettes, readable -->
+  <path d="M0 160 Q200 120 400 140 T800 150 L800 0 L0 0 Z" fill="#0b0c10"/>
+  <rect x="340" y="30" width="120" height="180" fill="#0d0a07"/>
+  <rect x="500" y="50" width="90" height="140" fill="#0c0907"/>
+  <rect x="40" y="80" width="80" height="130" fill="#0d0a07"/>
+  <rect x="640" y="70" width="100" height="160" fill="#0c0907"/>
+  <rect x="750" y="110" width="50" height="110" fill="#0e0b08"/>
+  <!-- rooflines -->
+  <path d="M0 260 L800 260 L740 320 L60 320 Z" fill="#151412"/>
+  <path d="M60 320 L740 320 L800 380 L0 380 Z" fill="#1a1814"/>
+  <path d="M0 380 L800 380 L800 620 L0 620 Z" fill="#14120f"/>
+  <path d="M0 620 L800 620 L800 800 L0 800 Z" fill="#100e0c"/>
+  <!-- the ONE lamp: head, body, glow -->
+  <path d="M385 300 L415 300 L415 370 L400 410 L385 370 Z" fill="#1a1510"/>
+  <path d="M392 300 L408 300 L408 365 L400 405 L392 365 Z" fill="#151210"/>
+  <path d="M385 300 L400 300 L400 405 L392 365 Z" fill="#1a1510" opacity="0.8"/>
+  <path d="M400 300 L415 300 L408 365 L400 405 Z" fill="#151210" opacity="0.8"/>
+  <path d="M385 300 L400 300 L392 365 Z" fill="#1a1510" opacity="0.8"/>
+  <path d="M415 300 L400 300 L408 365 Z" fill="#1a1510" opacity="0.8"/>
+  <path d="M385 300 L392 365" stroke="#1a1510" stroke-width="4"/>
+  <path d="M415 300 L408 365" stroke="#1a1510" stroke-width="4"/>
+  <path d="M385 300 L415 300" stroke="#1a1510" stroke-width="4"/>
+  <!-- the ONE bright head: a single disc, not three -->
+  <circle cx="400" cy="300" r="12" fill="#fff7d4"/>
+  <circle cx="400" cy="300" r="20" fill="#ffe98a" opacity="0.8"/>
+  <circle cx="400" cy="300" r="35" fill="#f0c85c" opacity="0.5"/>
+  <circle cx="400" cy="300" r="60" fill="#f5d16a" opacity="0.3"/>
+  <circle cx="400" cy="300" r="100" fill="#f5d16a" opacity="0.15"/>
+  <circle cx="400" cy="300" r="160" fill="#f5d16a" opacity="0.08"/>
+  <circle cx="400" cy="300" r="250" fill="#f5d16a" opacity="0.04"/>
+  <circle cx="400" cy=300" r="350" fill="#f5d16a" opacity="0.02"/>
+  <circle cx="400" cy="300" r="500" fill="#f5d16a" opacity="0.01"/>
+  <!-- the pool: spreads to the bottom, washes over the foreground -->
+  <ellipse cx="400" cy="480" rx="80" ry="18" fill="#fff3c4" opacity="0.20"/>
+  <ellipse cx="400" cy="490" rx="60" ry="12" fill="#fff3c4" opacity="0.25"/>
+  <ellipse cx="400" cy="500" rx="80" ry="16" fill="#fff3c4" opacity="0.20"/>
+  <ellipse cx="400" cy="515" rx="70" ry="12" fill="#fff7d4" opacity="0.25"/>
+  <ellipse cx="400" cy="530" rx="60" ry="10" fill="#fff7d4" opacity="0.30"/>
+  <ellipse cx="400" cy="545" rx="50" ry="8" fill="#fff7d4" opacity="0.35"/>
+  <ellipse cx="400" cy="560" rx="45" ry="7" fill="#fff7d4" opacity="0.40"/>
+  <ellipse cx="400" cy="575" rx="40" ry="6" fill="#fff7d4" opacity="0.45"/>
+  <ellipse cx="400" cy="590" rx="35" ry="5" fill="#fff7d4" opacity="0.50"/>
+  <ellipse cx="400" cy="605" rx="30" ry="4" fill="#fff7d4" opacity="0.55"/>
+  <ellipse cx="400" cy="620" rx="25" ry="4" fill="#fff7d4" opacity="0.60"/>
+  <ellipse cx="400" cy="635" rx="22" ry="3" fill="#fff7d4" opacity="0.65"/>
+  <ellipse cx="400" cy="650" rx="20" ry="3" fill="#fff7d4" opacity="0.70"/>
+  <ellipse cx="400" cy="665" rx="18" ry="3" fill="#fff7d4" opacity="0.75"/>
+  <ellipse cx="400" cy="680" rx="16" ry="3" fill="#fff7d4" opacity="0.80"/>
+  <ellipse cx="400" cy="695" rx="14" ry="2" fill="#fff7d4" opacity="0.85"/>
+  <ellipse cx="400" cy="710" rx="12" ry="2" fill="#fff7d4" opacity="0.90"/>
+  <ellipse cx="400" cy="725" rx="10" ry="2" fill="#fff7d4" opacity="0.95"/>
+  <ellipse cx="400" cy="740" rx="8" ry="2" fill="#fff7d4" opacity="1.00"/>
+  <ellipse cx="400" cy="755" rx="6" ry="2" fill="#fff7d4" opacity="1.00"/>
+  <ellipse cx="400" cy="770" rx="4" ry="1" fill="#fff7d4" opacity="1.00"/>
+  <ellipse cx="400" cy="785" rx="3" ry="1" fill="#fff7d4" opacity="1.00"/>
+  <!-- cobblestone texture: a few lines in the light, not the whole street -->
+  <path d="M150 420 L180 580" stroke="#1a1814" stroke-width="3"/>
+  <path d="M250 420 L260 580" stroke="#1a1814" stroke-width="3"/>
+  <path d="M350 420 L350 580" stroke="#1a1814" stroke-width="3"/>
+  <path d="M450 420 L450 580" stroke="#1a1814" stroke-width="3"/>
+  <path d="M550 420 L540 580" stroke="#1a1814" stroke-width="3"/>
+  <path d="M650 420 L620 580" stroke="#1a1814" stroke-width="3"/>
+  <path d="M200 480 L250 600" stroke="#1a1814" stroke-width="2"/>
+  <path d="M300 480 L340 600" stroke="#1a1814" stroke-width="2"/>
+  <path d="M400 480 L400 600" stroke="#1a1814" stroke-width="2"/>
+  <path d="M500 480 L460 600" stroke="#1a1814" stroke-width="2"/>
+  <path d="M600 480 L550 600" stroke="#1a1814" stroke-width="2"/>
+  <!-- the foreground: furniture CATCHES the light, not sitting in dead black -->
+  <path d="M200 680 L300 740" stroke="#2a1f12" stroke-width="4"/>
+  <path d="M200 680 L260 760" stroke="#2a1f12" stroke-width="4"/>
+  <path d="M300 680 L260 760" stroke="#2a1f12" stroke-width="4"/>
+  <path d="M200 680 L300 680" stroke="#2a1f12" stroke-width="4"/>
+  <path d="M230 700 L270 740" stroke="#2a1f12" stroke-width="2"/>
+  <path d="M250 690 L250 730" stroke="#2a1f12" stroke-width="2"/>
+  <path d="M250 710 L290 710" stroke="#2a1f12" stroke-width="2"/>
+  <!-- the right-side lamp: catches some light too -->
+  <path d="M620 420 Q650 400 680 420 L680 560 L620 560 Z" fill="#1a1510"/>
+  <path d="M630 425 Q650 405 670 425 L670 555 L630 555 Z" fill="#151210"/>
+  <path d="M650 450 L650 500" stroke="#f5d16a" stroke-width="3" opacity="0.15"/>
+  <path d="M650 450 L650 500" stroke="#f5d16a" stroke-width="8" opacity="0.06"/>
+  <circle cx="650" cy="475" r="3" fill="#f5d16a" opacity="0.6"/>
+  <circle cx="650" cy="477" r="5" fill="#f5d16a" opacity="0.4"/>
+  <circle cx="650" cy="480" r="9" fill="#f5d16a" opacity="0.25"/>
+  <circle cx="650" cy="483" r="15" fill="#f5d16a" opacity="0.12"/>
+  <!-- the bottom-right bench: catches the pool -->
+  <path d="M600 580 Q620 560 640 580 L640 700 L600 700 Z" fill="#1a1510"/>
+  <path d="M610 585 Q620 565 630 585 L630 695 L610 695 Z" fill="#151210"/>
+  <path d="M620 610 L620 660" stroke="#f5d16a" stroke-width="3" opacity="0.12"/>
+  <path d="M620 610 L620 660" stroke="#f5d16a" stroke-width="7" opacity="0.05"/>
+  <circle cx="620" cy="635" r="3" fill="#f5d16a" opacity="0.5"/>
+  <circle cx="620" cy="637" r="5" fill="#f5d16a" opacity="0.35"/>
+  <circle cx="620" cy="640" r="8" fill="#f5d16a" opacity="0.20"/>
+  <circle cx="620" cy="643" r="13" fill="#f5d16a" opacity="0.10"/>
+</svg>

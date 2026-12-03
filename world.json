@@ -125,8 +125,8 @@
   {
    "id": "df32",
    "shape": "box",
-   "x": -7.0,
-   "z": -5.3,
+   "x": -2.0,
+   "z": -13.5,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -10136,16 +10136,48 @@
    "group": "doily-mavis",
    "link": "",
    "built": "2026-12-03 07:17"
+  },
+  {
+   "id": "junk-1796293073",
+   "shape": "sign",
+   "x": -15.57068146585923,
+   "z": -12.435273252271934,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 44.4361754161186,
+   "color": "#b8c4d6",
+   "label": "Hedetniemi's Conjecture \u2014 1966",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Hedetniemi's conjecture\": In graph theory, Hedetniemi's conjecture, formulated by Stephen T. Hedetniemi in 1966, concerns the connection between graph coloring and the tensor product of graphs. This conjecture states that",
+   "group": "junk-heap",
+   "link": "pages/hedetniemi.html",
+   "built": "2026-12-03 10:17"
+  },
+  {
+   "id": "pet-1",
+   "shape": "sphere",
+   "x": -1.6,
+   "z": -13.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp mud splat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": 15.0,
-  "z": -2.0,
-  "doing": "Pea sprints in a zig-zag blur across the kitchen floor to snatch Barry's crusty toe directly from his boot and chew it with aggressive enthusiasm",
-  "sound": "SQUEAK-BARK-SQUELCH"
+  "x": -2.0,
+  "z": -13.5,
+  "doing": "Pea skitters on his wobbly legs to yank a slick blue tile straight out of the floor with a sudden, greedy tug as if it has been taunting him all afternoon.",
+  "sound": "Yelp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
