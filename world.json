@@ -10205,6 +10205,38 @@
    "group": "junk-heap",
    "link": "purdue.html",
    "built": "2026-12-03 05:17"
+  },
+  {
+   "id": "storm-sign",
+   "shape": "sign",
+   "x": -15.6,
+   "z": -11.7,
+   "y": 0.02,
+   "w": 1.4,
+   "h": 1.0,
+   "d": 0.45,
+   "rot": 0.0,
+   "color": "#f3e9dc",
+   "label": "REAL OR FAKE \u2014 THE STORM",
+   "note": "The storm is the real thing. The footage is the argument. Link to california-storm.html. A thing that came in on the wind, landed on the heap.",
+   "group": "junk-heap",
+   "link": "pages/california-storm.html",
+   "built": "2026-12-03 06:17"
+  },
+  {
+   "id": "pet-9",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A90E2",
+   "label": "wobbly tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10212,9 +10244,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea waddles shuddering toward the flickering table lamp to bat at its buzzing bulb with a paw as if trying to catch the electricity itself [left: damp fur tuft]",
-  "sound": "yip-squeak-yap"
+  "z": -5.3,
+  "doing": "Pea skitters on his wobbly legs to yank the slick blue tile straight out of the floor with a sudden, greedy tug as if it has been taunting him all afternoon.",
+  "sound": "yelp-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"
