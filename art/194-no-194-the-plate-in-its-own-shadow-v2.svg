@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- the dark room, one flat colour, no gradient -->
+  <rect x="0" y="0" width="800" height="800" fill="#0a0705"/>
+
+  <!-- the table surface: a dark warm slab, only the top edge lit -->
+  <rect x="0" y="480" width="800" height="320" fill="#1a120e"/>
+  <line x1="0" y1="480" x2="800" y2="480" stroke="#3a2a1a" stroke-width="2" opacity="0.6"/>
+
+  <!-- the pool of light on the table, soft, centred under the plate -->
+  <ellipse cx="400" cy="620" rx="320" ry="90" fill="#ff9d4d" opacity="0.12"/>
+  <ellipse cx="400" cy="620" rx="240" ry="65" fill="#ff9d4d" opacity="0.18"/>
+  <ellipse cx="400" cy="620" rx="180" ry="45" fill="#ffb86b" opacity="0.25"/>
+
+  <!-- the plate's own shadow, falling to the right and slightly behind, soft at the edges -->
+  <ellipse cx="520" cy="640" rx="260" ry="70" fill="#000000" opacity="0.85"/>
+  <ellipse cx="520" cy="640" rx="220" ry="55" fill="#000000" opacity="0.5"/>
+
+  <!-- the plate itself, big, dead-centre, catching the light on its near edge -->
+  <ellipse cx="400" cy="600" rx="210" ry="55" fill="#f2e6d4"/>
+  <ellipse cx="400" cy="600" rx="210" ry="55" fill="none" stroke="#e0c9a6" stroke-width="3" opacity="0.7"/>
+
+  <!-- the rim of the plate, lit brighter on the near edge (the part facing the light source) -->
+  <path d="M 195 600 Q 400 660 605 600 Q 400 545 195 600 Z" fill="#ffffff" opacity="0.25"/>
+  <path d="M 195 600 Q 400 655 605 600 Q 400 550 195 600 Z" fill="none" stroke="#ffe8c8" stroke-width="3" opacity="0.9"/>
+
+  <!-- the pie: a real cut wedge, crust on the near edge, filling visible -->
+  <path d="M 400 595 L 345 555 L 395 520 L 455 555 Z" fill="#c98a4e"/>
+  <path d="M 345 555 L 395 520 L 455 555 Z" fill="#d9a05b" stroke="#a86f30" stroke-width="2"/>
+  <!-- crust edge, lighter where the light hits the near edge -->
+  <path d="M 345 555 L 395 520 L 455 555 L 400 585 Z" fill="#f2c97a" stroke="#c98a4e" stroke-width="1.5"/>
+  <!-- the cut face, the filling visible -->
+  <path d="M 395 520 L 400 585 L 455 555 Z" fill="#b07a3d" opacity="0.8"/>
+
+  <!-- the light source: a small bulb in the upper left corner, on a proper wire from the corner -->
+  <line x1="0" y1="0" x2="180" y2="120" stroke="#3a3a3a" stroke-width="2"/>
+  <line x1="0" y1="0" x2="150" y2="90" stroke="#2a2a2a" stroke-width="1.5" opacity="0.8"/>
+  <circle cx="180" cy="120" r="16" fill="#fff5d8" stroke="#ffb86b" stroke-width="3"/>
+  <!-- the light falling from the bulb onto the plate -->
+  <polygon points="180,120 120,480 680,480" fill="#ff9d4d" opacity="0.04"/>
+  <polygon points="180,120 250,480 550,480" fill="#ff9d4d" opacity="0.06"/>
+
+  <!-- a few crumbs on the dark table, the plate's own mess -->
+  <circle cx="460" cy="690" r="3" fill="#e0c9a6" opacity="0.7"/>
+  <circle cx="480" cy="698" r="2" fill="#e0c9a6" opacity="0.5"/>
+  <circle cx="440" cy="705" r="2.5" fill="#e0c9a6" opacity="0.6"/>
+  <circle cx="500" cy="700" r="1.5" fill="#e0c9a6" opacity="0.4"/>
+</svg>

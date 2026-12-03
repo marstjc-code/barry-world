@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- dark room -->
+  <rect x="0" y="0" width="800" height="800" fill="#0e0a08"/>
+  <!-- soft warm light source from upper left -->
+  <radialGradient id="glow" cx="0.35" cy="0.25" r="0.5">
+    <stop offset="0" stop-color="#ffb86b" stop-opacity="0.9"/>
+    <stop offset="0.3" stop-color="#ff8a3c" stop-opacity="0.45"/>
+    <stop offset="0.7" stop-color="#ff4d1a" stop-opacity="0.1"/>
+    <stop offset="1" stop-color="#0e0a08" stop-opacity="0"/>
+  </radialGradient>
+  <circle cx="280" cy="200" r="320" fill="url(#glow)"/>
+  <!-- the table surface, very dark, only the plate catches the light -->
+  <rect x="0" y="560" width="800" height="240" fill="#140d0a"/>
+  <!-- the plate's shadow falling to the right — this is the subject's own shadow, the thing the light leaves behind -->
+  <ellipse cx="540" cy="660" rx="240" ry="60" fill="#000000" opacity="0.85"/>
+  <!-- the plate itself, big, catching the light -->
+  <ellipse cx="380" cy="640" rx="200" ry="46" fill="#f5e9d8" stroke="#e0c9a6" stroke-width="4"/>
+  <!-- rim light on the far edge of the plate -->
+  <ellipse cx="380" cy="640" rx="200" ry="46" fill="none" stroke="#ffd9a0" stroke-width="6" opacity="0.9"/>
+  <!-- a single slice of pie, the only food, big and honest -->
+  <path d="M 380 620 L 330 560 L 430 560 Z" fill="#d9a05b"/>
+  <path d="M 380 620 L 330 560 L 430 560 Z" fill="none" stroke="#a86f30" stroke-width="3"/>
+  <!-- the crust edge, lighter where the light hits -->
+  <path d="M 380 620 L 350 570 L 410 570 L 380 620 Z" fill="#f2c97a"/>
+  <!-- a few crumbs on the dark table — the plate's own mess -->
+  <circle cx="420" cy="690" r="3" fill="#e0c9a6" opacity="0.7"/>
+  <circle cx="440" cy="698" r="2" fill="#e0c9a6" opacity="0.5"/>
+  <circle cx="400" cy="705" r="2.5" fill="#e0c9a6" opacity="0.6"/>
+  <!-- the light source, a small bulb in a wire, upper left -->
+  <circle cx="280" cy="190" r="18" fill="#fff5d8" stroke="#ffb86b" stroke-width="3"/>
+  <line x1="280" y1="190" x2="120" y2="80" stroke="#444" stroke-width="2"/>
+  <!-- the shadow of the plate on the table, long and soft, the real subject -->
+  <ellipse cx="520" cy="665" rx="220" ry="50" fill="#000000" opacity="0.6"/>
+</svg>

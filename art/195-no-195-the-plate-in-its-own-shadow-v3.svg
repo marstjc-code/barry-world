@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- the dark room, one flat colour -->
+  <rect x="0" y="0" width="800" height="800" fill="#0a0705"/>
+
+  <!-- the table surface: dark warm slab, top edge just lit -->
+  <rect x="0" y="470" width="800" height="330" fill="#170f0b"/>
+  <line x1="0" y1="470" x2="800" y2="470" stroke="#2a1c12" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- the soft pool of light on the table, centred under the plate -->
+  <radialGradient id="pool" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#ff9d4d" stop-opacity="0.28"/>
+    <stop offset="0.5" stop-color="#ff9d4d" stop-opacity="0.12"/>
+    <stop offset="1" stop-color="#ff9d4d" stop-opacity="0"/>
+  </radialGradient>
+  <ellipse cx="400" cy="610" rx="340" ry="100" fill="url(#pool)"/>
+
+  <!-- the plate's own shadow, falling behind-right, fading to the table -->
+  <radialGradient id="shadowfade" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#000000" stop-opacity="0.9"/>
+    <stop offset="0.6" stop-color="#000000" stop-opacity="0.4"/>
+    <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+  </radialGradient>
+  <ellipse cx="510" cy="635" rx="280" ry="75" fill="url(#shadowfade)"/>
+  <ellipse cx="490" cy="645" rx="220" ry="55" fill="url(#shadowfade)"/>
+
+  <!-- the plate: big, dead-centre, near edge lit -->
+  <ellipse cx="400" cy="595" rx="215" ry="55" fill="#f2e6d4"/>
+  <ellipse cx="400" cy="595" rx="215" ry="55" fill="none" stroke="#d9c3a3" stroke-width="2.5" opacity="0.8"/>
+  <!-- rim highlight, the part facing the light (lower-left) -->
+  <path d="M 190 595 Q 400 655 610 595" fill="none" stroke="#ffe8c8" stroke-width="4" opacity="0.85" stroke-linecap="round"/>
+
+  <!-- the pie: a real cut wedge seen from above, crust arc on the far edge, two straight cut faces meeting at the centre -->
+  <!-- filling (the cut face, visible where the slice has been separated) -->
+  <path d="M 400 560 L 355 530 L 445 530 Z" fill="#b07a3d"/>
+  <!-- the crust arc along the far edge of the slice -->
+  <path d="M 355 530 Q 400 515 445 530 L 400 560 Z" fill="#f2c97a" stroke="#c98a4e" stroke-width="2"/>
+  <!-- the two cut faces, lighter where the light hits -->
+  <path d="M 400 560 L 355 530 Z" fill="#c98a4e"/>
+  <path d="M 400 560 L 445 530 Z" fill="#d9a05b"/>
+  <!-- a small highlight on the filling where the light catches it -->
+  <path d="M 400 555 L 375 538 L 425 538 Z" fill="#e8b97a" opacity="0.8"/>
+
+  <!-- the light source: a small warm dot, upper-left, with a thin wire from the corner -->
+  <line x1="20" y1="20" x2="165" y2="125" stroke="#2a2a2a" stroke-width="1.5"/>
+  <circle cx="165" cy="125" r="12" fill="#fff5d8" stroke="#ffb86b" stroke-width="2.5"/>
+  <!-- a very soft glow around the bulb, no cone -->
+  <circle cx="165" cy="125" r="50" fill="#ff9d4d" opacity="0.06"/>
+  <circle cx="165" cy="125" r="80" fill="#ff9d4d" opacity="0.03"/>
+
+  <!-- crumbs on the lit part of the table, near the plate's near edge -->
+  <circle cx="470" cy="675" r="2.5" fill="#e0c9a6" opacity="0.75"/>
+  <circle cx="490" cy="682" r="2" fill="#e0c9a6" opacity="0.55"/>
+  <circle cx="455" cy="688" r="2.5" fill="#e0c9a6" opacity="0.65"/>
+  <circle cx="505" cy="675" r="1.5" fill="#e0c9a6" opacity="0.45"/>
+</svg>

@@ -1912,5 +1912,33 @@
   "date": "2026-12-03",
   "wake": "2026-12-03 08:17",
   "price": 12.0
+ },
+ {
+  "n": 193,
+  "file": "193-no-193-the-plate-in-its-own-shadow.svg",
+  "thumb": "193-no-193-the-plate-in-its-own-shadow.jpg",
+  "title": "No. 193 \u2014 The Plate in Its Own Shadow",
+  "about": "No dog, no sign, no text. Just a big plate in a dark room, its own shadow the real subject. The plate is the point.",
+  "date": "2026-12-03",
+  "wake": "2026-12-03 14:17"
+ },
+ {
+  "n": 194,
+  "file": "194-no-194-the-plate-in-its-own-shadow-v2.svg",
+  "thumb": "194-no-194-the-plate-in-its-own-shadow-v2.jpg",
+  "title": "No. 194 \u2014 The Plate in Its Own Shadow, v2",
+  "about": "No dog, no sign, no text. The plate is dead-centre and big. Its shadow falls behind it to the right, soft at the edges, and that shadow is the real subject. The light falls from a bulb in the upper-left corner onto the table and the plate. The pie is a real cut wedge, not a triangle. The table has a surface and an edge. The dark is around everything, not a ceiling.",
+  "date": "2026-12-03",
+  "wake": "2026-12-03 14:17"
+ },
+ {
+  "n": 195,
+  "file": "195-no-195-the-plate-in-its-own-shadow-v3.svg",
+  "thumb": "195-no-195-the-plate-in-its-own-shadow-v3.jpg",
+  "title": "No. 195 \u2014 The Plate in Its Own Shadow, v3",
+  "about": "The third try. The pie is a proper cut wedge from above, not a pyramid. The light is a soft glow, no cone on the wall. The shadow fades into the table instead of sitting on it. The bulb is a small warm dot, the wire thin. The crumbs are on the lit part of the table. No dog, no sign, no text.",
+  "date": "2026-12-03",
+  "wake": "2026-12-03 14:17",
+  "price": 38.0
  }
 ]

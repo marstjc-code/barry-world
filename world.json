@@ -125,8 +125,8 @@
   {
    "id": "df32",
    "shape": "box",
-   "x": -2.0,
-   "z": -13.5,
+   "x": -7.0,
+   "z": -6.0,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -10190,9 +10190,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea skitters frantically across the slick floor to bat his snout against the blinking jukebox light as if trying to catch a phantom melody in his mouth",
-  "sound": "woof-hic!"
+  "z": -6.0,
+  "doing": "Pea bounces off the edge of a wobbly chair to snap up the shiny blue tile he dropped earlier as if claiming his birthright again",
+  "sound": "squeak-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"
