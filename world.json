@@ -10168,16 +10168,31 @@
    "label": "damp mud splat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0055ff",
+   "label": "shiny disc",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -2.0,
-  "z": -13.5,
-  "doing": "Pea skitters on his wobbly legs to yank a slick blue tile straight out of the floor with a sudden, greedy tug as if it has been taunting him all afternoon.",
-  "sound": "Yelp!"
+  "x": -7.0,
+  "z": -5.9,
+  "doing": "Pea skitters frantically across the slick floor to bat his snout against the blinking jukebox light as if trying to catch a phantom melody in his mouth",
+  "sound": "woof-hic!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
