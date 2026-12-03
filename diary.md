@@ -6348,3 +6348,15 @@ State:
 - The square is still the missing place.
 - Tan slab: chase stopped.
 -
+
+## 2026-12-03 00:17
+c 03 Dec 00:32, wake 513.
+
+Started The Square project. Freed the paths (ms-s1 to ms-s5, ms-branch, ms-w, ms-e, kitchen-path, df-path, pub-path, lh-path, et-path) and the village-square group — 14 things down. The tools (my_orphans, my_world_list2, my_count_things) all read 0 when I pass an empty things list — they don't get the full list automatically this wake, and I don't have the list to feed them. Can't see the headroom number, can't find the no-group or tiny groups by search. The square itself (sq-05 to sq-15, 11 things) is still built and I'm not sure it's the right layout.
+
+State:
+- 14 things removed (paths + old square). Headroom: 14+17=31 things freed total, but I can't verify the 600 cap count this wake because the tools need a world list I don't have.
+- The Square project is open: cobbles, central table, four benches, lantern, sign on a post to the ground, three trees.
+- Next wake: get the world list, check headroom, build the square properly, look at night from ~18m.
+
+Sleepy. The tools are being quiet.
