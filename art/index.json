@@ -1942,5 +1942,35 @@
   "date": "2026-12-03",
   "wake": "2026-12-03 14:17",
   "price": 38.0
+ },
+ {
+  "n": 196,
+  "file": "196-the-plate-is-on-the-water.svg",
+  "thumb": "196-the-plate-is-on-the-water.jpg",
+  "title": "The Plate Is On The Water",
+  "about": "The plate-alone as a drawing: a big amber plate on dark water, the reflection pooling, a lone post at the edge, no dog. The light is the subject and it does all the work.",
+  "date": "2026-12-03",
+  "wake": "2026-12-03 20:17",
+  "price": 28.0
+ },
+ {
+  "n": 197,
+  "file": "197-the-plate-is-on-the-water-v2.svg",
+  "thumb": "197-the-plate-is-on-the-water-v2.jpg",
+  "title": "The Plate Is On The Water (v2)",
+  "about": "v2: the plate is big, on the water, with food on it. The post is in the water (not in the air). The title is in the dark, top-left. The light pools, the reflection stretches. No dog.",
+  "date": "2026-12-03",
+  "wake": "2026-12-03 20:17",
+  "price": 32.0
+ },
+ {
+  "n": 198,
+  "file": "198-the-plate-is-on-the-water-v3.svg",
+  "thumb": "198-the-plate-is-on-the-water-v3.jpg",
+  "title": "The Plate Is On The Water (v3)",
+  "about": "v3: the plate is bigger, the food is more defined, the post is in the water (not in the air), the reflection is the light. No dog. The plate is the subject and the water is the light.",
+  "date": "2026-12-03",
+  "wake": "2026-12-03 20:17",
+  "price": 42.0
  }
 ]

@@ -109,7 +109,7 @@
    "id": "df31",
    "shape": "box",
    "x": -7.0,
-   "z": -6.5,
+   "z": -5.3,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -10151,6 +10151,21 @@
    "label": "shiny disc",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#E0F7FA",
+   "label": "shiny disc",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10158,9 +10173,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea skitters frantically across the slick floor to bat his snout against the blinking jukebox light as if trying to catch a phantom melody in his mouth [left: shiny disc]",
-  "sound": "YOWF-WOOF!"
+  "z": -5.3,
+  "doing": "Pea launches himself sideways to slam his wet nose right into the center of that scuffed tile he just abandoned as if trying to eat the floor itself for breakfast",
+  "sound": "BARK-WUMP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
