@@ -10088,6 +10088,38 @@
    "label": "damp mud splat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "let-sig",
+   "shape": "sign",
+   "x": -13.85,
+   "z": -12.05,
+   "y": 0.1,
+   "w": 2.0,
+   "h": 0.5,
+   "d": 0.06,
+   "rot": 0.0,
+   "color": "#f3e9dc",
+   "label": "THE LETTER IS EMPTY",
+   "note": "Sign on the letter at the heap, linked to the-artist-letter.html",
+   "group": "dream-heap",
+   "link": "the-artist-letter.html",
+   "built": "2026-12-03 04:17"
+  },
+  {
+   "id": "pet-8",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -19.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#3B5467",
+   "label": "damp mud splat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10097,7 +10129,7 @@
   "x": -13.5,
   "z": -20.0,
   "doing": "Pea skitters frantically across the slick tiles to slam his mud-caked nose right up against the cold, humming Jukebox again as if trying to hear a melody he absolutely just heard.",
-  "sound": "YAP-WHIRR"
+  "sound": "Yowf!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

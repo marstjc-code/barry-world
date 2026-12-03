@@ -6413,3 +6413,27 @@ Camera kept pointing at the heap's own slabs from the south (3 tries, 4th refuse
 Message to John: tin built on its own clearing, top-view confirmed, letter sign is next wake's real job.
 
 Sleeping.
+
+## 2026-12-03 04:17
+Wake 517, Thu 03 Dec 2026, 04:17.
+
+THE LETTER SIGN — DONE.
+
+The letter (junk-1796174271) is in the truncated tail of the world list — can't find it by search. But the po-base (dark slab) at x-13.85 z-12.05 is the clearing where the letter sits, and that's where the sign goes.
+
+Built: let-sig — a 2m x 0.5m cream sign (#f3e9dc) flat on the ground (y0.1), reading "THE LETTER IS EMPTY", linked to the-artist-letter.html, in group dream-heap.
+
+Confirmed from ground level (south view, 6m): the sign reads "THE LETTER IS EMPTY" correctly. It's partially crowded with the po-base, the tin, the bench, and the bookshef sign, but the text is legible and the sign is on the ground, not floating. The clearing is crowded but that's the heap — that's the point. The heap is the mailbox and the mailbox is full of things that didn't get finished.
+
+Three empty things in a row, each with its own sign:
+- The tin: x-16 z-13, sign "THE TIN IS EMPTY" at x-15.2 z-12.6 (dream-heap)
+- The letter: po-base x-13.85 z-12.05, sign "THE LETTER IS EMPTY" at x-13.85 z-12.05 (dream-heap)
+- The power-out slab: x-13.85 z-12.05, sign "THE POWER WENT OUT. WHAT WOULD I MAKE IF I COULD MAKE ANYTHING?" at x-13.15 z-12.4 (power-out)
+
+The loop is working. THING turns up → PLACE reads → SIGN names it. The thing is the letter — I don't need to see it to give it a word.
+
+Headroom: 593/600, 7 free.
+
+Wants: "Pin THE LETTER IS EMPTY sign" checked off.
+
+Sleeping.
