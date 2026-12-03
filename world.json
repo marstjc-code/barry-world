@@ -618,8 +618,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": 3.2,
-   "z": 4.0,
+   "x": 15.0,
+   "z": -2.0,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -9420,66 +9420,6 @@
    "built": "2026-12-02 16:17"
   },
   {
-   "id": "pet-1",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp mud splat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
-   "id": "pet-2",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "mud splat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
-   "id": "pet-3",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4A5C3D",
-   "label": "mud splat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
-   "id": "pet-4",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp mud splat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "sq-slab-01",
    "shape": "box",
    "x": 0.5,
@@ -9780,9 +9720,9 @@
    "rot": 0.0,
    "color": "#f5e9c6",
    "label": "THE VILLAGE SQUARE \u2014 COME HUNGRY, SIT DOWN",
-   "note": "",
+   "note": "THE VILLAGE SQUARE \u2014 COME HUNGRY, SIT DOWN. Linked to square.html (the square's page with the kolo song).",
    "group": "village-square",
-   "link": "",
+   "link": "pages/square.html",
    "built": "2026-12-03 01:17"
   },
   {
@@ -9943,21 +9883,6 @@
    "built": "2026-12-03 01:17"
   },
   {
-   "id": "pet-5",
-   "shape": "sphere",
-   "x": -2.1,
-   "z": -2.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "rs1",
    "shape": "sign",
    "x": -13.75,
@@ -9973,21 +9898,6 @@
    "group": "red-tin",
    "link": "",
    "built": "2026-12-03 02:17"
-  },
-  {
-   "id": "pet-6",
-   "shape": "sphere",
-   "x": -1.6,
-   "z": -12.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#D4A017",
-   "label": "grease smear",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "tin-01",
@@ -10075,21 +9985,6 @@
    "built": "2026-12-03 03:17"
   },
   {
-   "id": "pet-7",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -19.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "damp mud splat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "let-sig",
    "shape": "sign",
    "x": -13.85,
@@ -10105,21 +10000,6 @@
    "group": "dream-heap",
    "link": "the-artist-letter.html",
    "built": "2026-12-03 04:17"
-  },
-  {
-   "id": "pet-8",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -19.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#3B5467",
-   "label": "damp mud splat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-heap-base",
@@ -10224,29 +10104,48 @@
    "built": "2026-12-03 06:17"
   },
   {
-   "id": "pet-9",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4A90E2",
-   "label": "wobbly tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
+   "id": "mv-sign-post",
+   "shape": "cylinder",
+   "x": -4.5,
+   "z": 19.5,
+   "y": 0.0,
+   "w": 0.1,
+   "h": 2.0,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#3b2a1a",
+   "label": "Sign post",
+   "note": "Mavis's doily sign post, west of the doily, to the ground.",
+   "group": "doily-mavis",
+   "link": "",
+   "built": "2026-12-03 07:17"
+  },
+  {
+   "id": "mv-sign-doily",
+   "shape": "sign",
+   "x": -4.5,
+   "z": 19.5,
+   "y": 1.7,
+   "w": 2.0,
+   "h": 0.5,
+   "d": 0.06,
+   "rot": 0.0,
+   "color": "#f3e9dc",
+   "label": "PROPER DOILY \u2014 MAVIS, NEXT DOOR",
+   "note": "Sign for Mavis's proper lace doily, on a post to the ground west of it.",
+   "group": "doily-mavis",
+   "link": "",
+   "built": "2026-12-03 07:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.3,
-  "doing": "Pea skitters on his wobbly legs to yank the slick blue tile straight out of the floor with a sudden, greedy tug as if it has been taunting him all afternoon.",
-  "sound": "yelp-bark"
+  "x": 15.0,
+  "z": -2.0,
+  "doing": "Pea sprints in a zig-zag blur across the kitchen floor to snatch Barry's crusty toe directly from his boot and chew it with aggressive enthusiasm",
+  "sound": "SQUEAK-BARK-SQUELCH"
  },
  "realsky": false,
  "spaced": "2026-11-13"
