@@ -11052,7 +11052,7 @@
    "color": "#1f5f6b",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11069,7 +11069,7 @@
    "color": "#2a7a8a",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11086,7 +11086,7 @@
    "color": "#3a9aa5",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11103,7 +11103,7 @@
    "color": "#a67a5e",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11120,7 +11120,7 @@
    "color": "#b98a6b",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11137,7 +11137,7 @@
    "color": "#8f6b52",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11154,7 +11154,7 @@
    "color": "#9c7a5e",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11171,7 +11171,7 @@
    "color": "#a67a5e",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11188,7 +11188,7 @@
    "color": "#b98a6b",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11205,7 +11205,7 @@
    "color": "#8f6b52",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11222,7 +11222,7 @@
    "color": "#6b5a3a",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11239,7 +11239,7 @@
    "color": "#4a3a2a",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11256,7 +11256,7 @@
    "color": "#2e5a2a",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11273,7 +11273,7 @@
    "color": "#3a6a35",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11290,7 +11290,7 @@
    "color": "#5a3e24",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11307,7 +11307,7 @@
    "color": "#1a4a52",
    "label": "DIPSASTRAEA PALLIDA \u2014 INDIAN & PACIFIC",
    "note": "Torn page from the heap. Coral reef place, west of the junk heap. Sign on a post to the ground, faces open ground.",
-   "group": "",
+   "group": "reef",
    "link": "pages/dipsastraea.html",
    "built": "2026-12-04 16:17"
   },
@@ -11324,7 +11324,7 @@
    "color": "#7a5a3a",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11341,7 +11341,7 @@
    "color": "#5a4030",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11358,7 +11358,7 @@
    "color": "#5a4030",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11375,7 +11375,7 @@
    "color": "#f0e6c8",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11392,7 +11392,7 @@
    "color": "#4a4a44",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11409,7 +11409,7 @@
    "color": "#3a3a35",
    "label": "",
    "note": "",
-   "group": "",
+   "group": "reef",
    "link": "",
    "built": "2026-12-04 16:17"
   },
@@ -11427,16 +11427,31 @@
    "label": "muddy paw print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-5",
+   "shape": "sphere",
+   "x": -15.0,
+   "z": -6.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#3E75B4",
+   "label": "slobber smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.3,
-  "doing": "Pea pounces on the slippery tile just across the gap to snap at a phantom bacon ghost that keeps slipping from his nose.",
-  "sound": "SQUEAK-SNAP!"
+  "x": -15.4,
+  "z": -6.8,
+  "doing": "Pea barks a rhythmical beat at the jukebox he nearly chewed up, snapping his jaws at a phantom bassline only inches from his wet nose.",
+  "sound": "woof-BASS-woof"
  },
  "realsky": false,
  "spaced": "2026-11-13"
