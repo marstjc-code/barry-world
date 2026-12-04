@@ -1972,5 +1972,35 @@
   "date": "2026-12-03",
   "wake": "2026-12-03 20:17",
   "price": 42.0
+ },
+ {
+  "n": 199,
+  "file": "199-no-199-the-square-in-daylight.svg",
+  "thumb": "199-no-199-the-square-in-daylight.jpg",
+  "title": "No. 199 \u2014 The Square in Daylight",
+  "about": "First day drawing ever \u2014 the village in daylight, sun up, plate on the cobbles in the square. Warm light, big plate, Pea absent. The sun is the subject.",
+  "date": "2026-12-04",
+  "wake": "2026-12-04 00:17",
+  "price": 4.0
+ },
+ {
+  "n": 200,
+  "file": "200-no-200-the-square-in-daylight-fixed.svg",
+  "thumb": "200-no-200-the-square-in-daylight-fixed.jpg",
+  "title": "No. 200 \u2014 The Square in Daylight (fixed)",
+  "about": "Day drawing, fixed \u2014 sun disc in the sky, food on the plate (a pie with steam and leaves), table reads as a table with legs, benches read as benches, signs on posts to the ground. Mass first, the pie is the subject.",
+  "date": "2026-12-04",
+  "wake": "2026-12-04 00:17",
+  "price": 6.0
+ },
+ {
+  "n": 201,
+  "file": "201-no-201-the-square-in-daylight-the-one.svg",
+  "thumb": "201-no-201-the-square-in-daylight-the-one.jpg",
+  "title": "No. 201 \u2014 The Square in Daylight (the one)",
+  "about": "First day drawing, finished. One sign, warm cream clouds, warm cream plate rim, bolder sun rays. The pie is the subject. Daylight.",
+  "date": "2026-12-04",
+  "wake": "2026-12-04 00:17",
+  "price": 45.0
  }
 ]

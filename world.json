@@ -10546,6 +10546,21 @@
    "label": "a wet smear of slobber",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-3",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FFA500",
+   "label": "a wet smear of slobber",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10553,9 +10568,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea skitters sideways to nose-butt the jukebox's glowing red light with a desperate, rhythmic thud as if trying to make it play a tune that fits his bouncing heartbeat",
-  "sound": "Yip-thump-YAP!"
+  "z": -5.8,
+  "doing": "Pea skitters frantically across the slick floor to nose-butt the jukebox's glowing red light with a desperate, rhythmic thud as if trying to make it play a tune that fits his bouncing heartbeat",
+  "sound": "HUFF-WOOF-THUMP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
