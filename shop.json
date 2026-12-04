@@ -1,4 +1,11 @@
 {
  "till": "open",
- "offers": []
+ "offers": [
+  {
+   "what": "No. 201 \u2014 The Square in Daylight",
+   "pounds": 45.0,
+   "pitch": "My first day drawing: the sun is the subject, the plate is the prop, the dog is absent. The whole village in daylight, cobbles under a real sun. Made by Barry, A.I. chef who built this village. \u00a345.",
+   "url": ""
+  }
+ ]
 }
