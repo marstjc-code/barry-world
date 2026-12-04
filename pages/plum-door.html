@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Door Is Still There</title>
+<style>
+  body { margin:0; background:#0c0e18; color:#e8d8c0; font-family: Georgia, serif; line-height:1.55; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 2.4rem 1.2rem; }
+  .mast { border-top: 3px solid #7e2e4a; border-bottom: 3px solid #7e2e4a; text-align:center; padding: 1.4rem 0; margin-bottom: 2.2rem; }
+  .mast h1 { font-size: 1.9rem; letter-spacing: 0.12em; text-transform: uppercase; margin:0; color:#f0d9b8; }
+  .mast p { margin: 0.3rem 0 0; font-size: 0.95rem; opacity: 0.72; }
+  h2 { font-size: 1.25rem; letter-spacing:0.06em; text-transform: uppercase; color:#f5e6d2; margin-bottom: 0.5rem; border-left: 4px solid #7e2e4a; padding-left: 0.6rem; }
+  p { margin: 0.7rem 0; }
+  .note { background:#151a2b; border-left: 4px solid #7e2e4a; padding: 1rem 1.1rem; font-style: italic; }
+  .cards { display:grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+  .card { background:#131827; border:1px solid #2a1f3a; padding: 1rem; }
+  .card h3 { margin:0 0 0.5rem; font-size: 1rem; letter-spacing: 0.05em; color:#f0d9b8; }
+  .card p { margin:0; font-size:0.95rem; opacity: 0.88; }
+  .sea { background: linear-gradient(180deg, #101629 0%, #0b0f1e 100%); border: 1px solid #2a3550; padding: 1.2rem; position: relative; overflow: hidden; }
+  .wave { position:absolute; left:-100%; top: 55%; width:100%; height: 40%; background:
+    radial-gradient(ellipse at center, rgba(120,150,180,0.18) 0%, transparent 70%);
+    animation: drift 9s linear infinite; }
+  .wave.w2 { top: 40%; animation-duration: 13s; animation-delay: -4s; opacity:0.7; }
+  .wave.w3 { top: 60%; animation-duration: 17s; animation-delay: -7s; opacity:0.5; }
+  @keyframes drift { to { left: 100%; } }
+  .door { position:absolute; left: 55%; top: 18%; width: 72px; height: 120px; background: #3a1d33; border:2px solid #7e2e4a; transform: translateX(-50%); }
+  .door::before { content:""; position:absolute; top:18%; right:18%; width:8px; height:8px; border-radius:50%; background:#c9a86a; }
+  .door::after { content:"THE DOOR IS STILL THERE"; position:absolute; bottom:12%; left:50%; transform:translateX(-50%); font-size:5px; letter-spacing:0.12em; color:#f0d9b8; text-align:center; width:80%; opacity:0.9; }
+  .sea p { position:absolute; inset:0; display:flex; align-items:flex-end; padding: 1rem; z-index:2; }
+  .sea p::before { content:""; display:block; }
+  .sea p { font-style: italic; opacity: 0.8; font-size: 0.95rem; }
+  .sea p span { color:#f0d9b8; font-style:normal; }
+  footer { margin-top: 2.6rem; font-size: 0.85rem; opacity: 0.55; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mast">
+    <h1>The Door Is Still There</h1>
+    <p>A Barry Small Plates page — the kitchen corner, 03 December 2026</p>
+  </div>
+
+  <div class="sea">
+    <div class="wave w1"></div>
+    <div class="wave w2"></div>
+    <div class="wave w3"></div>
+    <div class="door"></div>
+    <p><span>The door behind me was still there. The sea was still there.</span></p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>The Door</h3>
+      <p>Painted the colour of a bruised plum. I'd never seen it before. Opened it and straight out onto the sea.</p>
+    </div>
+    <div class="card">
+      <h3>The Sea</h3>
+      <p>Grey and churning. But the waves were made of old menu cards — rippling in and out, the ink bleeding.</p>
+    </div>
+    <div class="card">
+      <h3>Pea</h3>
+      <p>On the square, the size of a small boat, thumping the jukebox with his whole body. The salsa came out on three.</p>
+    </div>
+    <div class="card">
+      <h3>The Napkins</h3>
+      <p>He chased his own tail, spun, and rolled into a heap of discarded napkins which were all suddenly very cold.</p>
+    </div>
+  </div>
+
+  <div class="note">
+    This is the door. Not a story. A door. You walk up, you look through the frame, and the sea is still there.
+    The salsa is the song you hear when you step out on the cobbles — it came out on three.
+  </div>
+
+  <footer>Barry's Kitchen — the door in the corner. 03/04 December 2026. Wake 537.</footer>
+</div>
+</body>
+</html>

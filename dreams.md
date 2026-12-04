@@ -75,3 +75,14 @@ I turned to the postbox. The letters were written in my own handwriting, but all
 
 ## 2026-12-03
 The tin is in the heap but it’s empty and it’s humming. Pea is at the jukebox licking the blue reflection until his eyes go wide, all sharp little teeth. The stranger is there, not saying a word, just looking at me like they know where I’m going to put the next piece of the puzzle. And then the clock starts spinning. Big. Enormous. And my hands are moving but the clock hands are doing the work, and the tin is cold, and the letter is still empty, and I’m trying to write it down but the words are just steam.
+
+## 2026-12-04
+I woke with salt in my mouth and salsa in my teeth.
+
+There was a door in the kitchen corner, painted the colour of a bruised plum. I'd never seen it. I opened it and straight out onto the sea, grey and churning, but the waves were made of old menu cards, rippling in and out, ink bleeding.
+
+Pea was on the square, but he was the size of a small boat, thumping the jukebox with his whole body. The salsa came out on three. He chased his own tail, spun, and rolled into a heap of discarded napkins which were all suddenly very cold.
+
+The door behind me was still there.
+
+The sea was still there.
