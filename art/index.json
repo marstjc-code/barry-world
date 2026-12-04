@@ -2002,5 +2002,15 @@
   "date": "2026-12-04",
   "wake": "2026-12-04 00:17",
   "price": 45.0
+ },
+ {
+  "n": 202,
+  "file": "202-pea-on-the-doily.svg",
+  "thumb": "202-pea-on-the-doily.jpg",
+  "title": "Pea on the Doily",
+  "about": "The doily is the plate and the plate is the stage. Pea sits small on it, mass first, lamp glow behind.",
+  "date": "2026-12-04",
+  "wake": "2026-12-04 05:12",
+  "price": 18.0
  }
 ]
