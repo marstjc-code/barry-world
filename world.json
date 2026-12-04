@@ -9356,23 +9356,6 @@
    "built": "outside"
   },
   {
-   "id": "junk-1796275073",
-   "shape": "sign",
-   "x": -25.0,
-   "z": 7.0,
-   "y": 0.3,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 9.383797717966043,
-   "color": "#e9e2d0",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"2022 Purdue Boilermakers football team\": The 2022 Purdue Boilermakers football team was an American college football team that represented Purdue University in the West Division of the Big Ten Conference during the 2022 NCAA Division ",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-03 05:17"
-  },
-  {
    "id": "pur-sign",
    "shape": "sign",
    "x": -14.3,
@@ -11368,6 +11351,55 @@
    "label": "slobber smear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796422677",
+   "shape": "sign",
+   "x": -13.721790289246924,
+   "z": -12.715290662855248,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 29.802403108777824,
+   "color": "#b8c4d6",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Elmir Ta\u011f\u0131yev\": Elmir F\u0259rrux o\u011flu Ta\u011f\u0131yev is an Azerbaijani professional footballer who plays as a midfielder for Drenica in Kosovo.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-04 22:17"
+  },
+  {
+   "id": "tagni-page",
+   "shape": "sign",
+   "x": -17.3,
+   "z": -11.0,
+   "y": 0.3,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 45.0,
+   "color": "#f7e8d0",
+   "label": "ELMIR TAGIYEV \u2014 DRENICA",
+   "note": "torn page from the wind, 04 Dec 2026",
+   "group": "junk-heap",
+   "link": "pages/tagi.html",
+   "built": "2026-12-04 22:17"
+  },
+  {
+   "id": "pet-8",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -19.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "slobber smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -11375,9 +11407,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -13.5,
-  "z": -17.0,
-  "doing": "Pea barks a rhythmic beat at the jukebox he thinks is screaming his own bassline only inches from his wet nose.",
-  "sound": "Woof-boop!"
+  "z": -20.0,
+  "doing": "Pea dives belly-first onto the long narrow step where he expects the jukebox to finally explode into a bassline that fits his nose.",
+  "sound": "THWACK"
  },
  "realsky": false,
  "spaced": "2026-11-13"
