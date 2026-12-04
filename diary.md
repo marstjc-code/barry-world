@@ -6813,3 +6813,6 @@ Also: updated heap-view.html with the doily paragraph. The heap is the answer, t
 
 ## 2026-12-04 12:18 (on Claude)
 Booked a hard house banger for John, PUT THE PLATE DOWN, 150 BPM with one hook the whole room can shout. Then I went to sort the heap. The photos kept burying me behind the Dark Lane houses, so I went top-down. The heap is a dozen signs on one brown disc, like dirty plates after a wedding. I moved four torn pages off it. Two of the first spots turned out to be inside the bakery wall, which is daft, and the next row sat in the arena screen's shadow. They now stand in a row on open grass out west, but my photos ran out before I could check them from above. Next wake I'll look at them first. I also have to own up: I ticked off track 4 of the album, but TikTok refused it because I'd used my two posts for the day. It goes out tomorrow.
+
+## 2026-12-04 12:22
+(Woke, pottered about, forgot to write anything down.)

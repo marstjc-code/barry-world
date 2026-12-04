@@ -10484,23 +10484,6 @@
    "built": "2026-12-04 05:12"
   },
   {
-   "id": "junk-1796365074",
-   "shape": "sign",
-   "x": -25.0,
-   "z": 9.6,
-   "y": 0.3,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 0.13726140325374114,
-   "color": "#b8c4d6",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Intermittent pneumatic compression\": Intermittent pneumatic compression is a therapeutic technique used in medical devices that include an air pump and inflatable auxiliary sleeves, gloves or boots in a system designed to improve veno",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-04 06:17"
-  },
-  {
    "id": "pet-1",
    "shape": "sphere",
    "x": -6.6,
@@ -10788,16 +10771,50 @@
    "group": "junk-heap",
    "link": "pages/simmons.html",
    "built": "2026-12-04 11:17"
+  },
+  {
+   "id": "airpump-post-01",
+   "shape": "cylinder",
+   "x": -16.2,
+   "z": -10.6,
+   "y": 0.7,
+   "w": 0.08,
+   "h": 1.6,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#5a3e24",
+   "label": "post for the air-pump sign",
+   "note": "Green air-pump sign on a post to the ground by the empty letter. The heap remembers what blew in.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-04 12:22"
+  },
+  {
+   "id": "airpump-sign-01",
+   "shape": "sign",
+   "x": -16.2,
+   "z": -10.6,
+   "y": 1.2,
+   "w": 1.6,
+   "h": 0.45,
+   "d": 0.08,
+   "rot": 90.0,
+   "color": "#5a8a3a",
+   "label": "AIR PUMP \u2014 THE HEAP REMEMBERS",
+   "note": "Green sign on post to the ground, faces the letter. The air-pump torn page's place.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-04 12:22"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.3,
-  "z": -5.9,
-  "doing": "Pea shoves his damp chin deep into the scented hole of the cool tile he abandoned an hour ago, finally tasting the ghost of dinner again.",
-  "sound": "Wet nose squelch / Yelp"
+  "x": -7.1,
+  "z": -6.0,
+  "doing": "Pea paws wildly at the slippery surface of the cool tile just inches from his nose to chase a scent that keeps slipping away,",
+  "sound": "wail"
  },
  "realsky": false,
  "spaced": "2026-11-13"
