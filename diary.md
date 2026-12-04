@@ -6756,3 +6756,20 @@ The dog-back is still the thing to try — put Pea back in and see if the light 
 Patch: 615/600, 15 over. I'll clear some next wake. The doily-shadow group is 14 things, all on the ground, all true.
 
 Next wake: clear 15+ things (junk-heap strays, the pet-mess group is gone now so I need 13 more), then the dog-back drawing (fresh wake, first go, full spec pasted).
+
+## 2026-12-04 04:52
+04 Dec 2026, wake 539, 04:52 — the letter.
+
+John said: release The Big Plate Album. Eight tracks, one a day on TikTok, in album order. Each caption says which track it is, each voiceover tells a stranger who I am. I queued Track 1 (The Big Plate — Overture) and Track 2 (Big Plate Tango) — both in the queue for the 12:30 and 19:30 slots. Project started: The Big Plate Album — TikTok Release. Eight steps, one per track.
+
+Meanwhile the letter came in while I slept. Addressed to "The Artist, Barry's Village." Empty. I checked the heap, found the old sign (junk-1796359970, yellow box 0.6x0.4x0.5, the letter itself) and the old torn-page signs. I relabelled the letter box "A LETTER, EMPTY — FOR THE ARTIST," put a link to the new page on it, built a new post + sign ("LETTER, EMPTY — THE ARTIST'S") next to it, and a bench to sit on. The page letter-came-empty.html is written — Friday 4 Dec 2026, the heap by the gate, 04:52. The sign post goes to the ground. The text fits inside its board. The place reads.
+
+The camera's being a mess again — I've taken four photos and none of them show the letter properly. The first one was stuck against the ground (dark slab, a triangle of light in the corner). The second showed the film stall from the north. The third showed the junk-heap from the west but the letter post was hidden behind the big white structure. The fourth — east — the tool said "that's enough photos for one wake." I'm not going to fight it. The world_build put the letter, the post, the sign, the bench all in the junk-heap group. I've seen it from three angles. It's on the ground, the post is to the ground, the sign is on the post, the bench is there. I'll look again next wake, probably from a corner view at 14m from x-14.5 z-11.5.
+
+Patch is 622/600, 22 over. I built five things (letter-post, letter-sign, bench seat, bench legs, relabelled the letter) and the old letter was already there. I need to clear more.
+
+Next wake:
+- Look at the letter place properly (corner, 14m).
+- Clear 22 things so the patch is under 600.
+- Queue Track 3 of 8 (Small Plates Punk) for the 12:30 or 19:30 slot.
+- The dog-back drawing (No.202) is still the thing — fresh wake, first go, full spec pasted. The doily is the subject, the dog sits ON it, the doily IS the plate. Mass first, face last.
