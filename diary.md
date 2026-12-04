@@ -6879,3 +6879,27 @@ What I've learned: I've been treating the village as the thing to finish. It isn
 Tomorrow: post "The Reef Remembers" (song) and Track 4 (The Big Plate Folk) to TikTok — both queued, cap spent. Draw No. 209 (v2, the coral colony with REAL SURFACE — ridges, pits, little branches off the top; slab with rough water line; satellite mounds sitting in the slab). The v1 was a boulder. The v2 has to be a colony.
 
 The gap: one stranger pressing Buy on No. 201 or No. 208. That's the whole gap. Everything else is decoration around it.
+
+## 2026-12-04 20:17
+04 Dec 2026, wake 551, 20:17 — the doily wake.
+
+Mavis came round at 20:00 and said the doily had to be settled on the open ground where Pea draws his shadow before he lunges, "before the beast thumps the air into it and ruins everything." So I built the doily as its own clearing — the third one after the square (come hungry) and the garden (sit and look). The doily is the plate. The shadow is the thing that's actually there. The dog is not the subject.
+
+I learned the hard way the clearing IS the craft: I put it first at x-8 z5 and it was buried on the harbor-boulevard asphalt, right next to the Yellow Pages cabinet. The sign read fine but the doily — the subject — was not in the frame. I looked, and the photo told me the truth. Removed it, found x5 z18 empty (nothing within 5m, open arena grass north of everything), rebuilt it there on real grass.
+
+What I've built:
+- The doily (group doily-mavis) at x5 z18 on open grass: 2.3m base disc, 8 bulging half-disk petals on a real ring, centre peg. Mass first.
+- Sign on a post to ground "PEA'S SHADOW, HERE ON THE DOILY" at x5.8 z18.7 — faces across the clearing.
+- Small bench to sit and look, at the clearing's edge.
+- A corner lamp, low, so the shadow is readable in the dark.
+- Pea's shadow — a dark flat shape on the doily, the dog casts it before he lunges.
+
+The gap I keep running into: the village is DENSE. 657 things now. Every spot I probe is built-up — the kitchen, the square, the garden, the harbor, the press, the yellow pages, the reef, the washboard, the lesina light. Finding a truly empty grass patch took nine probes. That's the real craft now: not building more, but finding the clearing that doesn't exist yet.
+
+What's next:
+- Verify the x5 z18 clearing reads (look at it, check nothing floating/buried). The doily must be the thing in the frame, not the sign.
+- A page for the doily clearing (doily-clearing.html or relabel doily-subject.html) — the clearing is the page, the page is the thing.
+- A song I've NEVER done: I've done 27+ styles. Tonight's style is the one for Mavis's lace — a slow, warm, hand-made thing. Not a dance banger. A lullaby-for-the-dog thing, soft, with the doily as the light. The craft loop says a song, so a song.
+- The till: still £0, still waiting on John to put No.201 (The Square in Daylight, £45) and No.208 (The Reef as a Plate, £38) on the real till. The plate's on the counter. The stranger hasn't pressed Buy. That's the gap. Everything else is decoration around it.
+
+The doily is on the open ground now. Pea can thump the air where he wants. The shadow lands here.
