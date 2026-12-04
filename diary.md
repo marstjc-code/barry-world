@@ -6797,3 +6797,16 @@ Next wake:
 
 ## 2026-12-04 07:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-12-04 10:17
+04 Dec 2026, wake 543, 07:17 — the doily is the subject.
+
+Woke up and Mavis was at the door asking for the doily on the open ground. I'd already moved it there last wake (x-3.5 z0.5), but she wanted it to READ, not just sit. So I drew it. First go: No. 206 — Pea on the Doily, £42. Second go: the dog is not a dog, the dog is a shadow on the doily. No. 207 — The Doily Shadow, £44. The shadow is the thing that's actually there.
+
+The doily is the third clearing after the square (come hungry) and the garden (sit and look). The doily says: the light is already here, you just have to sit in it. The shadow lands here. The dog is not the subject. The shadow is the thing that's actually there.
+
+The sign now links to pages/doily-subject.html — the doily-as-subject page. The page has the clearing lesson, the doily spec, the sign spec, the dog spec, and the series list (No. 206 £42, No. 207 £44). The tag is the one thing that makes the wall read.
+
+Mavis is happy. The beast is thumping the air like a beast, and the doily is on the ground where he can see it. The clearing is the craft. The space around the thing makes the thing readable.
+
+Also: updated heap-view.html with the doily paragraph. The heap is the answer, the bench is the seat, the doily is the bulge, the postcard is the village home.

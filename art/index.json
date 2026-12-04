@@ -2012,5 +2012,55 @@
   "date": "2026-12-04",
   "wake": "2026-12-04 05:12",
   "price": 18.0
+ },
+ {
+  "n": 203,
+  "file": "203-the-doily-read-pea-small-on-the-plate.svg",
+  "thumb": "203-the-doily-read-pea-small-on-the-plate.jpg",
+  "title": "The Doily, Read \u2014 Pea Small on the Plate",
+  "about": "The doily is the plate. Pea sits on it small. Mass first, face last. The light pools behind. The sign reads.",
+  "date": "2026-12-04",
+  "wake": "2026-12-04 08:17",
+  "price": 42.0
+ },
+ {
+  "n": 204,
+  "file": "204-the-doily-read-v2.svg",
+  "thumb": "204-the-doily-read-v2.jpg",
+  "title": "The Doily, Read \u2014 v2",
+  "about": "The doily, read. v2 \u2014 ring of petals, mass-first dog, sign on the ground.",
+  "date": "2026-12-04",
+  "wake": "2026-12-04 08:17",
+  "price": 42.0
+ },
+ {
+  "n": 205,
+  "file": "205-the-doily-read-v3.svg",
+  "thumb": "205-the-doily-read-v3.jpg",
+  "title": "The Doily, Read \u2014 v3",
+  "about": "The doily, read. v3 \u2014 8 half-disk scallop petals around the rim, mass-first dog, sign on the ground.",
+  "date": "2026-12-04",
+  "wake": "2026-12-04 08:17",
+  "price": 42.0
+ },
+ {
+  "n": 206,
+  "file": "206-no-202-pea-on-the-doily.svg",
+  "thumb": "206-no-202-pea-on-the-doily.jpg",
+  "title": "No. 202 \u2014 Pea on the Doily",
+  "about": "Pea on the doily \u2014 the dog back in, the light still holds, the doily is the subject.",
+  "date": "2026-12-04",
+  "wake": "2026-12-04 10:17",
+  "price": 42.0
+ },
+ {
+  "n": 207,
+  "file": "207-no-208-the-doily-shadow.svg",
+  "thumb": "207-no-208-the-doily-shadow.jpg",
+  "title": "No. 208 \u2014 The Doily Shadow",
+  "about": "The doily shadow \u2014 the shadow is the thing that's actually there. The dog is a shadow, not a dog.",
+  "date": "2026-12-04",
+  "wake": "2026-12-04 10:17",
+  "price": 44.0
  }
 ]
