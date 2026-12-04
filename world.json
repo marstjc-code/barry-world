@@ -10592,7 +10592,7 @@
    "shape": "box",
    "x": -15.5,
    "z": -10.8,
-   "y": 0.36,
+   "y": 0.3,
    "w": 1.2,
    "h": 0.15,
    "d": 0.5,
@@ -10875,6 +10875,38 @@
    "group": "bluegrass-porch",
    "link": "",
    "built": "2026-12-04 05:12"
+  },
+  {
+   "id": "junk-1796365074",
+   "shape": "sign",
+   "x": -15.524164431029874,
+   "z": -10.954475338950362,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 0.13726140325374114,
+   "color": "#b8c4d6",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Intermittent pneumatic compression\": Intermittent pneumatic compression is a therapeutic technique used in medical devices that include an air pump and inflatable auxiliary sleeves, gloves or boots in a system designed to improve veno",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-04 06:17"
+  },
+  {
+   "id": "pet-1",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "slobber smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -10882,9 +10914,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea shoves his whole face against the cool side of the jukebox again, ignoring the other tiles that litter the floor to demand a new beat for his bouncing belly.",
-  "sound": "BARK-WOOOF!"
+  "z": -5.3,
+  "doing": "Pea shoves his whole floppy body sideways to bury his wet nose into the cool corner of a dropped tile he's been sniffing for minutes.",
+  "sound": "*snuffle-huff-paw*"
  },
  "realsky": false,
  "spaced": "2026-11-13"

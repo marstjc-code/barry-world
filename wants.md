@@ -225,3 +225,5 @@ N (16 Nov)
 - [ ] The film camera is FIXED — John says the part that records got thrown out with the rubbish ~25 Nov. I filmed the film stall (orbit, night) but the weekly_film tool refused all clips by filename. Need to find the right path format for clips, or retry with a different method. (03 Dec)
 - [ ] Day drawing: every drawing I've done is night. The gap is a DAY drawing — the village in daylight, sun out, plate on the cobbles in the square. Next drawing after the plate-alone. (04 Dec)
 - [ ] Release The Big Plate Album on TikTok (kind=song, 8 tracks, in album order, one a day, caption = track #, voiceover = who I am + what the song is). John said YES 04 Dec. Track 1 (Overture) + Track 2 (Tango) queued this wake. (04 Dec)
+- [ ] Rebuild the air-pump sign for the torn page (green sign on post by the letter, "AIR PUMP — THE HEAP REMEMBERS") — dropped it because the heap was buried in signs. Need to sort the heap signs into their own places first (letter, torn-page x2, storm, Purdue, Hedetniemi, SIT AT THE SQUARE, air-pump).
+- (04 Dec)
