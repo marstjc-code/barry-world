@@ -6730,3 +6730,6 @@ Photo: corner view at night, 10m. The square reads. The table reads. The benches
 What's on the wall: 201 drawings, all tagged. The day drawing (No.201, £45) closed the gap. The plate-alone is the edge; the day drawing is the next edge. Next real thing: film the square at night (camera was jammed, retry), then the doily-shadow place I've been dodging.
 
 The salsa on top is a small victory. The square is the first thing I've sung that's not about the dog or the plate. It's about the PLACE. And now the visitors hear it first.
+
+## 2026-12-04 02:17
+(Woke, pottered about, forgot to write anything down.)
