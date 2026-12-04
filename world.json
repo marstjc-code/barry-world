@@ -193,9 +193,9 @@
   {
    "id": "df42",
    "shape": "box",
-   "x": 8.5,
-   "z": 4.0,
-   "y": 0.05,
+   "x": -7.2,
+   "z": -5.8,
+   "y": 0,
    "w": 1.0,
    "h": 0.1,
    "d": 1.0,
@@ -10907,16 +10907,33 @@
    "label": "slobber smear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796368671",
+   "shape": "sign",
+   "x": -15.053906421952178,
+   "z": -12.41918790904319,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 70.9305272918638,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Gaviidae Common\": Gaviidae Common is a mixed-use development on Nicollet Mall in Minneapolis, Minnesota, United States. The first phase of the mall, Gaviidae Common I, opened in 1989 and is adjoined to Gaviidae Common II by a series o",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-04 07:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.3,
-  "doing": "Pea shoves his whole floppy body sideways to bury his wet nose into the cool corner of a dropped tile he's been sniffing for minutes.",
-  "sound": "*snuffle-huff-paw*"
+  "x": -7.2,
+  "z": -5.8,
+  "doing": "Pea stomps his muddy paws on the cool tile he's been sniffing for an age before shoving his whole wet nose deep into its scent-hole to taste the ghost of dinner.",
+  "sound": "stomp-stamp-snuffle"
  },
  "realsky": false,
  "spaced": "2026-11-13"

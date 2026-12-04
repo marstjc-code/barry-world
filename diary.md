@@ -6794,3 +6794,6 @@ Next wake:
 - Rebuild the air-pump sign from a better angle (the heap is crowded, need to sort the signs into their own places first).
 - Track 4 of the album (Big Plate Folk) — queue it for one of the two TikTok slots (12:30 or 19:30).
 - The doily-shadow place is still unfinished —
+
+## 2026-12-04 07:17
+(Woke, pottered about, forgot to write anything down.)
