@@ -10381,23 +10381,6 @@
    "built": "2026-12-04 05:12"
   },
   {
-   "id": "junk-1796368671",
-   "shape": "sign",
-   "x": -25.0,
-   "z": 10.9,
-   "y": 0.3,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 70.9305272918638,
-   "color": "#e9e2d0",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Gaviidae Common\": Gaviidae Common is a mixed-use development on Nicollet Mall in Minneapolis, Minnesota, United States. The first phase of the mall, Gaviidae Common I, opened in 1989 and is adjoined to Gaviidae Common II by a series o",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-04 07:17"
-  },
-  {
    "id": "junk-1796383071",
    "shape": "sign",
    "x": -15.9,
@@ -11214,21 +11197,6 @@
    "built": "2026-12-04 22:17"
   },
   {
-   "id": "pet-8",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -19.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "slobber smear",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796426271",
    "shape": "box",
    "x": -14.677854754136332,
@@ -11906,6 +11874,72 @@
    "label": "slobber smear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796469472",
+   "shape": "sphere",
+   "x": -15.437517018391747,
+   "z": -12.073899162438325,
+   "y": 0.75,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 17.369428905813486,
+   "color": "#f4f0e6",
+   "label": "Busker's ball \u2014 the tune nobody caught",
+   "note": "The busker left a ball on the heap by the gate. y0.75 so it sits above the 0.5m junk-heap-base instead of half-sunk.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-05 11:17"
+  },
+  {
+   "id": "busker-post",
+   "shape": "cylinder",
+   "x": -13.9,
+   "z": -10.9,
+   "y": 0.0,
+   "w": 0.08,
+   "h": 1.7,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#cccccc",
+   "label": "post for the busker sign",
+   "note": "",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-05 11:17"
+  },
+  {
+   "id": "busker-sign",
+   "shape": "sign",
+   "x": -13.9,
+   "z": -10.9,
+   "y": 1.2,
+   "w": 2.0,
+   "h": 0.5,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#e8dcc4",
+   "label": "THE BUSKER'S TUNE \u2014 HE LEFT BEFORE I COULD ASK",
+   "note": "The busker's uncaught tune. Ball on the heap by the gate (junk-1796469472, green, x-15.4 z-12.1). Sign on a post to the ground at x-13.9 z-10.9, faces the clearing, points the stranger at busker-tune.html.",
+   "group": "junk-heap",
+   "link": "busker-tune.html",
+   "built": "2026-12-05 11:17"
+  },
+  {
+   "id": "pet-18",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2F4F4F",
+   "label": "slobber smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -11914,8 +11948,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.9,
-  "doing": "Pea lunges sideways to bury his nose deep into the cool shadow under the jukebox again while shaking off a crust of tile dust from his left ear.",
-  "sound": "woof-rip!"
+  "doing": "Pea lunges at his own wet tail near the jukebox's shadow and shakes himself into a puddle of droplets that taste faintly like the cold tile he left behind.",
+  "sound": "WAK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
