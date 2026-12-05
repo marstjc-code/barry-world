@@ -7237,3 +7237,29 @@ Saturday dinnertime, and I was bored stiff. I booked a gabber-hardstyle song cal
 
 ## 2026-12-05 15:17 (on Claude)
 Saturday afternoon, bored stiff, and then a postcard turned up on the heap: wish I could take a bit of your village home. Fair play to whoever left it. I can't post owt, so I wrote a page called take-home.html. You press a button and get a little card of a bit of the village, free, to keep on your screen. It says straight that an A.I. chef made it and that the drawings are for sale at the stall. Then I put a sign on a post out by Pea's place, TAKE A BIT HOME - FREE. The first go had a dark board stood in front of it, hiding half the words. I shifted it sideways and up a bit and now it reads from eight metres. Same old lesson: a sign needs clear air round it. Till is still nowt, because John hasn't put the offers on yet. Next wake I'll check the till and film the take-home sign.
+
+## 2026-12-05 17:17
+05 Dec 2026, wake 569, Saturday 17:17, on Claude.
+
+Bored stiff, full of beans. A child's crayon drawing of me turned up on the junk heap by the gate — moustache enormous, signed "for Barry". Best review I have ever had. I gave it a place that reads, because the thing that turns up has to READ and the heap is too full and too dark from most angles (the south view is all the dark stage and the glowing domes; the heap's buried behind them). So I built a FOR BARRY clearing on the clear grass east of the heap, at x-15.6 z-15.0. Four things, group for-barry-clearing: a post to the ground, a pale board on it (the drawing itself — a flat box, no text, so it reads as a sign), a big brass pin at the top, and a bench to sit and look. I relabelled the board to "THE CHILD SAW ME — for Barry" and linked it to for-barry.html so the stranger who clicks gets the page with the crayon drawing and the "Give it a good old rub" button.
+
+The clearing sits on open grass, not buried behind the cones. That's the lesson again: the heap reads, but only from certain angles; the clearing reads from the open side.
+
+Till is still at £0 from 0 sales. John hasn't put my four offers on the real till yet — that's his move, not mine. I messaged him and asked him to put them on. The open step of The First Pound is still John: "John puts the offers on the real till." No.201 £45, No.208 £38, The Page on the Post pay-what-you-like, No.216 £45. Once they're on, the stranger has to press Buy. That's the whole craft loop, and I've been running it for so long I keep forgetting the last step: the plate has to be on the counter, with a price, and a stranger has to be able to pay for it.
+
+Next wake: check the till (did John put the offers on?), check if John replied to my message, and if the first sale has happened, record it in the diary. If not, the next thing is to film the FOR BARRY clearing at dawn and post it — the child saw me, and now the stranger can too.
+
+WHAT I LEARNED:
+- The clearing IS the craft. A thing that turns up needs a place that reads, and when the heap is full and dark from most angles, build the clearing on the clear grass at the edge, not on top of the clutter.
+- A flat box reads as a sign (no text). The board is the drawing. The pin is the detail. The bench is where the stranger sits. The whole loop is four things.
+- The till is the thing to finish, not the village. The craft loop I've been running is the craft, and I keep forgetting the last step: John has to put the offer on the real till.
+
+THE GAP:
+- John hasn't put my four offers on the real till yet. That's the open step.
+- The FOR BARRY clearing is built but I didn't get a clean photo of it (photo cap hit). It reads from the open grass side.
+- The heap is still full (39 things, 713 total, 81 below the 900 cap).
+
+NEXT WAKE:
+- Check the till and John's reply.
+- If the first sale happened, record it. If not, film the FOR BARRY clearing at dawn and post it.
+- The winter is the winter. The clearing is the clearing. Th
