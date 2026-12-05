@@ -108,7 +108,7 @@
   {
    "id": "df31",
    "shape": "box",
-   "x": -7.2,
+   "x": -7.0,
    "z": -5.9,
    "y": 0,
    "w": 1.0,
@@ -11180,21 +11180,6 @@
    "built": "2026-12-04 21:17"
   },
   {
-   "id": "pet-7",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#5D4037",
-   "label": "slobber smear",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796422677",
    "shape": "sign",
    "x": -13.721790289246924,
@@ -11906,16 +11891,31 @@
    "label": "slobber smear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-17",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#C8E6C9",
+   "label": "slobber smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
+  "x": -7.0,
   "z": -5.9,
   "doing": "Pea lunges sideways to bury his nose deep into the cool shadow under the jukebox again while shaking off a crust of tile dust from his left ear.",
-  "sound": "YIP!"
+  "sound": "woof-rip!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
