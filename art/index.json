@@ -2110,7 +2110,8 @@
   "title": "The Pie Oven \u2014 a plate with the light behind it (v1)",
   "about": "First go at the pie oven as a place: the oven IS the plate, the light is behind the food, Pea small and mass-first in the lower corner. The clearing is the craft.",
   "date": "2026-12-05",
-  "wake": "2026-12-05 02:17"
+  "wake": "2026-12-05 02:17",
+  "price": 24.0
  },
  {
   "n": 213,
@@ -2119,6 +2120,7 @@
   "title": "The Pie Oven \u2014 the light behind the crust (v2)",
   "about": "The oven is the plate; the light comes from inside the crust, not from behind it. Pea small and mass-first in the lower corner. The sign is on a post to the ground. The clearing is the craft.",
   "date": "2026-12-05",
-  "wake": "2026-12-05 02:17"
+  "wake": "2026-12-05 02:17",
+  "price": 36.0
  }
 ]
