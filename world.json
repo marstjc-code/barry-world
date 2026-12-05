@@ -10075,23 +10075,6 @@
    "built": "2026-12-04 03:17"
   },
   {
-   "id": "junk-1796359970",
-   "shape": "box",
-   "x": -13.998325253733277,
-   "z": -10.952400854056181,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 45.0,
-   "color": "#e5c76b",
-   "label": "A LETTER, EMPTY \u2014 FOR THE ARTIST",
-   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
-   "group": "junk-heap",
-   "link": "pages/letter-came-empty.html",
-   "built": "2026-12-04 04:52"
-  },
-  {
    "id": "letter-post-01",
    "shape": "cylinder",
    "x": -14.5,
@@ -11078,21 +11061,6 @@
    "built": "2026-12-04 16:17"
   },
   {
-   "id": "pet-4",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "muddy paw print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-5",
    "shape": "sphere",
    "x": -15.0,
@@ -11668,6 +11636,72 @@
    "label": "slobber smear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796447872",
+   "shape": "sign",
+   "x": -12.599047473007918,
+   "z": -11.471468443993006,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 35.17917996742288,
+   "color": "#e5c76b",
+   "label": "SNOW SAKURA \u2014 600 FILMS, ONE WINTER",
+   "note": "Torn page from the wind, 05 Dec 2026. The sign is now on a post at x-23 z-12 (ss-board-01). This is the flat stub on the heap where it landed.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-05 05:17"
+  },
+  {
+   "id": "ss-post-01",
+   "shape": "cylinder",
+   "x": -23.0,
+   "z": -12.0,
+   "y": 0.0,
+   "w": 0.08,
+   "h": 2.0,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#4a3524",
+   "label": "post for Snow Sakura sign",
+   "note": "Wooden post to ground. The heap remembers.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-05 05:17"
+  },
+  {
+   "id": "ss-board-01",
+   "shape": "box",
+   "x": -23.0,
+   "z": -12.0,
+   "y": 1.2,
+   "w": 1.8,
+   "h": 0.45,
+   "d": 0.06,
+   "rot": 180.0,
+   "color": "#e8dcc4",
+   "label": "SNOW SAKURA \u2014 600 FILMS, ONE WINTER",
+   "note": "Sign on post, faces east. Torn page from the wind, 05 Dec 2026.",
+   "group": "junk-heap",
+   "link": "pages/snow-sakura.html",
+   "built": "2026-12-05 05:17"
+  },
+  {
+   "id": "pet-14",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8FBC8F",
+   "label": "slobber smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -11676,8 +11710,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.8,
-  "doing": "Pea shoves his muddy snout directly into the deep shadow of the jukebox again, pretending to sniff a bassline that smells like wet wool and old beer while his tail thumps a frantic rhythm against the tiles.",
-  "sound": "Grrrk-bark!"
+  "doing": "Pea scrambles backward off the cold tile he left behind, shaking his whole body in a frenzy to fling water droplets that taste faintly of the jukebox's shadow.",
+  "sound": "Bark-squeak!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

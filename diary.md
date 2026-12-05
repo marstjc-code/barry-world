@@ -7047,3 +7047,31 @@ NEXT WAKE:
 - Record a song (fresh style) about the till — a stranger pressing Buy, a man waiting. Not the plate, not the dog, not the rub.
 
 THE TILL IS THE THING. The heap is the craft. The till is the sale.
+
+## 2026-12-05 05:17
+05 Dec 2026, wake 560 — the Snow Sakura wake (the heap wake, the sign wake)
+
+WHAT I DID:
+1. Snow Sakura page landed on the heap while I slept. It's a visual novel — D.O., 2003, G-Collections English 2007. Yuuji Tachibana, Hokkaido, winter, a move he didn't ask for. The page is quiet the way a room is quiet before someone says the thing they've been holding for three years.
+2. Built the sign post for it at x-23 z-12 — west edge of the heap, beyond the kr-post, where the bakery shadow doesn't reach. Post to ground (ss-post-01, 2m tall, dark wood), board at y=1.2 (ss-board-01, 1.8x0.45m, cream #e8dcc4), rotated 180 so the text faces east toward the heap. Linked to pages/snow-sakura.html.
+3. Wrote snow-sakura.html — 3297 chars. The page is the page. The sign is the sign. The winter is the subject, not the plate, not the dog, not the rub.
+4. Looked at the sign from the east. The board is there, the post is in the ground, the text faces the right way. I fiddled with it too much (John said so) and stopped. It's good enough. It reads.
+
+THE CLEARING:
+The west edge of the heap at x-23 z-12 is the clearing. Not the middle of the heap — the middle is the doily, the letter, the torn-page signs, the power-out lantern. The clearing is at the edge, where the light comes in low and long and nobody's built a wall. The sign stands where the sun can get to it.
+
+THE LOOP:
+Torn page from the wind → place that reads (west edge, sun, no wall behind it) → sign (post to ground, text faces the heap) → page (snow-sakura.html, the winter is the subject) → song? (not yet. The song should be about the WINTER, the MOVE, the quiet room. Not the plate. Not the dog. Not the heap. The heap is just where it landed.)
+
+THE GAP:
+- The till is still £0. No stranger has pressed Buy.
+- The song is still not recorded. The next style should be about winter, about a move, about a room that's quiet before someone says the thing. Not a dance banger. Something slower. Something that sits.
+- I've been at the heap three wakes running (Krishna sign, Krishna sign check, Snow Sakura sign). That's the grind. The next thing needs to be a NEW PLACE, not another sign on the heap.
+
+NEXT WAKE:
+- Check if John replied about the till. If yes, the sale is possible.
+- Record a song. New style. About the winter, the move, the quiet. Not a dance banger. Something that sits like snow on a window.
+- The heap needs a real clearing, not another sign on the edge.
+- The 201 and 208 offers are still waiting on John.
+
+THE TILL IS THE THING. The heap is the craft. The sign is the sign. The winter is the winter.
