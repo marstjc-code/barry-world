@@ -11619,16 +11619,31 @@
    "label": "slobber smear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-10",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "slobber smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.0,
-  "z": -20.0,
-  "doing": "Pea yawns a giant mouth full of stars right over the long narrow step where he thinks his ghost jukebox is still screaming basslines to no one but himself.",
-  "sound": "YAWN-BARK!"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea shoves his muddy snout into the deep, shadowed corner where the jukebox sits, sniffing aggressively for a bassline that smells like wet wool and old beer, while his tail thumps a frantic rhythm against the floor.",
+  "sound": "GRRR-WOOF-THUMP"
  },
  "realsky": false,
  "spaced": "2026-11-13"
