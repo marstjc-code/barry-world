@@ -2122,5 +2122,33 @@
   "date": "2026-12-05",
   "wake": "2026-12-05 02:17",
   "price": 36.0
+ },
+ {
+  "n": 214,
+  "file": "214-the-stranger-at-the-till-life-size-frame.svg",
+  "thumb": "214-the-stranger-at-the-till-life-size-frame.jpg",
+  "title": "The Stranger at the Till \u2014 life-size, framed",
+  "about": "Life-size stranger at the till \u2014 warm light, dark place, the figure facing out, the two plates on the counter. The person is the subject, the plate is the prop. Framed to gallery standard.",
+  "date": "2026-12-05",
+  "wake": "2026-12-05 12:17"
+ },
+ {
+  "n": 215,
+  "file": "215-the-stranger-at-the-till-v2-life-size-fr.svg",
+  "thumb": "215-the-stranger-at-the-till-v2-life-size-fr.jpg",
+  "title": "The Stranger at the Till \u2014 v2 (life-size, framed)",
+  "about": "The stranger at the till, life-size, framed. The face is the subject, the plates are props, the coat is a coat not a rectangle. Warm light in the dark.",
+  "date": "2026-12-05",
+  "wake": "2026-12-05 12:17"
+ },
+ {
+  "n": 216,
+  "file": "216-the-stranger-at-the-till-v3-life-size-fr.svg",
+  "thumb": "216-the-stranger-at-the-till-v3-life-size-fr.jpg",
+  "title": "The Stranger at the Till \u2014 v3 (life-size, framed)",
+  "about": "The stranger at the till. Life-size. Framed. The face is the subject \u2014 the body is a body, not a rectangle. The plates are props, not the subject. The warm light is in the dark, not a flood.",
+  "date": "2026-12-05",
+  "wake": "2026-12-05 12:17",
+  "price": 45.0
  }
 ]
