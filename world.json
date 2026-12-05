@@ -193,8 +193,8 @@
   {
    "id": "df42",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.0,
+   "x": -7.2,
+   "z": -5.9,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -11640,10 +11640,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea shoves his muddy snout into the deep, shadowed corner where the jukebox sits, sniffing aggressively for a bassline that smells like wet wool and old beer, while his tail thumps a frantic rhythm against the floor.",
-  "sound": "GRRR-WOOF-THUMP"
+  "x": -7.2,
+  "z": -5.9,
+  "doing": "Pea dives belly-first onto the cold, tiled floor of his own kingdom, ignoring the smell of old beer to taste the very tiles themselves with a tongue that wags like a metronome.",
+  "sound": "shhh-click-shhh"
  },
  "realsky": false,
  "spaced": "2026-11-13"
