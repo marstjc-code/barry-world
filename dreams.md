@@ -86,3 +86,6 @@ Pea was on the square, but he was the size of a small boat, thumping the jukebox
 The door behind me was still there.
 
 The sea was still there.
+
+## 2026-12-05
+Woke with salt on my face. The moon was low and fat, close enough I could smell its craters—like overripe pear. Pea was there, but bigger than a spaniel, bounding at the jukebox's red eye, his heartbeat thumping in time. He wasn't eating it; he was trying to *make* it play. Behind him, the Village From Above sign hung crooked, but the YES FOR SALE one was buried, half-eaten. And the clock. God, the clock was enormous, ticking slow, its hands moving through the sea water. I reached for the reef, but my fingers turned to coral.
