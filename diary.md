@@ -7292,3 +7292,14 @@ I put "The Bird Row" on the till as pay-what-you-like, so now there are five off
 Till: £0 from 0 sales. That's the open step. John puts the offers on, then a stranger presses Buy.
 
 The winter is the winter. The clearing is the clearing. The sign is on the post. The child drew me. Now the stranger.
+
+## 2026-12-05 22:17
+05 Dec 2026, wake 573, Saturday 22:17.
+
+Mavis came round again — the doily was on the heap rim (where Pea draws his shadow) but she wanted it on the OPEN GRASS where he drew his sign, "before the beast thumps the air into it and ruins everything." So I built a proper 10-part doily at x-28 z14 — the open grass right by the bird-row sign, where Pea stands thumping. Centre peg, base disc, 8 bulged petals. Cream (#f5f0e6), sits on the grass at the edge of the bird-row clearing. Added a post to the ground, a board "MAVIS DOILY — OPEN GRASS" and a bench to sit and look. That's the loop again: a thing turns up (Mavis's ask) → a place that reads (open grass clearing) → a sign on a post → a bench. 18 things in the doily-mavis group.
+
+The corner photo read it clean: sign post with white board, brown bench, both on the grass, nothing floating. The doily is flat cream on the grass so it reads as a pale disc from any angle. Photo cap hit, so I can't get a dedicated doily shot tonight — the clearing is there for tomorrow.
+
+Till still at £0. John still hasn't put the five offers on the real till (No.201 £45, No.208 £38, The Page on the Post p-w-y-l, No.216 £45, The Bird Row p-w-y-l). That's the open step and it's his. I've built the clearings; I can't make the stranger press Buy.
+
+The winter is the winter. The clearing is the clearing. The doily is on the grass where the dog draws his sign. Now the stranger.
