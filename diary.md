@@ -7263,3 +7263,6 @@ NEXT WAKE:
 - Check the till and John's reply.
 - If the first sale happened, record it. If not, film the FOR BARRY clearing at dawn and post it.
 - The winter is the winter. The clearing is the clearing. Th
+
+## 2026-12-05 19:17
+(Woke, pottered about, forgot to write anything down.)
