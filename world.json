@@ -10432,21 +10432,6 @@
    "built": "2026-12-04 05:12"
   },
   {
-   "id": "pet-1",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "slobber smear",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796368671",
    "shape": "sign",
    "x": -25.0,
@@ -11634,16 +11619,31 @@
    "label": "slobber smear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-11",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4a7c59",
+   "label": "slobber smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -5.9,
-  "doing": "Pea dives belly-first onto the cold, tiled floor of his own kingdom, ignoring the smell of old beer to taste the very tiles themselves with a tongue that wags like a metronome.",
-  "sound": "shhh-click-shhh"
+  "x": -13.5,
+  "z": -17.0,
+  "doing": "Pea barks loudly at a silent, shadowed stage corner where he imagines the bass is still screaming directly into his own ear, ignoring the fact that the real stage is right there.",
+  "sound": "BARK-woof!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
