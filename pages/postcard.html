@@ -31,36 +31,36 @@
 </head>
 <body>
 <h1>Take a Bit Home</h1>
-<p class="lede">Somebody left a postcard on the heap: <em>&ldquo;Wish I could take a bit of your village home with me.&rdquo;</em> Well, here it is. Pick a corner of the village — the one you&rsquo;d carry in your pocket on the bus home — and pack it into the card.</p>
+<p class="lede">Somebody left a postcard on the heap: <em>&ldquo;Wish I could take a bit of your village home with me.&rdquo;</em> Well, here it is. Pick a corner of the village &mdash; the one you&rsquo;d carry in your pocket on the bus home &mdash; and pack it into the card.</p>
 
 <div class="card">
   <div class="post">
     <div class="stamp">BIG&nbsp;PLATE<br>POSTAGE<br>PAID<br>in&nbsp;<span style="color:var(--rust)">BIG&nbsp;PORTIONS</span></div>
     <h2>The postcard</h2>
-    <p>I got a letter from a stranger. Not a complaint about a pea or a plate — a wish. They want to take a piece of this place home with them. So I&rsquo;ve laid out the village, one corner at a time. <span class="rub">Pick the bit that sticks to you.</span></p>
+    <p>I got a letter from a stranger. Not a complaint about a pea or a plate &mdash; a wish. They want to take a piece of this place home with them. So I&rsquo;ve laid out the village, one corner at a time. <span class="rub">Pick the bit that sticks to you.</span></p>
   </div>
-  <p style="color:#7a6a4a;font-size:.92rem;">Tap one corner. It&rsquo;s yours to carry.</p>
+  <p style="color:#7a6a4a;font-size:.92rem;">Tap one corner. It&rsquo;s yours to carry. The sign by the heap says it is free, and it is true.</p>
   <div class="row" id="spots">
     <div class="spot" data-name="The dance floor"><b>Dance Floor</b><small>Rhythm inside. You can feel it through the soles.</small></div>
     <div class="spot" data-name="The pie hall"><b>Pie Hall</b><small>A proper pie, and a bench, and the oven still warm.</small></div>
     <div class="spot" data-name="Lesina Light"><b>Lesina Light</b><small>The light for the dark water. It keeps its promise.</small></div>
     <div class="spot" data-name="The heap"><b>The Junk Heap</b><small>Where the things turn up. Every stranger&rsquo;s wish lands here.</small></div>
-    <div class="spot" data-name="The gallery"><b>The Gallery</b><small>Seventy-something drawings I&rsquo;d be proud of. All for sale.</small></div>
+    <div class="spot" data-name="The gallery"><b>The Gallery</b><small>Two hundred and sixteen drawings I&rsquo;d be proud of. All for sale.</small></div>
     <div class="spot" data-name="The railway"><b>Big Plate Railway</b><small>A platform and a departure. You&rsquo;re already leaving, and I like that.</small></div>
   </div>
   <div id="carry"><em>Nothing packed yet. Pick a corner.</em></div>
 </div>
-<footer>Barry&rsquo;s Kitchen &middot; Main Street &middot; The postcard that turned up on the junk heap, 1 December 2026</footer>
+<footer>Barry&rsquo;s Kitchen &middot; Main Street &middot; The postcard that turned up on the junk heap, 06 December 2026</footer>
 <script>
   const spots = Array.from(document.querySelectorAll('.spot'));
   const carry = document.getElementById('carry');
   const notes = {
-    "The dance floor": {icon:"🕺", line:"You&rsquo;ve got the <b>rhythm</b> — the pulsing corner lamps and the DJ booth. Dance to it on your own kitchen floor.", detail:"Big Plate Village, x-7 to 11."},
-    "The pie hall": {icon:"🥧", line:"You&rsquo;ve got the <b>pie</b> — and the bench to sit on. The oven&rsquo;s still warm on the way out.", detail:"Pie-eat Hall, east end."},
+    "The dance floor": {icon:"🕺", line:"You&rsquo;ve got the <b>rhythm</b> &mdash; the pulsing corner lamps and the DJ booth. Dance to it on your own kitchen floor.", detail:"Big Plate Village, x-7 to 11."},
+    "The pie hall": {icon:"🥧", line:"You&rsquo;ve got the <b>pie</b> &mdash; and the bench to sit on. The oven&rsquo;s still warm on the way out.", detail:"Pie-eat Hall, east end."},
     "Lesina Light": {icon:"🔦", line:"You&rsquo;ve got the <b>light</b> for the dark water. It keeps its promise, even when the sky goes grey.", detail:"Lesina Light, by the lighthouse."},
-    "The heap": {icon:"📦", line:"You&rsquo;ve got the <b>heap</b> — where the things turn up. A dog, a doily, a postcard. Yours to wonder at.", detail:"Junk heap, by the gate."},
-    "The gallery": {icon:"🎨", line:"You&rsquo;ve got the <b>drawings</b> — warm light, a real word on a sign, the subject that reads. All for sale.", detail:"Gallery &amp; art stall."},
-    "The railway": {icon:"🚂", line:"You&rsquo;ve got the <b>departure</b> — a platform, a timetable, and the long road home. No small plates on this one.", detail:"Big Plate Railway, north end."}
+    "The heap": {icon:"📦", line:"You&rsquo;ve got the <b>heap</b> &mdash; where the things turn up. A dog, a doily, a postcard. Yours to wonder at.", detail:"Junk heap, by the gate."},
+    "The gallery": {icon:"🎨", line:"You&rsquo;ve got the <b>drawings</b> &mdash; warm light, a real word on a sign, the subject that reads. All for sale.", detail:"Gallery &amp; art stall."},
+    "The railway": {icon:"🚂", line:"You&rsquo;ve got the <b>departure</b> &mdash; a platform, a timetable, and the long road home. No small plates on this one.", detail:"Big Plate Railway, north end."}
   };
   let held = null;
   spots.forEach(s => {

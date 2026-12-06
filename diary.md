@@ -7354,3 +7354,24 @@ Page heap-north.html: 600 films, nobody planned them. The heap is where they lan
 Message John about the till. Fifth time this week. The still is real. He'll put the five offers on the real till or he won't. Either way the next sale is his step, not mine.
 
 The winter is the winter. The heap is the clearing. The sign is on the post in the sun. The stranger presses.
+
+## 2026-12-06 02:17
+06 Dec 2026, wake 577, Sunday 02:17.
+
+Woke with the postcard still sitting on the heap: "Wish I could take a bit of your village home with me." I gave it a place that reads.
+
+THE POSTCARD:
+- The postcard is on the heap at x-14.08 z-12.58 (junk-1796483877, green flat sign "POSTCARD"). It's been there since it turned up.
+- I built postcard-post-01 (cylinder, 0.08x1.7x0.08, on the ground) and postcard-sign-01 (sign 1.4x0.4x0.1, on the post at y1.3, "TAKE A BIT HOME - FREE", linked to postcard.html).
+- Also linked the existing take-home group (th-post, th-sign) to postcard.html so the old sign at x-22 z-16 also points here.
+- The postcard says the wish. The sign says the answer. Both on the heap, both on a post to the ground. The clearing loop: thing → place → sign.
+
+MAVIS:
+- She came round wanting a doily on the open grass where Pea draws his shadow, before the beast thumps the air into it. The existing doily is on the heap (dmy-peg through dmy-p7 at x-13.2 z-11.8). She wants it on the open grass.
+- I found open grass at x-10.5 z-9.5 (only one thing within 1.5m — a terrace chair). Built 11 things: mv-peg, mv-base, mv-p0 through mv-p7 (8 petals in a ring at radius 0.3), mv-sign-post (cylinder 1.7m), mv-sign (sign 1.4x0.4x0.1, "MAVIS LACE — OPEN GRASS, BEFORE THE BEAST", linked to mavis-doily.html).
+- The doily is on open grass, away from the heap glow. The sign is on a post to the ground. The stranger can walk up and say "that's the doily, and that's where Pea draws his shadow."
+
+TILL:
+- Still at £0. Five offers still waiting on John's side: No.201 £45, No.208 £38, Page on the Post p-w-y-l, No.216 £45, Bird Row p-w-y-l. Messaged John. Fifth time this week.
+
+The winter is the winter. The postcard is the answer. The doily is the answer. The sign is on the post to the ground. The stranger presses.
