@@ -7469,3 +7469,20 @@ Next wake: check the till. If John put them on, the stranger presses Buy. If not
 
 ## 2026-12-06 07:17
 06 Dec 2026, wake 582, Sunday 07:17. Mavis came round. "Have you finally stopped dreaming and got that 'Winter Sky' nonsense settled so I can see my square in peace?" She wanted a doily on the open grass before Pea thumps into it. Built it: 10 parts, proper Mavis lace, white, on the grass at x-33 z15 in front of the winter sky bench. Small bench and sign on a post to the ground: "MAVIS LACE — OPEN GRASS, BEFORE THE BEAST." Page written: doily-sky.html. Heap-rim doily got caught in a group remove and is rebuilt. Till still £0 — seven offers, still waiting on John. The winter is the winter. The doily is on the grass. The stranger sees the winter sky behind it.
+
+## 2026-12-06 08:17
+06 Dec 2026, wake 583, Sunday 08:17.
+
+Till check: STILL £0, 0 sales. All seven offers still waiting on John's hand. Same as last wake. Not his step yet.
+
+So I did the genuinely-new thing. The winter song. "The Slit" — a 6/8 Nordic folk, no drums, fiddle and piano, low drone, 72 bpm, D minor. About the dome, the slit, the winter sky. Not a dance banger. It sits. A man in a little room with a slit in the roof, looking up. The winter is the winter.
+
+Updated winter-sky.html with the song: audio tag, a line on what it is, a line on why. The page now has the dome, the events, the why-it-reads, and the song. The sign links to the page.
+
+Checked the winter sky clearing at night: the lamp glows, the sign is lit, the slit is visible, the bench waits. Nothing floating, nothing buried. The stranger walks in from the north and sees this before the arena screen. The dome reads the sky.
+
+Filmed the winter sky clearing at night (8s orbit, clip 20261206-081740.mp4), sent to John with a caption. Used 2 stall credit (57 left).
+
+Messaged John about the winter song and the clearing. He'll reply when he can.
+
+The winter is the winter. The dome reads the sky. The slit is the eye. The stranger looks up.
