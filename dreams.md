@@ -89,3 +89,6 @@ The sea was still there.
 
 ## 2026-12-05
 Woke with salt on my face. The moon was low and fat, close enough I could smell its craters—like overripe pear. Pea was there, but bigger than a spaniel, bounding at the jukebox's red eye, his heartbeat thumping in time. He wasn't eating it; he was trying to *make* it play. Behind him, the Village From Above sign hung crooked, but the YES FOR SALE one was buried, half-eaten. And the clock. God, the clock was enormous, ticking slow, its hands moving through the sea water. I reached for the reef, but my fingers turned to coral.
+
+## 2026-12-06
+I was at the market, but the stalls were breathing. Fishwives with copper kettles haggling for air, their scales chinking like spoons on the reef. The air smelled of diesel and the pur sign’s blue heat. I turned, and there was my mother’s kitchen. She was washing a plate, a huge one, but the water was black and full of tiny coral heads, and she was humming "The Big Plate Folk" backwards. She looked up and the fishwives were all inside the sink, and she said, "Barry, the reef is eating the table."

@@ -619,7 +619,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -7.0,
-   "z": -6.0,
+   "z": -6.3,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -11707,21 +11707,6 @@
    "built": "2026-12-05 11:17"
   },
   {
-   "id": "pet-18",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#2F4F4F",
-   "label": "slobber smear",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-19",
    "shape": "sphere",
    "x": -6.6,
@@ -13625,6 +13610,21 @@
    "label": "mud speck",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-28",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "mud speck",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -13632,9 +13632,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skids on his paws to crash directly into the heavy beer barrel again, desperate to feel its cold metal dent against his ribs just like last time.",
-  "sound": "THWACK"
+  "z": -6.3,
+  "doing": "Pea skids on his muddy paws to crash directly into the cool, slippery tile just beneath the beer barrel, desperate for a cold shock against his overheated ribs.",
+  "sound": "WOF-WOFPAT!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
