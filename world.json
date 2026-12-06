@@ -619,7 +619,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -7.0,
-   "z": -6.2,
+   "z": -6.3,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -11282,23 +11282,6 @@
    "built": "2026-12-04 23:17"
   },
   {
-   "id": "junk-1796440715",
-   "shape": "sign",
-   "x": -14.230712045970668,
-   "z": -11.179892864381314,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 26.098454002646008,
-   "color": "#e5c76b",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Tennis Krishna\": Tennis Krishna is an Indian actor known for his works in Kannada films as a comedian. He has acted in over 600 movies and has a record of appearing in 100 movies with comedy actress Rekha Das.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-05 03:18"
-  },
-  {
    "id": "kr-post3",
    "shape": "cylinder",
    "x": -21.0,
@@ -12643,21 +12626,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-23",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#D84A29",
-   "label": "wet fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796512675",
    "shape": "sphere",
    "x": -14.597897736680235,
@@ -13761,6 +13729,38 @@
    "label": "mud pat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796552273",
+   "shape": "box",
+   "x": -15.547210605308107,
+   "z": -13.520916799620258,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 12.041092358252202,
+   "color": "#8fb3a0",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "pages/sketchbook.html",
+   "built": "2026-12-06 10:17"
+  },
+  {
+   "id": "pet-33",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "mud speck",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -13769,8 +13769,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.3,
-  "doing": "Pea bounces off the beer barrel's shadow to dive belly-first for the cold, slippery tile he ignored since yesterday",
-  "sound": "yap-squelch!"
+  "doing": "Pea skids on his sticky paws to dive belly-first into the cool, slippery tile just beneath where the heavy beer barrel usually sits, desperate for a cold shock against his overheated ribs.",
+  "sound": "Squelch-bark!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

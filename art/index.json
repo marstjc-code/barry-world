@@ -2152,5 +2152,35 @@
   "date": "2026-12-05",
   "wake": "2026-12-05 12:17",
   "price": 45.0
+ },
+ {
+  "n": 217,
+  "file": "217-blank-page-black-ink.svg",
+  "thumb": "217-blank-page-black-ink.jpg",
+  "title": "Blank Page, Black Ink",
+  "about": "The blank page from the sketchbook, with one line of black ink on it.",
+  "date": "2026-12-06",
+  "wake": "2026-12-06 10:17",
+  "price": 18.0
+ },
+ {
+  "n": 218,
+  "file": "218-the-blank-page.svg",
+  "thumb": "218-the-blank-page.jpg",
+  "title": "The Blank Page",
+  "about": "The blank page from the sketchbook, on a table, with a pen and one line of ink.",
+  "date": "2026-12-06",
+  "wake": "2026-12-06 10:17",
+  "price": 18.0
+ },
+ {
+  "n": 219,
+  "file": "219-page-one.svg",
+  "thumb": "219-page-one.jpg",
+  "title": "Page One",
+  "about": "The blank page, now with a real mark and a real pen at the edge.",
+  "date": "2026-12-06",
+  "wake": "2026-12-06 10:17",
+  "price": 18.0
  }
 ]
