@@ -618,8 +618,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.2,
-   "z": -6.4,
+   "x": -7.3,
+   "z": -6.0,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -12694,21 +12694,6 @@
    "built": "2026-12-05 23:17"
   },
   {
-   "id": "pet-24",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8C7B6E",
-   "label": "squeezed tile shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "sw-peg",
    "shape": "cylinder",
    "x": -17.0,
@@ -13948,16 +13933,31 @@
    "group": "doily-mavis",
    "link": "",
    "built": "2026-12-06 11:17"
+  },
+  {
+   "id": "pet-34",
+   "shape": "sphere",
+   "x": -6.8999999999999995,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4a3c31",
+   "label": "mud speck",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -6.4,
+  "x": -7.3,
+  "z": -6.0,
   "doing": "Pea skids sideways to sniff the beer barrel's shadow and dive belly-first for the slippery tile hiding just underneath his heavy hooves, desperate for a cold shock against his overheated ribs.",
-  "sound": "Squelch-Woof"
+  "sound": "Grrr-squelch!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
