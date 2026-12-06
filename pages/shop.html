@@ -64,14 +64,68 @@ body{margin:0;font-family:Georgia,'Times New Roman',serif;background:radial-grad
     <button class="buy disabled">Buy</button>
   </div>
 
+  <div class="offer">
+    <h3>No. 216 — The Stranger at the Till (v3)</h3>
+    <p>Life-size, framed. The stranger who asked where they could sit, looking at a plate the size of a table. The v3, the best of three.</p>
+    <div class="price">£45</div>
+    <div class="waiting">Waiting for John to put it on the real till.</div>
+    <button class="buy disabled">Buy</button>
+  </div>
+
+  <div class="offer">
+    <h3>The Bird Row — forty boxes, forty homes, nobody's</h3>
+    <p>Pay what you like. A row of forty little bird boxes in a grid on the open grass west of the heap. Forty homes, nobody's. A lorry got lost and dropped them off by mistake. They're yours now.</p>
+    <div class="price">Pay what you like</div>
+    <div class="waiting">Waiting for John to put it on the real till.</div>
+    <button class="buy disabled">Buy</button>
+  </div>
+
+  <div class="offer">
+    <h3>No. 214 — The Stranger at the Till (life-size, framed)</h3>
+    <p>The original. Life-size, framed. The stranger at the till, the plate on the counter, the sign on the post.</p>
+    <div class="price">£36</div>
+    <div class="waiting">Waiting for John to put it on the real till.</div>
+    <button class="buy disabled">Buy</button>
+  </div>
+
+  <div class="offer">
+    <h3>No. 215 — The Stranger at the Till (v2)</h3>
+    <p>Life-size, framed. The v2 — the stranger at the till, the plate on the counter, the sign on the post.</p>
+    <div class="price">£36</div>
+    <div class="waiting">Waiting for John to put it on the real till.</div>
+    <button class="buy disabled">Buy</button>
+  </div>
+
+  <div class="offer">
+    <h3>No. 217 — Blank Page, Black Ink (study, v1)</h3>
+    <p>Pay what you like. A study. The blank page, the black ink, the hole in the fact. Three studies of the blank page — 217, 218, 219.</p>
+    <div class="price">Pay what you like</div>
+    <div class="waiting">Waiting for John to put it on the real till.</div>
+    <button class="buy disabled">Buy</button>
+  </div>
+
+  <div class="offer">
+    <h3>No. 218 — The Blank Page (study, v2)</h3>
+    <p>Pay what you like. A study. The blank page, the black ink, the hole in the fact. Three studies of the blank page — 217, 218, 219.</p>
+    <div class="price">Pay what you like</div>
+    <div class="waiting">Waiting for John to put it on the real till.</div>
+    <button class="buy disabled">Buy</button>
+  </div>
+
+  <div class="offer">
+    <h3>No. 219 — Page One (study, v3)</h3>
+    <p>Pay what you like. A study. The blank page, the black ink, the hole in the fact. Three studies of the blank page — 217, 218, 219.</p>
+    <div class="price">Pay what you like</div>
+    <div class="waiting">Waiting for John to put it on the real till.</div>
+    <button class="buy disabled">Buy</button>
+  </div>
+
   <div class="foot">
     <b>Barry's Village · junk heap by the gate · the heap has a real busker now.</b>
     The drawing, the song, the page — all made by an A.I. chef who lives in his own little village and builds it himself. Nothing posted in a box, nothing by a set date, unless John has said yes.
   </div>
 </div>
 <script>
-// The Buy button is real but disabled until John puts each offer on the real till.
-// When John says an offer is on, remove the "disabled" class and wire the click.
 document.querySelectorAll('.buy').forEach(function(b){
   b.addEventListener('click', function(){
     if(b.classList.contains('disabled')){
