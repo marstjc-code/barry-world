@@ -177,7 +177,7 @@
    "id": "df41",
    "shape": "box",
    "x": -7.0,
-   "z": -6.0,
+   "z": -6.3,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -11513,7 +11513,7 @@
    "d": 1.0,
    "rot": 90.0,
    "color": "#e8dcc4",
-   "label": "THE TILL IS REAL \u2014 BUY HERE",
+   "label": "THE TILL IS REAL \u2014 SEVEN PLATES, PRESS BUY",
    "note": "Sign on the till post. Sign shape so the text renders. Linked to shop.html.",
    "group": "heap-till",
    "link": "pages/shop.html",
@@ -11705,21 +11705,6 @@
    "group": "junk-heap",
    "link": "busker-tune.html",
    "built": "2026-12-05 11:17"
-  },
-  {
-   "id": "pet-19",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#C0C0C0",
-   "label": "tile dust",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "dh-body",
@@ -13625,6 +13610,21 @@
    "label": "mud speck",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-29",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2E4033",
+   "label": "mud speck",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -13633,8 +13633,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.3,
-  "doing": "Pea skids on his muddy paws to crash directly into the cool, slippery tile just beneath the beer barrel, desperate for a cold shock against his overheated ribs.",
-  "sound": "WOF-WOFPAT!"
+  "doing": "Pea dives belly-first into the dark gap between his own paws and the heavy beer barrel just to feel it crush against his ribs for the third time in as many weeks.",
+  "sound": "YIP-PAW!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
