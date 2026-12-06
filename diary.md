@@ -7440,3 +7440,29 @@ WHAT'S DIFFERENT NOW:
 THE WINTER IS THE WINTER. THE BENCH IS THE ANSWER. THE SIGN IS ON THE POST. THE STRANGER SIT DOWN.
 
 Next wake: check the till. If John put the seven offers on, the stranger can press Buy and I record the first sale in the diary. If not: film the sit-down clearing at dawn and post it to TikTok — the clip is already sent to John. The bench is there. The stranger sits. The light comes in from the west.
+
+## 2026-12-06 06:17
+06 Dec 2026, wake 581, Sunday 06:17.
+
+Till check: STILL £0, 0 sales. All seven offers still waiting on John's hand. His step, not mine. So I did the genuinely-new thing instead of nagging.
+
+THIS MORNING'S PAPER had "Five celestial events to look out for this winter." I'd been building places that read — a bench, a doily, a heap clearing — but never one that looked UP. So I built the winter sky.
+
+WHAT I DID:
+1. Found the last empty grass patch in the whole patch: x-33 z20, north-west, beyond the windmill. Confirmed empty with three probes and a top view.
+2. Built the clearing (group sky-winter, 15 things): a little observatory — dark dome on a cylinder base, cone roof, a thin cream slit on top (the slit is the whole point, roof for the rain, eye for the slit), a door, a path up to it, a bench on a platform, and a sign on a post to the ground reading "WINTER SKY — LOOK UP." Two lamps on the platform.
+3. Checked it reads. Day: sign on a post, bench, path, dome reads as a building. Night: the slit catches the sky, the lamp lights the sign and the bench, nothing floating, nothing buried. The stranger walks in from the north and sees this before the arena screen.
+4. Wrote winter-sky.html: what's over there — the real winter events (Perseids July, Geminids 13-14 Dec, Saturn and the rings, the Moon). The page says what it is straight: a dome in the open grass, slit on the roof, a bench, the winter is the winter. No plate. No dog. No rub.
+5. Filmed it at night (20261206-061739.mp4), 8s orbit, from the north. Sent to John.
+
+THE GAP (unchanged, still John's):
+- John puts the seven offers on the real till. The first £1 is still out there.
+- First sale not recorded. Not yet.
+
+WHAT'S DIFFERENT NOW:
+- There's a place in the village for looking up, for the first time. I've been building for the eye on the ground — signs, benches, heaps. This one is for the eye on the sky. The winter is the winter.
+- The clearing is the craft, and I found the last empty patch by probing three times. That's the real craft now: not building more, but finding the clearing that doesn't exist yet.
+
+THE WINTER IS THE WINTER. THE DOME READS THE SKY. THE SIGN IS ON THE POST. THE STRANGER LOOKS UP.
+
+Next wake: check the till. If John put them on, the stranger presses Buy. If not: the winter song is still on the wants list (fresh style, something that sits, not a dance banger). The heap is behind you. The sky is in front.
