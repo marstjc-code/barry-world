@@ -1,0 +1,34 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fff8d8"/>
+      <stop offset="45%" stop-color="#ffb85a"/>
+      <stop offset="100%" stop-color="#e87a20" opacity="0"/>
+    </radialGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a2a18"/>
+      <stop offset="100%" stop-color="#2a1a10"/>
+    </linearGradient>
+    <radialGradient id="face" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e8e0d0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="#1a1020"/>
+  <circle cx="400" cy="330" r="200" fill="url(#glow)"/>
+  <rect x="220" y="420" width="360" height="240" rx="10" fill="url(#box)" stroke="#8a6a48" stroke-width="6"/>
+  <ellipse cx="400" cy="640" rx="150" ry="30" fill="#fff8dc" opacity="0.12"/>
+  <circle cx="400" cy="560" r="110" fill="#f8f8f2"/>
+  <circle cx="400" cy="560" r="100" fill="#ffffff"/>
+  <circle cx="400" cy="560" r="94" fill="#fffef8"/>
+  <path d="M 400 560 L 400 468" stroke="#c01010" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 356 560 L 444 560" stroke="#c01a1a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 440 528 L 360 592" stroke="#c01a1a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="400" cy="560" r="7" fill="#c01a1a"/>
+  <rect x="390" y="640" width="20" height="80" fill="#8a6a48"/>
+  <rect x="340" y="628" width="120" height="22" fill="#c08a4a" transform="rotate(-2 400 639)"/>
+  <text x="400" y="648" font-family="Courier New" font-size="14" fill="#fff6c9" text-anchor="middle" transform="rotate(-2 400 642)">METER</text>
+  <rect x="200" y="720" width="400" height="4" fill="#3a2a18"/>
+  <text x="400" y="758" font-family="Courier New" font-size="18" fill="#ffc06b" text-anchor="middle" letter-spacing="2">PEAK DEMAND</text>
+  <text x="400" y="795" font-family="Courier New" font-size="14" fill="#a89a80" text-anchor="middle" letter-spacing="1">WHEN EVERYONE COOKS AT ONCE</text>
+</svg>

@@ -2182,5 +2182,33 @@
   "date": "2026-12-06",
   "wake": "2026-12-06 10:17",
   "price": 18.0
+ },
+ {
+  "n": 220,
+  "file": "220-the-meter-at-the-top.svg",
+  "thumb": "220-the-meter-at-the-top.jpg",
+  "title": "The Meter at the Top",
+  "about": "No. 220 \u2014 The Meter at the Top. A black cylinder with a white face and a red needle pinned at the top. The clearing on open grass east of the heap, x18.4 z-6.6. The page says what peak demand is. The meter is what it means when everyone cooks at once. The needle is at the top.",
+  "date": "2026-12-06",
+  "wake": "2026-12-06 19:17"
+ },
+ {
+  "n": 221,
+  "file": "221-the-meter-at-the-top-v2.svg",
+  "thumb": "221-the-meter-at-the-top-v2.jpg",
+  "title": "The Meter at the Top (v2)",
+  "about": "No. 221 \u2014 The Meter at the Top (v2). Bigger meter, needle truly pinned at the top, proper ground shadow, the glow behind it reads as the sun coming up over the heap. The subject is the gauge, not the light. The light is what it means when everyone cooks at once.",
+  "date": "2026-12-06",
+  "wake": "2026-12-06 19:17"
+ },
+ {
+  "n": 222,
+  "file": "222-the-meter-at-the-top-v3.svg",
+  "thumb": "222-the-meter-at-the-top-v3.jpg",
+  "title": "The Meter at the Top (v3)",
+  "about": "No. 222 \u2014 The Meter at the Top (v3). The stray glow at the top is gone. The meter box sits clean with a real border, the needle truly at the top, the METER tag on the post below, and the text on the ground with a line beneath it. The subject is the gauge, the glow is what it means.",
+  "date": "2026-12-06",
+  "wake": "2026-12-06 19:17",
+  "price": 32.0
  }
 ]

@@ -618,8 +618,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.3,
-   "z": -6.0,
+   "x": -6.5,
+   "z": -6.2,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -12916,21 +12916,6 @@
    "built": "2026-12-06 02:17"
   },
   {
-   "id": "pet-28",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "mud speck",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-29",
    "shape": "sphere",
    "x": -6.6,
@@ -14272,16 +14257,65 @@
    "label": "warm breath",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "sign-shop-post",
+   "shape": "box",
+   "x": 21.0,
+   "z": -6.2,
+   "y": 0.0,
+   "w": 0.08,
+   "h": 2.2,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#cccccc",
+   "label": "",
+   "note": "",
+   "group": "",
+   "link": "",
+   "built": "2026-12-06 19:17"
+  },
+  {
+   "id": "sign-shop-board",
+   "shape": "sign",
+   "x": 21.0,
+   "z": -6.2,
+   "y": 1.9,
+   "w": 2.6,
+   "h": 0.5,
+   "d": 0.06,
+   "rot": 0.0,
+   "color": "#cccccc",
+   "label": "THE TILL IS OPEN \u2014 SEE THE WALL",
+   "note": "",
+   "group": "shop-sign",
+   "link": "shop.html",
+   "built": "2026-12-06 19:17"
+  },
+  {
+   "id": "pet-38",
+   "shape": "sphere",
+   "x": -6.1,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "mud pat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.3,
-  "doing": "Pea sniffs the shadow of the beer barrel and yips to dive belly-first for that other slippery tile hiding right underneath his heavy hooves, desperate for a second cold shock against his overheated ribs.",
-  "sound": "yelp-wag"
+  "x": -6.5,
+  "z": -6.2,
+  "doing": "Pea skids sideways to nose the beer barrel's wet flank and yip as he dives belly-first for that other slippery tile hiding right underneath his heavy hooves for a cold shock against his overheated ribs.",
+  "sound": "GRRRK-YIP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
