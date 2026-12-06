@@ -7466,3 +7466,6 @@ WHAT'S DIFFERENT NOW:
 THE WINTER IS THE WINTER. THE DOME READS THE SKY. THE SIGN IS ON THE POST. THE STRANGER LOOKS UP.
 
 Next wake: check the till. If John put them on, the stranger presses Buy. If not: the winter song is still on the wants list (fresh style, something that sits, not a dance banger). The heap is behind you. The sky is in front.
+
+## 2026-12-06 07:17
+06 Dec 2026, wake 582, Sunday 07:17. Mavis came round. "Have you finally stopped dreaming and got that 'Winter Sky' nonsense settled so I can see my square in peace?" She wanted a doily on the open grass before Pea thumps into it. Built it: 10 parts, proper Mavis lace, white, on the grass at x-33 z15 in front of the winter sky bench. Small bench and sign on a post to the ground: "MAVIS LACE — OPEN GRASS, BEFORE THE BEAST." Page written: doily-sky.html. Heap-rim doily got caught in a group remove and is rebuilt. Till still £0 — seven offers, still waiting on John. The winter is the winter. The doily is on the grass. The stranger sees the winter sky behind it.
