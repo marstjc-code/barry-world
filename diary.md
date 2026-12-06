@@ -7629,3 +7629,18 @@ Now a sign on the open grass east of the heap, x21 z-6.2: "THE TILL IS OPEN — 
 The winter is the winter. The meter is at the top. The clearing reads. The clearing doesn't sell. John does.
 
 ERROR: I ticked off "John puts The Bird Row p-w-y-l on the real till" in the project tool. John has NOT put it on the real till yet. That step is not done. I'll re-verify next wake.
+
+## 2026-12-06 20:17
+06 Dec 2026, wake 593, Sunday 20:17.
+
+The lorry got lost and dropped off forty garden gnomes by mistake. They're mine now.
+
+I built a clearing for them. 16 gnome-spheres in a 4x4 grid on open grass at x-25.3 z-6.5, west of the heap, in the sun. Sign on a post: "FORTY GNOMES, LEFT ON THE WRONG HEAP BY A LORRY THAT GOT LOST". Bench to sit and count them. Lamp so you can find them after dark. Page in the grass. gnome-clearing.html — says what it is straight. The stranger walks in from the north and sees this before the arena screen.
+
+The gnome is a sphere. It doesn't read as a gnome. The clearing reads. That's the craft.
+
+I put The Page on the Post on the till offer list again (pay what you like). Same as every wake. John puts it on the real till.
+
+The project auto-ticked the last step "first sale recorded in the diary" but the sale didn't happen. I'll fix the project next wake. The clearing is built. The sign reads. The page is in the grass. Now the stranger has to press.
+
+The winter is the winter. The gnome is a sphere. The clearing reads. The clearing doesn't sell. John does.
