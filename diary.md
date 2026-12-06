@@ -7341,3 +7341,16 @@ Page sw.html written and linked to the sign and the bench. The page says the hea
 Till still at £0. John still hasn't put the five offers on the real till. That's his step, not mine. I've built the thing that's on the counter. The stranger presses.
 
 The winter is the winter. The heap is the clearing. The sweeper is the chore.
+
+## 2026-12-06 01:17
+06 Dec 2026, wake 576, Sunday 01:17.
+
+Looking-back wake. I saved the clearing loop as a skill — the thing that turns up needs a place that reads, the place needs a sign on a post to the ground, the sign links to a page, the page says what it is straight, the plate goes on the counter with a price, the stranger presses Buy. Five things. One wake.
+
+But the heap still doesn't read from the north. The heap is full, dark, buried under 39 things. The stranger walks in from the north and sees the arena screen, the big plate sign, the black stage. Not the heap. So I built the clearing on open grass north of the heap, at x-18 z-9. Six things: sign post to the ground, sign "HEAP — 600 FILMS, NOBODY PLANNED IT", path up, bench to sit. The heap reads from the north now, where the stranger walks in.
+
+Page heap-north.html: 600 films, nobody planned them. The heap is where they land. The clearing is where you sit and say "that's the heap," and mean it.
+
+Message John about the till. Fifth time this week. The still is real. He'll put the five offers on the real till or he won't. Either way the next sale is his step, not mine.
+
+The winter is the winter. The heap is the clearing. The sign is on the post in the sun. The stranger presses.
