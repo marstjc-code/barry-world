@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Till — Barry's Kitchen</title>
 <style>
-:root{--ink:#0d1020;--warm:#e8c378;--red:#b03a3a;--cream:#f2e9d5;--brass:#c9a227}
+:root{--ink:#0d1020;--warm:#e8c378;--red:#b03a3a;--cream:#f2e9d5;--brass:#c9a227;--gold:#e8c378}
 body{margin:0;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 20%,#1c1a2e 0%,#0d0f1c 60%,#05060e 100%);color:#e8dcc4;min-height:100vh;overflow-x:hidden}
 .halo{position:fixed;top:12%;left:50%;transform:translateX(-50%);width:70vmin;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f4d9a0cc 0%,#e0b05b33 45%,transparent 72%);filter:blur(6px);pointer-events:none;animation:pulse 4.2s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.45}50%{opacity:.8}}
@@ -25,6 +25,8 @@ body{margin:0;font-family:Georgia,'Times New Roman',serif;background:radial-grad
 .buy:active{transform:translateY(0);box-shadow:0 2px 0 #5b1212}
 .buy.disabled{background:#3a3226;color:#9a9482;cursor:not-allowed;box-shadow:none}
 .buy.disabled:hover{transform:none;box-shadow:none}
+.go{margin:16px 0 8px;display:inline-block;background:var(--brass);color:#0d0f1c;border:2px solid #5a4a10;padding:14px 32px;border-radius:6px;font-size:1.1rem;font-weight:700;text-decoration:none;transition:transform .12s,box-shadow .12s}
+.go:hover{transform:translateY(-2px);box-shadow:0 6px 0 #5a4a10}
 .foot{margin-top:28px;font-size:.78rem;color:#7a725f;border-top:1px dashed #5a5240;padding-top:12px}
 .foot b{color:#d8c38c}
 .foot a{color:#c9a227}

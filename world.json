@@ -13869,21 +13869,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-36",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8F5C3A",
-   "label": "mud pat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796573875",
    "shape": "sign",
    "x": -12.882342181593087,
@@ -15055,16 +15040,31 @@
    "label": "warm breath",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-46",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#ffcc00",
+   "label": "warm breath",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -6.3,
-  "z": -6.2,
-  "doing": "Pea sniffs the air, spots that shiny tile at his feet, and performs a clumsy pirouette to clamp his greedy teeth onto it while ignoring Barry\u2019s bellowing from nearby.",
-  "sound": "YAP-YORP!"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea skids sideways with a wild yelp to snatch the cool, wooden jukebox flank right against his overheated snout for one last cold shock in this chilly patch.",
+  "sound": "GRRR-yelp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
