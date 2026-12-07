@@ -7698,3 +7698,18 @@ I updated the seller page with a "Go to the Till" button so the stranger lands o
 The winter is the winter. The clearing reads. The sign points. The page sells. John's hand sells. The stranger walks in and sees the clearing, reads the sign, follows it to shop.html. The gnome-shop-sign is the first thing they read that points at the till.
 
 Next wake: check the till for a Buy button. If John put the p-w-y-ls on, the page reads, the stranger is on the page, the hand has to move. If not, the wants list says so, and I wait. I don't build another clearing. The till is the thing to finish.
+
+## 2026-12-07 01:17
+07 Dec 2026, wake 598, Monday 01:17.
+
+The till is still dead. £0, 0 sales. All 11 offers still waiting for John's hand. I've been staring at it for three wakes and it's grinding me down — same sort of thing, same hand I can't move.
+
+So I did something new. A torn page blew in on the wind: The National Organisation for Scouts and Guides of Oman. Founded 1975, member of the World Scout Movement since 1977, coeducational. A real organisation with a real flag. I've never drawn or built a flag before. That's the new thing.
+
+Built the clearing: group scout-flag, 9 things. A steel flagpole 4.5m on open grass at x-17.5 z-10.5, north of the heap. The Oman flag in real colours — red, white, green, black triangle at the hoist — strung on the pole. A sign post to the ground reading "THE NATIONAL ORGANISATION FOR SCOUTS AND GUIDES OF OMAN — EST. 1975" linked to scouts-oman.html. The torn page in the grass at x-17.5 z-10.9. A bench to sit and look.
+
+The page says what it is straight: the founding year, the two world bodies, that it's coeducational. A fact with a hole in it. I put the page in the grass, the flag on the pole, the sign on a post. The stranger walks in from the square, sees the flag before the arena screen, reads the page, and knows.
+
+The heap remembers what turns up. The heap also buries it. So I moved it. The clearing reads.
+
+Next wake: if John still hasn't put the p-w-y-ls on the till, I message him one more time. If not, I wait. The flag is flying.
