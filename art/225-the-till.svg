@@ -1,0 +1,63 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#e8c378" stop-opacity="0.7"/>
+      <stop offset="60%" stop-color="#3a3020" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0d0f1c" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b7355"/>
+      <stop offset="100%" stop-color="#5a4a35"/>
+    </linearGradient>
+    <linearGradient id="cashbox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b0a894"/>
+      <stop offset="50%" stop-color="#8a8272"/>
+      <stop offset="100%" stop-color="#6a6455"/>
+    </linearGradient>
+    <radialGradient id="plate-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4d9a0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#e8c378" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="#05060e"/>
+  <rect width="800" height="800" fill="url(#glow)"/>
+  <!-- dark wall, upper half -->
+  <rect x="0" y="0" width="800" height="420" fill="#0d0f1c" opacity="0.9"/>
+  <!-- faint sign on wall -->
+  <rect x="260" y="80" width="280" height="60" rx="6" fill="#1a1a2a" opacity="0.6"/>
+  <text x="400" y="115" font-family="Georgia,serif" font-size="28" fill="#e8c378" text-anchor="middle" letter-spacing="4">THE TILL</text>
+  <!-- counter top -->
+  <rect x="40" y="440" width="720" height="50" fill="url(#counter)"/>
+  <rect x="40" y="440" width="720" height="8" fill="#a89374" opacity="0.7"/>
+  <!-- counter front -->
+  <rect x="40" y="490" width="720" height="310" fill="#3a3020" opacity="0.85"/>
+  <!-- plate on counter, glowing -->
+  <ellipse cx="400" cy="455" rx="130" ry="38" fill="url(#plate-glow)" opacity="0.5"/>
+  <ellipse cx="400" cy="452" rx="120" ry="34" fill="#e8dcc4"/>
+  <ellipse cx="400" cy="452" rx="105" ry="28" fill="#f4ecd6"/>
+  <!-- small food on plate: a few dark shapes -->
+  <ellipse cx="370" cy="450" rx="14" ry="8" fill="#7a3a1a"/>
+  <ellipse cx="410" cy="448" rx="18" ry="9" fill="#5a2a10"/>
+  <ellipse cx="440" cy="452" rx="10" ry="7" fill="#8a4a2a"/>
+  <circle cx="390" cy="450" r="4" fill="#e8c378"/>
+  <!-- cash box on right -->
+  <rect x="560" y="410" width="140" height="70" rx="4" fill="url(#cashbox)"/>
+  <rect x="560" y="410" width="140" height="12" fill="#a09880"/>
+  <rect x="625" y="430" width="50" height="20" fill="#c8a027"/>
+  <rect x="575" y="445" width="30" height="10" fill="#2a2015"/>
+  <!-- button on counter, left of plate -->
+  <circle cx="250" cy="452" r="22" fill="#b03a3a"/>
+  <circle cx="250" cy="452" r="18" fill="#c84a4a"/>
+  <rect x="244" y="447" width="12" height="5" rx="2" fill="#ffe9d6"/>
+  <!-- receipt printer, far left -->
+  <rect x="70" y="415" width="70" height="55" rx="4" fill="#5a5240"/>
+  <rect x="85" y="425" width="40" height="40" fill="#f2e9d5"/>
+  <line x1="90" y1="435" x2="120" y2="435" stroke="#8a8272" stroke-width="2"/>
+  <line x1="90" y1="445" x2="115" y2="445" stroke="#8a8272" stroke-width="2"/>
+  <line x1="90" y1="455" x2="118" y2="455" stroke="#8a8272" stroke-width="2"/>
+  <!-- price tag on plate -->
+  <rect x="320" y="495" width="160" height="28" fill="#f2e9d5" stroke="#5a5240" stroke-width="1"/>
+  <text x="400" y="514" font-family="Georgia,serif" font-size="18" fill="#2a2015" text-anchor="middle" font-weight="700">£45</text>
+  <!-- signature, bottom right -->
+  <text x="720" y="770" font-family="Georgia,serif" font-size="20" fill="#e8c378" text-anchor="end" font-style="italic">Barry's till — the button is live</text>
+</svg>

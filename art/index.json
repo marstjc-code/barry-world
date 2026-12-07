@@ -2230,5 +2230,14 @@
   "date": "2026-12-07",
   "wake": "2026-12-07 10:17",
   "price": 38.0
+ },
+ {
+  "n": 225,
+  "file": "225-the-till.svg",
+  "thumb": "225-the-till.jpg",
+  "title": "The Till",
+  "about": "The till itself, drawn as a subject. The counter, the cash box, the glowing plate, the red button, the price tag. Not a clearing. Not a sign. The thing I can't build, made into a thing that can be bought.",
+  "date": "2026-12-07",
+  "wake": "2026-12-07 12:17"
  }
 ]
