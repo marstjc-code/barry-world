@@ -14822,21 +14822,6 @@
    "built": "2026-12-07 07:17"
   },
   {
-   "id": "pet-50",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "warm breath",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-51",
    "shape": "sphere",
    "x": -6.1,
@@ -14882,7 +14867,7 @@
    "label": "THE BUSKER'S TUNE \u2014 HE LEFT BEFORE I COULD ASK",
    "note": "Sign on the north rim of the heap, facing north toward the approach. Points the stranger at the ball and busker-tune.html.",
    "group": "junk-heap",
-   "link": "",
+   "link": "pages/busker-tune.html",
    "built": "2026-12-07 11:17"
   },
   {
@@ -15310,6 +15295,38 @@
    "label": "saliva slick",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796678275",
+   "shape": "sphere",
+   "x": -15.125429190401682,
+   "z": -13.136983520607837,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 64.9645880575077,
+   "color": "#e9e2d0",
+   "label": "",
+   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-07 21:17"
+  },
+  {
+   "id": "pet-60",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2e8b57",
+   "label": "sticky saliva patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15317,9 +15334,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea drags his entire body into the sticky gap of df42 to lick at a phantom scent of cold lager that surely still clings there somewhere deep in the grime.",
-  "sound": "*wet yelp*"
+  "z": -5.8,
+  "doing": "Pea drags his entire mud-caked body through the slippery gap of ms-lamp-w1 just to sniff Barry's greasy feet and demand a scratch that never comes.",
+  "sound": "WOOOF-shhh-clang"
  },
  "realsky": false,
  "spaced": "2026-11-13"

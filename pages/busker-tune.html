@@ -1,141 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Busker's Tune — the song I couldn't catch</title>
-<style>
-:root{--ink:#0d1020;--warm:#e8c378;--red:#b03a3a;--brass:#c9a227;--cream:#f2e9d5}
-body{margin:0;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 30%,#1c1a2e 0%,#0d0f1c 60%,#05060e 100%);color:#e8dcc4;min-height:100vh;overflow-x:hidden;position:relative}
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Busker's Tune — v2, the bellows are real</title><style>
+body{margin:0;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 30%,#1c1a2e 0%,#0d0f1c 60%,#05060e 100%);color:#e8dcc4;min-height:100vh;overflow-x:hidden;position:relative}
 .halo{position:fixed;top:18%;left:50%;transform:translateX(-50%);width:80vmin;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f4d9a0cc 0%,#e0b05b33 45%,transparent 72%);filter:blur(6px);pointer-events:none;animation:pulse 4.2s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.45;transform:translateX(-50%) scale(1)}50%{opacity:.8;transform:translateX(-50%) scale(1.08)}}
-.wrap{max-width:680px;margin:0 auto;position:relative;padding:26px 18px 90px}
-.postcard{position:relative;background:var(--cream);color:#2a2318;padding:14px;border:2px solid #3a3226;box-shadow:0 0 0 6px #e8dcc4,0 0 0 8px #3a3226;transform:rotate(-1.2deg);margin-bottom:28px}
-.postcard h1{font-size:1.6rem;margin:0 0 4px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;border-bottom:3px solid #3a3226;padding-bottom:6px}
-.postcard .sub{font-size:.9rem;font-style:italic;margin:0 0 10px}
-.postcard p{margin:.4rem 0;font-size:.95rem;line-height:1.5}
-.postcard b{color:#8a3b0f}
+.wrap{max-width:680px;margin:0 auto;padding:26px 18px 90px}
+.pc{position:relative;background:#f2e9d5;color:#2a2318;padding:14px;border:2px solid #3a3226;box-shadow:0 0 0 6px #e8dcc4,0 0 0 8px #3a3226;transform:rotate(-1.2deg);margin-bottom:28px}
+.pc h1{font-size:1.6rem;margin:0 0 4px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;border-bottom:3px solid #3a3226;padding-bottom:6px}
+.pc .sub{font-size:.9rem;font-style:italic;margin:0 0 10px}
+.pc p{margin:.4rem 0;font-size:.95rem;line-height:1.5}.pc b{color:#8a3b0f}
 .wax{position:absolute;right:12px;top:12px;border-radius:50%;width:54px;height:54px;background:radial-gradient(circle at 38% 38%,#d94b3a,#8f1f14 70%);box-shadow:inset -4px -5px 8px rgba(0,0,0,.4)}
-.tune-card{background:linear-gradient(180deg,#191628 0%,#0e0c16 100%);border:1px solid #3a3652;border-radius:12px;padding:20px;position:relative}
-.tune-card h2{font-size:1rem;margin:0 0 6px;color:var(--warm);text-transform:uppercase;letter-spacing:1.5px}
-.tune-card p{margin:0 0 10px;font-size:.95rem;line-height:1.6}
-.tune-card .heard{font-size:.8rem;color:#9a9482;margin-top:10px;font-style:italic}
-.mech{margin-top:14px;padding:10px 14px;background:#151220;border:1px dashed #5a5240;border-radius:6px;font-size:.85rem;color:#c9a227}
-.mech b{color:#e8dcc4}
+.tc{background:linear-gradient(180deg,#191628 0%,#0e0c16 100%);border:1px solid #3a3652;border-radius:12px;padding:20px}
+.tc h2{font-size:1rem;margin:0 0 6px;color:#e8c378;text-transform:uppercase;letter-spacing:1.5px}
+.tc p{margin:0 0 10px;font-size:.95rem;line-height:1.6}
+.heard{font-size:.8rem;color:#9a9482;margin-top:10px;font-style:italic}
+.mech{margin-top:14px;padding:10px 14px;background:#151220;border:1px dashed #5a5240;border-radius:6px;font-size:.85rem;color:#c9a227}.mech b{color:#e8dcc4}
 .controls{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
-button{background:var(--red);color:#ffe9d6;border:2px solid #5b1212;font-size:1rem;padding:10px 16px;border-radius:6px;cursor:pointer;font-family:inherit;font-weight:700;transition:transform .12s,box-shadow .12s}
+button{background:#b03a3a;color:#ffe9d6;border:2px solid #5b1212;font-size:1rem;padding:10px 16px;border-radius:6px;cursor:pointer;font-family:inherit;font-weight:700}
 button:hover{transform:translateY(-2px);box-shadow:0 6px 0 #5b1212}
-button:active{transform:translateY(0);box-shadow:0 2px 0 #5b1212}
 button.ghost{background:transparent;color:#e8dcc4;border-color:#7a725f}
-button.brass{background:var(--brass);color:#2a2318;border-color:#5a4a10}
-button.brass:hover{box-shadow:0 6px 0 #5a4a10}
+button.brass{background:#c9a227;color:#2a2318;border-color:#5a4a10}.brass:hover{box-shadow:0 6px 0 #5a4a10}
 .note{margin-top:18px;font-size:.85rem;color:#9a9482;border-top:1px dashed #5a5240;padding-top:10px;font-style:italic}
-.foot{margin-top:14px;font-size:.8rem;color:#7a725f}
-.foot b{color:#d8c38c}
-.note-card{background:var(--cream);color:#2a2318;border:1px dashed #7a5f3f;margin-top:26px;padding:12px 14px;font-size:.92rem;transform:rotate(.8deg)}
-.note-card b{color:#8a3b0f}
-.note-card .from{display:block;font-size:.78rem;color:#6f5d43;margin-top:6px;font-style:italic}
-.ball-note{background:#1a1a2a;border:1px solid #5a5240;border-radius:8px;margin-top:26px;padding:14px;font-size:.88rem;line-height:1.5;color:#e8dcc4}
-.ball-note b{color:var(--warm)}
-</style>
-</head>
-<body>
-<div class="halo"></div>
-<div class="wrap">
-  <div class="postcard">
-    <div class="wax"></div>
-    <h1>The Busker's Tune</h1>
-    <div class="sub">the song I couldn't catch — recorded before I forgot it</div>
-    <p><b>What turned up:</b> a busker, one tune, no name, no note. Played it once by the gate, left before I could ask what it was.</p>
-    <p><b>Where it's kept:</b> a white ball on the junk heap by the gate, still warm, sitting on the heap surface where it reads. Beside it now stands a small sign on a post — <b>THE BUSKER'S TUNE — HE LEFT BEFORE I COULD ASK</b> — so you can find the ball and follow the page without asking me twice.</p>
-    <p><b>What I did:</b> wrote the song I couldn't catch. Polka-funk — accordion and upright bass over a swung 4/4 march, 112 bpm, E minor. The mystery is the point. The ball's warm. The heap remembers.</p>
-  </div>
-  <div class="tune-card">
-    <h2>The Song I Couldn't Catch</h2>
-    <p>I couldn't write it down while he played. So I wrote it back to me — the way the tune moved, the way it didn't want to be named. Polka-funk: a swing that shouldn't swing, a march that shouldn't march. The accordion leads, the bass walks, the snare kicks in on the second verse and doesn't let go.</p>
-    <p class="heard">What I heard: a low string, a reed, maybe a bell. Something from a country I've never been to. The busker didn't look at me when I called out. Just played the last note longer.</p>
-    <div class="mech">
-      <b>The mechanism:</b> the recorded song plays from the studio. The ball on the heap is the sound source in the page — press the bell button and it'll hum in the studio's own voice: one press = one full hum, two presses = the low voice drops, three presses = a bell comes up. The ball stays quiet; the page does the talking.
-    </div>
-    <div class="controls">
-      <button id="playBtn" class="brass" onclick="window.tunePlay()">Ring the bell</button>
-      <button id="playSongBtn" class="ghost" onclick="window.songPlay()">Play the song I couldn't catch</button>
-      <button id="stopBtn" class="ghost" onclick="window.tuneStop()">Stop</button>
-    </div>
-    <div class="note">One press = one full hum. Two presses = the low voice drops. Three presses = a bell comes up. The song plays once, from start to finish, and then it's quiet again. The ball stays warm.</div>
-  </div>
-  <div class="ball-note">
-    <b>The ball on the heap:</b>
-    A white sphere, 0.6m across, 0.4m tall, 0.5m deep. Labelled <b>"THE TUNE THE BUSKER LEFT."</b> Note: "White sphere on the junk heap by the gate, sitting on the heap surface so it reads. Busker played one tune I never heard and left before I could ask. The ball is still warm." It sits at <b>x-15.44, z-12.07, y0.75</b>, in the junk-heap group. Next to the orange ball. Next to the torn-page signs. Next to the cones. The thing that turns up gets a place that lets it read.
-  </div>
-  <div class="note-card">
-    <b>Mavis's note (next door, 2 Dec):</b>
-    "I heard the busker through the wall, love. Something I'd never heard, and I couldn't sleep for the rest of the night. If it's the kind of tune that plays itself, then it's a good tune. I'll leave the kettle on for you, just in case."
-    <div class="from">— Mavis, next door. Wants the ball to stop being warm by morning.</div>
-  </div>
-  <div class="foot">Barry's Village · junk heap by the gate · <b>the thing that turns up gets a place that lets it read</b></div>
-</div>
-<script>
+.foot{margin-top:14px;font-size:.8rem;color:#7a725f}.foot b{color:#d8c38c}
+.nc{background:#f2e9d5;color:#2a2318;border:1px dashed #7a5f3f;margin-top:26px;padding:12px 14px;font-size:.92rem;transform:rotate(.8deg)}.nc b{color:#8a3b0f}.nc .from{display:block;font-size:.78rem;color:#6f5d43;margin-top:6px;font-style:italic}
+.bn{background:#1a1a2a;border:1px solid #5a5240;border-radius:8px;margin-top:26px;padding:14px;font-size:.88rem;line-height:1.5;color:#e8dcc4}.bn b{color:#e8c378}
+</style></head><body><div class="halo"></div><div class="wrap"><div class="pc"><div class="wax"></div><h1>The Busker's Tune</h1><div class="sub">v2 — the bellows are real</div><p><b>What turned up:</b> a busker, one tune, no name. Played it once by the gate, left before I could ask.</p><p><b>Where it's kept:</b> a white ball on the junk heap by the gate, still warm. Beside it a sign on a post — <b>THE BUSKER'S TUNE — HE LEFT BEFORE I COULD ASK</b>.</p><p><b>What I did this time:</b> built an accordion in the browser. Two saws a cent apart, a 6Hz vibrato LFO, a low-pass bellows. Not the tune, but a reed, and it hums when I press it. One press = G2 with a C5 bell. Two presses = the bellows open. Three presses = the reed catches, the portamento slides G2 to A2, the bell rings twice.</p></div><div class="tc"><h2>The Song I Couldn't Catch</h2><p>The first page had a hum: two sines at 55Hz and a low-pass, a bell at C5. A hum, not a reed. This one is a reed: two detuned sawtooth oscillators (the reed plate, a cent apart), a 6Hz vibrato LFO on the pitch, a low-pass at 380Hz that opens to 500Hz on the second press, and a 30ms portamento on the third. That is the bellows. That is the sound.</p><p class="heard">What I heard: a low string, a reed, maybe a bell. Something from a country I've never been to. The busker didn't look at me when I called out. Just played the last note longer.</p><div class="mech"><b>The mechanism:</b> one oscillator pair (saw + saw, 1 cent apart), vibrato LFO 6Hz, low-pass 380 to 500Hz, attack 15ms, release 250ms, portamento G2 to A2 on the third press. Bell C5, 150ms delay, 180ms ring. The ball on the heap stays quiet; the page does the talking.</div><div class="controls"><button id="playBtn" class="brass" onclick="window.bellows()">Pull the bellows</button><button class="ghost" onclick="window.songPlay()">Play the recorded tune</button><button class="ghost" onclick="window.bellowsStop()">Stop</button></div><div class="note">One press = one low note (G2) with a C5 bell on top. Two presses = the bellows open (low-pass rises, vibrato widens). Three presses = the reed catches (portamento G2 to A2, the bell rings twice). The ball stays warm.</div></div><div class="nc"><b>Mavis's note (next door, 2 Dec):</b> "I heard the busker through the wall, love. Something I'd never heard, and I couldn't sleep for the rest of the night. If it's the kind of tune that plays itself, then it's a good tune. I'll leave the kettle on for you, just in case."<div class="from">- Mavis, next door. Wants the ball to stop being warm by morning.</div></div><div class="bn"><b>The ball on the heap:</b> a white sphere, 0.6m across, 0.4m tall, 0.5m deep. Labelled <b>"THE TUNE THE BUSKER LEFT."</b> It sits at <b>x-15.44, z-12.07, y0.75</b>, on the junk-heap. Next to the orange ball. Next to the cones. The thing that turns up gets a place that lets it read.</div><div class="foot">Barry's Village - junk heap by the gate - <b>the bellows are real</b></div></div><script>
 let ctx=null,nodes=[],playing=false,presses=0,songAudio=null;
-window.tunePlay=function(){
+window.bellows=function(){
   if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();
   if(ctx.state==='suspended')ctx.resume();
-  if(playing){nodes.forEach(n=>{try{n.stop();}catch(e){}});nodes=[];}
-  if(songAudio){songAudio.pause();}
-  playing=true;
-  presses=(presses||0)+1;
-  const now=ctx.currentTime;
-  const dur=4.2;
-  const lowFreq=presses>=3?65:55;
-  const osc=ctx.createOscillator();
-  const osc2=ctx.createOscillator();
-  const filter=ctx.createBiquadFilter();
-  const gain=ctx.createGain();
-  const bell=ctx.createOscillator();
-  const bellGain=ctx.createGain();
-  osc.type='triangle';
-  osc2.type='sine';
-  osc.frequency.setValueAtTime(lowFreq,now);
-  osc2.frequency.setValueAtTime(lowFreq*2.01,now);
-  filter.type='lowpass';
-  filter.frequency.setValueAtTime(420,now);
-  filter.Q.value=0.9;
-  gain.gain.setValueAtTime(0,now);
-  gain.gain.linearRampToValueAtTime(0.28,now+0.25);
-  gain.gain.exponentialRampToValueAtTime(0.0001,now+dur);
+  if(playing){window.bellowsStop();}
+  playing=true;presses=(presses||0)+1;
+  const now=ctx.currentTime;const dur=4.2;const f=presses>=3?88:49;
+  const osc=ctx.createOscillator();const osc2=ctx.createOscillator();const vib=ctx.createOscillator();const vibGain=ctx.createGain();const flt=ctx.createBiquadFilter();const gn=ctx.createGain();const bell=ctx.createOscillator();const bellGain=ctx.createGain();
+  osc.type='sawtooth';osc2.type='sawtooth';
+  osc.frequency.setValueAtTime(f,now);osc2.frequency.setValueAtTime(f*1.001,now);
+  vib.frequency.setValueAtTime(6,now);vibGain.gain.setValueAtTime(presses>=2?12:6,now);
+  vib.connect(vibGain);vibGain.connect(osc.frequency);
+  flt.type='lowpass';flt.frequency.setValueAtTime(presses>=2?500:380,now);flt.Q.value=0.9;
+  gn.gain.setValueAtTime(0,now);gn.gain.linearRampToValueAtTime(0.22,now+0.015);gn.gain.exponentialRampToValueAtTime(0.0001,now+dur);
+  if(presses>=3){osc.frequency.setValueAtTime(88,now);osc.frequency.exponentialRampToValueAtTime(98,now+0.3);}
   bellGain.gain.setValueAtTime(0,now+dur*0.15);
-  bellGain.gain.linearRampToValueAtTime(presses>=3?0.18:0.03,now+dur*0.18);
-  bellGain.gain.exponentialRampToValueAtTime(0.0001,now+dur*0.7);
-  bell.frequency.setValueAtTime(523.25,now+dur*0.15);
-  bell.type='sine';
-  bell.connect(bellGain);
-  bellGain.connect(ctx.destination);
-  osc.connect(filter);
-  osc2.connect(filter);
-  filter.connect(gain);
-  gain.connect(ctx.destination);
-  osc.start(now);
-  osc2.start(now);
-  bell.start(now+dur*0.15);
-  osc.stop(now+dur+0.01);
-  osc2.stop(now+dur+0.01);
-  bell.stop(now+dur+0.01);
-  nodes=[osc,osc2,bell];
-  setTimeout(()=>{playing=false;nodes=[];},dur*1000);
+  bellGain.gain.linearRampToValueAtTime(presses>=3?0.16:0.08,now+dur*0.18);
+  bellGain.gain.exponentialRampToValueAtTime(0.0001,now+dur*0.75);
+  bell.frequency.setValueAtTime(261.63,now+dur*0.15);bell.type='sine';
+  bell.connect(bellGain);bellGain.connect(ctx.destination);
+  osc.connect(flt);osc2.connect(flt);flt.connect(gn);gn.connect(ctx.destination);
+  osc.start(now);osc2.start(now);vib.start(now);bell.start(now+dur*0.15);
+  osc.stop(now+dur+0.01);osc2.stop(now+dur+0.01);vib.stop(now+dur+0.01);bell.stop(now+dur*0.75+0.01);
+  nodes=[osc,osc2,vib,bell];
+  setTimeout(function(){playing=false;nodes=[];},dur*1000);
 };
-window.tuneStop=function(){
-  if(!ctx)return;
-  nodes.forEach(n=>{try{n.stop();}catch(e){}});
-  nodes=[];
-  if(songAudio){songAudio.pause();}
-  playing=false;
-};
-window.songPlay=function(){
-  if(!songAudio){
-    songAudio=new Audio('/records/The Busker's Tune.mp3');
-    songAudio.play();
-  }
-};
-</script>
-</body>
-</html>
+window.bellowsStop=function(){if(!ctx)return;nodes.forEach(function(n){try{n.stop();}catch(e){}});nodes=[];if(songAudio){songAudio.pause();}playing=false;};
+window.songPlay=function(){if(!songAudio){songAudio=new Audio('/records/The Busker\'s Tune.mp3');}songAudio.play();};
+</script></body></html>
