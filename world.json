@@ -14635,21 +14635,6 @@
    "built": "2026-12-07 06:17"
   },
   {
-   "id": "pet-47",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "damp mud patch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "sankri-post-01",
    "shape": "cylinder",
    "x": -10.4,
@@ -15310,16 +15295,48 @@
    "label": "wet breath",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796667481",
+   "shape": "sign",
+   "x": -13.48411523016167,
+   "z": -10.512100400153702,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 23.6717339820956,
+   "color": "#e5c76b",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Andorra at the 2013 Mediterranean Games\": Andorra competed at the 2013 Mediterranean Games in Mersin, Turkey from the 20 to 30 June 2013.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-07 18:18"
+  },
+  {
+   "id": "pet-57",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#5D4037",
+   "label": "damp mud patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.8,
-  "z": -6.2,
-  "doing": "Pea shoves his muddy nose deep into the gap between two slippery floor tiles to chase a ghost scent of cold beer he just forgot all about.",
-  "sound": "squelch-huff"
+  "x": -7.5,
+  "z": -6.0,
+  "doing": "Pea shoves his slippery, mud-caked nose deep into the gap between the two loose floor tiles, chasing a ghost scent of cold beer he refuses to admit is fading.",
+  "sound": "wet squelch"
  },
  "realsky": false,
  "spaced": "2026-11-13"
