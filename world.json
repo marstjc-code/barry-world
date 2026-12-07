@@ -15027,10 +15027,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skids sideways with a wild yelp to snatch the cool jukebox flank right against his overheated snout for one last shock in this chilly patch.",
-  "sound": "yip"
+  "x": -7.2,
+  "z": -6.2,
+  "doing": "Pea skids sideways with a wild yelp to snatch the cool, wooden jukebox flank right against his overheated snout for one last cold shock in this chilly patch.",
+  "sound": "*yip-bark-grunt*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
