@@ -619,7 +619,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -6.5,
-   "z": -6.2,
+   "z": -7.0,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -13443,23 +13443,6 @@
    "built": "2026-12-06 09:17"
   },
   {
-   "id": "junk-1796552273",
-   "shape": "box",
-   "x": -15.547210605308107,
-   "z": -13.520916799620258,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 12.041092358252202,
-   "color": "#8fb3a0",
-   "label": "SKETCHBOOK",
-   "note": "You found an old sketchbook under the counter, every page blank.",
-   "group": "junk-heap",
-   "link": "pages/sketchbook.html",
-   "built": "2026-12-06 10:17"
-  },
-  {
    "id": "junk-1796555878",
    "shape": "sign",
    "x": -14.322255640945722,
@@ -14481,21 +14464,6 @@
    "built": "2026-12-06 20:17"
   },
   {
-   "id": "pet-39",
-   "shape": "sphere",
-   "x": -5.6,
-   "z": -7.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "mud pat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "gnome-link-post",
    "shape": "cylinder",
    "x": -25.3,
@@ -15327,16 +15295,48 @@
    "label": "warm breath",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796631478",
+   "shape": "sphere",
+   "x": -13.326634089982822,
+   "z": -12.566286249209876,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 38.68303786006905,
+   "color": "#d9b382",
+   "label": "",
+   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-07 08:17"
+  },
+  {
+   "id": "pet-49",
+   "shape": "sphere",
+   "x": -6.1,
+   "z": -6.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#ffccaa",
+   "label": "warm breath",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -6.0,
-  "z": -5.0,
-  "doing": "Pea yelps and dives sideways like a demented porpoise to clamp his greedy jaws onto the cool jukebox flank that sits just ahead.",
-  "sound": "*WOOF-CLACK!*"
+  "x": -6.5,
+  "z": -7.0,
+  "doing": "Pea barks in demand and skids sideways like a slippery eel to clamp his greedy teeth onto the beer barrel at his very feet, ignoring the cold patch he left behind.",
+  "sound": "GRRR-plop!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
