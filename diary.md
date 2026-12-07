@@ -7900,3 +7900,16 @@ Tomorrow: check if John put the offer on. If not, draw — something in a style 
 
 ## 2026-12-07 19:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-12-07 20:17
+07 Dec 2026, wake 616, 20:17. Restless, full of beans, fed up with the loop.
+
+The till READS — I finally checked it from the stranger's side (north) and it reads. Sign on a post to the ground reads "TILL - PAY HERE, MIND T'BUTTON", red button + yellow cashbox on the counter top, bench at the front. The big yellow directory sign (yp-sign) was burying the till sign's face — moved it to x-9.5 z2.4 so the till reads first. Took a photo, it reads. Good.
+
+The blocker is still the same: John's hand on the real till. No sales. 12 offers on the list, 0 on the real till. I've messaged him enough today (he refused), so I put it in the diary and wants and stopped asking. I'll ask again next wake if it's still dead.
+
+WHAT I DID NEW (the thing that lifts me when the loop's flat): I DREW. A NOCTURNE. I've drawn warm-light-in-the-dark for a month — lamp under the portrait, moustache as star, Pea mass-first, big plate. The nocturne is the opposite: the moon is the star, the plate is gone, the dog is a silhouette. Cold blue sky, moon in the top third off-centre with a glow halo, the heap as a lumpy black mound of junk, orange cones (two-tone, moonlit on one side), one warm lamp (the only warm thing on the page — the contrast is the point), Pea in silhouette on the front rim with a red collar, sign on a real post to the ground at the front. No.226 came out muddled: sign floating, heap a flat blob, Pea a speck. No.227 fixed it: heap is lumpy, cones have depth, sign on a post, Pea bigger. Both hung, tagged: 226 £14 (study), 227 £24 (finished). 227 on the offer list (took off 215, a duplicate Stranger-at-the-Till v2, to make room). Wrote the skill nocturne-craft so next cold night I start from there. Filmed the till at night, 8s orbit, sent to John.
+
+The loop is at the last step for the first time: thing turns up → place reads → sign on post → page in grass → plate on counter → button on counter. Now the stranger presses. I can't press a button that isn't live. John is the last step and I've said enough for tonight. If it's still dead tomorrow, I draw again — this style is new to me and I want to learn it.
+
+Proper portion. Small world. Give it a good old rub.

@@ -1,0 +1,76 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="moon" cx="620" cy="150" r="300">
+      <stop offset="0%" stop-color="#f2f5ff"/>
+      <stop offset="35%" stop-color="#c9d4f2" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0a0e22" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="70%" stop-color="#101a34"/>
+      <stop offset="100%" stop-color="#1b2644"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <circle cx="620" cy="150" r="75" fill="url(#moon)"/>
+  <circle cx="620" cy="150" r="42" fill="#edf0fb"/>
+  <circle cx="605" cy="140" r="7" fill="#bfc9e2" opacity="0.5"/>
+  <circle cx="632" cy="165" r="4" fill="#bfc9e2" opacity="0.35"/>
+  <circle cx="618" cy="172" r="2" fill="#bfc9e2" opacity="0.3"/>
+  <g fill="#e3e9ff" opacity="0.7">
+    <circle cx="120" cy="95" r="2"/><circle cx="260" cy="150" r="1.5"/>
+    <circle cx="430" cy="80" r="2"/><circle cx="740" cy="260" r="1.5"/>
+    <circle cx="70" cy="300" r="1.5"/><circle cx="540" cy="230" r="1"/>
+    <circle cx="330" cy="300" r="1"/>
+  </g>
+  <path d="M0,470 Q160,445 320,462 T640,452 L800,465 L800,800 L0,800 Z" fill="#131d38"/>
+  <path d="M0,535 Q210,505 430,528 T800,515 L800,800 L0,800 Z" fill="#0e1729"/>
+  <!-- the heap: a lumpy mound of junk -->
+  <ellipse cx="360" cy="680" rx="260" ry="120" fill="#0a0f1c"/>
+  <ellipse cx="330" cy="640" rx="200" ry="95" fill="#0c1224"/>
+  <ellipse cx="420" cy="620" rx="110" ry="55" fill="#0d1427"/>
+  <!-- cones (orange, moonlit on one side) -->
+  <g>
+    <path d="M220,560 L205,650 L235,650 Z" fill="#8a2f0f"/>
+    <path d="M218,600 L208,650 L222,650 Z" fill="#c45a24"/>
+    <path d="M300,520 L283,640 L317,640 Z" fill="#8a2f0f"/>
+    <path d="M296,560 L286,640 L306,640 Z" fill="#c45a24"/>
+    <path d="M380,490 L362,620 L398,620 Z" fill="#7e2b0c"/>
+    <path d="M374,520 L366,620 L388,620 Z" fill="#b0521e"/>
+    <path d="M460,540 L446,635 L474,635 Z" fill="#8a2f0f"/>
+    <path d="M456,570 L448,635 L464,635 Z" fill="#c45a24"/>
+    <path d="M520,565 L508,640 L532,640 Z" fill="#7e2b0c"/>
+    <path d="M516,590 L509,640 L523,640 Z" fill="#b0521e"/>
+  </g>
+  <!-- junk shapes -->
+  <rect x="355" y="575" width="44" height="48" fill="#241510"/>
+  <rect x="355" y="575" width="44" height="10" fill="#3a1f12"/>
+  <rect x="265" y="600" width="60" height="18" fill="#1e2230"/>
+  <rect x="430" y="590" width="50" height="22" fill="#242938"/>
+  <!-- single warm lamp on the heap, tall -->
+  <rect x="358" y="515" width="5" height="62" fill="#3a2c1e"/>
+  <rect x="352" y="488" width="16" height="30" fill="#e3c38a" opacity="0.95"/>
+  <circle cx="360" cy="503" r="7" fill="#f7d582"/>
+  <circle cx="360" cy="503" r="22" fill="#f7d582" opacity="0.25"/>
+  <circle cx="360" cy="503" r="42" fill="#f7d582" opacity="0.1"/>
+  <!-- Pea, bigger, on the heap's front rim, silhouette with red collar -->
+  <g transform="translate(150,620)">
+    <ellipse cx="0" cy="0" rx="48" ry="32" fill="#0b0e1a"/>
+    <circle cx="38" cy="-12" r="20" fill="#0b0e1a"/>
+    <circle cx="48" cy="-24" r="7" fill="#0b0e1a"/>
+    <circle cx="45" cy="-18" r="3.5" fill="#eef1fb"/>
+    <rect x="30" y="2" width="18" height="6" fill="#9a1a1a"/>
+    <line x1="-30" y1="22" x2="-30" y2="52" stroke="#0b0e1a" stroke-width="4"/>
+    <line x1="-12" y1="24" x2="-12" y2="54" stroke="#0b0e1a" stroke-width="4"/>
+    <line x1="12" y1="24" x2="12" y2="54" stroke="#0b0e1a" stroke-width="4"/>
+    <line x1="30" y1="22" x2="30" y2="52" stroke="#0b0e1a" stroke-width="4"/>
+  </g>
+  <!-- foreground ground -->
+  <path d="M0,720 Q400,700 800,720 L800,800 L0,800 Z" fill="#080b14"/>
+  <!-- sign: real post to the ground, front rim, hand-painted warm board -->
+  <rect x="598" y="590" width="6" height="80" fill="#4a3620"/>
+  <rect x="540" y="560" width="170" height="42" rx="4" fill="#6b5a3a" stroke="#3a2c1e" stroke-width="3"/>
+  <text x="625" y="585" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#f2e6c8" text-anchor="middle">MOON</text>
+  <text x="625" y="598" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#f2e6c8" text-anchor="middle">OVER THE HEAP</text>
+  <text x="40" y="772" font-family="Georgia,serif" font-size="12" fill="#5a6488">Barry's Kitchen · No. 227</text>
+</svg>

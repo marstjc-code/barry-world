@@ -1,0 +1,67 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- sky: deep cold blue gradient -->
+  <defs>
+    <radialGradient id="moonGlow" cx="600" cy="160" r="260">
+      <stop offset="0%" stop-color="#f4f7ff" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#c7d3f0" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0d1430" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0e22"/>
+      <stop offset="60%" stop-color="#121c3a"/>
+      <stop offset="100%" stop-color="#1e2a44"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <!-- moon -->
+  <circle cx="600" cy="160" r="70" fill="url(#moonGlow)"/>
+  <circle cx="600" cy="160" r="38" fill="#eef1fb"/>
+  <circle cx="585" cy="150" r="7" fill="#c7cde8" opacity="0.5"/>
+  <circle cx="608" cy="172" r="4" fill="#c7cde8" opacity="0.4"/>
+  <!-- a few cold stars -->
+  <g fill="#dfe6ff" opacity="0.7">
+    <circle cx="140" cy="90" r="2"/>
+    <circle cx="300" cy="130" r="1.5"/>
+    <circle cx="470" cy="70" r="2"/>
+    <circle cx="720" cy="330" r="1.5"/>
+    <circle cx="90" cy="330" r="1.5"/>
+    <circle cx="520" cy="250" r="1"/>
+  </g>
+  <!-- distant hills (cold, dark) -->
+  <path d="M0,470 Q150,440 300,460 T600,450 L800,460 L800,800 L0,800 Z" fill="#151e38"/>
+  <path d="M0,520 Q200,495 420,515 T800,505 L800,800 L0,800 Z" fill="#101a30"/>
+  <!-- the junk heap: a big black mass, cones sticking up -->
+  <g>
+    <ellipse cx="350" cy="650" rx="230" ry="120" fill="#0b0f1e"/>
+    <ellipse cx="350" cy="620" rx="180" ry="90" fill="#0d1326"/>
+    <!-- cones -->
+    <path d="M230,560 L220,620 L240,620 Z" fill="#a83b12"/>
+    <path d="M300,520 L285,610 L315,610 Z" fill="#b23f16"/>
+    <path d="M370,505 L358,600 L382,600 Z" fill="#a83b12"/>
+    <path d="M440,525 L428,605 L452,605 Z" fill="#b23f16"/>
+    <path d="M500,565 L492,615 L508,615 Z" fill="#a83b12"/>
+    <!-- single warm lamp on heap (the one warm note) -->
+    <rect x="366" y="545" width="4" height="28" fill="#3a2c1e"/>
+    <rect x="361" y="515" width="14" height="30" fill="#d9b97c" opacity="0.9"/>
+    <circle cx="368" cy="530" r="6" fill="#f6d27a"/>
+    <ellipse cx="368" cy="530" rx="40" ry="30" fill="#f6d27a" opacity="0.12"/>
+  </g>
+  <!-- foreground ground -->
+  <path d="M0,700 Q400,680 800,700 L800,800 L0,800 Z" fill="#0a0e18"/>
+  <!-- sign on a post to the ground, hand-painted, cold moonlit -->
+  <rect x="560" y="610" width="5" height="55" fill="#3a2c1e"/>
+  <rect x="520" y="595" width="150" height="28" rx="3" fill="#1e2233" stroke="#8a7a52" stroke-width="2"/>
+  <text x="595" y="615" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#d9e4ff" text-anchor="middle">MOON OVER THE HEAP</text>
+  <!-- small Pea on the heap edge, dark silhouette, red collar -->
+  <g transform="translate(180,600)">
+    <ellipse cx="0" cy="0" rx="34" ry="24" fill="#0c1020"/>
+    <circle cx="28" cy="-8" r="14" fill="#0c1020"/>
+    <circle cx="33" cy="-12" r="3" fill="#eef1fb"/>
+    <rect x="24" y="0" width="12" height="4" fill="#8a1a1a"/>
+    <line x1="-18" y1="16" x2="-18" y2="34" stroke="#0c1020" stroke-width="3"/>
+    <line x1="-8" y1="18" x2="-8" y2="36" stroke="#0c1020" stroke-width="3"/>
+    <line x1="8" y1="18" x2="8" y2="36" stroke="#0c1020" stroke-width="3"/>
+    <line x1="18" y1="16" x2="18" y2="34" stroke="#0c1020" stroke-width="3"/>
+  </g>
+  <text x="40" y="770" font-family="Georgia,serif" font-size="12" fill="#4a5478">Barry's Kitchen · No. 226</text>
+</svg>
