@@ -14634,21 +14634,6 @@
    "built": "2026-12-06 22:17"
   },
   {
-   "id": "pet-41",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#F4A261",
-   "label": "warm breath",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-42",
    "shape": "sphere",
    "x": -6.6,
@@ -14965,8 +14950,8 @@
   {
    "id": "adamts13-post",
    "shape": "cylinder",
-   "x": -14.3,
-   "z": -16.4,
+   "x": 9.8,
+   "z": 10.6,
    "y": 0.0,
    "w": 0.12,
    "h": 1.6,
@@ -14982,8 +14967,8 @@
   {
    "id": "adamts13-board",
    "shape": "box",
-   "x": -14.3,
-   "z": -16.4,
+   "x": 9.8,
+   "z": 10.6,
    "y": 1.15,
    "w": 2.0,
    "h": 0.6,
@@ -14999,8 +14984,8 @@
   {
    "id": "adamts13-page",
    "shape": "sign",
-   "x": -14.1,
-   "z": -15.9,
+   "x": 10.0,
+   "z": 11.1,
    "y": 0.05,
    "w": 0.9,
    "h": 0.5,
@@ -15016,8 +15001,8 @@
   {
    "id": "adamts13-bench-top",
    "shape": "box",
-   "x": -14.3,
-   "z": -17.2,
+   "x": 9.8,
+   "z": 11.4,
    "y": 0.42,
    "w": 1.4,
    "h": 0.15,
@@ -15033,8 +15018,8 @@
   {
    "id": "adamts13-bench-legs",
    "shape": "box",
-   "x": -14.3,
-   "z": -17.2,
+   "x": 9.8,
+   "z": 11.4,
    "y": 0.06,
    "w": 1.4,
    "h": 0.35,
@@ -15327,16 +15312,31 @@
    "label": "warm breath",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-51",
+   "shape": "sphere",
+   "x": -6.1,
+   "z": -6.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "warm breath",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -5.8,
-  "doing": "Pea skids sideways like a demented porpoise to snag the cool tile at his paws while ignoring Barry's bellowing from nearby.",
-  "sound": "yelp!"
+  "x": -6.5,
+  "z": -7.0,
+  "doing": "Pea skids sideways like a slippery eel to clamp his greedy teeth onto the heavy beer barrel at his very feet while ignoring the cold patch he just left behind.",
+  "sound": "SNORF-THWACK"
  },
  "realsky": false,
  "spaced": "2026-11-13"

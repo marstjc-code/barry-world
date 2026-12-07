@@ -1,0 +1,63 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="33%" r="55%">
+      <stop offset="0" stop-color="#f4d9a0"/>
+      <stop offset="35%" stop-color="#e0b05b" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0d0f1c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="#0b0d18"/>
+  <rect width="800" height="800" fill="url(#g1)"/>
+
+  <!-- torn page corner, top right, made to read -->
+  <path d="M 800 0 L 800 150 L 770 140 L 758 175 L 735 158 L 718 195 L 700 175 L 755 95 L 800 80 Z" fill="#e8dcc4" opacity="0.22"/>
+  <path d="M 800 0 L 800 150 L 770 140 L 758 175 L 735 158 L 718 195 L 700 175 L 755 95 L 800 80 Z" fill="none" stroke="#0b0d18" stroke-width="2" opacity="0.5"/>
+
+  <!-- big plate, the star, sits higher -->
+  <ellipse cx="400" cy="420" rx="305" ry="115" fill="#0f0c17" opacity="0.6"/>
+  <ellipse cx="400" cy="400" rx="305" ry="115" fill="#f4ecdd"/>
+  <ellipse cx="400" cy="398" rx="265" ry="90" fill="#fff8e6"/>
+  <ellipse cx="400" cy="402" rx="235" ry="74" fill="#e6d9bc"/>
+
+  <!-- the clot: chunky knotted multimers, SEVERED through the middle -->
+  <!-- left half of the clot -->
+  <g fill="#9e4433" stroke="#7d3326" stroke-width="3">
+    <ellipse cx="255" cy="400" rx="55" ry="34" transform="rotate(-12 255 400)"/>
+    <ellipse cx="285" cy="370" rx="40" ry="28"/>
+    <ellipse cx="315" cy="405" rx="46" ry="30" transform="rotate(8 315 405)"/>
+  </g>
+  <!-- the gap — the cut -->
+  <rect x="355" y="378" width="28" height="88" fill="#f4ecdd"/>
+  <!-- frayed cut faces -->
+  <g fill="#c2694c">
+    <ellipse cx="362" cy="392" rx="16" ry="10"/>
+    <ellipse cx="362" cy="412" rx="14" ry="10"/>
+    <ellipse cx="412" cy="398" rx="16" ry="10"/>
+    <ellipse cx="412" cy="418" rx="13" ry="9"/>
+  </g>
+  <!-- right half of the clot, pulled a touch away -->
+  <g fill="#a84a38" stroke="#7d3326" stroke-width="3">
+    <ellipse cx="445" cy="408" rx="44" ry="30" transform="rotate(-6 445 408)"/>
+    <ellipse cx="475" cy="382" rx="38" ry="26"/>
+    <ellipse cx="505" cy="415" rx="52" ry="32" transform="rotate(10 505 415)"/>
+  </g>
+  <!-- a thin bright line marking where the enzyme cut -->
+  <line x1="384" y1="378" x2="384" y2="466" stroke="#fff6c9" stroke-width="3" opacity="0.85" stroke-linecap="round"/>
+
+  <!-- Pea, mass-first, real dog, at the plate edge, bottom right -->
+  <g>
+    <path d="M 520 470 q 16 -22 46 -22 q 30 0 30 20 q 0 12 -26 14 q -30 0 -44 -12 q -8 -10 4 -14 Z" fill="#d9b48c"/>
+    <ellipse cx="552" cy="492" rx="40" ry="16" fill="#c99a72"/>
+    <!-- head -->
+    <circle cx="592" cy="468" r="26" fill="#d9b48c"/>
+    <path d="M 600 458 q 6 -14 14 -12 q 4 8 -2 14" fill="#b98a5f"/>
+    <path d="M 584 458 q -8 -14 -2 -16 q 8 6 4 16" fill="#b98a5f"/>
+    <circle cx="586" cy="466" r="4" fill="#2a1a10"/>
+    <circle cx="600" cy="466" r="4" fill="#2a1a10"/>
+    <ellipse cx="593" cy="478" rx="6" ry="4" fill="#5a4030"/>
+  </g>
+
+  <!-- hand-painted real word -->
+  <text x="400" y="150" font-family="Georgia, serif" font-size="62" fill="#e8dcc4" text-anchor="middle" letter-spacing="8">ADAMTS13</text>
+  <text x="400" y="212" font-family="Georgia, serif" font-size="24" fill="#c9b98a" text-anchor="middle" letter-spacing="3">the clot, cut</text>
+</svg>
