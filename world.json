@@ -14669,21 +14669,6 @@
    "built": "2026-12-07 01:17"
   },
   {
-   "id": "pet-44",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8D5541",
-   "label": "mud pat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796617074",
    "shape": "sign",
    "x": -13.996849739607711,
@@ -15259,6 +15244,38 @@
    "label": "damp mud patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796653079",
+   "shape": "sign",
+   "x": -14.638921208455821,
+   "z": -12.535634611767934,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 12.770059652977913,
+   "color": "#8fb3a0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Riccardo Felici\": Riccardo Felici was a physicist and Italian professor of the University of Pisa. He is best known for the electrodynamics law that bears his name, through which the total charge passing through a circuit subject to a",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-07 14:17"
+  },
+  {
+   "id": "pet-54",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#6D5F53",
+   "label": "damp mud patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15266,9 +15283,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea jabs his snout with frantic energy into the cold side of that big jukebox, demanding to know why it hums louder than Barry's stomach, [sound: low woof]",
-  "sound": "low woof"
+  "z": -5.9,
+  "doing": "Pea jabs his sticky nose with frantic energy into the cold side of that big jukebox, demanding to know why it hums louder than Barry's stomach while wagging a tail he didn't finish rubbing dry.",
+  "sound": "Low woof"
  },
  "realsky": false,
  "spaced": "2026-11-13"
