@@ -176,7 +176,7 @@
   {
    "id": "df41",
    "shape": "box",
-   "x": -7.5,
+   "x": -7.0,
    "z": -6.0,
    "y": 0,
    "w": 1.0,
@@ -14822,38 +14822,6 @@
    "built": "2026-12-07 07:17"
   },
   {
-   "id": "pet-48",
-   "shape": "sphere",
-   "x": -5.6,
-   "z": -4.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "warm breath",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
-   "id": "junk-1796631478",
-   "shape": "sphere",
-   "x": -13.326634089982822,
-   "z": -12.566286249209876,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 38.68303786006905,
-   "color": "#d9b382",
-   "label": "",
-   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-07 08:17"
-  },
-  {
    "id": "pet-49",
    "shape": "sphere",
    "x": -6.1,
@@ -14897,23 +14865,6 @@
    "label": "warm breath",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1796642275",
-   "shape": "sphere",
-   "x": -12.645269052690109,
-   "z": -10.638541153977386,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 40.563998446079694,
-   "color": "#d9b382",
-   "label": "",
-   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-07 11:17"
   },
   {
    "id": "busker-ball",
@@ -15327,16 +15278,48 @@
    "label": "damp mud patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796671076",
+   "shape": "sign",
+   "x": -14.59613242975279,
+   "z": -11.22082356525902,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 24.39838003789115,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"List of UEFA Cup Winners' Cup finals\": The UEFA Cup Winners' Cup was a seasonal association football competition contested between member associations of European football's governing body, the Union of European Football Associations ",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-07 19:17"
+  },
+  {
+   "id": "pet-58",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp mud patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
+  "x": -7.0,
   "z": -6.0,
-  "doing": "Pea shoves his slippery, mud-caked nose deep into the gap between the two loose floor tiles, chasing a ghost scent of cold beer he refuses to admit is fading.",
-  "sound": "wet squelch"
+  "doing": "Pea shoves his muddy, greedy nose deep into the gap between two slippery floor tiles to chase a ghost scent of cold beer he refuses to admit is fading.",
+  "sound": "Yip! Whimper!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
