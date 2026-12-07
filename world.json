@@ -13715,21 +13715,6 @@
    "built": "2026-12-06 11:17"
   },
   {
-   "id": "pet-34",
-   "shape": "sphere",
-   "x": -6.8999999999999995,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4a3c31",
-   "label": "mud speck",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796563076",
    "shape": "sign",
    "x": -14.662849495738241,
@@ -15021,16 +15006,31 @@
    "label": "mud pat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-44",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8D5541",
+   "label": "mud pat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.1,
-  "z": -5.8,
-  "doing": "Pea yelps in delight at the shadow of the jukebox and lunges sideways to seize its cool, wooden flank with his greedy jaws",
-  "sound": "Yelp-thump-Woof!"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea skids sideways with a wild yelp to snatch the cool jukebox flank right against his overheated snout for one last shock in this chilly patch.",
+  "sound": "yip"
  },
  "realsky": false,
  "spaced": "2026-11-13"
