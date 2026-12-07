@@ -193,8 +193,8 @@
   {
    "id": "df42",
    "shape": "box",
-   "x": -7.5,
-   "z": -6.0,
+   "x": -7.2,
+   "z": -5.8,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -14634,21 +14634,6 @@
    "built": "2026-12-06 22:17"
   },
   {
-   "id": "pet-40",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#FFF8DC",
-   "label": "hot air",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-41",
    "shape": "sphere",
    "x": -7.1,
@@ -15327,16 +15312,31 @@
    "label": "warm breath",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-50",
+   "shape": "sphere",
+   "x": -6.8,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "warm breath",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -6.5,
-  "z": -7.0,
-  "doing": "Pea barks in demand and skids sideways like a slippery eel to clamp his greedy teeth onto the beer barrel at his very feet, ignoring the cold patch he left behind.",
-  "sound": "GRRR-plop!"
+  "x": -7.2,
+  "z": -5.8,
+  "doing": "Pea skids sideways like a demented porpoise to snag the cool tile at his paws while ignoring Barry's bellowing from nearby.",
+  "sound": "yelp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
