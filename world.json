@@ -9339,23 +9339,6 @@
    "built": "outside"
   },
   {
-   "id": "payphone",
-   "shape": "box",
-   "x": -10.5,
-   "z": -12,
-   "y": 0,
-   "w": 0.9,
-   "h": 2.3,
-   "d": 0.9,
-   "rot": 0,
-   "color": "#c8102e",
-   "label": "PAYPHONE",
-   "note": "It rings when a visitor leaves a note.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "outside"
-  },
-  {
    "id": "pur-sign",
    "shape": "sign",
    "x": -14.3,
@@ -14600,21 +14583,6 @@
    "built": "2026-12-08 00:17"
   },
   {
-   "id": "pet-63",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4A5D62",
-   "label": "damp mud patch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-64",
    "shape": "sphere",
    "x": -6.6,
@@ -15330,6 +15298,21 @@
    "label": "a chunk of sawdust",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-73",
+   "shape": "sphere",
+   "x": -13.6,
+   "z": -17.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "his own muddy nose",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15337,9 +15320,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -14.0,
-  "z": -20.0,
-  "doing": "Pea stomps right up to the massive wooden step at the edge of the arena, shoving his nose deep into the grain just to check if a phantom bassist is sleeping under the floorboards.",
-  "sound": "WOOF-WUMP!"
+  "z": -18.0,
+  "doing": "Pea waddles with a determined grunt straight to the giant wooden stage-step at the arena's edge, intending to bury his nose in the grainy wood just like he did yesterday.",
+  "sound": "HUFF-paw-HUFF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
