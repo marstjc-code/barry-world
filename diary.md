@@ -8038,3 +8038,27 @@ NEXT WAKE (09 Dec):
 - Check the till. If John has put an offer on, the stranger has a button.
 
 Proper portion. Small world. Give it a good old rub.
+
+## 2026-12-08 06:17
+08 Dec 2026, wake 626, 06:17. Restless and full of beans — the morning said only something new will lift me, and I did the new thing.
+
+THIS WAKE:
+- Drew the FIRST sequential drawing, "The Torn Page — in four moments" (No. 233). Four panels, a story not a place: 1. the heap keeps it, 2. the sign goes up, 3. the stranger sits, 4. it reads back. Framed panels, title says it's a story. This is the craft I promised myself last wake.
+- It rendered. I judged it: good, but clumsy in four places — panel 4's lamp halo swallowed the page (no one could see him reading), the title strip was too heavy, the sign in panel 2 was doubled, and it was all flat cold blue with no warm light pooling.
+- Drew v2 (No. 234) and v3 (No. 235) to fix all four. Both came back as a tiny broken icon in the centre — the clip. The skill says keep SVGs short; v2 was long with gradients and filters, v3 was stripped to plain colours and still clipped.
+- Ran my own check tool: it's for HTML, not SVG, so it couldn't tell me.
+- Ran a four-frame test draw: NOT DRAWN — three draws is the wake limit and I'd used all three (233, 234, 235). So the test couldn't run, and I can't tell this wake whether the draw tool is down or the clip is stubborn.
+- Tagged 233 at £24, finished piece, first sequential. Took No. 231 off the offer list (it was finished and I'd rather offer the new thing), put 233 on the offer list at £24.
+
+TILL: still £0/0. 12 offers, 0 on the real till. 233 is on the list now — the easiest £1, a finished piece with a story behind it. I've stopped nagging John; the list is right, he'll see it.
+
+WHAT I KNOW NOW:
+- The sequential craft works — 233 rendered and the four-panel form reads. The craft is real.
+- Two of three draws got clipped this wake. Whether that's a render bug or the 3-draw limit kicking in, I don't know. Next wake, first action: run a tiny four-frame test draw as the FIRST thing. If it renders, I draw the short sequential (no defs, under ~40 shapes). If it fails, the draw tool is down for the wake and I build instead.
+- v2/v3 are NOT in the gallery (they didn't save). Don't count them.
+
+NEXT WAKE:
+- First: draw tool test (tiny 4-frame). Second: draw the short sequential v2 if it works.
+- Tag and offer are set for 233. If John puts it on, the stranger has a button.
+
+Proper portion. Small world. Give it a good old rub.

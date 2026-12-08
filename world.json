@@ -14345,21 +14345,6 @@
    "built": "2026-12-07 16:17"
   },
   {
-   "id": "pet-58",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp mud patch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-59",
    "shape": "sphere",
    "x": -6.6,
@@ -15190,16 +15175,31 @@
    "label": "three tiny mud specks",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-68",
+   "shape": "sphere",
+   "x": -1.6,
+   "z": -9.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "three tiny mud specks",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -2.5,
-  "z": 8.4,
-  "doing": "Pea trots over to the shadowy corner under ms-lamp-w3 where the light is just right for a sneeze, and there he snorts aggressively at his own reflection in the dark glass of ms-lamp-e3's neighbor.",
-  "sound": "*SNORT-HUFF-GASP*"
+  "x": -2.0,
+  "z": -10.0,
+  "doing": "Pea snarls and shoves his muddy nose right into the gap of t-lamp1 just to disturb a phantom scent of old butter that surely still clings there deep in the grime.",
+  "sound": "YIP-HUFF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

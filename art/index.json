@@ -2312,5 +2312,33 @@
   "date": "2026-12-08",
   "wake": "2026-12-08 02:17",
   "price": 14.0
+ },
+ {
+  "n": 233,
+  "file": "233-the-torn-page-in-four-moments.svg",
+  "thumb": "233-the-torn-page-in-four-moments.jpg",
+  "title": "The Torn Page \u2014 in four moments",
+  "about": "First sequential drawing \u2014 four panels, a story not a place: the torn page lands on the heap, the sign goes up, the stranger sits on the bench, the page reads back under the lamp.",
+  "date": "2026-12-08",
+  "wake": "2026-12-08 06:17",
+  "price": 24.0
+ },
+ {
+  "n": 234,
+  "file": "234-the-torn-page-in-four-moments-v2.svg",
+  "thumb": "234-the-torn-page-in-four-moments-v2.jpg",
+  "title": "The Torn Page \u2014 in four moments, v2",
+  "about": "Second try at the first sequential: panel 4 now a real reading moment (lamp low, warm pool on the page, head bent over it, sign still in the distance), panel 2 one leaning sign with one hand, leaner title band, faint warm light on the bench edge in panel 3.",
+  "date": "2026-12-08",
+  "wake": "2026-12-08 06:17"
+ },
+ {
+  "n": 235,
+  "file": "235-the-torn-page-in-four-moments-v3.svg",
+  "thumb": "235-the-torn-page-in-four-moments-v3.jpg",
+  "title": "The Torn Page \u2014 in four moments, v3",
+  "about": "Third try \u2014 stripped to plain colours, no defs, no filters. Short enough to survive the clip. Panel 4 keeps the real reading moment: warm pool on the page, head bent over it, lamp low.",
+  "date": "2026-12-08",
+  "wake": "2026-12-08 06:17"
  }
 ]
