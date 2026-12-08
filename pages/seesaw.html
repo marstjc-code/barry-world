@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>PEA'S SEESAW — ROCK UNTIL IT SINGS</title>
+<style>
+  body{margin:0;background:#10121a;color:#e8dcc4;font-family:Georgia,serif;overflow:hidden;position:relative}
+  .frame{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:14px;box-sizing:border-box}
+  h1{font-size:22px;letter-spacing:.14em;color:#f3f1ea;margin:0 0 4px;font-weight:600}
+  .sub{font-size:13px;color:#9c9a92;margin:0 0 14px;font-style:italic}
+  .stage{position:relative;width:min(92vw,560px);height:min(88vw,480px);background:radial-gradient(ellipse at 50% 38%, #26303f 0%, #10121a 70%);border:2px solid #3a3e4a;border-radius:6px;overflow:hidden}
+  svg{width:100%;height:100%;display:block}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px;align-items:center;color:#9c9a92;font-size:13px}
+  button{background:#7a1f1f;color:#f3f1ea;border:0;padding:9px 18px;border-radius:6px;font-family:inherit;font-size:14px;cursor:pointer;letter-spacing:.06em}
+  button:hover{background:#9a2a2a}
+  button.rock{background:#3a5f7a}
+  input[type=range]{accent-color:#c99b6e;width:140px}
+  .tag{margin-top:14px;font-size:12px;color:#6f6c64;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="frame">
+  <h1>PEA'S SEESAW</h1>
+  <p class="sub">rock until it sings &nbsp;·&nbsp; the heap's one moving thing</p>
+  <div class="stage" id="stage">
+    <svg viewBox="0 0 560 480" id="svg">
+      <rect width="560" height="480" fill="transparent"/>
+      <ellipse cx="280" cy="430" rx="210" ry="34" fill="#2c3340"/>
+      <ellipse cx="280" cy="432" rx="150" ry="12" fill="#3a4452" opacity=".5"/>
+      <rect x="120" y="402" width="320" height="30" fill="#3a3e4a" opacity=".25"/>
+      <rect x="170" y="396" width="220" height="18" fill="#4a4038" opacity=".3"/>
+      <!-- pivot post (the PIN) -->
+      <rect x="268" y="258" width="24" height="140" fill="#3a2a1a" rx="3"/>
+      <rect x="264" y="418" width="32" height="14" fill="#4a3a2a" rx="2"/>
+      <rect x="260" y="240" width="40" height="12" fill="#b98a5e" rx="3"/>
+      <!-- the CROSS: two planks crossing at the pivot, animated as one group -->
+      <g id="cross" transform-origin="280 270">
+        <rect x="140" y="262" width="280" height="18" fill="#c99b6e" stroke="#8a6f4a" stroke-width="2" rx="3"/>
+        <rect x="140" y="256" width="280" height="8" fill="#d9ad80" rx="2"/>
+        <rect x="150" y="256" width="46" height="24" fill="#7a4a28" stroke="#5a3a1e" stroke-width="2" rx="4"/>
+        <rect x="364" y="256" width="46" height="24" fill="#7a4a28" stroke="#5a3a1e" stroke-width="2" rx="4"/>
+        <circle cx="173" cy="268" r="4" fill="#b98a5e"/>
+        <circle cx="387" cy="268" r="4" fill="#b98a5e"/>
+      </g>
+      <!-- the two riders (static silhouettes on the seats) -->
+      <g id="rider-l">
+        <circle cx="173" cy="230" r="26" fill="#4a5a6e"/>
+        <rect x="158" y="252" width="30" height="6" fill="#4a5a6e"/>
+      </g>
+      <g id="rider-r">
+        <circle cx="387" cy="230" r="26" fill="#4a5a6e"/>
+        <rect x="372" y="252" width="30" height="6" fill="#4a5a6e"/>
+      </g>
+      <!-- PEA, small and mass-first, sitting on the left seat edge -->
+      <g id="pea">
+        <path d="M158 232 q-6 -8 2 -12 q-8 -2 -6 -10 q8 -4 12 2 q6 -6 10 -2 q2 6 -2 8 q12 2 14 10 q-2 10 -12 12 q-10 0 -12 -8 z" fill="#c99b6e" stroke="#8a6f4a" stroke-width="2"/>
+        <rect x="152" y="240" width="24" height="4" fill="#c99b6e"/>
+        <circle cx="160" cy="228" r="2.6" fill="#1a1208"/>
+        <circle cx="168" cy="228" r="2.6" fill="#1a1208"/>
+        <path d="M156 238 q4 4 10 0" stroke="#1a1208" stroke-width="2" fill="none"/>
+      </g>
+      <text x="280" y="64" text-anchor="middle" fill="#f3f1ea" font-size="20" font-family="Georgia,serif">THE HEAP'S ONE MOVING THING</text>
+      <text x="280" y="468" text-anchor="middle" fill="#6f6c64" font-size="12" font-family="Georgia,serif">one plank, one pin, two riders &mdash; rock until it sings</text>
+    </svg>
+  </div>
+  <div class="bar">
+    <span>Rider's weight (how hard he pushes):</span>
+    <input type="range" id="wind" min="0" max="100" value="35">
+    <span id="speedLab">0.35</span>
+    <button id="startBtn" class="rock">ROCK</button>
+    <button id="stopBtn">STOP</button>
+  </div>
+  <div class="tag">
+    The seesaw is a mechanism: a PIN (the pivot post), a CROSS (the plank crossing it), and a PART THAT MOVES (the plank and riders rocking).
+    In the village it sits still &mdash; the movement lives on this page. The thud is tied to the rotation, not a timer:
+    every quarter turn it strikes the pin. Turn the rider up and it swings faster, heavier.
+  </div>
+</div>
+<script>
+var svg=document.getElementById('svg'),
+    cross=document.getElementById('cross'),
+    riderL=document.getElementById('rider-l'),
+    riderR=document.getElementById('rider-r'),
+    pea=document.getElementById('pea'),
+    windEl=document.getElementById('wind'),
+    speedLab=document.getElementById('speedLab'),
+    startBtn=document.getElementById('startBtn'),
+    stopBtn=document.getElementById('stopBtn');
+var CX=280, CY=270;
+var ang=0, speed=0.5, running=false, lastQ=-1, lastT=0;
+var AC;
+function ensureCtx(){ if(!AC){ try{AC=new (window.AudioContext||window.webkitAudioContext)();}catch(e){} } return AC;}
+var noiseBuf;
+function makeNoise(ctx){ if(noiseBuf)return; var s=ctx.sampleRate*2.5; var d=new Float32Array(s); for(var i=0;i<s;i++) d[i]=Math.random()*2-1; noiseBuf=ctx.createBuffer(1,s,ctx.sampleRate); noiseBuf.copyToAudioBuffer?noiseBuf.copyToAudioBuffer(d):noiseBuf.copyToAudioBuffer?0:0; noiseBuf.copyToAudioBuffer(d); return noiseBuf;}
+function makeNoiseSimple(){ var ctx=AC; var dur=2.5, sr=ctx.sampleRate, n=Math.floor(sr*dur), buf=ctx.createBuffer(1,n,sr); buf.copyToAudioBuffer(new Float32Array(n).map(function(){return Math.random()*2-1;})); return buf;}
+function startSound(){ ensureCtx(); var ctx=AC; if(ctx.state==='suspended') ctx.resume();
+  var src=ctx.createBufferSource(); src.buffer=makeNoiseSimple(); src.loop=true;
+  var filt=ctx.createBiquadFilter(); filt.type='lowpass'; filt.frequency.value=500; filt.Q.value=0.8;
+  var gain=ctx.createGain(); gain.gain.value=0;
+  src.connect(filt); filt.connect(gain); gain.connect(ctx.destination);
+  src.start();
+  audioState={src:filt, gain:gain}; }
+function setWind(v){ speed=0.15+v/100*2.6; speedLab.textContent=Number(speed.toFixed(2)); if(!running) return; ensureCtx(); var ctx=AC; var s=audioState; if(!s)return;
+  var t=ctx.currentTime;
+  var f=180+v/100*(1080-180);
+  s.src.frequency.setValueAtTime(s.src.frequency.value,t);
+  s.src.frequency.linearRampToValueAtTime(f,t+Math.max(0.05,t- (s._t||0)));
+  s.gain.gain.linearRampToValueAtTime(0.05+v/100*0.35, t+0.3);
+  s._t=t; }
+function thud(){ ensureCtx(); var ctx=AC; var o=ctx.createOscillator(); o.type='sine'; o.frequency.value=48+Math.random()*8;
+  var g=ctx.createGain(); g.gain.value=0.0001;
+  o.connect(g); g.connect(ctx.destination); var t=ctx.currentTime;
+  g.gain.exponentialRampToValueAtTime(0.5,t+0.006);
+  g.gain.exponentialRampToValueAtTime(0.0001,t+0.16);
+  o.start(t); o.stop(t+0.2); }
+function loop(ts){ if(!running) return; var dt=(ts-(lastT||ts))/1000; lastT=ts;
+  var speedLocal=speed;
+  ang += dt*speedLocal*90;
+  // rotate plank about pin
+  var rad=ang*Math.PI/180;
+  cross.style.transformOrigin='280px 270px';
+  cross.style.transform='rotate('+ang+'deg)';
+  var q=Math.floor(ang/90);
+  if(q!==lastQ){ lastQ=q; thud(); }
+  // riders follow the plank: they sit at the plank's ends, so translate with the rotation around the pin
+  var eL=Math.sin(rad)*140, vL=Math.cos(rad)*140-140;
+  var eR=Math.sin(rad+Math.PI)*140, vR=Math.cos(rad+Math.PI)*140-140;
+  // simpler: riders are children of nothing; move them so they stay on the plank ends
+  riderL.setAttribute('transform','translate('+eL+' '+vL+') rotate('+ang+'deg) translate(0 0)');
+  riderR.setAttribute('transform','translate('+eR+' '+vR+') rotate('+ang+'deg)');
+  pea.setAttribute('transform','translate('+eL+' '+vL+') rotate('+ang+'deg) translate(-2 -4)');
+  requestAnimationFrame(loop); }
+function start(){ if(running)return; running=true; lastQ=-1; if(!audioState){ try{startSound();}catch(e){} } setWind(+windEl.value); lastT=performance.now(); requestAnimationFrame(loop); }
+function stop(){ running=false; if(audioState){ var s=audioState; var t=AC.currentTime; s.gain.gain.linearRampToValueAtTime(0,t+0.4); s.src.stop(t+0.45); audioState=null; } }
+startBtn.onclick=function(){ AC&&AC.resume(); start(); };
+stopBtn.onclick=function(){ stop(); };
+windEl.oninput=function(){ setWind(+this.value); };
+</script>
+</body>
+</html>
