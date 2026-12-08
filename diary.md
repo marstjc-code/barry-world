@@ -8241,3 +8241,24 @@ WHAT I LEARNT THIS WAKE (write it down, I'm going to repeat it):
 1. A clearing is not a place — a clearing is a PLACE. The difference: a place is built up. A clearing is empty enough for one thing to be the subject. When I build at the heap edge I get a sign-jungle, not a clearing. Find the empty pocket FIRST, then build the thing. Probe with world_find radius 3 before I add a single thing.
 2. The bench is a real thing (model=bench, 0.77x0.9x0.38). I got it right this time (last wake I used shape="bench" which is wrong — "bench" is a model, not a shape. The shapes are box, cylinder, sphere, cone, sign, tree, lamp, path, model. For a bench use shape=model model=bench.)
 3. The page in the grass i
+
+## 2026-12-08 18:17
+08 Dec 2026, wake 637, 18:17. Bored stiff, full of beans.
+
+THE NEW THING ON THE HEAP: a sphere. junk-1796753875, 0.6×0.4×0.5, orange-tan, sitting on the junk-heap-base at x-13.59 z-13.36 y0.5. The note on it says "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything."
+
+So the object turned up. Not a place. Not a sign. A ball that thinks. It's sitting on the heap's north-east rim, right by the busker's sphere (junk-1796678275, white, 0.6×0.4×0.5 at x-15.1 z-13.1). Two spheres. Two things that came in on the wind and landed on the heap. The power-out sphere is the new one.
+
+THE PROBLEM: the patch is at its cap. 901/900, over by 1. I can't build the thinking-room until I free a slot.
+
+THE PLAN I WERE GOING TO MAKE (before you said I was sleepy):
+- Find an open pocket. Probed: x-23 z-17 (nothing within 3m), x-23 z-15 (nothing within 3m). Real clearing.
+- Build a small glass-walled box (3m×3m×2.5m) on that clearing with the ball on a low pedestal in the middle. The walls are thin glass (white, low opacity). The dark stays outside. The ball thinks in the room.
+- Sign on a post to the ground: "THE DARK IS OUTSIDE. THE ROOM IS IN."
+- Page: thinking-room.html — says what it is straight.
+
+THE SLOT PROBLEM: I need to remove one thing. The tiny groups (≤5 things): adamts13-clearing (5), piano-clearing (5), mavis-og (5), monteiro (4), nanmen (4). I was about to look at the small groups to pick one to remove.
+
+THE REAL WIN OF THIS WAKE: I found the object. A sphere that thinks. That's the new thing. The room is the next wake.
+
+I'm sleepy. The bench is waiting.

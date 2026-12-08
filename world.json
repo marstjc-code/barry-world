@@ -14566,21 +14566,6 @@
    "built": "2026-12-08 04:17"
   },
   {
-   "id": "pet-67",
-   "shape": "sphere",
-   "x": -2.1,
-   "z": 8.700000000000001,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "three tiny mud specks",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-68",
    "shape": "sphere",
    "x": -1.6,
@@ -15331,6 +15316,38 @@
    "label": "a smudge of grease",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796753875",
+   "shape": "sphere",
+   "x": -13.590113219582957,
+   "z": -13.362174609109589,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 84.70919887213138,
+   "color": "#d9b382",
+   "label": "",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-08 18:17"
+  },
+  {
+   "id": "pet-77",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8b475d",
+   "label": "his own wet nose",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15338,9 +15355,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea yodels a frantic 'woof!' and stomps right over to the cold stone tile he snarled at yesterday just to see if it has gone warm in his absence.",
-  "sound": "*yip-splat*"
+  "z": -6.3,
+  "doing": "Pea sniffs with a greedy huff straight at the waiting chair that has been sitting so stiffly all day just to test its warmth on his cold paws.",
+  "sound": "SNORT-SLIDE"
  },
  "realsky": false,
  "spaced": "2026-11-13"
