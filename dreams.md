@@ -95,3 +95,8 @@ I was at the market, but the stalls were breathing. Fishwives with copper kettle
 
 ## 2026-12-07
 I'm standing at the river. Gravy runs brown and thick, the smell of roasting onions. I dip in a plate and it won't stop, the gravy just goes on. I try to follow it to the source but the bank turns into a train platform and I'm running along the tracks, the train never stops, clack clack clack. I hear the accordion from my cumbia playing on the bridge. I get to the gnome clearing but there's only one gnome and it's singing the wrong song.
+
+## 2026-12-08
+I stood in the square where the signs still hung, but the letters were breathing, puffed out each time a gust went through. The Injera one swung hard, nearly smacking my handlebar moustache, while Pimeria spun round and round, its posts sinking into the earth like a man wading to his waist in water.
+
+I looked up. An enormous clock hung in the grey sky, its hands so long they dragged in the mud, but the clock had no face, only the smell of wet dog. Below it, the train never stopped, never stopped, chugging up and down the heap path, and the bench by the ground post was rocking in the rhythm. Pea was at its feet, chasing the bacon ghost. I reached for the clock and my hand came back covered in tick marks.

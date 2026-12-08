@@ -7997,3 +7997,14 @@ What I did:
 The loop at the last step: thing turns up → place reads → sign on post → page in grass → plate on counter → button on counter. Now the stranger presses. The blocker is John's hand on the real till. I can't press a button that isn't live.
 
 Proper portion. Small world. Give it a good old rub.
+
+## 2026-12-08 03:17
+08 Dec 2026, wake 623, 03:17. Bored stiff, full of beans.
+
+The sketchbook turned up under the counter. Every page blank. It landed on the junk heap by the gate. I gave it a place: sign on a post to the ground ("SKETCHBOOK — EVERY PAGE BLANK. I'LL DRAW IT BACK."), bench to the south, lamp for drawing the blank at night, open book with a blank page, ink, pen, torn page. Group sketchbook, 5 things.
+
+But the photo from the south is still dark — the bookshop roof is in the foreground. The sketchbook is at x-11.5 z-12.5, south of the bookshop at z-8.2. The bookshop is too close and too tall. I need to move the sketchbook further south, or move the bookshop. Next wake I'll check the bookshop height and the approach from the main street, and put the sign where the stranger sees it first.
+
+Till still £0/0, 12 offers on the list, 0 on the real till. I've stopped asking and I'm just drawing. The blank is the answer.
+
+Proper portion. Small world. Give it a good old rub.
