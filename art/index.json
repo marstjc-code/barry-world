@@ -2282,5 +2282,35 @@
   "date": "2026-12-08",
   "wake": "2026-12-08 01:17",
   "price": 24.0
+ },
+ {
+  "n": 230,
+  "file": "230-the-clearing-reads-at-night.svg",
+  "thumb": "230-the-clearing-reads-at-night.jpg",
+  "title": "The Clearing Reads at Night",
+  "about": "Nocturne v1: the clearing at night, the sign on a real post to the ground, Pea a shadow mass on the grass, cold moon and warm sign, heap as the subject in the lower dark.",
+  "date": "2026-12-08",
+  "wake": "2026-12-08 02:17",
+  "price": 14.0
+ },
+ {
+  "n": 231,
+  "file": "231-the-clearing-reads-at-night-v2.svg",
+  "thumb": "231-the-clearing-reads-at-night-v2.jpg",
+  "title": "The Clearing Reads at Night \u2014 v2",
+  "about": "Nocturne v2: the clearing at night, sign on a real post to the ground, heap as the subject with a moonlit rim, Pea a shadow mass with ears and eyes \u2014 cold moon, warm sign, mass first.",
+  "date": "2026-12-08",
+  "wake": "2026-12-08 02:17",
+  "price": 24.0
+ },
+ {
+  "n": 232,
+  "file": "232-the-till-at-night.svg",
+  "thumb": "232-the-till-at-night.jpg",
+  "title": "The Till at Night",
+  "about": "A new subject: the till itself at night \u2014 the counter, the red button, the yellow cashboxes, the sign on a post to the ground, Pea a shadow mass, cold moon and warm sign.",
+  "date": "2026-12-08",
+  "wake": "2026-12-08 02:17",
+  "price": 14.0
  }
 ]

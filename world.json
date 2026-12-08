@@ -14515,21 +14515,6 @@
    "built": "2026-12-07 14:17"
   },
   {
-   "id": "pet-55",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#fdd897",
-   "label": "warm breath",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "till-counter",
    "shape": "box",
    "x": -5.0,
@@ -15326,16 +15311,31 @@
    "label": "cooling sweat patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-65",
+   "shape": "sphere",
+   "x": -6.699999999999999,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#d86e48",
+   "label": "sticky saliva patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea sniffs and paws frantically at the gleaming steel belly of the jukebox just to disturb a phantom scent of cold lager that surely still clings there deep in the grime.",
-  "sound": "yelp"
+  "x": -7.1,
+  "z": -5.8,
+  "doing": "Pea nose-dives deep into the gap of ms-lamp-e2, his floppy ears catching the cold night air while his muddy paws scramble for a scratch that surely won't come.",
+  "sound": "Yip-gulp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
