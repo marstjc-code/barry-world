@@ -14515,21 +14515,6 @@
    "built": "2026-12-07 14:17"
   },
   {
-   "id": "pet-54",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#6D5F53",
-   "label": "damp mud patch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-55",
    "shape": "sphere",
    "x": -6.6,
@@ -15326,6 +15311,21 @@
    "label": "damp mud patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-64",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4a6b82",
+   "label": "cooling sweat patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15333,9 +15333,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea sniffs wildly at the dark corner where df31 lies and shoves his muddy nose right into the gap like a thirsty water buffalo.",
-  "sound": "Wuff-bark!"
+  "z": -5.9,
+  "doing": "Pea sniffs and paws frantically at the gleaming steel belly of the jukebox just to disturb a phantom scent of cold lager that surely still clings there deep in the grime.",
+  "sound": "yelp"
  },
  "realsky": false,
  "spaced": "2026-11-13"

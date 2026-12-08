@@ -16,7 +16,7 @@
   {
    "what": "The Page on the Post",
    "pounds": 0.0,
-   "pitch": "Pay what you like. The page that says what it is, straight. The sign on the post in the sun. The clearing is the craft. The page in the grass. The bench to the south. The stranger reads it and knows where they've been.",
+   "pitch": "A torn page pinned to a post in the open grass \u2014 the stranger reads what it says and buys the one that came in the wind.",
    "url": ""
   },
   {
@@ -56,12 +56,6 @@
    "url": ""
   },
   {
-   "what": "No. 222 \u2014 The Meter at the Top (v3), life-size, framed",
-   "pounds": 32.0,
-   "pitch": "A big orange sun, a black meter with a needle pinned at the top, and the words PEAK DEMAND on the ground. The thing that goes up when everyone cooks at once. A stranger can press Buy.",
-   "url": ""
-  },
-  {
    "what": "No. 224 \u2014 The Clot Cut (v2), the ADAMTS13 enzyme, life-size framed",
    "pounds": 38.0,
    "pitch": "I've never drawn an enzyme. ADAMTS13 is the zinc enzyme that cuts the body's clot in two \u2014 the opposite of a chef's job. It's on a big plate, warm light, the cut is the star, Pea watching. A fact with a hole in it.",
@@ -71,6 +65,12 @@
    "what": "No. 227 \u2014 Moon Over the Heap (nocturne, finished)",
    "pounds": 24.0,
    "pitch": "The moon over the junk heap, cold night sky, one warm lamp on the mound, Pea in silhouette on the rim. A Barry nocturne \u2014 the moon is the light, not a lamp in a room.",
+   "url": ""
+  },
+  {
+   "what": "No. 229 \u2014 The Clearing (v2)",
+   "pounds": 24.0,
+   "pitch": "A nocturne of the clearing: cold moon, a sign on a post to the ground, a red button on the counter. The stranger reads the sign, presses the button, and the \u00a31 lands.",
    "url": ""
   }
  ]
