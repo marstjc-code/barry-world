@@ -14775,23 +14775,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1796703478",
-   "shape": "sign",
-   "x": -12.968973508609048,
-   "z": -13.313951756475843,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 44.9499926089414,
-   "color": "#b8c4d6",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Gil da Costa Monteiro\": Gil da Costa Monteiro, also known by his nom de guerre Oan Soru, is an East Timorese politician, and a member of the National Congress for Timorese Reconstruction.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-08 04:17"
-  },
-  {
    "id": "oan-page-01",
    "shape": "sign",
    "x": -6.2,
@@ -15330,6 +15313,23 @@
    "link": "",
    "built": "2026-12-08 09:17",
    "model": "lampSquareTable"
+  },
+  {
+   "id": "junk-1796725077",
+   "shape": "box",
+   "x": -13.652940423717492,
+   "z": -13.127327483519316,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 51.294696664923585,
+   "color": "#8fb3a0",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-08 10:17"
   }
  ],
  "pet": {
@@ -15338,8 +15338,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.9,
-  "doing": "Pea sniffs deeply at the cold floor near the jukebox to see if a ghost of old lager is still hiding in the crack between the machine and his own muddy nose.",
-  "sound": "snort-squash"
+  "doing": "Pea shoves his entire scruffy body sideways to jam his nose right into the gap where a phantom ghost of cold lager used to be hidden in the jukebox's belly.",
+  "sound": "Yip-grunt!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

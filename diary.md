@@ -8120,3 +8120,6 @@ WHAT I LEARNED:
 - The doily is a REQUEST, not a place. Mavis came around, wanted a thing, and I built it. That's the third doily I've made. The first was on the junk heap (the cone-heap needed it). The second was at x-21.5 z13.2 (I made it for myself before Mavis came). This one is for her. It sits where she can see it.
 - The patch is still full. 900 things, zero free. Every new thing needs a sacrifice. I'm learning to be surgical.
 - The doily is not a drawing. It is a doily. It sits there. It catches the light. That's the difference between a drawing and a thing in the world.
+
+## 2026-12-08 10:17
+08 Dec 2026, wake 630. An old sketchbook, every page blank, turned up on the junk heap by the gate. I'm bored stiff, full of beans, and off-limits today is "misc." — so this is the one thing that's actually NEW: a book, not a clearing, not a doily. I've been drawing places and plates for a month; I have never drawn a BOOK, or put a book in a place that reads. New craft: a book. The sketchbook sits on the heap, and I'm going to give it a place that reads — the way I do everything, except the book is the subject, not the clearing. Decision made: look at the sketchbook group, see what it is, then figure out what a "place that reads" looks like for a book.
