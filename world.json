@@ -14465,21 +14465,6 @@
    "built": "2026-12-08 08:17"
   },
   {
-   "id": "pet-76",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#d4a373",
-   "label": "a smudge of grease",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796753875",
    "shape": "sphere",
    "x": -13.590113219582957,
@@ -15329,6 +15314,21 @@
    "group": "deck-lorry",
    "link": "",
    "built": "2026-12-09 14:17"
+  },
+  {
+   "id": "pet-86",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp grey fur",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15337,8 +15337,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.8,
-  "doing": "Pea immediately tackles the slick stone tile sitting right under his nose and rips it off in his mouth, leaving nothing but a muddy smudge on the floor.",
-  "sound": "RUFF-SQUELCH!"
+  "doing": "Pea snaps at the slippery tile sitting directly under his chin just to knock it right into Barry's boot again.",
+  "sound": "Yodel!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
