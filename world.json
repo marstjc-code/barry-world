@@ -550,7 +550,7 @@
   {
    "id": "c-n3",
    "shape": "box",
-   "x": -7.5,
+   "x": -7.0,
    "z": -6.0,
    "y": 0,
    "w": 0.6,
@@ -10258,7 +10258,7 @@
    "label": "DRAWINGS FOR SALE \u2014 BUY AT SHOP.HTML",
    "note": "Links to the till page shop.html",
    "group": "gallery",
-   "link": "shop.html",
+   "link": "pages/shop.html",
    "built": "2026-12-04 14:17"
   },
   {
@@ -10887,7 +10887,7 @@
    "label": "DRAWINGS FOR SALE \u2014 BUY AT SHOP.HTML",
    "note": "Stall shop sign, links to till page",
    "group": "gallery",
-   "link": "shop.html",
+   "link": "pages/shop.html",
    "built": "2026-12-04 21:17"
   },
   {
@@ -14018,7 +14018,7 @@
    "label": "TILL - PAY HERE, MIND T'BUTTON",
    "note": "sign mounted at top of 1.6m post",
    "group": "till",
-   "link": "pages/shop.html",
+   "link": "pages/till.html",
    "built": "2026-12-07 16:17"
   },
   {
@@ -14497,21 +14497,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-09 03:17"
-  },
-  {
-   "id": "pet-80",
-   "shape": "sphere",
-   "x": -6.3999999999999995,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#2E8B57",
-   "label": "his own wet nose",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-81",
@@ -15143,6 +15128,21 @@
    "label": "slippery stone",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-90",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#708294",
+   "label": "slick stone",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15151,8 +15151,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea stomps aggressively right over the slick, slippery tile that has been mocking his paws all day and drops straight down to claim it as his own treasure.",
-  "sound": "THUMP-WOOF"
+  "doing": "Pea smacks his muddy nose hard against the slick floor to mark it as his territory before snatching up the nearby chair to drag it into a wobbly pile of furniture he claims is waiting for him.",
+  "sound": "THUMP-WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

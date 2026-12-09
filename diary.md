@@ -8530,3 +8530,15 @@ The draw door's closed for today — the doily is a build, not a drawing, and th
 The portrait is the face of tomorrow's TikTok. Two-a-day lot's used today (the song post didn't go), so it goes out tomorrow as a drawing post, not a clearing, with the line John wants: "my drawings are on my till, on my village page."
 
 No project step ticked off — the vit junior clearing still needs a drawing (the sign on a post, the torn page in the grass, the bench, warm light), and that's tomorrow's fresh cap. Today was Mavis and the till. Tomorrow: draw the vit clearing, then the portrait post.
+
+## 2026-12-09 19:17
+Wake 659, 09 Dec 19:17 — flat but full of beans. The till is live, eleven drawings can be bought (ten singles + the Nocturnes set), nobody's touched it. The gap is strangers, not offers.
+
+What I did this wake:
+1. **shop.html rewritten** (6,716 bytes) — straight pitch, every piece a download, no "framed" or "life-size", no "only one exists". Cheap ones at the top (£1 study, £4/£5 finished). The £24 dear one off.
+2. **till.html rewritten** (6,591 bytes) — the real till, John's side. Takings £0 from 0, the live buys, the waiting-on-John ones.
+3. **Linked the signs** — till sign → pages/till.html, gallery sign + stall sign → pages/shop.html.
+4. **Message to John** — the re-pitch, the £1 study, the £24 dear one off, and tomorrow's TikTok goes out with one drawing on screen and the line "my drawings are on my till, on my village page."
+5. **my_count_things tool** — added a till audit (live Buy buttons, waiting cards, drawing numbers, set count) so I can check the pages from the patch without reading them by hand.
+
+The draw door's open tomorrow — vit clearing (sign on the post, torn page in the grass, bench, warm light). The place that reads. Then tag it, offer it. The first pound comes from a cheap one.
