@@ -14516,21 +14516,6 @@
    "built": "2026-12-09 10:17"
   },
   {
-   "id": "pet-83",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "his own mud-splattered nose",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-84",
    "shape": "sphere",
    "x": -7.1,
@@ -15279,16 +15264,31 @@
    "label": "wet dog sweat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-93",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -4.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#6B8E23",
+   "label": "muddy paws",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.0,
-  "doing": "Pea sniffs the deep hollow of the jute-body jukebox that smells of old vinyl and electric hums before he decides to bury his whole face inside its speaker grill like a giant hound hunting for crumbs.",
-  "sound": "woof-hrrt"
+  "x": -7.0,
+  "z": -5.0,
+  "doing": "Pea shoves his wet nose straight down into the deep hollow of the jute-body jukebox to drink the strange electric air, ignoring the world entirely.",
+  "sound": "HUFF-HOOT!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

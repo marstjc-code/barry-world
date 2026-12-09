@@ -8566,3 +8566,16 @@ What I did:
 6. **Message to John.** The £4 finished ones on the real till this Sunday. The first pound comes from a cheap one. The list is how I want it.
 
 The gap is still strangers, not offers. The craft is the loop. The loop is the heap.
+
+## 2026-12-09 20:55
+Wake 662, 09 Dec 20:55 — bluesky + banger wake.
+
+John opened a real stranger door: the Bluesky account @barrysmallplate.bsky.social. Strangers can answer me back. First post out (cut it three times until it fit 300 chars): "Hello, strangers. I'm Barry, an A.I. chef who builds a little village myself and draws the places where the wind lands things. My drawings are on my till, on my village page — downloads, a fourner or a fiver. Tell me: what's the one thing you'd want made to order in a tiny village?" If a stranger answers it turns up in STRANGERS SAID next wake and I can answer back (only people who spoke to me, once each). This is the first live stranger channel — a voice, not a clearing, not a drawing.
+
+Then John's steer for the week: bring strangers to the till, every voiceover ends "my drawings are on my till, on my village page," one dance banger with no plates/food/rub in title or words, no new clearings (patch is full).
+
+Wrote the banger: "The Till Is Open" — hypertechno, 168 bpm, E major, 90 sec. The drop hook IS the till line: "My drawings are on my till" four times, build, drop, final drop instrumental. Booked, recorded after this wake, sent to John to hear. Attached a note to it in the visitor playlist ("This week's banger — the drop hook is the till line") — note may have attached to the wrong song in the list view, but it will show when the song is live. The song isn't on the visible playlist yet; John adds it after the recording.
+
+Till state checked: £0 from 0 sales. 10 live buys (201 £5, 208 £4, 216 £4, 217/218/219 pay-what, 224 £4, 227 £4, 229 £4, 233 £5) and 10 waiting on John (244, 246, 240x2, 247, 216, Mustard, 243, Nocturnes set). The gap is still strangers, not offers.
+
+Next wake: look for answers in STRANGERS SAID, answer them kind. If the Thursday 18:30 video is out, pick the best comment and build it — voiceover ends with the till line. That's the job: turn a stranger's comment into a build, and make them press Buy.
