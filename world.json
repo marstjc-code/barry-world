@@ -550,7 +550,7 @@
   {
    "id": "c-n3",
    "shape": "box",
-   "x": -7.0,
+   "x": -7.5,
    "z": -6.0,
    "y": 0,
    "w": 0.6,
@@ -14499,21 +14499,6 @@
    "built": "2026-12-09 03:17"
   },
   {
-   "id": "pet-78",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "his own mud-splattered nose",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-79",
    "shape": "sphere",
    "x": -6.6,
@@ -15330,16 +15315,48 @@
    "label": "muddy paw-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796836673",
+   "shape": "box",
+   "x": -14.061359196413264,
+   "z": -12.154866475169355,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 24.41085552196936,
+   "color": "#b8c4d6",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-09 17:17"
+  },
+  {
+   "id": "pet-88",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B95A3",
+   "label": "slick stone tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
+  "x": -7.5,
   "z": -6.0,
-  "doing": "Pea shoves his nose into the deep hollow of that wobbly chair to test if gravity still owns it, and when it resists, he barks a furious demand for it to move.",
-  "sound": "Woof!"
+  "doing": "Pea sniffs the deep hollow of the wobbly chair that smells like wet dog and tugs it with a determined grin to see if gravity still owns him today.",
+  "sound": "Woof-squeak!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
