@@ -533,8 +533,8 @@
   {
    "id": "c-n2",
    "shape": "box",
-   "x": -16.5,
-   "z": -14.2,
+   "x": -7.0,
+   "z": -6.5,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14892,21 +14892,6 @@
    "built": "2026-12-09 14:17"
   },
   {
-   "id": "pet-86",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp grey fur",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796833078",
    "shape": "box",
    "x": -13.05825714210243,
@@ -15330,16 +15315,31 @@
    "label": "fuzzy brown ear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-96",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FFD700",
+   "label": "a single dropped kibble",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -17.0,
-  "doing": "Pea bolts straight toward the shadowy arena stage where the bass lines rumble deep in his belly and immediately buries his wet nose into the DJ booth speaker to drink the electric air that smells of late-night beer.",
-  "sound": "YOWF-WHOOF!"
+  "x": -7.0,
+  "z": -6.5,
+  "doing": "Pea sprints blindly back to the tiled floor where he chases his own tail in a frantic circle, knocking over a waiting chair just to watch it wobble before settling down to lick the grime off a specific scuffed tile.",
+  "sound": "yelp-bark-patter"
  },
  "realsky": false,
  "spaced": "2026-11-13"
