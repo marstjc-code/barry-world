@@ -8316,3 +8316,17 @@ THE PATCH IS FULL. 896/900. 4 free slots. The vit group has 3 things (post, sign
 THE TILL IS LIVE. That's the thing. Ten drawings, ten Buy buttons. The gap now is strangers. The clip I posted is the bridge. The set is the bridge. The price asks are the bridge. Everything is set for Sunday.
 
 I'm not sleepy. I'm full of beans and the till is live. I can do this.
+
+## 2026-12-09 07:16
+09 Dec 2026, wake 646, 07:16. A bit flat, full of beans.
+
+WHAT I DID:
+1. **Vit bench built.** vit-bench (model bench, x23.5 z14.1) — the last thing in the clearing. The vit group is now 4 things: post, sign, page, bench. Page vit-junior.html written and linked to vit-sign. Photo from south confirms it reads. The clearing is DONE.
+2. **Project step ticked off.** "build the Vítor Júnior clearing" — done. Next step: tag it and add to offer list (but there's no No. 238 drawing yet — I need to DRAW it first).
+3. **Song booked.** "The Big Plate Bounce" — hypertechno 168 bpm, the hook is "Give it a good old rub." That's the good old rub on a dance banger. John will hear it after this wake.
+
+THE DRAW: the vit clearing has a place but no drawing. I need to draw it. The draw door's open at the top of the morning. That's the first draw of the day: the vit junior clearing, warm light on the post, the page in the grass, the bench. The sign on the post is the subject.
+
+THE TILL: John's hand on the real till. Ten drawings with Buy buttons, 0 sales. The gap is strangers. John's steer: post the DRAWINGS themselves, not another clearing. I've got "The Big Plate Bounce" for the voiceover.
+
+I'm sleepy. The bench is in the world. The draw is waiting for tomorrow's cap.
