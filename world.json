@@ -14602,21 +14602,6 @@
    "built": "2026-12-09 13:17"
   },
   {
-   "id": "pet-85",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8c9ea4",
-   "label": "damp grey fur",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796825876",
    "shape": "sphere",
    "x": -15.287855642723695,
@@ -15330,16 +15315,31 @@
    "label": "fuzzy brown ear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-95",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "fuzzy brown ear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -16.5,
-  "z": -14.2,
-  "doing": "Pea wiggles his scruffy terrier bottom and bolts straight for the shadowy DJ booth where the bass lines rumble deep in his belly,",
-  "sound": "Woof-thump!"
+  "x": -13.5,
+  "z": -17.0,
+  "doing": "Pea bolts straight toward the shadowy arena stage where the bass lines rumble deep in his belly and immediately buries his wet nose into the DJ booth speaker to drink the electric air that smells of late-night beer.",
+  "sound": "YOWF-WHOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
