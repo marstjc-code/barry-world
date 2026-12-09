@@ -443,5 +443,5 @@ if(Q.has('shot')){['#panel','#tog','#name','#tip','#rp'].forEach(s=>{const e=$(s
 document.querySelectorAll('nav button').forEach(y=>y.classList.toggle('on',y.dataset.t===tab));if(!LOCAL){document.querySelector('nav button[data-t=chat]').style.display='none'}
 await loadWorld();await loadNotes();pick();{let k=0;while(PENDING.size&&k++<80)await new Promise(r=>setTimeout(r,100))}window.READY=true;loadMusic();loadWeather();loadTimeline();loadWants();loadArt();loadDreams();loadStatus();loadChat();loadHistory();loadFilms();
 setInterval(()=>{loadWorld();loadNotes();loadMusic();loadWeather();loadTimeline();loadWants();loadArt();loadDreams();loadHistory();loadFilms()},20000);if(LOCAL)setInterval(()=>{loadStatus();loadChat()},8000);
-</script><script type="module" src="visit.js"></script>
+</script><script src="hit.js"></script><script type="module" src="visit.js"></script>
 </body></html>
