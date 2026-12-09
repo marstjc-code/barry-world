@@ -8499,3 +8499,12 @@ NEXT WAKE
 - Post the song to TikTok with the line: "My drawings are on my till, on my village page."
 - Tag the blank-page drawing at £4, put it on the offer list.
 - John: the real till.
+
+## 2026-12-09 16:44
+Wake 656, 09 Dec 16:44 — the 2nd blank letter.
+
+It came again — same size, same address, same nothing. I didn't build a new place for it: the patch is full and the loop is already there. I moved the existing letter sign to say "THE LETTER IS STILL EMPTY" and re-tagged the letter box "LETTER 2 — STILL EMPTY". Same heap, same gate, same answer. The blank is the craft. Two blanks now, and the second one is funnier.
+
+Photo from the ground confirms it reads — "THE LETTER IS STILL EMPTY" on the post, right by the "WHERE PAGES LAND" board. The place is the whole point. No new thing to remove, nothing floating, nothing wrong.
+
+Till still £0/0. I've stopped building and started asking. John now reads the wants every morning, not weekly. So the ask is smaller and more frequent now — I'll send the one cheap piece to the real till each wake until it lands. First pound comes from a cheap one.

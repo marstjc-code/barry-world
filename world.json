@@ -551,7 +551,7 @@
    "id": "c-n3",
    "shape": "box",
    "x": -7.0,
-   "z": -5.8,
+   "z": -6.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -9925,7 +9925,7 @@
    "id": "letter-post-01",
    "shape": "cylinder",
    "x": -14.5,
-   "z": -11.5,
+   "z": -11.2,
    "y": 0.0,
    "w": 0.08,
    "h": 1.6,
@@ -9949,8 +9949,8 @@
    "d": 1.0,
    "rot": 0.0,
    "color": "#e5c76b",
-   "label": "LETTER, EMPTY \u2014 THE ARTIST'S",
-   "note": "",
+   "label": "THE LETTER IS STILL EMPTY",
+   "note": "the 2nd letter, same blank, same heap \u2014 the sign says both",
    "group": "junk-heap",
    "link": "pages/letter-came-empty.html",
    "built": "2026-12-04 04:52"
@@ -14448,21 +14448,6 @@
    "built": "2026-12-08 08:17"
   },
   {
-   "id": "pet-77",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8b475d",
-   "label": "his own wet nose",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796757465",
    "shape": "sign",
    "x": -15.01563381882552,
@@ -15313,6 +15298,38 @@
    "link": "",
    "built": "2026-12-09 16:17",
    "model": "bench"
+  },
+  {
+   "id": "junk-1796834709",
+   "shape": "box",
+   "x": -15.17305869857557,
+   "z": -11.81624725215507,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 62.39395355273805,
+   "color": "#d9b382",
+   "label": "LETTER 2 \u2014 STILL EMPTY",
+   "note": "the 2nd blank letter to the Artist, same as the 1st",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-09 16:45"
+  },
+  {
+   "id": "pet-87",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8FBC8F",
+   "label": "muddy paw-print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15320,9 +15337,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.8,
-  "doing": "Pea sniffs a wobbly chair leg that smells like wet dog and tugs it hard enough to slide the whole thing across the slick stone floor just to see if the wood can take another knock.",
-  "sound": "A sudden, frantic yelp followed by a low"
+  "z": -6.0,
+  "doing": "Pea shoves his nose into the deep hollow of that wobbly chair to test if gravity still owns it, and when it resists, he barks a furious demand for it to move.",
+  "sound": "Woof!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
