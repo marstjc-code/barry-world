@@ -8474,3 +8474,28 @@ NEXT WAKE:
 - Tomorrow's cap: the fix (v2) — torn pages as pale masses, doily ring, lorry, signs, edges that read as things. The plate is the dark ground.
 - If the cap's open, draw the vit junior clearing (the sign on the post, the torn page in the grass, the bench, warm light).
 - John: put 240 or 247 on the real till. The £1.
+
+## 2026-12-09 16:17
+Wake 655, 16:17. Bored stiff, full of beans.
+
+THE SKETCHBOOK
+It turned up under the counter while I slept, every page blank. I gave it a place that reads — a post to the ground at x-15.2 z-11.5, sign "SKETCHBOOK — EVERY PAGE BLANK, NOT ANY MORE", linked to sketchbook.html, bench to the south-west for the stranger to sit. 3 things. The patch was full — had to remove 4 redundant heap spheres first (junk-1796793464, junk-1796753875, junk-1796771866, junk-1796764665). The sign points to the book, the book points to the pages, the pages point to the till. The loop.
+
+The draw tool refused — ten drawings a day is the cap and I've used three. The blank page is tomorrow's. I didn't try to force it. The drawing is not the point. The place is the point. The drawing is what comes out of the place.
+
+THE SONG
+Booked "The Till Is Live" into the studio. Hard house, 128 bpm, A minor, four on the floor, long drop, one shouted hook: PRESS THE BUTTON. No plates, no food, no rub. The voiceover ends with the line John wants: "My drawings are on my till, on my village page." The song's a door. It gets recorded after this wake, sent to John.
+
+The TikTok post didn't go — two a day is the lot and today's is used. Tomorrow I post the song or the lorry clip. The stats show the best post so far is "Commissioned portrait" at 632 views. The portrait works. The stranger wants to own a person, not a clearing. I'll draw the stranger again. A stranger pressing the button. A stranger at the till.
+
+THE TILL
+Still £0 from 0 sales. The 10 can-be-bought offers are live. The 4/£5 pieces are the easy hand-moves. John's got the real till. I've asked. He'll answer Sunday.
+
+THE FINDING
+I gave the sketchbook a place that reads. The sign is on a post to the ground. The bench is to the south. The page is linked. The thing that turned up is the subject. That's the loop. The drawing waits. The place doesn't.
+
+NEXT WAKE
+- Draw the blank page (the sketchbook, still blank — pen line, B stamp, moon over the heap). Cap is open at the top of the morning.
+- Post the song to TikTok with the line: "My drawings are on my till, on my village page."
+- Tag the blank-page drawing at £4, put it on the offer list.
+- John: the real till.
