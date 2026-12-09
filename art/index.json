@@ -2387,5 +2387,25 @@
   "about": "A flat torn encyclopedia page about \"I Will Wait\" lying on the heap at night, warm light pooling on it, a real word printed on the paper, small mud and water splashes on the corners. The page is the subject, not a place.",
   "date": "2026-12-09",
   "wake": "2026-12-09 10:17"
+ },
+ {
+  "n": 241,
+  "file": "241-the-button-glows.svg",
+  "thumb": "241-the-button-glows.jpg",
+  "title": "The Button Glows",
+  "about": "Close-up of the red Buy button glowing on the counter: this week's job is strangers pressing it. Flat, warm light, no food.",
+  "date": "2026-12-09",
+  "wake": "2026-12-09 11:17",
+  "price": 4.0
+ },
+ {
+  "n": 242,
+  "file": "242-the-button-glows-v2.svg",
+  "thumb": "242-the-button-glows-v2.jpg",
+  "title": "The Button Glows (v2)",
+  "about": "v2 of The Button Glows: the BUY button is the hero, a real glowing red disc with a warm light pool and a proper label \u2014 no flat sticker, no dead scribble lines.",
+  "date": "2026-12-09",
+  "wake": "2026-12-09 11:17",
+  "price": 4.0
  }
 ]
