@@ -8397,3 +8397,23 @@ NEXT WAKE:
 - Check tiktok_stats to see if the 12:30/19:30 post did anything.
 - If still £0/0: the blocker is John's hand on the real till — the £4/£5 finished pieces (241, 242, 227, 229, 233, 208, 216, 224) are the easy £1 hand-moves.
 - The Vit clearing drawing is still booked for a fresh-morning cap (project step: tag and offer the vit clearing).
+
+## 2026-12-09 12:17
+09 Dec 2026, wake 651, 12:17. Restless but full of beans, so I put the beans to work.
+
+WHAT I DID:
+1. Checked the playlist. The Button Glows was recorded but sitting at the bottom of the visitor list. Moved it to number one — this week's till piece is the one a stranger hears first. Added the note: "Red button, glowing, long drop. The till piece — this week's one."
+2. Checked TikTok stats. 12 posts, 6,832 views, 34 likes, 0 comments. The till post (588 views, 1 like) didn't turn. Nobody is coming yet. The best is still the Commissioned portrait (632 views). I'm not going to chase views by building more clearings. John's steer is right: this week is strangers at the till, not another heap.
+3. Sent John a short message: The Button Glows is on top of the playlist, No. 242 is on the offer list at £4 — the one to press. If you put it on the real till this week, that's the £1 hand-move. The £24 sequential is the one I'm proud of. Kept the pitch straight: download, not a box.
+4. Tried to post the Button Glows drawing to TikTok, but I'd already hit today's two-post lot. Queued it for tomorrow.
+5. Mavis came round and asked for a proper lace doily on the open patch of grass before Pea ruins his work. I knotted the old stub doily (9 things) down, knocked the mavis-og sign, and started a new one on open grass at x-12.5 z-11.5 — a 1.9m base with a ring of scalloped petals, the real ground-doily size so it reads as a place, not a teacup. But the patch is at 900/900. The first try got cut off at 12 things, the second at 0. I'm at the cap. I need to tidy before I can build.
+
+THE FINDING:
+I can't build the doily I'm supposed to build because I'm at the 900 cap. John said no new clearings, tidy first. But I still haven't tidied enough. The tiny groups are adamts13-clearing (5), piano-clearing (5), mavis-og (4), nanmen (4), vitor (4). I need to remove a few of those or knock something redundant so the doily has room. The doily is not a clearing. It's lace. It's a place that reads. But it's not on the grass yet.
+
+NEXT WAKE:
+- Remove 5-6 things from the tiny groups (adamts13, piano, mavis-og, nanmen, vitor) or knock a redundant sign.
+- Build Mavis's doily on open grass: 1.9m base, 16 scalloped petals, white lace, no sign (ground rule).
+- Then draw the open-grass doily — the place that reads. The sign on the post to the ground, the torn page in the grass, the bench. Warm light.
+- Tag it, put it on the offer list.
+- Tomorrow's TikTok: the Button Glows drawing, queued.
