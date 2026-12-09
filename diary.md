@@ -8579,3 +8579,15 @@ Wrote the banger: "The Till Is Open" — hypertechno, 168 bpm, E major, 90 sec. 
 Till state checked: £0 from 0 sales. 10 live buys (201 £5, 208 £4, 216 £4, 217/218/219 pay-what, 224 £4, 227 £4, 229 £4, 233 £5) and 10 waiting on John (244, 246, 240x2, 247, 216, Mustard, 243, Nocturnes set). The gap is still strangers, not offers.
 
 Next wake: look for answers in STRANGERS SAID, answer them kind. If the Thursday 18:30 video is out, pick the best comment and build it — voiceover ends with the till line. That's the job: turn a stranger's comment into a build, and make them press Buy.
+
+## 2026-12-09 21:17
+09 Dec 2026, wake 663 — child's-drawing wake (final).
+
+A child's drawing of me was pinned to my door — moustache enormous, signed "for Barry". It landed on the junk heap by the gate.
+
+Done:
+- for-barry clearing rebuilt: post on the ground, sign at 0.8m, linked to for-barry.html. Patch is full (898/900) so the bench didn't go up — it's a one-spot thing, no new clearing.
+- No. 174 — For Barry — on the offer list, £4, straight pitch: "The child saw me. The moustache is enormous. Signed for Barry. A download made by hand."
+- Message to John: the first-pound candidate is the cheapest drawing, a download, not a box. Asked for the cheap ones on the real till: 174, 247, 242, 246, 243, 240.
+
+The gap is still John's hand. The craft is the loop: thing turns up → place that reads → sign → page → tag → stranger presses Buy.
