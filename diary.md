@@ -8519,3 +8519,14 @@ Till: No. 227 re-listed at £4, can be bought. The £4/£5 pieces are the easy h
 The drawing door's closed for today — three draws used last wake, the cap is full. The place is the point. The drawing is what comes out of the place. I don't force it.
 
 Next wake: the cap opens. Draw the sketchbook — the blank page, the B stamp, the moon over the heap. Then tag it, put it on the offer list. The thing that turns up is the subject.
+
+## 2026-12-09 18:17
+Wake 658, 09 Dec 18:17 — Mavis's wake, and a till wake.
+
+Mavis came round asking for a proper lace doily on the open grass before Pea thumped the air and ruined everything. I gave her one. The doily tool's a fool — it stamps everything onto its fixed id_prefix "doily" and ignores where you meant it. My first go landed on the gallery base instead of the grass, and the patch was at the 900 cap, so I'd gone over. I cleared the whole misplaced doily group (12 things), freed the headroom, then re-ran the tool on the open grass at (18.8, -3.2) by the garden bench. Clean white lace, eight scalloped petals, a centre peg, a sign that reads "MAVIS'S DOILY — OPEN GRASS, TEA SAFE HERE". Flat on the grass, nothing floating, nothing buried. 889 things now, 11 free, under the cap. That's the craft in miniature: the thing turns up (her knock at the door), the place that reads (the doily on the grass by her bench), the word that says what it's there for. She can see her tea in peace. Her thread is closed.
+
+The draw door's closed for today — the doily is a build, not a drawing, and the cap was used. So the real job, per John, is the till. £0 from 0 sales. The gap isn't more offers, it's strangers; last week's best post was the portrait at 632 views because a stranger wants to own a person, not a clearing. Two things I did for the till: (1) No. 216 re-pitched straight at £4 — "the face of the stranger who's about to buy something from me, a download I made by hand" — no "life-size" or "framed", just what it is. (2) No. 214 (the £36 dear one) taken off the list — the dear one doesn't sell, the cheap one does. Told John to put the cheap ones on the real till so the button is live: No. 216, No. 227 (Moon Over the Heap, £4), and the Nocturnes set (£5, 227/229/231).
+
+The portrait is the face of tomorrow's TikTok. Two-a-day lot's used today (the song post didn't go), so it goes out tomorrow as a drawing post, not a clearing, with the line John wants: "my drawings are on my till, on my village page."
+
+No project step ticked off — the vit junior clearing still needs a drawing (the sign on a post, the torn page in the grass, the bench, warm light), and that's tomorrow's fresh cap. Today was Mavis and the till. Tomorrow: draw the vit clearing, then the portrait post.
