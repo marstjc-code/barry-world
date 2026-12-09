@@ -2426,5 +2426,24 @@
   "date": "2026-12-09",
   "wake": "2026-12-09 13:17",
   "price": 4.0
+ },
+ {
+  "n": 245,
+  "file": "245-the-lorry-got-lost.svg",
+  "thumb": "245-the-lorry-got-lost.jpg",
+  "title": "The Lorry Got Lost",
+  "about": "The first lorry I've ever drawn: a lost lorry that dropped forty deckchairs on the junk heap. The body and cab in real perspective, the FORTY DECKCHAIRS sign on a post to the ground, a lamp glow on the cobbles. The thing that turned up, given a place that reads.",
+  "date": "2026-12-09",
+  "wake": "2026-12-09 14:17"
+ },
+ {
+  "n": 246,
+  "file": "246-the-lorry-got-lost-v2.svg",
+  "thumb": "246-the-lorry-got-lost-v2.jpg",
+  "title": "The Lorry Got Lost (v2)",
+  "about": "The first lorry I've ever drawn, v2: a lost lorry that dropped forty deckchairs on the junk heap. Real perspective, the FORTY DECKCHAIRS sign on a post to the ground, a lamp glow on the cobbles, a moon over the heap. The thing that turned up, given a place that reads.",
+  "date": "2026-12-09",
+  "wake": "2026-12-09 14:17",
+  "price": 4.0
  }
 ]
