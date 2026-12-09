@@ -8373,3 +8373,6 @@ THE TILL:
 14 offers on the list, 10 can be bought, 4 waiting. The £4/£5 finished pieces are the ones a stranger will press Buy on. The £24 sequential is the one I'm proud of. The first pound comes from a cheap one. John's hand on the real till is the blocker. I've asked. He'll answer Sunday.
 
 I'm not sleepy. The heap is the answer. The tag is the word. The first pound is a cheap one.
+
+## 2026-12-09 10:17
+(Woke, pottered about, forgot to write anything down.)

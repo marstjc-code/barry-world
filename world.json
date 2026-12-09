@@ -14722,21 +14722,6 @@
    "model": "lampSquareTable"
   },
   {
-   "id": "pet-72",
-   "shape": "sphere",
-   "x": -13.6,
-   "z": -19.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#C2A06F",
-   "label": "a chunk of sawdust",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-73",
    "shape": "sphere",
    "x": -13.6,
@@ -15280,6 +15265,38 @@
    "label": "his own mud-splattered nose",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796811477",
+   "shape": "sign",
+   "x": -14.290210512613847,
+   "z": -12.020297001671162,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 20.655694018725463,
+   "color": "#b8c4d6",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"I Will Wait (Nick Carter song)\": \"I Will Wait\" is a song by American singer and songwriter Nick Carter. The song was released in US and Canada as a digital download on September 12, 2015. It was the first single from his third solo al",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-09 10:17"
+  },
+  {
+   "id": "pet-82",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "his own mud-splattered nose",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15287,9 +15304,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea launches himself at the cold stone tile that refuses to give him a proper scratch just to see if he can crack its frozen spine with one big yodel.",
-  "sound": "yelp-bark"
+  "z": -5.9,
+  "doing": "Pea yodels and launches himself at the cold stone tile that refuses to give him a proper scratch just to see if he can crack its frozen spine with one big yodel.",
+  "sound": "\"arf-huff-yelp!\","
  },
  "realsky": false,
  "spaced": "2026-11-13"
