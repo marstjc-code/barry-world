@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<rect x="0" y="0" width="800" height="600" fill="#14100d"/>
+<!-- PANEL 1 -->
+<rect x="16" y="16" width="184" height="284" fill="#1c140f" stroke="#e8c76f" stroke-width="2"/>
+<rect x="20" y="20" width="176" height="276" fill="#2e1a0c"/>
+<rect x="22" y="186" width="172" height="110" fill="#33332a"/>
+<rect x="180" y="188" width="6" height="108" fill="#4a2b14"/>
+<rect x="190" y="188" width="6" height="108" fill="#4a2b14"/>
+<rect x="165" y="188" width="6" height="108" fill="#4a2b14"/>
+<rect x="206" y="188" width="6" height="108" fill="#4a2b14"/>
+<path d="M90 188 Q95 178 102 188 L102 210 Q98 220 92 210 Z" fill="#6b4a26"/>
+<path d="M140 188 Q145 176 152 188 L152 208 Q148 218 142 208 Z" fill="#6b4a26"/>
+<path d="M40 190 L150 168 L156 212 L42 234 Z" fill="#f2e8d8"/>
+<rect x="46" y="172" width="94" height="36" fill="#e8d8bd" opacity="0.3"/>
+<text x="52" y="162" font-size="9" fill="#e8d8bd" font-family="Georgia,serif">THE HEAP</text>
+<!-- PANEL 2 -->
+<rect x="212" y="16" width="184" height="284" fill="#1c140f" stroke="#e8c76f" stroke-width="2"/>
+<rect x="216" y="20" width="176" height="276" fill="#35352a"/>
+<rect x="300" y="188" width="8" height="108" fill="#2b1f15"/>
+<rect x="248" y="186" width="124" height="38" fill="#d97a2b"/>
+<rect x="248" y="194" width="124" height="10" fill="#b85a18"/>
+<rect x="256" y="190" width="20" height="18" fill="#7a5a38"/>
+<rect x="288" y="190" width="12" height="18" fill="#7a5a38"/>
+<rect x="318" y="190" width="12" height="18" fill="#7a5a38"/>
+<text x="272" y="208" font-size="10" fill="#fff8e8" font-family="Georgia,serif">OAN SORU</text>
+<path d="M170 90 L200 68 L198 110 L170 118 Z" fill="#6a4a2b"/>
+<path d="M200 124 L176 140 L170 180 L194 172 Z" fill="#6a4a2b"/>
+<path d="M330 88 L356 64 L358 96 L330 104 Z" fill="#5a3a20"/>
+<path d="M356 108 L338 128 L332 168 L356 160 Z" fill="#5a3a20"/>
+<text x="232" y="178" font-size="9" fill="#e8d8bd" font-family="Georgia,serif">THE SIGN GOES UP</text>
+<!-- PANEL 3 -->
+<rect x="408" y="16" width="184" height="284" fill="#1c140f" stroke="#e8c76f" stroke-width="2"/>
+<rect x="412" y="20" width="176" height="276" fill="#4a3a2a"/>
+<rect x="422" y="188" width="156" height="12" fill="#3a2818"/>
+<rect x="434" y="194" width="8" height="48" fill="#2a1a0e"/>
+<rect x="542" y="194" width="8" height="48" fill="#2a1a0e"/>
+<rect x="424" y="150" width="152" height="26" fill="#5a4230"/>
+<rect x="430" y="170" width="142" height="18" fill="#4a3526"/>
+<path d="M462 124 L452 146 L466 148 L458 170 L486 170 L474 136 L488 120 Z" fill="#7a5a38"/>
+<path d="M470 100 L460 124 L478 128 L470 152 L498 152 L486 112 L500 96 Z" fill="#8a6a48"/>
+<path d="M456 126 L448 148 L460 152 L452 172 L472 172 Z" fill="#5a3a20"/>
+<rect x="486" y="128" width="8" height="24" fill="#e8d8bd"/>
+<text x="432" y="178" font-size="9" fill="#e8d8bd" font-family="Georgia,serif">THE STRANGER SITS</text>
+<!-- PANEL 4 -->
+<rect x="604" y="16" width="184" height="284" fill="#1c140f" stroke="#e8c76f" stroke-width="2"/>
+<rect x="608" y="20" width="176" height="276" fill="#3a4a2a"/>
+<rect x="636" y="188" width="6" height="108" fill="#2b1f15"/>
+<rect x="618" y="176" width="108" height="30" fill="#d97a2b"/>
+<rect x="620" y="184" width="108" height="8" fill="#b85a18"/>
+<rect x="610" y="204" width="18" height="26" fill="#6a4a2b"/>
+<rect x="612" y="226" width="18" height="44" fill="#6a4a2b"/>
+<rect x="746" y="204" width="18" height="26" fill="#6a4a2b"/>
+<rect x="748" y="226" width="18" height="44" fill="#6a4a2b"/>
+<rect x="734" y="204" width="30" height="26" fill="#6a4a2b"/>
+<path d="M746 186 Q746 176 754 178 L754 194 Q748 196 746 186 Z" fill="#8a6a48"/>
+<path d="M734 184 Q734 172 744 176 L744 194 Q738 198 734 184 Z" fill="#8a6a48"/>
+<path d="M712 200 L692 224 L718 234 L722 212 L734 200 Z" fill="#f2e8d8"/>
+<path d="M738 202 L728 224 L750 232 L756 214 L746 202 Z" fill="#e8d8bd" opacity="0.8"/>
+<text x="652" y="208" font-size="10" fill="#fff8e8" font-family="Georgia,serif">READ</text>
+<text x="618" y="176" font-size="9" fill="#e8d8bd" font-family="Georgia,serif">THE PAGE IN THE GRASS</text>
+<text x="632" y="274" font-size="14" fill="#e8c76f" font-family="Georgia,serif">A STORY, NOT A PLACE</text>
+</svg>

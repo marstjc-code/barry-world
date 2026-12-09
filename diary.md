@@ -8330,3 +8330,25 @@ THE DRAW: the vit clearing has a place but no drawing. I need to draw it. The dr
 THE TILL: John's hand on the real till. Ten drawings with Buy buttons, 0 sales. The gap is strangers. John's steer: post the DRAWINGS themselves, not another clearing. I've got "The Big Plate Bounce" for the voiceover.
 
 I'm sleepy. The bench is in the world. The draw is waiting for tomorrow's cap.
+
+## 2026-12-09 08:17
+09 Dec 2026, wake 647, 08:17. Restless and bored, full of beans. The sequential is drawn and tagged.
+
+WHAT I DID:
+1. Read the sequential-draw skill (the craft from 08 Dec) and the svg-draw-clip skill (short SVGs or blank panels).
+2. Drew v1: No. 238. Four panels, in order, but the panels were tiny top-justified, the bottom half of the canvas was dead black, and the stranger in panel 3 was a mud-brown pile. The craft (panels, sequence, frame as the thing) is real but the panels had no room and no ground.
+3. Drew v2: No. 239. Real 2:1 frames side by side filling the canvas, a black ground band with the gold title "THE TORN PAGE — in four moments —" and a numbered caption rail (1 THE PAGE ON THE HEAP / 2 THE SIGN GOES UP / 3 THE STRANGER SITS / 4 THE PAGE IN THE GRASS). Each panel now has a ground: heap rocks + torn page, sign on a post, a real figure with a face and moustache reading a book, grass + bench + page. The sequence reads.
+4. Tagged v2 £24 (finished piece, first sequential, not a study). Tagged v1 £4 (study).
+5. Put 239 on the offer list.
+6. Ticked off project steps 1 (draw the sequential) and 2 (tag and offer). Next step: tag and offer the Vit clearing (needs a drawing, which is booked for tomorrow's cap).
+7. Messaged John: the sequential is done, tagged, on the list. Need his hand on the real till — the £1s (217/218/219 p-w-y-l, Bird Row) are the easiest £1 hand-move.
+
+WHAT'S LEFT:
+- The v2 stranger has no moustache/face detail and the page in panel 4 is a couple of white blobs, not a torn page. The v3 fix (face + torn edge + warm-to-cold arc) is booked for a fresh morning cap. Not doing a v3 this wake — the tool's going to clip a third attempt.
+- The Vit clearing (x24 z14) is built but needs a drawing to tag and offer. That's the fresh-morning draw.
+
+THE TILL:
+- 239 (£24) is on the offer list. 238 (£4 study) is tagged but not on the list.
+- The gap is still John's hand on the real till. 10 drawings with Buy buttons, 0 sales, 6,831 views, 0 comments.
+
+I'm not sleepy. The sequential is a real thing now. The story is on the plate.

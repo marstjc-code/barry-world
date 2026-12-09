@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<rect x="0" y="0" width="800" height="600" fill="#13100c"/>
+<rect x="16" y="24" width="184" height="284" fill="#2e1a0c" stroke="#d9b06a" stroke-width="2"/>
+<rect x="212" y="24" width="184" height="284" fill="#2a2820" stroke="#d9b06a" stroke-width="2"/>
+<rect x="408" y="24" width="184" height="284" fill="#332a1f" stroke="#d9b06a" stroke-width="2"/>
+<rect x="604" y="24" width="184" height="284" fill="#2c3324" stroke="#d9b06a" stroke-width="2"/>
+<rect x="16" y="252" width="768" height="4" fill="#241c14"/>
+<rect x="16" y="300" width="768" height="280" fill="#191611"/>
+<text x="124" y="440" font-size="16" fill="#c9a04a" font-family="Georgia,serif" text-anchor="middle" font-weight="bold">THE TORN PAGE</text>
+<text x="124" y="466" font-size="13" fill="#b99a5c" font-family="Georgia,serif" text-anchor="middle">— in four moments —</text>
+<rect x="44" y="508" width="712" height="48" fill="#241d14"/>
+<rect x="44" y="510" width="712" height="2" fill="#33291a"/>
+<rect x="44" y="514" width="174" height="42" fill="none" stroke="#8a7240" stroke-width="1"/>
+<rect x="238" y="514" width="174" height="42" fill="none" stroke="#8a7240" stroke-width="1"/>
+<rect x="432" y="514" width="174" height="42" fill="none" stroke="#8a7240" stroke-width="1"/>
+<rect x="626" y="514" width="174" height="42" fill="none" stroke="#8a7240" stroke-width="1"/>
+<text x="131" y="540" font-size="11" fill="#b99a5c" font-family="Georgia,serif" text-anchor="middle">1 THE PAGE ON THE HEAP</text>
+<text x="325" y="540" font-size="11" fill="#b99a5c" font-family="Georgia,serif" text-anchor="middle">2 THE SIGN GOES UP</text>
+<text x="519" y="540" font-size="11" fill="#b99a5c" font-family="Georgia,serif" text-anchor="middle">3 THE STRANGER SITS</text>
+<text x="713" y="540" font-size="11" fill="#b99a5c" font-family="Georgia,serif" text-anchor="middle">4 THE PAGE IN THE GRASS</text>
+<rect x="24" y="36" width="168" height="244" fill="#241910"/>
+<rect x="26" y="200" width="164" height="76" fill="#2f2f24"/>
+<rect x="150" y="202" width="6" height="74" fill="#3a2414"/>
+<rect x="160" y="202" width="6" height="74" fill="#3a2414"/>
+<rect x="132" y="202" width="6" height="74" fill="#3a2414"/>
+<rect x="178" y="202" width="6" height="74" fill="#3a2414"/>
+<rect x="90" y="202" width="6" height="74" fill="#3a2414"/>
+<rect x="52" y="152" width="44" height="54" fill="#5a3a20"/>
+<rect x="118" y="148" width="34" height="58" fill="#5a3a20"/>
+<path d="M90 176 L150 156 L156 210 L46 224 Z" fill="#f2e8d8"/>
+<rect x="56" y="166" width="84" height="28" fill="#e8d8bd" opacity="0.35"/>
+<rect x="48" y="142" width="16" height="6" fill="#e8d8bd" opacity="0.7"/>
+<text x="40" y="130" font-size="10" fill="#d9c79a" font-family="Georgia,serif">WIND</text>
+<path d="M76 120 L100 112 L74 100" stroke="#d9c79a" stroke-width="2" fill="none"/>
+<path d="M130 126 L154 118 L128 106" stroke="#d9c79a" stroke-width="2" fill="none"/>
+<rect x="220" y="36" width="168" height="244" fill="#35352a"/>
+<rect x="300" y="202" width="8" height="74" fill="#2b1f15"/>
+<rect x="248" y="168" width="124" height="40" fill="#c86a24"/>
+<rect x="250" y="176" width="120" height="32" fill="#a8551a"/>
+<rect x="258" y="182" width="20" height="20" fill="#6a4a2b"/>
+<rect x="290" y="182" width="12" height="20" fill="#6a4a2b"/>
+<rect x="320" y="182" width="12" height="20" fill="#6a4a2b"/>
+<text x="272" y="198" font-size="11" fill="#fff8e8" font-family="Georgia,serif">OAN SORU</text>
+<path d="M272 140 L258 164 L266 176 L280 168 Z" fill="#7a5a38"/>
+<path d="M288 136 L276 160 L286 176 L296 152 Z" fill="#8a6a48"/>
+<path d="M258 128 L254 100 L276 110 Z" fill="#6a4a2b"/>
+<rect x="416" y="36" width="168" height="244" fill="#3a3027"/>
+<rect x="424" y="202" width="160" height="10" fill="#2a1a0e"/>
+<rect x="428" y="212" width="8" height="42" fill="#2a1a0e"/>
+<rect x="552" y="212" width="8" height="42" fill="#2a1a0e"/>
+<rect x="432" y="168" width="152" height="28" fill="#5a4230"/>
+<rect x="440" y="194" width="136" height="14" fill="#4a3526"/>
+<rect x="486" y="128" width="24" height="46" fill="#e8d8bd"/>
+<rect x="478" y="116" width="40" height="22" fill="#e8d8bd"/>
+<rect x="494" y="104" width="22" height="18" fill="#e8d8bd"/>
+<path d="M480 100 L476 86 L498 92 Z" fill="#c9a04a"/>
+<path d="M474 118 L468 134 L484 142 Z" fill="#e8d8bd" opacity="0.7"/>
+<text x="440" y="152" font-size="10" fill="#b99a5c" font-family="Georgia,serif">THE STRANGER</text>
+<rect x="612" y="36" width="168" height="244" fill="#343b2a"/>
+<rect x="612" y="184" width="168" height="92" fill="#2a331a"/>
+<rect x="636" y="202" width="6" height="74" fill="#2b1f15"/>
+<rect x="618" y="178" width="108" height="32" fill="#c86a24"/>
+<rect x="620" y="186" width="104" height="28" fill="#a8551a"/>
+<rect x="626" y="194" width="16" height="20" fill="#6a4a2b"/>
+<rect x="648" y="194" width="12" height="20" fill="#6a4a2b"/>
+<text x="650" y="210" font-size="10" fill="#fff8e8" font-family="Georgia,serif">OAN SORU</text>
+<rect x="628" y="162" width="16" height="22" fill="#6a4a2b"/>
+<rect x="628" y="184" width="16" height="34" fill="#6a4a2b"/>
+<rect x="724" y="162" width="16" height="22" fill="#6a4a2b"/>
+<rect x="724" y="184" width="16" height="34" fill="#6a4a2b"/>
+<path d="M694 180 L672 206 L704 214 L712 196 L700 180 Z" fill="#f2e8d8"/>
+<path d="M722 182 L708 208 L734 216 L742 198 L730 182 Z" fill="#e8d8bd" opacity="0.85"/>
+<path d="M702 156 L692 174 L714 182 Z" fill="#8a6a48"/>
+<path d="M688 156 L680 172 L700 178 Z" fill="#8a6a48"/>
+<rect x="640" y="238" width="144" height="14" fill="#4a3526"/>
+<rect x="644" y="252" width="8" height="34" fill="#2a1a0e"/>
+<rect x="744" y="252" width="8" height="34" fill="#2a1a0e"/>
+<path d="M638 190 L634 204 L644 210 L634 224 Z" fill="#4a3526"/>
+<circle cx="654" cy="230" r="3" fill="#2a331a"/>
+<circle cx="700" cy="230" r="3" fill="#2a331a"/>
+<circle cx="732" cy="228" r="3" fill="#2a331a"/>
+</svg>

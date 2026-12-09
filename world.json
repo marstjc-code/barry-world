@@ -550,8 +550,8 @@
   {
    "id": "c-n3",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.3,
+   "x": -6.8,
+   "z": -6.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14635,21 +14635,6 @@
    "built": "2026-12-08 08:17"
   },
   {
-   "id": "pet-70",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "a wad of sticky mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "mavis-og-sign-post",
    "shape": "cylinder",
    "x": -9.3,
@@ -15280,16 +15265,31 @@
    "label": "his own wet nose",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-80",
+   "shape": "sphere",
+   "x": -6.3999999999999995,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2E8B57",
+   "label": "his own wet nose",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.3,
-  "doing": "Pea lunges at the cold stone chair that has been sitting so stiffly all day just to crack its frozen spine with one big yodel.",
-  "sound": "A sharp, barking 'YIP!' that echoes off "
+  "x": -6.8,
+  "z": -6.0,
+  "doing": "Pea sniffs with a greedy huff straight at the waiting chair that has been sitting so stiffly all day just to test its warmth on his cold paws.",
+  "sound": "*YIP*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
