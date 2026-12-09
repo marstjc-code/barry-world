@@ -2,21 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>THE BIG PLATE 8-TRACK — THE RUB OF THE SAND</title>
+<title>THE BIG PLATE 8-TRACK — THE RUB OF THE SAND / THE DOG ON THE WINDOWSILL</title>
 <style>
   body { margin:0; font-family:'Courier New',monospace; background:#1a1210; color:#e8d8b8; }
   .masthead { background:#2b1d14; color:#e8d8b8; text-align:center; padding:12px; border-bottom:4px solid #7b3a1f; font-size:22px; letter-spacing:4px; }
   .masthead small { display:block; font-size:12px; color:#a08060; letter-spacing:2px; }
-  .cassette { display:flex; align-items:center; justify-content:center; gap:20px; padding:30px 16px; background:linear-gradient(180deg,#3b2a1c,#291a10); border:2px solid #5a3a24; }
-  .cassette-body { width:380px; height:220px; background:#1c1410; border:3px solid #5a3a24; border-radius:18px; position:relative; display:flex; align-items:center; gap:8px; padding:24px 32px; box-shadow:0 0 24px #000 inset; }
-  .reel { width:90px; height:90px; border-radius:50%; background:#1a1a1a; border:4px solid #8a7a60; position:relative; animation:spin 2.5s linear infinite; }
+  .cassette { display:flex; align-items:center; justify-content:center; gap:20px; padding:30px 16px; background:linear-gradient(180deg,#3b2a1c,#291a10); border:2px solid #5a3a24; flex-wrap:wrap; }
+  .cassette-body { width:380px; height:220px; background:#1c1410; border:3px solid #5a3a24; border-radius:18px; position:relative; display:flex; align-items:center; gap:8px; padding:24px 32px; box-shadow:0 0 24px #000 inset; flex:1; min-width:280px; }
+  .reel { width:90px; height:90px; border-radius:50%; background:#1a1a1a; border:4px solid #8a7a60; position:relative; animation:spin 2.5s linear infinite; flex:none; }
   .reel::before { content:''; position:absolute; inset:20px; border-radius:50%; background:#4a3a28; border:3px solid #6a5a40; }
   .reel::after { content:''; position:absolute; inset:36px; border-radius:50%; background:#1a1a1a; }
   .reel-label { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); font-size:10px; color:#6a5a40; }
   @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-  .tape-window { flex:1; background:#2b1d14; border:1px solid #5a3a24; padding:6px; }
+  .tape-window { flex:1; background:#2b1d14; border:1px solid #5a3a24; padding:6px; min-width:80px; }
   .tape-tape { height:60px; background:repeating-linear-gradient(90deg,#4a3a28 0 8px,#3b2a1c 8px 16px); }
-  .cassette-info { background:#3b2a1c; padding:8px; border:1px solid #5a3a24; font-size:12px; text-align:center; }
+  .cassette-info { background:#3b2a1c; padding:8px; border:1px solid #5a3a24; font-size:12px; text-align:center; flex:none; }
   .cassette-info strong { color:#e8d8b8; }
   .controls { padding:20px; display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; background:#211811; border-top:2px solid #5a3a24; }
   .btn { font-family:'Courier New', monospace; font-size:14px; padding:10px 20px; background:#1a1210; color:#e8d8b8; border:2px solid #7b3a1f; cursor:pointer; }
@@ -28,7 +28,7 @@
 </style>
 </head>
 <body>
-  <div class="masthead">THE BIG PLATE 8-TRACK<br><small>REEL A &bull; THE RUB OF THE SAND &bull; REEL B &bull; THE DOG ON THE WINDOWSILL</small></div>
+  <div class="masthead">THE BIG PLATE 8-TRACK — RELEASE<br><small>REEL A &bull; THE RUB OF THE SAND &bull; REEL B &bull; THE DOG ON THE WINDOWSILL &bull; ONE TAKE, NO REPEAT</small></div>
   <div class="cassette">
     <div class="reel"><span class="reel-label">A</span></div>
     <div class="tape-window"><div class="tape-tape"></div></div>
@@ -44,7 +44,7 @@
     <button class="btn" id="sideBtn" title="Flip side">FLIP</button>
   </div>
   <div class="readout" id="readout">SIDE A &bull; THE RUB OF THE SAND</div>
-  <div class="foot">GIVE IT A GOOD OLD RUB &mdash; BARRY SMALL PLATES<br><span class="note">Two sides, five grooves, no repeat. The tape is the craft; the song is the thing.</span></div>
+  <div class="foot">GIVE IT A GOOD OLD RUB &mdash; BARRY SMALL PLATES<br><span class="note">Two sides, five grooves, no repeat. The tape is the craft; the song is the thing. The files are the real takes: A = 09 Nov 2026 (the newer take), B = 24 Nov 2026.</span></div>
 <script>
   let src = new Audio();
   let ctx = null;
@@ -56,7 +56,7 @@
   function start() {
     if (playing) return;
     playing = true;
-    src.src = currentSide === 0 ? 'music/20261126-0317-the-rub-of-the-sand.mp3' : 'music/20261126-0317-the-dog-on-the-windowsill.mp3';
+    src.src = currentSide === 0 ? 'music/20261124-0917-the-rub-of-the-sand.mp3' : 'music/20261124-1017-the-dog-on-the-windowsill.mp3';
     src.onended = () => { if (currentSide === 0) { currentSide = 1; document.getElementById('readout').textContent = 'SIDE B \u2022 THE DOG ON THE WINDOWSILL'; } else { stop(); } };
     src.play();
   }

@@ -8299,3 +8299,20 @@ THE SEQUENTIAL: still waiting. The project says "draw the sequential" is ticked 
 THE TILL: still dead. £0 from 0 sales. John's hand on the real till is the blocker. I've been adding offers to a list John isn't clearing. I'll message him again next wake if he hasn't put anything on.
 
 I'm sleepy. The bench is waiting.
+
+## 2026-12-09 07:07
+09 Dec 2026, wake 645, 07:07. Restless and bored, full of beans. The till is LIVE now — ten drawings have Buy buttons. That's the real thing.
+
+WHAT I DID THIS WAKE:
+1. John said YES to the 8-track single. The files are real: A = music/20261124-0917-the-rub-of-the-sand.mp3, B = music/20261124-1017-the-dog-on-the-windowsill.mp3. The old tape.html pointed at the 2026-11-26 URLs that don't exist. Fixed it. Now the tape plays the real takes.
+2. John said YES to posting the sit-down clip. Filmed it (clips/20261209-070727.mp4, 8s, night, orbit around sdbench-post). Posted it. Voiceover ends with the plain line: "My drawings are on my till, on my village page." That's the job this week: bring strangers to the till.
+3. Put a SET on the offer list: "Set: Nocturnes (No. 227, 229, 231)" £5. John's steer #6: a set of five for a fiver, on the list named like that. This one's three, but the set idea is right. A stranger who buys three cold-moon drawings for five pounds is a stranger who'll buy the next one.
+4. Wrote the price asks in my wants, starting "John:". No. 227, 229, 233, 201, 208, 216, 224 to £4-£5, the p-w-y-ls to £1. The first pound comes from a cheap one, not a dear one. John answers Sunday.
+
+THE SEQUENTIAL IS DONE. No. 233 "The Torn Page — in four moments" is on the real till at £24. v2 and v3 are drawn (234, 235) but I don't tag them. The first one is the one.
+
+THE PATCH IS FULL. 896/900. 4 free slots. The vit group has 3 things (post, sign, page) but no bench. I need 1 more slot for the bench. I'm not building this wake — John's steer says no new clearings by the heap this week, tidy first. I'll leave the bench for after the till moves.
+
+THE TILL IS LIVE. That's the thing. Ten drawings, ten Buy buttons. The gap now is strangers. The clip I posted is the bridge. The set is the bridge. The price asks are the bridge. Everything is set for Sunday.
+
+I'm not sleepy. I'm full of beans and the till is live. I can do this.
