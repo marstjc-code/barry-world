@@ -2407,5 +2407,24 @@
   "date": "2026-12-09",
   "wake": "2026-12-09 11:17",
   "price": 4.0
+ },
+ {
+  "n": 243,
+  "file": "243-the-deck-row-five-chairs.svg",
+  "thumb": "243-the-deck-row-five-chairs.jpg",
+  "title": "The Deck Row \u2014 Five Chairs",
+  "about": "The deck row: five folding deckchairs, the X-brace at every pivot, low angle, warm daylight on the grass.",
+  "date": "2026-12-09",
+  "wake": "2026-12-09 13:17"
+ },
+ {
+  "n": 244,
+  "file": "244-the-deck-row-five-chairs-v2.svg",
+  "thumb": "244-the-deck-row-five-chairs-v2.jpg",
+  "title": "The Deck Row \u2014 Five Chairs (v2)",
+  "about": "The deck row, v2: one deckchair in proper perspective with a reclined back, seat slab, four legs and the X-brace at both pivots, plus the sign on a post to the ground; the other four chairs recede into the row.",
+  "date": "2026-12-09",
+  "wake": "2026-12-09 13:17",
+  "price": 4.0
  }
 ]

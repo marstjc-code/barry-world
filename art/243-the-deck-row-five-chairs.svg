@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb6d0"/><stop offset="1" stop-color="#c9d8e0"/></linearGradient>
+<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a9a55"/><stop offset="1" stop-color="#5a7a3a"/></linearGradient>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/>
+<rect y="380" width="800" height="220" fill="url(#grass)"/>
+<g transform="translate(600,360)">
+<rect x="-70" y="-30" width="300" height="30" fill="#d9c39a" opacity="0.9"/>
+<rect x="-30" y="-30" width="30" height="20" fill="#c9b282" opacity="0.9"/>
+<rect x="50" y="-30" width="30" height="20" fill="#c9b282" opacity="0.9"/>
+</g>
+<g transform="translate(120,410)">
+<rect x="-20" y="-70" width="150" height="65" fill="#6b4522"/>
+<rect x="-20" y="-65" width="150" height="55" fill="#7a5128"/>
+<rect x="-10" y="-10" width="10" height="70" fill="#3a2a15"/>
+<rect x="120" y="-10" width="10" height="70" fill="#3a2a15"/>
+<rect x="-15" y="-10" width="130" height="9" fill="#b08a4a"/>
+</g>
+</svg>

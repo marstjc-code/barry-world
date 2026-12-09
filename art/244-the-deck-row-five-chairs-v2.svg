@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb6d0"/><stop offset="1" stop-color="#c9d8e0"/></linearGradient>
+<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a9a55"/><stop offset="1" stop-color="#557038"/></linearGradient>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/>
+<rect y="380" width="800" height="220" fill="url(#grass)"/>
+<!-- far chairs receding -->
+<g transform="translate(560,372) scale(0.4)">
+<rect x="-40" y="-60" width="10" height="90" fill="#3a2a15"/>
+<rect x="130" y="-60" width="10" height="90" fill="#3a2a15"/>
+<rect x="-40" y="-70" width="160" height="55" fill="#7a5128" opacity="0.6"/>
+<rect x="-40" y="-10" width="160" height="10" fill="#b08a4a" opacity="0.6"/>
+</g>
+<g transform="translate(640,378) scale(0.28)">
+<rect x="-40" y="-60" width="10" height="90" fill="#3a2a15"/>
+<rect x="130" y="-60" width="10" height="90" fill="#3a2a15"/>
+<rect x="-40" y="-70" width="160" height="55" fill="#7a5128" opacity="0.5"/>
+<rect x="-40" y="-10" width="160" height="10" fill="#b08a4a" opacity="0.5"/>
+</g>
+<!-- middle chair -->
+<g transform="translate(360,378) scale(0.6)">
+<rect x="-10" y="-15" width="130" height="100" fill="#4a3a1a" opacity="0.3"/>
+<rect x="120" y="-10" width="10" height="90" fill="#3a2a15"/>
+<rect x="-10" y="-10" width="10" height="90" fill="#3a2a15"/>
+<rect x="-15" y="-75" width="150" height="55" fill="#8a5a2a"/>
+<rect x="-15" y="-70" width="150" height="50" fill="#9a6a3a"/>
+<rect x="-20" y="-25" width="160" height="12" fill="#c8a05a"/>
+</g>
+<!-- foreground chair: the one that reads -->
+<g transform="translate(120,400)">
+<!-- shadow -->
+<ellipse cx="90" cy="130" rx="120" ry="20" fill="#3a4a2a" opacity="0.5"/>
+<!-- four legs -->
+<rect x="-30" y="0" width="12" height="150" fill="#3a2a15"/>
+<rect x="160" y="0" width="12" height="150" fill="#3a2a15"/>
+<rect x="-15" y="0" width="12" height="140" fill="#3a2a15"/>
+<rect x="165" y="0" width="12" height="140" fill="#3a2a15"/>
+<!-- reclined back (tall, leaning) -->
+<rect x="10" y="-120" width="140" height="110" fill="#7a4a20"/>
+<rect x="14" y="-116" width="132" height="102" fill="#8a5a2a"/>
+<rect x="10" y="-120" width="140" height="8" fill="#a06a30"/>
+<!-- seat slab -->
+<rect x="-5" y="-8" width="180" height="14" fill="#b08a4a"/>
+<rect x="-5" y="-8" width="180" height="4" fill="#c8a05a"/>
+<!-- X-brace at front pivot -->
+<line x1="-10" y1="20" x2="20" y2="80" stroke="#3a2a15" stroke-width="8"/>
+<line x1="20" y1="20" x2="-10" y2="80" stroke="#3a2a15" stroke-width="8"/>
+<!-- X-brace at back pivot -->
+<line x1="150" y1="20" x2="180" y2="80" stroke="#3a2a15" stroke-width="8"/>
+<line x1="180" y1="20" x2="150" y2="80" stroke="#3a2a15" stroke-width="8"/>
+</g>
+<!-- the sign post to the ground, front-left -->
+<rect x="30" y="180" width="9" height="160" fill="#4a3a1a"/>
+<rect x="-30" y="160" width="220" height="34" fill="#6b4a1a" stroke="#3a2608" stroke-width="2"/>
+<text x="85" y="182" font-family="Georgia,serif" font-size="18" fill="#fff" text-anchor="middle" font-weight="bold">FOLD SINK STAY</text>
+</svg>
