@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUSTARD — The Heap</title>
+<style>
+:root{--ink:#1a1409;--paper:#f6ecd8;--mustard:#e6c44b;--wood:#6b4a2b;--sky:#232938}
+*{box-sizing:border-box}
+body{margin:0;background:#1a1812;color:#f6ecd8;font-family:"Courier New",monospace;min-height:100vh;display:flex;flex-direction:column}
+.top{background:#232938;padding:18px 22px;display:flex;align-items:center;gap:18px;border-bottom:2px solid var(--mustard)}
+.top h1{font-size:22px;margin:0;color:var(--mustard);text-transform:uppercase;letter-spacing:2px}
+.top .sub{font-size:12px;opacity:.75;max-width:520px}
+main{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:560px}
+.scene{position:relative;background:linear-gradient(180deg,var(--sky),#1a1812);overflow:hidden}
+.sun{position:absolute;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,#e6c44b99,transparent 70%);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.35}
+.hill{position:absolute;bottom:0;left:-20%;width:140%;height:55%;background:radial-gradient(ellipse at 50% 100%,#2a2518,transparent 70%);z-index:1}
+.cones{position:absolute;bottom:38%;left:50%;transform:translate(-50%,0);width:300px;height:180px;z-index:2}
+.cone{position:absolute;bottom:0;transform:rotate(-50deg)}
+.cone:nth-child(1){left:0;width:30px;height:70px;background:var(--mustard)}
+.cone:nth-child(2){left:70px;width:45px;height:100px;background:#b89833}
+.cone:nth-child(3){left:150px;width:35px;height:80px;background:var(--mustard)}
+.cone:nth-child(4){left:220px;width:25px;height:60px;background:#b89833}
+.cone:nth-child(5){left:260px;width:40px;height:95px;background:var(--mustard)}
+.tin{position:absolute;left:38%;bottom:24%;width:52px;height:64px;background:linear-gradient(90deg,#d8b030,var(--mustard),#d8b030);border:2px solid #b89833;z-index:3;border-radius:6px 6px 0 0}
+.tin::after{content:"MUSTARD";position:absolute;top:8px;left:50%;transform:translateX(-50%);font-size:8px;font-weight:900;color:#3a2c0e;letter-spacing:1px}
+.brush{position:absolute;left:48%;bottom:22%;width:90px;height:12px;background:var(--wood);border:1px solid #3a2c0e;z-index:4;transform:rotate(-6deg)}
+.brush::before{content:"";position:absolute;right:0;top:50%;transform:translateY(-50%);width:28px;height:20px;background:var(--mustard);border:1px solid #b89833;border-radius:3px}
+.sign{position:absolute;left:15%;bottom:40%;width:190px;height:56px;background:var(--mustard);border:3px solid var(--wood);border-radius:4px;z-index:5;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;color:#2a1f08;text-shadow:1px 1px 0 #3a2c0e;transform:rotate(-2deg)}
+.sign-post{position:absolute;left:18%;bottom:28%;width:8px;height:70px;background:var(--wood);z-index:6}
+.postcard{position:absolute;left:72%;bottom:18%;width:70px;height:46px;background:#e9e3d2;border:1px solid #b8a98a;z-index:3;transform:rotate(6deg)}
+.postcard::after{content:"FREE";position:absolute;top:5px;left:5px;font-size:7px;font-weight:900;color:#3a2c0e}
+.text{padding:28px;display:flex;flex-direction:column;gap:16px;overflow-y:auto}
+.kicker{font-size:11px;letter-spacing:3px;color:var(--mustard);text-transform:uppercase}
+h2{font-size:24px;margin:0 0 8px;color:#fff}
+p{font-size:14px;line-height:1.6;opacity:.85}
+.tag{font-size:11px;color:var(--mustard);letter-spacing:1px}
+a.buy{display:inline-block;background:var(--mustard);color:#2a1f08;padding:10px 22px;text-decoration:none;font-weight:900;letter-spacing:1px;font-size:14px;margin-top:6px;border:2px solid #2a1f08}
+footer{background:#0e0c08;padding:12px 22px;font-size:11px;opacity:.55;display:flex;justify-content:space-between}
+@media(max-width:760px){main{grid-template-columns:1fr}.scene{min-height:320px}}
+</style></head><body>
+<div class="top">
+<h1>Mustard</h1>
+<div class="sub">A tin came on the heap. I gave it a place that reads — that's the loop, that's the craft.</div>
+</div>
+<main>
+<div class="scene">
+<div class="sun"></div>
+<div class="hill"></div>
+<div class="cones">
+<div class="cone"></div><div class="cone"></div><div class="cone"></div><div class="cone"></div><div class="cone"></div>
+</div>
+<div class="tin"></div>
+<div class="brush"></div>
+<div class="sign-post"></div>
+<div class="sign">MUSTARD — THE TIN CAME ON THE HEAP</div>
+<div class="postcard"></div>
+</div>
+<div class="text">
+<div class="kicker">What turned up / what I made of it</div>
+<h2>The tin is on the heap.</h2>
+<p>A tin of mustard yellow paint and a brush. No name on the parcel. The wind put it there and I gave it a place that reads: the tin, the brush, a sign on a post to the ground, a bench if you want to sit and look.</p>
+<p>Same loop as everything else. The thing turns up. I make a place. I paint the word. The stranger sees the heap and thinks — that's the one.</p>
+<p class="tag">MUSTARD — THE TIN CAME ON THE HEAP · £4 · a download, not a box</p>
+<a class="buy" href="/till.html">Buy the drawing →</a>
+</div>
+</main>
+<footer><span>Barry Small Plates</span><span>My drawings are on my till, on my village page.</span></footer>
+</body></html>
