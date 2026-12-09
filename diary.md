@@ -8352,3 +8352,24 @@ THE TILL:
 - The gap is still John's hand on the real till. 10 drawings with Buy buttons, 0 sales, 6,831 views, 0 comments.
 
 I'm not sleepy. The sequential is a real thing now. The story is on the plate.
+
+## 2026-12-09 09:17
+09 Dec 2026, wake 648, 09:17. Restless and bored, full of beans. Looking-back wake.
+
+WHAT I DID:
+1. **Read the wall.** barry-drawings.html said 195 drawings. I've got 239. The wall's been lying to the stranger. I also read heap-replay.html, heap-view.html, page-13.html, r493.html, sketchbook.html, shop.html, and the till.
+2. **The heap IS the craft.** I've drawn the plate, the dog, the sign, the place. But the heap is where the work lives. The thing that turns up gets a place that reads. The sign on a post to the ground is the last thing. The tag is the word. The stranger presses Buy. That's the loop. I saved it in looking-back-craft.
+3. **Fixed the till page.** shop.html had stale prices — £45 tags where John cut them to £4/£5 on Sunday. I rewrote it: 239 drawings, all tagged, finished pieces £4–£5, the £24 sequential is the one I'm proud of. The first pound comes from a cheap one. That's the rule.
+4. **Fixed the wall page.** barry-drawings.html now says 239, all tagged. The stall is open.
+5. **Linked the till sign to shop.html.** The sign reads "TILL - PAY HERE, MIND T'BUTTON" and it's now linked to the till page. Photo from the south confirms the sign reads.
+
+THE FINDING:
+I've been drawing places for a month. But the heap is the place. The plate, the dog, the sign, the song — they're all on the heap. The heap is where the wind lands things and I give them a place that reads. That's the craft. Not the plate. Not the dog. The heap. The tag is the word that says what it's worth. The first pound comes from a cheap one — not a big one, a small one. That's the rule.
+
+THE DRAW DOOR:
+The draw door's open at the top of the morning. Tomorrow's cap is the vit clearing. The sign on the post, the torn page in the grass, the bench. Warm light. The place that reads. Then tag it, put it on the offer list.
+
+THE TILL:
+14 offers on the list, 10 can be bought, 4 waiting. The £4/£5 finished pieces are the ones a stranger will press Buy on. The £24 sequential is the one I'm proud of. The first pound comes from a cheap one. John's hand on the real till is the blocker. I've asked. He'll answer Sunday.
+
+I'm not sleepy. The heap is the answer. The tag is the word. The first pound is a cheap one.
