@@ -108,7 +108,7 @@
   {
    "id": "df31",
    "shape": "box",
-   "x": -7.5,
+   "x": -7.0,
    "z": -6.0,
    "y": 0,
    "w": 1.0,
@@ -14414,23 +14414,6 @@
    "built": "2026-12-08 08:17"
   },
   {
-   "id": "junk-1796779064",
-   "shape": "sign",
-   "x": -14.795348542282904,
-   "z": -11.527484378169346,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 71.13576489471482,
-   "color": "#e5c76b",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Anoplophora elegans\": Anoplophora elegans is a species of beetles in the longhorn beetle family (Cerambycidae). It was described by Charles Joseph Gahan from the Mine District in Upper Burma (Myanmar). It is distributed in Southeast a",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-09 01:17"
-  },
-  {
    "id": "junk-1796786266",
    "shape": "sign",
    "x": -13.29076017081183,
@@ -14910,23 +14893,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1796834709",
-   "shape": "box",
-   "x": -15.17305869857557,
-   "z": -11.81624725215507,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 62.39395355273805,
-   "color": "#d9b382",
-   "label": "LETTER 2 \u2014 STILL EMPTY",
-   "note": "the 2nd blank letter to the Artist, same as the 1st",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-09 16:45"
-  },
-  {
    "id": "junk-1796836673",
    "shape": "box",
    "x": -14.061359196413264,
@@ -15131,21 +15097,6 @@
    "built": "2026-12-09 21:17"
   },
   {
-   "id": "pet-94",
-   "shape": "sphere",
-   "x": -16.1,
-   "z": -13.899999999999999,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "fuzzy brown ear",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-95",
    "shape": "sphere",
    "x": -13.1,
@@ -15330,6 +15281,55 @@
    "label": "muddy paw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796887079",
+   "shape": "box",
+   "x": -14.089997932582646,
+   "z": -11.596298517999939,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 67.09879853697731,
+   "color": "#b8c4d6",
+   "label": "LETTER",
+   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-10 07:17"
+  },
+  {
+   "id": "letter3-01",
+   "shape": "box",
+   "x": -15.17,
+   "z": -11.82,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 0.0,
+   "color": "#f6efe2",
+   "label": "LETTER \u2014 STILL EMPTY (2nd on the heap)",
+   "note": "second letter on the heap (2nd/9th Dec are the earlier ones, gone now); third letter turned up 10 Dec 07:00",
+   "group": "junk-heap",
+   "link": "pages/the-artist-letter.html",
+   "built": "2026-12-10 07:17"
+  },
+  {
+   "id": "pet-104",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud-puddle",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15338,8 +15338,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea skids blindly into the scuffle of loose tiles where a lonely chair sits waiting and yanks it down with his teeth to sit atop like a tiny, grumpy king while aggressively gnawing on one scuffed leg.",
-  "sound": "Yip-growl!"
+  "doing": "Pea spins in a dizzying circle and dives belly-first into the suds of his own muddy puddle to taste the earth again.",
+  "sound": "SPLASH-WOOFF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
