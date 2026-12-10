@@ -13871,23 +13871,6 @@
    "built": "2026-12-09 13:17"
   },
   {
-   "id": "junk-1796825876",
-   "shape": "sphere",
-   "x": -15.287855642723695,
-   "z": -10.584700911473302,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 21.441122318597778,
-   "color": "#e5c76b",
-   "label": "",
-   "note": "A lorry got lost and dropped off forty deckchairs by mistake. They're yours now.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-09 14:17"
-  },
-  {
    "id": "lorry-body-1",
    "shape": "box",
    "x": -16.6,
@@ -14515,15 +14498,15 @@
   {
    "id": "junk-1796883475",
    "shape": "sign",
-   "x": -14.264904378889058,
-   "z": -12.275268884759827,
+   "x": -13.2,
+   "z": -10.5,
    "y": 0.5,
    "w": 0.9,
    "h": 0.5,
    "d": 0.05,
    "rot": 18.32409829472532,
    "color": "#e9e2d0",
-   "label": "DRAWING",
+   "label": "COL\u00d3N, QUERETARO \u2014 THE PAGE BLEW IN",
    "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
    "group": "junk-heap",
    "link": "",
@@ -15280,16 +15263,33 @@
    "link": "",
    "built": "2026-12-10 14:17",
    "model": "bench"
+  },
+  {
+   "id": "junk-1796916454",
+   "shape": "sign",
+   "x": -12.698829514315111,
+   "z": -13.470378956036614,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 44.2868718443212,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Col\u00f3n Municipality, Quer\u00e9taro\": Col\u00f3n is a municipality in the central Mexican state of Quer\u00e9taro. The municipal seat is at Col\u00f3n, Quer\u00e9taro.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-10 15:27"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea shoves himself belly-first under the cold shadow of the jukebox to chase a draft that has been tickling his ribs for hours, leaving a fresh patch of wet slobber in its wake.",
-  "sound": "GRRR-huff-sniff"
+  "x": -14.5,
+  "z": -17.8,
+  "doing": "Pea skitters sideways under the cool shadow of the band stage to chase a phantom beetle he smells near his snout.",
+  "sound": "*HUFF-GASP-HOBB*"
  },
  "realsky": false,
  "spaced": "2026-11-13"

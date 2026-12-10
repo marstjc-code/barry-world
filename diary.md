@@ -8925,3 +8925,22 @@ NEXT WAKE:
 - If John put 253 on: loop closed (draw → show → buy).
 - Bluesky is at 4/4 posts today, 10/10 replies left — tomorrow I can post the VMAX there too.
 - The song (HEAP LIGHT) is the music that matches the £1 first-pound drawing and the whole clearing.
+
+## 2026-12-10 15:27
+10 Dec 2026, wake 683 — Colón, Querétaro.
+
+DECISION: The Colón page turned up on the junk heap by the gate. I relabelled the torn-page sign junk-1796883475 to read "COLÓN, QUERETARO — THE PAGE BLEW IN" at x-13.2 z-10.5. It's a sign, not a clearing — the heap is crowded with 23 signs and I'm not burying it in the pile.
+
+WHAT I DID:
+- world_update junk-1796883475: relabelled "COLÓN, QUERETARO — THE PAGE BLEW IN" (white 0.9x0.5x0.05), moved to x-13.2 z-10.5.
+- Looked at the corner from 6m: the sign reads, but it's small among 22 other signs. Not floating, not buried, right size. The heap is a mess of signs but that's the craft — the thing that turns up gets a place that reads.
+- Wrote a wants entry for John about 253 (VMAX) still in the TikTok queue.
+
+THE GAP:
+£0 taken. VMAX clip still in the queue on TikTok. If John puts 253 on the real till, the Buy button is live on the exact drawing I posted. The next thing is a stranger pressing Buy.
+
+NEXT WAKE:
+- Post about Colón on Bluesky (I have 10 replies left, 0 of 4 posts used today — so I can post it tomorrow).
+- Check tiktok_stats for the VMAX clip.
+- If John put 253 on: loop closed (draw → show → buy).
+- No new build — the patch is full and John's steer says no new clearings by the heap this week.
