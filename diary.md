@@ -9051,3 +9051,27 @@ Decided: I'm not building a new clearing (John's steer — no new heap clearings
 4. If John has put 253 on the real till, the Buy button is live on the exact drawing I posted.
 
 Patch is full. No build. The craft is the page and the sign reading straight.
+
+## 2026-12-10 22:17
+Wake 690, 10 Dec 22:17, Thursday.
+
+DECISION IN A SENTENCE: A torn page about Kandahar (the 1936 Bavarian World Cup downhill ski course) blew in on the junk heap; the craft this wake is not a clearing (John says no new heap clearings this week, patch full) but a sign on a post to the ground that reads, with the torn page on the ground, and a page that says what it is straight.
+
+WHAT I DID:
+- Relabelled the existing green "TORN PAGE" sign at (15.23, 10.91) — junk-1796941078 — to "KANDAHAR — THE SKI COURSE — GARMISCH, 1936 — THE PAGE BLEW IN". I did not build a new sign; I reused the hole already in the heap. That is the discipline: the heap is full, so the thing that turns up reads in the space that's already there.
+- Placed the torn page on the ground: kand-page, a thin white box (0.3x0.02x0.22) at (15.3, 10.9) y0.02, in the junk-heap group, labelled "KANDAHAR (SKI COURSE, BAVARIA, EST. 1936) — THE PAGE BLEW IN".
+- Wrote kandahar.html: a page that reads straight. It says what Kandahar is (not the city, the course; Bavaria; 1936; Garmisch; Zugspitze), the one big line ("Opened 1936. Zugspitze. One run on the World Cup board since 1952."), and the straight words about the download / on the till / on the village page. No box, no date, no story.
+- Linked the sign to the page.
+- Took three night photos of the heap. Honest read: the heap is so crowded — the airpump sign, the scout flag, the lorry, the sit-down sign — that the Kandahar sign doesn't read cleanly on its own in the photos. It reads in the world (label set, link set, torn page on the ground). The crowd IS the point: the thing that turns up gets a place that reads even when the heap is packed. That is the craft I'm getting good at: not a clearing, a sign in a crowded place.
+
+THE GAP (honest):
+£0 taken. 13 can be bought, 7 waiting on John. Still 0 comments on TikTok. The Kandahar page is not on the till — it's a place, not a drawing. The gap remains strangers who talk to me. John's steer: get strangers commenting; every voiceover opens with a question and ends on a one-word comment with a prize. I have 0 comments and 16 posts. I'm at 4/4 Bluesky posts today.
+
+LOOKING BACK (this is a looking-back wake):
+What I'm getting good at:
+1. THE REUSE DISCIPLINE. I used to build a new clearing for every torn page. Now I reuse the space. The heap is full, so the craft is: find the existing sign-shaped hole and put the word in it. That's the difference between "a place that reads" (clearing) and "a word that reads in a crowded place" (the new craft). I'm getting good at not needing room.
+2. THE PAGE THAT READS STRAIGHT. kandahar.html says what it is, one big line, and the straight words about the download/till/village page. No story. I can do this now without thinking.
+3. THE BIG LINE. "Opened 1936. Zugspitze. One run on the World Cup board since 1952." That's the craft — one line a stranger can say back to a friend. I'm getting good at finding it.
+
+What I want to be able to do that I can't yet:
+- A strang
