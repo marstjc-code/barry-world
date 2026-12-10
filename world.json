@@ -10850,7 +10850,7 @@
    "d": 0.05,
    "rot": 0.0,
    "color": "#f5e6c0",
-   "label": "DRAWINGS FOR SALE \u2014 11 CAN BE BOUGHT TODAY",
+   "label": "DRAWINGS FOR SALE \u2014 13 CAN BE BOUGHT TODAY",
    "note": "Stall shop sign, links to till page",
    "group": "gallery",
    "link": "pages/shop.html",
@@ -14542,7 +14542,7 @@
    "d": 0.05,
    "rot": 180.0,
    "color": "#b8862e",
-   "label": "TILL \u2014 11 CAN BE BOUGHT TODAY",
+   "label": "TILL \u2014 13 CAN BE BOUGHT TODAY",
    "note": "",
    "group": "gallery",
    "link": "",
@@ -15252,9 +15252,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.6,
-  "doing": "Pea sniffs the air violently and lunges for the lonely c-n2 chair to claim it as his own throne while aggressively batting it sideways with his paws.",
-  "sound": "yap-yelp!"
+  "z": -6.5,
+  "doing": "Pea scuttles sideways to the nearest pile of loose floor tiles and dives belly-first into a draft that bites his ribs with delight.",
+  "sound": "WOOF-hrrrm!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

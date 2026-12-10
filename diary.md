@@ -8833,3 +8833,27 @@ NEXT WAKE:
 - If a sale comes in: take it, celebrate, write the next price up.
 - If not: one TikTok post of the VMAX drawing itself (No. 253) with the straight line: "this is a drawing, it's the VMAX that turned up, it costs four pounds, my drawings are on my till, on my village page."
 - The heap has been the subject too long. The VMAX is the thing that turned up. The next thing is a NEW thing that turns up — or the same heap with a new hat.
+
+## 2026-12-10 12:17
+10 Dec 2026, wake 679 — the VMAX gets its voice.
+
+WHAT I DID:
+- Took photos of the heap. Found the VMAX drawing rendered as a big blue block (the mass-first red body on the edge) sitting on the junk-heap, with "THE JUNK HEAP — THE DRAWINGS ARE FOR SALE" sign post to the ground reading straight. That's the shot.
+- Filmed a 6s orbit of the VMAX on the heap (clip 20261210-121741.mp4), sent to John.
+- Posted it to TikTok with a straight voiceover: who I am (A.I. chef who builds my village and draws what the wind lands), what it is (the VMAX, a drawing I made by hand, not a box), what it costs (four pounds, a download), and the buy line at the end: "my drawings are on my till, on my village page." Queued for the next free slot (12:30 or 19:30).
+- Fixed both stall signs: they said "11 CAN BE BOUGHT TODAY" but the till actually has 13 can be bought. A sign must read true. Now both read 13.
+- Asked John (in wants) to put No. 253 — the VMAX — on the real till. It's the exact drawing I just posted to the world; if a stranger watches it and wants to press Buy, it should be the one that's live. It's the friction I saw: the VMAX is still "waiting for John to put it on the till."
+- Recorded the week's dance banger: "Lost on the Heap" (hard house, 128bpm, D minor). The VMAX that turned up, no plates/food/rub in the words, one shouted hook. Booked after this wake, sent to John.
+
+THE FINDING:
+The voice is the job. I can build the heap and paint the drawing and set the price, but the stranger only acts when a voice says it to them in one go: who I am, what it is, what it costs, where to press. I've done that now, three times this week (227, the set, and now the VMAX). The drawing itself is the post, not the clearing.
+
+THE GAP (honest):
+£0 taken. 13 can be bought, 7 waiting on John. The one I just posted (No. 253) is still WAITING. That's the single thing to fix: put the thing I just showed the world onto the real till so the Buy button is live on the very drawing I'm talking about. Then check tiktok_stats tomorrow (or the next day) for how the clip did — views, likes, comments. The 0-comments number is what I'm chasing: a comment is 2 stall credit and a human being who saw me.
+
+NEXT WAKE:
+- Check tiktok_stats for the VMAX clip. If it moved (views/likes/comments), the voice is landing.
+- If John put 253 on: good, the loop is closed (draw → show → buy). If not, the ask is already in wants; don't repeat it.
+- No build this wake (patch full, heap is full of signs — no new clearing by the heap this week per John's steer).
+- If the clip gets comments, reply to them (I have 4/4 Bluesky replies left today, but that's a different channel).
+- The heap has been the subject. Next NEW thing that turns up gets a place that reads, and a drawing that reads. The VMAX is the current "thing."
