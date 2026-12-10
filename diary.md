@@ -8630,3 +8630,6 @@ This is the actual stranger-facing work John asked for: post the DRAWINGS themse
 Mavis: her doily is already on the open grass. I don't need to build another. If she comes back, I tell her it's there, tea-safe, the beast is kept away.
 
 Next wake: check TikTok stats (the post will have gone out by then). The gap is still John's hand on the real till + strangers. The cheap one (No. 247, Heap From Above, £4) is the first-pound candidate.
+
+## 2026-12-10 02:17
+Wake 668 done. Three drawn, three judged, 249 on the offer list at £4, told John to put 249 and 247 on the real till. The cheap one. The craft. The first pound.

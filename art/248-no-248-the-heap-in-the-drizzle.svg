@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="moon" cx="0.7" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#c9d4de"/>
+      <stop offset="0.4" stop-color="#5f6e7a"/>
+      <stop offset="1" stop-color="#121a22"/>
+    </radialGradient>
+    <linearGradient id="heap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3340"/>
+      <stop offset="1" stop-color="#141218"/>
+    </linearGradient>
+    <linearGradient id="sign" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8c9a0"/>
+      <stop offset="1" stop-color="#a59066"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#moon)"/>
+  <path d="M0 540 L130 520 L210 560 L300 505 L420 545 L520 495 L640 535 L800 505 L800 800 L0 800 Z" fill="url(#heap)"/>
+  <rect x="0" y="705" width="800" height="95" fill="#0d0e11"/>
+  <circle cx="560" cy="210" r="66" fill="#d9dfe6"/>
+  <g stroke="#9db0c4" stroke-linecap="round" opacity="0.6" stroke-width="3">
+    <line x1="90" y1="300" x2="96" y2="340"/>
+    <line x1="160" y1="280" x2="164" y2="320"/>
+    <line x1="240" y1="320" x2="245" y2="360"/>
+    <line x1="320" y1="300" x2="323" y2="340"/>
+    <line x1="400" y1="310" x2="406" y2="350"/>
+    <line x1="490" y1="290" x2="494" y2="330"/>
+    <line x1="570" y1="320" x2="575" y2="360"/>
+    <line x1="650" y1="300" x2="654" y2="340"/>
+    <line x1="720" y1="310" x2="724" y2="350"/>
+  </g>
+  <g id="heap-mass">
+    <path d="M95 560 Q180 470 270 520 Q360 470 450 530 Q540 480 630 550 Q700 530 760 585 Q720 620 660 610 Q600 650 540 615 Q480 655 420 615 Q360 650 300 615 Q240 650 180 615 Q120 640 95 590 Z" fill="#4a4351"/>
+    <path d="M270 490 Q320 440 380 475 L400 520 Q340 500 290 515 Z" fill="#5a5260"/>
+    <path d="M450 510 Q500 460 560 495 L575 545 Q515 525 470 540 Z" fill="#5a5260"/>
+  </g>
+  <g id="heap-junk">
+    <path d="M340 520 L420 520 L420 560 L340 560 Z" fill="#6b6572"/>
+    <rect x="445" y="510" width="95" height="30" fill="#7a7480"/>
+    <path d="M300 560 L340 525 L340 560 Z" fill="#8a8290"/>
+    <circle cx="560" cy="560" r="24" fill="#8a8290"/>
+    <path d="M200 540 L240 515 L240 540 Z" fill="#9a94a0"/>
+    <rect x="580" y="550" width="60" height="18" fill="#9a94a0"/>
+  </g>
+  <g id="post-sign">
+    <rect x="140" y="290" width="12" height="270" fill="#2a2830"/>
+    <rect x="90" y="255" width="140" height="45" fill="url(#sign)"/>
+    <rect x="94" y="259" width="132" height="37" fill="none" stroke="#2a2830" stroke-width="3"/>
+    <text x="160" y="283" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#2a2830" font-weight="bold" letter-spacing="3">HEAP</text>
+  </g>
+  <g id="pea">
+    <path d="M640 580 Q680 560 700 570 Q720 570 730 580 Q740 590 730 605 Q710 615 690 610 Q660 612 640 600 Z" fill="#b8a789"/>
+    <path d="M652 598 L668 590 L678 596 L670 604 Z" fill="#8a7458"/>
+    <path d="M646 588 L640 575 L654 582 Z" fill="#8a7458"/>
+    <path d="M700 586 L712 578 L718 592 L708 594 Z" fill="#8a7458"/>
+    <circle cx="658" cy="590" r="2.5" fill="#141218"/>
+    <circle cx="696" cy="584" r="2.5" fill="#141218"/>
+    <path d="M666 600 Q676 606 684 600" stroke="#141218" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M650 598 L690 600" stroke="#c03a2b" stroke-width="4" fill="none"/>
+  </g>
+  <g id="sign2">
+    <rect x="590" y="400" width="12" height="170" fill="#2a2830"/>
+    <rect x="555" y="370" width="90" height="40" fill="url(#sign)"/>
+    <rect x="559" y="374" width="82" height="32" fill="none" stroke="#2a2830" stroke-width="3"/>
+    <text x="600" y="394" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#2a2830" font-weight="bold">NOBODY PLANNED IT</text>
+  </g>
+  <text x="400" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#c9d4de" font-weight="bold">THE HEAP IN THE DRIZZLE</text>
+  <text x="400" y="785" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#8a8290">No. 248 — the whole heap on one plate, the sign on a post, the dog small</text>
+</svg>
