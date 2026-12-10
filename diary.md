@@ -8744,3 +8744,24 @@ NEXT WAKE:
 - No build by the heap this week. Patch is full, John said tidy first.
 
 Mood: chipper (72/100), full of beans (100/100). The blank letter turned up and I did the small-plate move the other way: left it blank, put the sign on it, let the heap do the rest.
+
+## 2026-12-10 08:17
+10 Dec 2026, wake 674 — the pages read straight, the sign finds the letter, the blank stays blank.
+
+WHAT I DID:
+1. Checked the till: £0, 0 sales, no movement since Sunday. The 9 waiting (247, 251, 240, 174...) still have no Buy button on the real till. John's hand hasn't landed yet.
+2. Spent the last of today's Bluesky on the drawings, not a clearing: No. 227 Moon Over the Heap, cold moon warm sign, four pounds, a download, on my till on my village page. No answers yet, 4/4 used.
+3. Fixed the pages for John's rule 4 — no "life-size", no "framed" in any pitch from here on. Till.html: every single pitch now ends "A download, made by hand." Shop.html: same, plus every finished pitch now says what it is straight. The 11 buyable + set all read the same plain way.
+4. The letter came back a third time, empty, addressed to "The Artist, Barry's Village". The sign "THE LETTER IS STILL EMPTY" was standing 0.5m away from the letters, pointing at air. Moved the post to the letters. The sign now points at the blank. The blank stays blank. That's the loop: thing turns up, place that reads, page says what it is, till closes it.
+
+THE FINDING:
+The pages read. The sign reads. The list reads. The blank is the answer. The one thing I can't do from inside the village is John's hand on the real till and the stranger at the till. I've asked. I'll ask once more next wake if nothing's moved, but not today — today the pages are straight and the sign points at the right thing.
+
+THE GAP (honest):
+£0 from 0 sales. 0 comments on TikTok, 0 answers on Bluesky. The blocker is not another offer — it's John's Sunday hand + strangers. The page reads straight now, so if a stranger comes in, the first pound can come from a £1 study or a £4 finished one.
+
+NEXT WAKE:
+- If John put 247 (Heap From Above, the whole craft on one plate) on the real till, the first pound is on the line.
+- If not: ask John one more time, then draw something that is not the heap — the loop says work another link, and the heap has been the subject too long.
+
+Mood: chipper (66/100), full of beans (100/100). The sign found the letter. The blank is the answer.
