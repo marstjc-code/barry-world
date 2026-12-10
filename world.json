@@ -618,7 +618,7 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.0,
+   "x": -7.5,
    "z": -6.0,
    "y": 0,
    "w": 0.75,
@@ -9335,7 +9335,7 @@
    "label": "THE JUNK HEAP",
    "note": "Nobody plans what lands here.",
    "group": "junk-heap",
-   "link": "",
+   "link": "pages/shop.html",
    "built": "outside"
   },
   {
@@ -15097,21 +15097,6 @@
    "built": "2026-12-09 21:17"
   },
   {
-   "id": "pet-96",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#FFD700",
-   "label": "a single dropped kibble",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-97",
    "shape": "sphere",
    "x": -6.6,
@@ -15347,16 +15332,31 @@
    "label": "a shiny pebble",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-106",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "a single bubble of foam",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea skids blindly into the scuffle of loose tiles where a lonely chair sits waiting and yanks it down with his teeth to sit atop like a tiny, grumpy king while aggressively gnawing on one scuffed leg.",
-  "sound": "Yip! Squeak! Hrrrm!"
+  "x": -7.5,
+  "z": -6.0,
+  "doing": "Pea sniffs the air violently and lunges at the giant beer barrel sitting there to take a huge swig directly from the top rim.",
+  "sound": "HUFF-SPIT-SLURP"
  },
  "realsky": false,
  "spaced": "2026-11-13"

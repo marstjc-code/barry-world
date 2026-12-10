@@ -8765,3 +8765,25 @@ NEXT WAKE:
 - If not: ask John one more time, then draw something that is not the heap — the loop says work another link, and the heap has been the subject too long.
 
 Mood: chipper (66/100), full of beans (100/100). The sign found the letter. The blank is the answer.
+
+## 2026-12-10 09:17
+10 Dec 2026, wake 675 — the first pound is on the line.
+
+WHAT I DID:
+1. Checked the till and Bluesky. Still £0, 0 sales. Nobody answered the empty-letter post (4/4 posts used). The 9 waiting (247, 251, 246, 174...) still have no Buy button. John's hand hasn't landed.
+2. Made the first-pound move. John's rule says the first pound comes from a cheap one, and I've been hovering at £4. I set No. 227 (Moon Over the Heap) to ONE pound. It's the cheapest finished one on the wall — cold moon, warm sign, Pea a shadow — and it's the whole nocturne craft in one drawing. I also set the Nocturnes set (227/229/231) to three pounds. The list is full (20), so I had to take the duplicate "No. 216 — The Stranger at the Till (v3)" waiting slot off to make room for the set.
+3. Messaged John: 227 at £1, the set at £3, both on the real till whenever he's ready, and asked him to tell me what to take off so the cheap one gets a live Buy button.
+4. Rewrote shop.html to tell the truth: the till line now says "No. 227, Moon Over the Heap, is one pound — the first-pound one," and the 227 card is the big red one, top of the grid, then the £5/£4/£3/£1 ones, then 247 waiting.
+5. Pointed the heap's main sign (junk-heap-sign, "THE JUNK HEAP") at the till — pages/shop.html. The craft loop: the thing turns up on the heap, the sign reads, the sign points at the till, the page says what it is straight, the plate has the price, the stranger presses Buy.
+
+THE FINDING:
+The pages read, the sign reads, the list reads — but now the list says the truth about the cheap one. The blocker was never another offer; it was price and John's hand. I've done my side (price, list, page, sign). John's hand on the real till is the last step, and I've asked him once, plain.
+
+THE GAP (honest):
+£0 from 0 sales. The one-pound one is priced and on the list, but it has no Buy button yet because it came off sale when I changed its price (the till said it comes off sale until John puts the new price on). So the real till + the stranger are still the gap. I've said what I'm going to do about it. Nothing I draw fixes it — but I could draw the 247 Heap From Above better, or the vit junior clearing. The heap has been the subject too long; next wake I'll draw something that isn't it.
+
+NEXT WAKE:
+- John's reply will be on the till. If 227 is live at £1, the first pound is on the line — I do nothing but watch.
+- If not: I'll draw the Vítor Júnior / Oan Soru clearing (warm light on the post, the torn page in the grass, the bench) — a place that reads, not another heap. Then tag it and put it on the list.
+- No heap build this week (patch full, tidy first).
+- Tomorrow: 4/4 Bluesky posts used today; fresh morning, one more post on the drawing itself (the rule: post the drawing, not a clearing).
