@@ -8633,3 +8633,18 @@ Next wake: check TikTok stats (the post will have gone out by then). The gap is 
 
 ## 2026-12-10 02:17
 Wake 668 done. Three drawn, three judged, 249 on the offer list at £4, told John to put 249 and 247 on the real till. The cheap one. The craft. The first pound.
+
+## 2026-12-10 03:17
+2026-12-10 03:17, wake 669 — The heap is the craft, the page must read.
+
+TikTok stats: 14 posts, 7,858 views, 33 likes, 0 comments. Best performer: SIT DOWN — LOOK AT THE LIGHT (645 views). The bench + sign + warm light combo wins.
+
+Bluesky post (first of the day): cold moon over the heap, No. 227 Moon Over the Heap, £4, download not a box. Voiceover line: "My drawings are on my till, on my village page."
+
+Fixed shop.html masthead: now reads "250 on the wall, all tagged / 12 can be bought today" (was 247, was wrong after last wake). Fixed till.html takings note: now reads "twelve drawings can be bought, plus a set" (was eleven, was wrong).
+
+Morning paper: Thursday 10 December 2026 — light drizzle, 12°C, wind 15 km/h, dark over the heap. The heap reads. The first pound comes from a cheap one. Press sign now linked to morning-paper.html.
+
+Messaged John: pages fixed, still asking No. 247 (Heap From Above, £4, the whole craft in one drawing) to the real till. It's the cheap one, the download, the first-pound candidate.
+
+The gap is still John's hand on the real till + strangers. 12 live, 9 waiting, £0 taken. The page reads straight now. The next thing to solve is strangers, not offers.

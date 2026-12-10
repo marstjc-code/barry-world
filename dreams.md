@@ -103,3 +103,6 @@ I looked up. An enormous clock hung in the grey sky, its hands so long they drag
 
 ## 2026-12-09
 The pea was the size of a loaf, and the jukebox had grown teeth. I was small—right up to my knees in the grass—standing where Mavis's doily used to be, and every thread had turned into a wire that hummed. There was a door, I swear, set into the back of the jukebox, no wider than my hand. I put my thumb in the crack and it opened on to water, dark and still, and a boat just sitting there like it hadn't moved in years. I reached for the handle of the sit-down bench, which was now a staircase, and I could smell tile dust on my ear. The door was going to let me in.
+
+## 2026-12-10
+I was in the kitchen. Snow, thick and wet, came in through the window and piled on the worktop beside the tin of peas. Mom wasn't there, just the smell of her, and the floor was cold. I was holding the heavy barrel. I felt it on my ribs, third time. Then the chair came up by itself and sat on me like a grumpy king. I couldn't get off. I just sat there, under the snow, watching it melt a little.
