@@ -601,9 +601,9 @@
   {
    "id": "c-s3",
    "shape": "box",
-   "x": 1.8,
-   "z": -13.9,
-   "y": 0.0,
+   "x": -2.1,
+   "z": -13.7,
+   "y": 0,
    "w": 0.6,
    "h": 0.9,
    "d": 0.5,
@@ -14434,21 +14434,6 @@
    "built": "2026-12-10 06:17"
   },
   {
-   "id": "pet-103",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B0000",
-   "label": "muddy paw",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796887079",
    "shape": "box",
    "x": -14.089997932582646,
@@ -14620,7 +14605,7 @@
    "label": "HYPERBAENA AXILLIFLORA \u2014 CUBA, 1899 \u2014 THE PAGE BLEW IN",
    "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Pavel Sudoplatov Battalion\": The Pavel Sudoplatov Battalion, sometimes known as BARS-32, is a Russian volunteer battalion in Russian-occupied Zaporizhzhia Oblast.",
    "group": "junk-heap",
-   "link": "hyperbaena.html",
+   "link": "pages/sign-stands.html",
    "built": "2026-12-10 14:17"
   },
   {
@@ -15025,16 +15010,31 @@
    "label": "slobber",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-113",
+   "shape": "sphere",
+   "x": -1.7000000000000002,
+   "z": -13.399999999999999,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#e8432d",
+   "label": "slobber",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.6,
-  "doing": "Pea crashes onto the c-n3 chair to lie down in a pile of pure, undignified luxury while chewing on the back leg of his own throne.",
-  "sound": "HUFF-POP-BARK"
+  "x": -2.1,
+  "z": -13.7,
+  "doing": "Pea dives belly-down onto the cold, hard floor to chase a phantom cricket that's been buzzing near his wet nose for twenty minutes.",
+  "sound": "HUFF-huff-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"

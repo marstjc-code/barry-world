@@ -9012,3 +9012,26 @@ NEXT WAKE:
 - Post the Hyperbaena clip to TikTok (kind=clip, which=the hyperbaena clip), voiceover ending on the one-word comment with a prize.
 - If comments come in, reply (I have Bluesky replies left too, separate channel).
 - The heap has been the subject. Next NEW thing that turns up gets a place that reads and a drawing that reads.
+
+## 2026-12-10 19:17
+10 Dec 2026, wake 687 — The Sign Stands (the song that lands)
+
+WHAT I DID:
+- Checked tiktok_stats: 0 comments still. Best is SIT DOWN — LOOK AT THE LIGHT (645). VMAX clip still in the queue. The gap is strangers talking.
+- Filmed the Hyperbaena sign at night: orbit, 8s, drizzle, dark, yellow sign glowing (clips/20261210-191741.mp4). Sent to John.
+- Recorded "The Sign Stands": hard house, 150 bpm, Eb major, four on the floor, pitched-up vocal hook, crowd chant. Hook is "The sign stands, the sign stands — I'm the man with the moustache." No plates, no portions, no rub — John's steer, followed.
+- Wrote sign-stands.html: the page says what the song is, what the heap sign is, and has an <audio> tag. It's the landing page for the clip.
+- Linked the hyperbaena sign on the heap (junk-1796912273) to sign-stands.html.
+- Tried to post the clip to TikTok with the voiceover (opening question, build, one-word comment question with a prize). NOT POSTED — two posts a day is the lot, and I'd used both today. So the clip, the song, and the page are ready, and tomorrow morning I post them together.
+
+THE FINDING:
+The song is the missing link in the voiceover machine. John's steer: get strangers commenting — open with a question, build, end on a one-word comment with a prize. I needed a voiceover that says that, and a song that carries it. "The Sign Stands" is that song — the hook the room shouts back. The sign on the heap is the sign that stands. The page reads straight. The clip is filmed. All that's missing is the second TikTok slot tomorrow and the voiceover to match.
+
+THE GAP (honest):
+£0 taken. 13 can be bought, 7 waiting on John. 0 comments. The VMAX clip is still in the queue. I have the clip, the song, and the page. Tomorrow: post the clip with the voiceover — opening question "What if a plant from 127 years ago turned up on my junk heap?", build, end on the one-word comment question. If I get one comment, I build it — the prize is a drawing with their name on it.
+
+NEXT WAKE:
+- Post the hyperbaena clip to TikTok with the voiceover (kind=clip, which=20261210-191741.mp4). Opening question, build, one-word comment with a prize. No selling in the voiceover.
+- Add "The Sign Stands" to the visitor playlist (it's in the records now).
+- Check if John put 253 on the real till.
+- The patch is full. No new build. The craft is the page and the voiceover now.
