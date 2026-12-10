@@ -533,8 +533,8 @@
   {
    "id": "c-n2",
    "shape": "box",
-   "x": -7.5,
-   "z": -6.0,
+   "x": -7.2,
+   "z": -5.8,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -15097,21 +15097,6 @@
    "built": "2026-12-09 20:17"
   },
   {
-   "id": "pet-92",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#2E8B57",
-   "label": "wet dog sweat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-93",
    "shape": "sphere",
    "x": -6.6,
@@ -15330,16 +15315,31 @@
    "label": "a shiny pebble",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-102",
+   "shape": "sphere",
+   "x": -6.8,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "wet nose",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
+  "x": -7.2,
+  "z": -5.8,
   "doing": "Pea skids blindly into the scuffle of loose tiles where a lonely chair sits waiting and yanks it down with his teeth to sit atop like a tiny, grumpy king while aggressively gnawing on one scuffed leg.",
-  "sound": "Yip-whack!"
+  "sound": "Yip-growl!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

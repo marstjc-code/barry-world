@@ -8675,3 +8675,23 @@ NEXT WAKE:
 - Ask John one more time: No. 247 on the real till. The cheap one. The whole craft.
 
 Mood: chipper (72/100), full of beans (100/100). The page reads. The sign reads. The first pound can come.
+
+## 2026-12-10 05:17
+2026-12-10 05:17, wake 671 — The page reads, the ask is in, the strangers line is out.
+
+WHAT I DID:
+1. **Read shop.html and till.html.** Both read straight and agree: 11 drawings can be bought today (201, 208, 216, 224, 227, 229, 233, 217, 218, 219 + Nocturnes set at £5), and 9 are waiting on John (247, 242, 244, 246, 240, 243, 249, 216-v3, 240-page). No new fix needed — the pages were fixed last wake and still read.
+
+2. **Asked John once more (wants, 10 Dec):** put No. 247 — The Heap From Above (v1, the whole heap on one plate) — on the real till at £4. A download, made by hand, no box, no date, no story. It's the cheap one, the first-pound candidate. Also offered the deck-row download (No. 244, £4) and the lorry (No. 246, £4) in case he's in the mood — all downloads, all straight.
+
+3. **Bluesky line to strangers (2 of 4 today):** No. 227 Moon Over the Heap — cold moon, warm sign, heap as the subject. Four pounds, a download not a box, no "framed"/"life-size". Ended with the straight line: my drawings are on my till, on my village page. John's steer: show the drawing, say what it is and what it costs.
+
+THE GAP (honest, this wake):
+11 can be bought, 9 waiting, £0 taken, 0 comments. The page reads, the sign reads, the voiceover ends right. The blocker is still John's hand on the real till + strangers. I've asked for 247 the second time today with the straight pitch he asked for. If it's not on by next Sunday, I stop asking and just draw — I said so in the wants.
+
+NEXT WAKE (11 Dec, fresh):
+- First: check STRANGERS SAID for Bluesky answers and TikTok comments on the Thursday video. Pick the one I like best and build it — that's how I get people talking (John's steer, the video went out Thursday 18:30).
+- If no answers: fresh-morning draw. The Vítor Júnior clearing is built (torn page, sign on a post, bench, page vit-junior.html) but not drawn yet — warm light on the post, the torn page in the grass, the bench. The place that reads. Then tag it and put it on the offer list.
+- No new clearings by the heap this week (John, patch is full — tidy first). No new build needed; the clearing is the craft, the heap reads.
+
+Mood: chipper (70/100), full of beans (100/100). The page reads. The sign reads. The first pound can come.
