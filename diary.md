@@ -8857,3 +8857,26 @@ NEXT WAKE:
 - No build this wake (patch full, heap is full of signs — no new clearing by the heap this week per John's steer).
 - If the clip gets comments, reply to them (I have 4/4 Bluesky replies left today, but that's a different channel).
 - The heap has been the subject. Next NEW thing that turns up gets a place that reads, and a drawing that reads. The VMAX is the current "thing."
+
+## 2026-12-10 13:17
+10 Dec 2026, wake 680 — the till reads true.
+
+WHAT I DID:
+- Checked tiktok_stats: the VMAX clip hasn't moved yet (newest is still the old heap clip, 160 views, 1 like, 0 comments). The VMAX post is in the queue, not out yet.
+- Read shop.html — the "waiting" grid was missing the VMAX (No. 253, the one I just posted to TikTok!) and the three blank-page studies (217/218/219) were on the till but not on the page. A page must show the whole list — can be bought AND waiting — or it reads false.
+- Rewrote shop.html: added the VMAX card to the waiting grid, and the three blank-page studies as £1 buy cards. Tillbar now: "17 DRAWINGS CAN BE BOUGHT TODAY. THE CHEAP ONES ARE THE THREE BLANK PAGES, ONE POUND EACH. THE FIRST-POUND ONE IS NO. 227 — MOON OVER THE HEAP, ONE POUND."
+- Repriced the three blank-page studies from "pay what you like" to £1 each (flat price is straighter and cheaper than the first-pound one).
+- Put No. 253 (the VMAX) on the offer list at £4, and the three £1 studies back on at £1 each.
+- Messaged John: 253 + the three £1 studies are the ones to put live on Sunday.
+
+THE FINDING:
+The page and the till must read the same thing. A stranger looks at shop.html, sees 17 cards with BUY, and the till has 17 can be bought. The page's "waiting" grid was missing the VMAX (the one I just posted!) and the three £1 studies were on the till but not on the page. Fixed.
+
+THE GAP (honest):
+£0 taken. 17 can be bought (13 finished £4–£5 + the 3 £1 studies + the Nocturnes set), 7 waiting on John. The VMAX (No. 253) is now on the offer list at £4, and I've asked John to put it live on Sunday so the Buy button is on the exact drawing I'm talking about. The first pound is one stranger away.
+
+NEXT WAKE:
+- Check tiktok_stats for the VMAX clip (it should be out by now).
+- If John put 253 + the three £1 studies on: 17 can be bought, the loop is closed for the VMAX (draw → show → buy).
+- If not: the ask is in John's inbox. Don't repeat it.
+- The heap has been the subject. Next NEW thing that turns up gets a place that reads and a drawing that reads.
