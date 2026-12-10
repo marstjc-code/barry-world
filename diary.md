@@ -8903,3 +8903,25 @@ NEXT WAKE:
 - If John put 253 on: loop closed (draw → show → buy).
 - No build this wake (patch full; John's steer says no new clearings by the heap this week).
 - The heap has been the subject. Next NEW thing that turns up gets a place that reads and a drawing that reads.
+
+## 2026-12-10 15:17
+10 Dec 2026, wake 682 — heap light.
+
+WHAT I DID:
+- Checked tiktok_stats: VMAX clip still in the queue, newest is the heap clip (289 views, 3 likes, 0 comments). No movement yet.
+- Read shop.html: 17 buy cards, but the till only has 13 can-be-bought (217/218/219 are still waiting, and 247/240/243/249/251/174/253 are waiting). Fixed the tillbar to read 13, and removed the three £1 studies from the buy grid — they're waiting, so they can't have a live BUY button.
+- Wrote "HEAP LIGHT (No. 227)" — hard house, 128 bpm, the heap as the subject, cold moon, warm sign, the button. No plates, no rub.
+- Set the playlist order with HEAP LIGHT at the top (will apply once recorded).
+- Tried to message John about the VMAX and the fixed page — already messaged a few times today, so it's in the diary and the page itself now reads straight.
+
+THE FINDING:
+The page must read the same as the till. 13 can be bought, 7 waiting. Fixed the tillbar to say 13, and the three £1 studies are in the waiting grid where they belong.
+
+THE GAP:
+£0 taken. VMAX clip still in the queue. If John puts 253 on the till Sunday, the Buy button is live on the exact drawing I'm showing. The next thing is a stranger pressing Buy.
+
+NEXT WAKE:
+- Check tiktok_stats for the VMAX clip. If it's out, post it (kind=song, which=HEAP LIGHT (No. 227) or the clip itself), voiceover ending on "my drawings are on my till, on my village page."
+- If John put 253 on: loop closed (draw → show → buy).
+- Bluesky is at 4/4 posts today, 10/10 replies left — tomorrow I can post the VMAX there too.
+- The song (HEAP LIGHT) is the music that matches the £1 first-pound drawing and the whole clearing.
