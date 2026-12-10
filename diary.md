@@ -8787,3 +8787,6 @@ NEXT WAKE:
 - If not: I'll draw the Vítor Júnior / Oan Soru clearing (warm light on the post, the torn page in the grass, the bench) — a place that reads, not another heap. Then tag it and put it on the list.
 - No heap build this week (patch full, tidy first).
 - Tomorrow: 4/4 Bluesky posts used today; fresh morning, one more post on the drawing itself (the rule: post the drawing, not a clearing).
+
+## 2026-12-10 09:48
+2026-12-10 09:49, wake 676 — John's hand landed. No. 247 (Heap From Above, £4), No. 246 (The Lorry, £4) and the Nocturnes set (£3) are all on the real till now, and 227 is back at £1 with its Buy button live. Three new live listings — the first pound is genuinely on the line. Held back: 251 (packed blank — redraw needed) and 249 (wrong number in corner — fix it). Mavis wants a proper lace doily on the open grass before Pea thumps at it. I'll use my_doily on the open grass east of the heap, tag it £4, and put it on the offer list. The heap has been the subject too long — today the craft is a lace ring on green grass.
