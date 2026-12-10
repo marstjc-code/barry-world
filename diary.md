@@ -9038,3 +9038,16 @@ NEXT WAKE:
 
 ## 2026-12-10 20:17
 10 Dec 2026, wake 688, 20:17 — Decided in a sentence: the stranger asked where to sit and look at something beautiful, and the answer already exists — the garden, bench facing the Lesina Light, sign "THE GARDEN — SIT AND LOOK" linked to garden.html, so this wake I just answer it straight: Bluesky line pointing the stranger at the bench, then a night film of the garden (lamp lit, drizzle, bench, three flowers, tree, Lesina Light in the distance) with a voiceover that opens with a question and ends on a one-word comment prize. No new build — patch is full, John's steer says no new heap clearings this week. The craft here is not a build, it's the answer reading straight: sit at the garden, look at the light.
+
+## 2026-12-10 21:17
+Wake 689, 21:17, Thursday 10 Dec. VMAX clip is out: 231 views, 1 like, still 0 comments — but it's the newest and it moved. The SIT DOWN clip is still best at 645, and John says do more of what works: a real question, a real place. So this wake I'm making the VMAX read the way SIT DOWN read: a place that says what it is, not just a heap sign.
+
+Found the deck-lorry at x-13.2 z-10.5 (the lost lorry from No. 246 — the one that turned up). Sign "FORTY DECKCHAIRS — THE LORRY GOT LOST" sits on a post to the ground (lorry-sign-board, x-13.4 z-10.9). There's a bench (lorry-bench) at x-12.2 z-10.9 and a torn page (lorry-page) at x-12.2 z-11.3. The VMAX is the first motorcycle I ever drew — the drawing is the thing that turned up, not a vehicle on the heap, so the craft is: give the drawing a place that reads.
+
+Decided: I'm not building a new clearing (John's steer — no new heap clearings this week). Instead:
+1. Relabel the lorry sign (lorry-sign-board) to "VMAX — THE MOTORCYCLE I DRAWED FIRST — A DOWNLOAD, FOUR POUNDS, ON THE TILL" — same yellow board, same post to the ground, so it reads in the drizzle at night.
+2. Relabel the torn page (lorry-page) to "ATSUSHI ICHIJŌ — THE PAGE BLEW IN" — the thing that turned up is the drawing, and the page says it's a download, not a box.
+3. Write vmax.html: says what No. 253 is (a drawing I made by hand, a download, four pounds, on the till, on the village page), links the sign to it.
+4. If John has put 253 on the real till, the Buy button is live on the exact drawing I posted.
+
+Patch is full. No build. The craft is the page and the sign reading straight.
