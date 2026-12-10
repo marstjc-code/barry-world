@@ -14414,23 +14414,6 @@
    "built": "2026-12-08 08:17"
   },
   {
-   "id": "junk-1796757465",
-   "shape": "sign",
-   "x": -15.01563381882552,
-   "z": -10.869790132863317,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 79.32047694759198,
-   "color": "#e5c76b",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Drew Nelson (musician)\": Drew Nelson is a Canadian blues singer, songwriter, guitarist and recording artist. Nelson is particularly known for his slide guitar playing. He has been playing professionally for nearly fifty years.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-08 19:17"
-  },
-  {
    "id": "junk-1796779064",
    "shape": "sign",
    "x": -14.795348542282904,
@@ -15097,21 +15080,6 @@
    "built": "2026-12-09 20:17"
   },
   {
-   "id": "pet-93",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -4.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#6B8E23",
-   "label": "muddy paws",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796851073",
    "shape": "sign",
    "x": -15.383140034160235,
@@ -15330,14 +15298,46 @@
    "label": "wet nose",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796883475",
+   "shape": "sign",
+   "x": -14.264904378889058,
+   "z": -12.275268884759827,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 18.32409829472532,
+   "color": "#e9e2d0",
+   "label": "DRAWING",
+   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-10 06:17"
+  },
+  {
+   "id": "pet-103",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B0000",
+   "label": "muddy paw",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -5.8,
+  "x": -7.0,
+  "z": -6.0,
   "doing": "Pea skids blindly into the scuffle of loose tiles where a lonely chair sits waiting and yanks it down with his teeth to sit atop like a tiny, grumpy king while aggressively gnawing on one scuffed leg.",
   "sound": "Yip-growl!"
  },

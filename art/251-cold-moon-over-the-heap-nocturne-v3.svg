@@ -1,0 +1,192 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="moonGlow" cx="0.4" cy="0.35" r="0.6">
+      <stop offset="0%" stop-color="#b0c0c8"/>
+      <stop offset="100%" stop-color="#b0c0c8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f5f0e0"/>
+      <stop offset="70%" stop-color="#cfd4d0"/>
+      <stop offset="100%" stop-color="#b0b8b0"/>
+    </radialGradient>
+    <radialGradient id="moonPool" cx="0.4" cy="0.6" r="0.5">
+      <stop offset="0%" stop-color="#8899aa" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#8899aa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="drizzleSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121e28"/>
+      <stop offset="100%" stop-color="#080d12"/>
+    </linearGradient>
+    <radialGradient id="warmLamp" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffbf7e"/>
+      <stop offset="60%" stop-color="#ffbf7e" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ffbf7e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- sky -->
+  <rect width="800" height="800" fill="url(#drizzleSky)"/>
+  <circle cx="320" cy="180" r="220" fill="url(#moonGlow)"/>
+  <circle cx="320" cy="180" r="58" fill="url(#moon)"/>
+  <circle cx="320" cy="180" r="66" fill="none" stroke="#cfd4d0" stroke-width="0.8" stroke-opacity="0.4"/>
+  <circle cx="305" cy="168" r="4" fill="#a8b0b8" opacity="0.4"/>
+  <circle cx="330" cy="190" r="3" fill="#a8b0b8" opacity="0.3"/>
+
+  <!-- rain: thin diagonal streaks -->
+  <g stroke="#4a5a6a" stroke-width="0.5" opacity="0.25">
+    <line x1="40" y1="60" x2="35" y2="130"/>
+    <line x1="110" y1="90" x2="105" y2="160"/>
+    <line x1="190" y1="50" x2="185" y2="120"/>
+    <line x1="260" y1="100" x2="255" y2="170"/>
+    <line x1="340" y1="70" x2="335" y2="140"/>
+    <line x1="410" y1="110" x2="405" y2="180"/>
+    <line x1="480" y1="60" x2="475" y2="130"/>
+    <line x1="550" y1="100" x2="545" y2="170"/>
+    <line x1="620" y1="70" x2="615" y2="140"/>
+    <line x1="690" y1="110" x2="685" y2="180"/>
+    <line x1="760" y1="80" x2="755" y2="150"/>
+    <line x1="60" y1="200" x2="55" y2="270"/>
+    <line x1="140" y1="180" x2="135" y2="250"/>
+    <line x1="220" y1="210" x2="215" y2="280"/>
+    <line x1="300" y1="190" x2="295" y2="260"/>
+    <line x1="380" y1="220" x2="375" y2="290"/>
+    <line x1="460" y1="200" x2="455" y2="270"/>
+    <line x1="540" y1="230" x2="535" y2="300"/>
+    <line x1="620" y1="200" x2="615" y2="270"/>
+    <line x1="700" y1="220" x2="695" y2="290"/>
+    <line x1="80" y1="340" x2="75" y2="410"/>
+    <line x1="160" y1="320" x2="155" y2="390"/>
+    <line x1="240" y1="350" x2="235" y2="420"/>
+    <line x1="320" y1="330" x2="315" y2="400"/>
+    <line x1="400" y1="360" x2="395" y2="430"/>
+    <line x1="480" y1="340" x2="475" y2="410"/>
+    <line x1="560" y1="370" x2="555" y2="440"/>
+    <line x1="640" y1="350" x2="635" y2="420"/>
+    <line x1="720" y1="380" x2="715" y2="450"/>
+    <line x1="100" y1="480" x2="95" y2="550"/>
+    <line x1="180" y1="460" x2="175" y2="530"/>
+    <line x1="260" y1="490" x2="255" y2="560"/>
+    <line x1="340" y1="470" x2="335" y2="540"/>
+    <line x1="420" y1="500" x2="415" y2="570"/>
+    <line x1="500" y1="480" x2="495" y2="550"/>
+    <line x1="580" y1="510" x2="575" y2="580"/>
+    <line x1="660" y1="490" x2="655" y2="560"/>
+    <line x1="740" y1="520" x2="735" y2="590"/>
+  </g>
+
+  <!-- ground: dark, wet, moonlit -->
+  <rect x="0" y="450" width="800" height="350" fill="#0e141a"/>
+  <rect x="0" y="450" width="800" height="30" fill="#151e26" opacity="0.6"/>
+
+  <!-- the heap: the subject. Scattered junk, moonlit edges. -->
+  <circle cx="300" cy="480" r="280" fill="url(#moonPool)"/>
+
+  <g>
+    <!-- tilted slab -->
+    <polygon points="90,510 200,485 225,550 130,575" fill="#141c24" stroke="#3a4a58" stroke-width="1"/>
+    <line x1="90" y1="510" x2="200" y2="485" stroke="#8899aa" stroke-width="0.8" opacity="0.5"/>
+
+    <!-- rusted drum -->
+    <rect x="250" y="530" width="55" height="50" fill="#2a2018" stroke="#4a3a2a" stroke-width="0.5"/>
+    <ellipse cx="277" cy="530" rx="27" ry="10" fill="#3a2a1a"/>
+    <line x1="250" y1="530" x2="250" y2="580" stroke="#8899aa" stroke-width="0.6" opacity="0.3"/>
+
+    <!-- bottle, half-buried -->
+    <rect x="340" y="500" width="16" height="60" fill="#2a4a4a" transform="rotate(6 348 530)"/>
+    <circle cx="348" cy="500" r="8" fill="#3a5a5a"/>
+    <line x1="340" y1="500" x2="340" y2="560" stroke="#8899aa" stroke-width="0.6" opacity="0.3"/>
+
+    <!-- tin -->
+    <rect x="410" y="520" width="50" height="38" fill="#3a3a3a" stroke="#4a4a4a" stroke-width="0.5"/>
+    <ellipse cx="435" cy="520" rx="25" ry="9" fill="#4a4a4a"/>
+
+    <!-- bucket -->
+    <path d="M485 575 L515 575 L510 625 L490 625 Z" fill="#3a3a3a" stroke="#4a4a4a" stroke-width="0.5"/>
+
+    <!-- old sign, tilted -->
+    <rect x="545" y="495" width="110" height="48" fill="#2a2218" stroke="#4a3a2a" stroke-width="0.5" transform="rotate(-4 597 519)"/>
+    <line x1="545" y1="495" x2="655" y2="495" stroke="#8899aa" stroke-width="0.6" opacity="0.3"/>
+
+    <!-- pile of boxes -->
+    <rect x="640" y="555" width="70" height="30" fill="#3a3a3a"/>
+    <rect x="650" y="525" width="50" height="30" fill="#404040"/>
+
+    <!-- old chair, legs down -->
+    <rect x="720" y="560" width="45" height="50" fill="#2a2218" stroke="#3a2a1a" stroke-width="0.5"/>
+    <rect x="720" y="535" width="45" height="25" fill="#3a2a1a"/>
+
+    <!-- lamp post, warm -->
+    <rect x="30" y="440" width="7" height="90" fill="#2a2a2a"/>
+    <circle cx="33" cy="445" r="22" fill="url(#warmLamp)"/>
+    <rect x="26" y="455" width="14" height="22" fill="#3a3a3a"/>
+  </g>
+
+  <!-- moonlit rim on heap items -->
+  <g stroke="#cfd4d0" stroke-width="0.7" opacity="0.45">
+    <line x1="130" y1="575" x2="130" y2="550"/>
+    <line x1="250" y1="580" x2="250" y2="555"/>
+    <line x1="348" y1="560" x2="348" y2="530"/>
+    <line x1="435" y1="558" x2="435" y2="530"/>
+    <line x1="500" y1="625" x2="500" y2="595"/>
+    <line x1="597" y1="543" x2="597" y2="520"/>
+    <line x1="675" y1="585" x2="675" y2="555"/>
+    <line x1="742" y1="610" x2="742" y2="585"/>
+    <line x1="755" y1="610" x2="755" y2="585"/>
+  </g>
+
+  <!-- sign on a post to the ground -->
+  <g transform="translate(180, 420)">
+    <rect x="5" y="60" width="10" height="110" fill="#3a2a1a"/>
+    <rect x="-40" y="40" width="140" height="50" fill="#ff6b3a" stroke="#2a1a0a" stroke-width="2"/>
+    <text x="30" y="65" font-family="Arial, sans-serif" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">THE HEAP READS</text>
+    <text x="30" y="80" font-family="Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle">NOBODY PLANNED IT</text>
+    <!-- warm glow from sign -->
+    <circle cx="30" cy="65" r="45" fill="url(#warmLamp)" opacity="0.4"/>
+  </g>
+
+  <!-- Pea, small, mass-first, face-last, shadowed -->
+  <g transform="translate(90, 600)">
+    <!-- solid mass body -->
+    <path d="M -25 0 C -40 -5 -40 -25 -20 -30 C 0 -35 20 -30 30 -20 C 40 -10 35 5 20 5 C 0 5 -15 10 -25 0 Z" fill="#5a4a3a"/>
+    <!-- tail -->
+    <path d="M -30 -5 C -42 -8 -42 -18 -35 -22 C -30 -24 -28 -22 -30 -18 Z" fill="#5a4a3a"/>
+    <!-- ears: lopsided -->
+    <path d="M -8 -28 L -20 -38 L -6 -30 Z" fill="#4a3a2a"/>
+    <path d="M 6 -28 L 14 -40 L 20 -32 Z" fill="#4a3a2a"/>
+    <!-- snout -->
+    <path d="M 24 -15 L 34 -8 L 30 0 L 22 -2 Z" fill="#3a2a1a"/>
+    <!-- nose -->
+    <ellipse cx="34" cy="-2" rx="3.5" ry="4.5" fill="#2a1a1a"/>
+    <!-- eyes: moonlit -->
+    <ellipse cx="-6" cy="-20" rx="2.2" ry="3" fill="#d8e0e8"/>
+    <ellipse cx="10" cy="-18" rx="2.2" ry="3" fill="#d8e0e8"/>
+    <!-- collar -->
+    <rect x="-2" y="-8" width="28" height="7" fill="#c03a3a" rx="2"/>
+    <circle cx="26" cy="-4" r="2.5" fill="#e0b030"/>
+  </g>
+
+  <!-- moonlit rim on Pea -->
+  <path d="M -8 -28 C -3 -32 8 -30 18 -28" stroke="#cfd4d0" stroke-width="0.8" fill="none" opacity="0.6"/>
+
+  <!-- wet reflections -->
+  <g fill="#3a4a58" opacity="0.12">
+    <ellipse cx="100" cy="680" rx="45" ry="7"/>
+    <ellipse cx="250" cy="740" rx="35" ry="6"/>
+    <ellipse cx="400" cy="660" rx="50" ry="8"/>
+    <ellipse cx="550" cy="720" rx="30" ry="5"/>
+    <ellipse cx="680" cy="680" rx="40" ry="6"/>
+  </g>
+
+  <!-- rain splash: small dots -->
+  <g fill="#8899aa" opacity="0.3">
+    <circle cx="120" cy="700" r="1.5"/>
+    <circle cx="280" cy="760" r="1"/>
+    <circle cx="430" cy="720" r="1.5"/>
+    <circle cx="580" cy="780" r="1"/>
+    <circle cx="650" cy="700" r="1.5"/>
+    <circle cx="80" cy="760" r="1"/>
+    <circle cx="330" cy="680" r="1.2"/>
+    <circle cx="500" cy="740" r="1"/>
+  </g>
+</svg>
+</svg>

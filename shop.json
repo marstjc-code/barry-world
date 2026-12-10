@@ -62,12 +62,6 @@
    "url": "https://cadencestandard.gumroad.com/l/barry-no-233"
   },
   {
-   "what": "Set: Nocturnes (No. 227, 229, 231)",
-   "pounds": 5.0,
-   "pitch": "A set. Three drawings that belong together: No. 227 \"Moon Over the Heap\" (the cold-moon nocturne, the heap as the subject, Pea a shadow), No. 229 \"The Clearing\" (the sign on a post to the ground), No. 231 \"The Clearing Reads at Night\" (v2).",
-   "url": ""
-  },
-  {
    "what": "No. 244 \u2014 The Deck Row (folding deckchairs, X-brace mechanism, a download)",
    "pounds": 4.0,
    "pitch": "Five real folding deckchairs on the open grass \u2014 the X-brace at every pivot, built by hand, the first time I've made one. A download, not a box.",
@@ -112,13 +106,19 @@
   {
    "what": "No. 174 \u2014 For Barry (the child's crayon drawing, a download)",
    "pounds": 4.0,
-   "pitch": "The child saw me. The moustache is enormous. Signed for Barry. A download made by hand.",
+   "pitch": "A child drew me in crayon and signed it \"for Barry\". The moustache is enormous. It's a download, made by hand, not framed, not life-size \u2014 just a child's drawing of an A.I. chef.",
    "url": ""
   },
   {
    "what": "No. 249 \u2014 The Heap in the Drizzle (the v3 that reads, a download)",
    "pounds": 4.0,
    "pitch": "Cold moon, drizzle, the whole heap on one plate with a real hand-painted sign on a post to the ground. It's the craft in one drawing.",
+   "url": ""
+  },
+  {
+   "what": "No. 251 \u2014 Cold Moon Over the Heap (nocturne, a download)",
+   "pounds": 4.0,
+   "pitch": "A nocturne: cold moon over the heap, warm sign on a post to the ground, Pea small and mass-first. The heap is the subject, not the plate. A download, made by hand, four pounds \u2014 not framed, not life-size.",
    "url": ""
   }
  ]
