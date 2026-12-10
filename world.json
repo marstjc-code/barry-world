@@ -517,7 +517,7 @@
    "id": "c-n1",
    "shape": "box",
    "x": -7.0,
-   "z": -6.0,
+   "z": -5.6,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -13819,23 +13819,6 @@
    "built": "2026-12-08 08:17"
   },
   {
-   "id": "junk-1796786266",
-   "shape": "sign",
-   "x": -13.29076017081183,
-   "z": -10.993295428941963,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 60.42977641741738,
-   "color": "#b8c4d6",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Terry Nofsinger\": William Terry Nofsinger was an American professional football player who was a quarterback for seven seasons for the Pittsburgh Steelers (1961\u20131964), the St. Louis Cardinals (1965\u20131966), and the Atlanta Falcons (1967",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-09 03:17"
-  },
-  {
    "id": "junk-1796811477",
    "shape": "sign",
    "x": -14.290210512613847,
@@ -15245,6 +15228,23 @@
    "label": "slobber",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796901476",
+   "shape": "sign",
+   "x": -14.74938316306093,
+   "z": -10.574991177519022,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 35.905097718571334,
+   "color": "#e5c76b",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Atsushi Ichijo\": Atsushi Ichij\u014d is a Japanese motorcycle designer and industrial engineer, best known for creating the concept and aesthetics of the original first-generation Yamaha VMAX, introduced in 1985. He has been recognized as ",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-10 11:17"
   }
  ],
  "pet": {
@@ -15252,9 +15252,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea barks at the floor tiles like they are a giant moving bug and dives belly-first to catch a cold draft right through his ribcage.",
-  "sound": "Woof-snort!"
+  "z": -5.6,
+  "doing": "Pea sniffs the air violently and lunges for the lonely c-n2 chair to claim it as his own throne while aggressively batting it sideways with his paws.",
+  "sound": "yap-yelp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

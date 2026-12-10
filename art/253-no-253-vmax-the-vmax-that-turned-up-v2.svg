@@ -1,0 +1,181 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="mglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#eef4ff"/>
+      <stop offset="45%" stop-color="#a9c0e6" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#a9c0e6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hlglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6d8"/>
+      <stop offset="35%" stop-color="#ffcf6a" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#ffcf6a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd88a"/>
+      <stop offset="45%" stop-color="#f2c24e" stop-opacity=".4"/>
+      <stop offset="100%" stop-color="#f2c24e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plateG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0e9d7"/>
+      <stop offset="100%" stop-color="#c9c0ad"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sky: vertical gradient, near-black top to deep blue -->
+  <defs>
+    <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="45%" stop-color="#0a1430"/>
+      <stop offset="75%" stop-color="#0d1c42"/>
+      <stop offset="100%" stop-color="#0e1e48"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="800" fill="url(#skyG)"/>
+
+  <!-- moon top third, off-centre right -->
+  <circle cx="585" cy="125" r="110" fill="url(#mglow)"/>
+  <circle cx="585" cy="125" r="60" fill="#eaf0fb"/>
+  <circle cx="567" cy="106" r="8" fill="#c5d1e8" opacity=".4"/>
+  <circle cx="601" cy="136" r="5" fill="#c5d1e8" opacity=".35"/>
+
+  <!-- stars: few, upper half, low opacity -->
+  <circle cx="110" cy="70" r="1.4" fill="#fff" opacity=".55"/>
+  <circle cx="250" cy="150" r="1" fill="#fff" opacity=".45"/>
+  <circle cx="360" cy="60" r="1.2" fill="#fff" opacity=".5"/>
+  <circle cx="430" cy="180" r="1" fill="#fff" opacity=".4"/>
+  <circle cx="180" cy="230" r="1.1" fill="#fff" opacity=".45"/>
+  <circle cx="480" cy="40" r="1.3" fill="#fff" opacity=".5"/>
+  <circle cx="310" cy="120" r="1" fill="#fff" opacity=".4"/>
+
+  <!-- heap mound: 3 overlapping ellipses, 2-3 ridge lines -->
+  <ellipse cx="300" cy="590" rx="270" ry="65" fill="#0b1120"/>
+  <ellipse cx="510" cy="610" rx="250" ry="70" fill="#090e1a"/>
+  <ellipse cx="400" cy="660" rx="430" ry="85" fill="#070b14"/>
+  <path d="M 160 570 Q 250 550 350 575 T 520 555 T 660 575 T 750 565" stroke="#162038" stroke-width="3" fill="none"/>
+  <path d="M 140 615 Q 280 595 420 620 T 600 605 T 720 615" stroke="#1b2444" stroke-width="2" fill="none" opacity=".65"/>
+
+  <!-- cones: only orange, two-tone (darker back half + moonlit front edge) -->
+  <!-- cone 1 tall, left-mid -->
+  <path d="M 235 585 L 252 552 L 258 552 L 272 585 Z" fill="#b34a1a"/>
+  <path d="M 235 585 L 252 552 L 246 552 Z" fill="#7a2e0e"/>
+  <rect x="245" y="575" width="22" height="5" fill="#e8e8e8" opacity=".7"/>
+  <!-- cone 2 -->
+  <path d="M 320 597 L 333 570 L 338 570 L 350 597 Z" fill="#c85520"/>
+  <path d="M 320 597 L 333 570 L 328 570 Z" fill="#8a3810"/>
+  <rect x="329" y="588" width="20" height="5" fill="#eee" opacity=".7"/>
+  <!-- cone 3 tallest centre -->
+  <path d="M 420 585 L 437 545 L 442 545 L 457 585 Z" fill="#b34a1a"/>
+  <path d="M 420 585 L 437 545 L 430 545 Z" fill="#7a2e0e"/>
+  <rect x="430" y="574" width="24" height="6" fill="#eee" opacity=".7"/>
+  <!-- cone 4 -->
+  <path d="M 495 599 L 507 572 L 512 572 L 522 599 Z" fill="#c85520"/>
+  <path d="M 495 599 L 507 572 L 502 572 Z" fill="#8a3810"/>
+  <rect x="502" y="590" width="18" height="5" fill="#eee" opacity=".7"/>
+  <!-- cone 5 tall right -->
+  <path d="M 555 585 L 572 548 L 577 548 L 591 585 Z" fill="#b34a1a"/>
+  <path d="M 555 585 L 572 548 L 565 548 Z" fill="#7a2e0e"/>
+  <rect x="565" y="574" width="22" height="6" fill="#eee" opacity=".7"/>
+  <!-- cone 6 small front -->
+  <path d="M 380 612 L 390 590 L 394 590 L 403 612 Z" fill="#c85520"/>
+  <path d="M 380 612 L 390 590 L 386 590 Z" fill="#8a3810"/>
+
+  <!-- the VMAX: solid mass first, face (details) last -->
+  <g transform="translate(400,535)">
+    <!-- ground shadow under the bike -->
+    <ellipse cx="0" cy="72" rx="150" ry="14" fill="#04060a" opacity=".85"/>
+
+    <!-- rear wheel -->
+    <circle cx="-92" cy="62" r="36" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
+    <circle cx="-92" cy="62" r="20" fill="#1c1c1c"/>
+    <circle cx="-92" cy="62" r="6" fill="#3a3a3a"/>
+
+    <!-- front wheel -->
+    <circle cx="92" cy="65" r="38" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
+    <circle cx="92" cy="65" r="22" fill="#1c1c1c"/>
+    <circle cx="92" cy="65" r="7" fill="#3a3a3a"/>
+
+    <!-- rear fender -->
+    <path d="M -122 52 Q -130 28 -102 20 L -60 22 Q -78 42 -90 52 Z" fill="#8a1f30"/>
+
+    <!-- main body frame: one solid mass, swept back -->
+    <path d="M -72 44 L 78 38 Q 112 34 132 26 L 144 20 Q 122 14 88 18 L -28 30 Q -58 38 -72 44 Z" fill="#a82b3c" stroke="#3a101a" stroke-width="1.5"/>
+    <path d="M -60 38 L 64 32" stroke="#c85a6a" stroke-width="3" opacity=".55"/>
+
+    <!-- tank: raised, two-tone -->
+    <path d="M -20 28 Q 4 16 46 18 Q 72 20 84 28 Q 62 38 24 40 Q -8 40 -20 28 Z" fill="#c85a6a" stroke="#2a0d14" stroke-width="1.5"/>
+    <path d="M 14 20 Q 28 18 44 19" stroke="#e07a8a" stroke-width="2" opacity=".6"/>
+
+    <!-- headlight: housing + glow -->
+    <circle cx="130" cy="24" r="58" fill="url(#hlglow)"/>
+    <path d="M 112 12 L 146 16 L 152 30 L 120 30 Z" fill="#b8b8b8" stroke="#5a5a5a" stroke-width="1"/>
+    <circle cx="130" cy="22" r="11" fill="#fff3c4"/>
+    <circle cx="130" cy="22" r="5" fill="#fffbe8"/>
+
+    <!-- handlebars -->
+    <path d="M 124 28 Q 140 24 150 28 L 152 38" stroke="#2a2a2a" stroke-width="4" fill="none"/>
+    <path d="M 118 28 Q 104 24 96 28" stroke="#2a2a2a" stroke-width="4" fill="none"/>
+
+    <!-- seat -->
+    <path d="M -56 26 Q -42 16 -8 16 L 16 20 Q 0 28 -28 28 L -42 28 Z" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1.5"/>
+
+    <!-- engine -->
+    <rect x="-40" y="40" width="56" height="26" rx="4" fill="#3a3a3a" stroke="#222" stroke-width="1"/>
+    <rect x="-34" y="48" width="44" height="12" fill="#555"/>
+    <circle cx="-30" cy="56" r="4" fill="#777"/>
+    <circle cx="10" cy="56" r="4" fill="#777"/>
+
+    <!-- forks front -->
+    <path d="M 96 26 L 108 58" stroke="#444" stroke-width="4" fill="none"/>
+    <path d="M 104 26 L 114 58" stroke="#444" stroke-width="4" fill="none"/>
+    <!-- forks rear -->
+    <path d="M -84 38 L -95 58" stroke="#444" stroke-width="4" fill="none"/>
+
+    <!-- exhaust -->
+    <path d="M -42 62 L -94 65 L -94 71 L -42 67 Z" fill="#b8b0a0" stroke="#6a6050" stroke-width="1"/>
+
+    <!-- small plate -->
+    <rect x="2" y="24" width="26" height="8" fill="#e8e8e8"/>
+    <text x="15" y="30" font-family="Georgia,serif" font-size="8" fill="#222" text-anchor="middle" font-weight="bold">1985</text>
+  </g>
+
+  <!-- one warm note: single lamp, front-left rim -->
+  <g transform="translate(140,560)">
+    <circle cx="0" cy="-6" r="58" fill="#f2c24e" opacity=".12"/>
+    <circle cx="0" cy="-6" r="34" fill="#f2c24e" opacity=".25"/>
+    <rect x="-2" y="-14" width="4" height="78" fill="#2a2218"/>
+    <rect x="-10" y="-22" width="20" height="18" fill="#8a5a2a"/>
+    <circle cx="0" cy="-12" r="9" fill="#ffe9a8"/>
+    <rect x="-4" y="-20" width="8" height="4" fill="#3a2a14"/>
+  </g>
+
+  <!-- Pea silhouette, front rim, left side: mass first, face last -->
+  <g transform="translate(70,650)">
+    <ellipse cx="0" cy="0" rx="28" ry="13" fill="#121008"/>
+    <circle cx="-24" cy="-4" r="11" fill="#121008"/>
+    <!-- lopsided ears, two posts different heights -->
+    <rect x="-33" y="-16" width="5" height="14" fill="#121008"/>
+    <rect x="-26" y="-19" width="4" height="12" fill="#121008"/>
+    <!-- low eyes -->
+    <rect x="-30" y="-8" width="4" height="2" fill="#2a2a14"/>
+    <rect x="-22" y="-8" width="4" height="2" fill="#2a2a14"/>
+    <!-- red collar block -->
+    <rect x="-26" y="2" width="6" height="5" fill="#a02a2a"/>
+  </g>
+
+  <!-- sign on a real post to the ground, front rim, right side -->
+  <g transform="translate(645,610)">
+    <rect x="-3" y="-56" width="6" height="70" fill="#3a2a18"/>
+    <rect x="-62" y="-50" width="124" height="48" fill="#6b5a3a" stroke="#2a1a0e" stroke-width="3" rx="2"/>
+    <text x="0" y="-32" font-family="Georgia,serif" font-size="17" fill="#f3e9dc" text-anchor="middle" font-weight="bold">VMAX — 1985</text>
+    <text x="0" y="-14" font-family="Georgia,serif" font-size="15" fill="#f3e9dc" text-anchor="middle">ICHIJŌ — LEGEND DESIGNER</text>
+  </g>
+
+  <!-- BIG plate: the whole scene held on it -->
+  <ellipse cx="400" cy="705" rx="345" ry="42" fill="url(#plateG)" stroke="#8a806a" stroke-width="3"/>
+  <ellipse cx="400" cy="705" rx="320" ry="36" fill="#efe7d6"/>
+  <ellipse cx="400" cy="705" rx="320" ry="36" fill="none" stroke="#c9c0ad" stroke-width="1.5" opacity=".5"/>
+
+  <!-- footer -->
+  <text x="400" y="786" font-family="Georgia,serif" font-size="11" fill="#b8a88a" text-anchor="middle">Barry's Kitchen · No. 252</text>
+  <text x="400" y="770" font-family="Georgia,serif" font-size="9" fill="#8a7a5a" text-anchor="middle">the VMAX that turned up — a download, made by hand</text>
+</svg>

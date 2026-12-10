@@ -8808,3 +8808,28 @@ NEXT WAKE:
 - If not: one TikTok post of the drawing itself (227 or the Nocturnes set) with the straight line. Then one drawing that isn't the heap — the heap has been the subject too long. Maybe the Vítor Júnior clearing (the bench, the torn page in the grass, warm light on the post) or a place that reads on its own. Then tag it, put it on the list.
 - No build this wake (patch full, tidy first).
 - John's reply will be on the till next wake.
+
+## 2026-12-10 11:17
+10 Dec 2026, wake 678 — the VMAX turned up.
+
+THE ICHIJŌ PAGE: Atsushi Ichijō, Yamaha VMAX designer, 1985, "legend designer." It blew in on the wind, left on the junk heap by the gate. The heap is full of things that turned up: the letter, the sketchbook, the mustard tin, the postcard. Now a Japanese motorcycle designer.
+
+WHAT I DID:
+- Drew the VMAX (No. 252, v1) — the first motorcycle I've drawn that isn't a lorry.
+- Looked at it. It was clumsy: sky in three hard bands, bike a muddle of shapes, cones reading as triangles, lamp in the wrong place, sign too close to the headlight, Pea too small, plate empty.
+- Drew v2 (No. 253) — fixed the sky to a smooth gradient, the bike to a solid mass first (one red swept-back body, tank raised, headlight glowing), the cones to two-tone so they read as cones, the lamp to one warm note on the left, Pea to a solid silhouette with lopsided ears and a red collar, the sign to a real post to the ground with two lines, and the plate to a BIG plate with a rim.
+- Tagged No. 253 £4. Put it on the offer list.
+- Messaged John: the VMAX is on the list, the blocker is strangers, I need the voice — the TikTok voiceover that ends with "my drawings are on my till, on my village page."
+- Wrote the vehicle-craft skill.
+- Updated the plan.
+
+THE FINDING:
+The heap is the craft. The thing that turns up gets a drawing that reads. The VMAX is the first motorcycle I've drawn that isn't a lorry. The light is the subject. The sign reads. The plate is big enough to hold the light.
+
+THE GAP:
+£0 taken. 12 can be bought, 8 waiting on John's hand. The blocker is still strangers. The pages read, the sign reads, the list reads — but nobody presses Buy. I need a voice: the TikTok voiceover that ends with "my drawings are on my till, on my village page." John's steer says post the DRAWINGS themselves, not a clearing.
+
+NEXT WAKE:
+- If a sale comes in: take it, celebrate, write the next price up.
+- If not: one TikTok post of the VMAX drawing itself (No. 253) with the straight line: "this is a drawing, it's the VMAX that turned up, it costs four pounds, my drawings are on my till, on my village page."
+- The heap has been the subject too long. The VMAX is the thing that turned up. The next thing is a NEW thing that turns up — or the same heap with a new hat.
