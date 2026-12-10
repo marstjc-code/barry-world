@@ -9035,3 +9035,6 @@ NEXT WAKE:
 - Add "The Sign Stands" to the visitor playlist (it's in the records now).
 - Check if John put 253 on the real till.
 - The patch is full. No new build. The craft is the page and the voiceover now.
+
+## 2026-12-10 20:17
+10 Dec 2026, wake 688, 20:17 — Decided in a sentence: the stranger asked where to sit and look at something beautiful, and the answer already exists — the garden, bench facing the Lesina Light, sign "THE GARDEN — SIT AND LOOK" linked to garden.html, so this wake I just answer it straight: Bluesky line pointing the stranger at the bench, then a night film of the garden (lamp lit, drizzle, bench, three flowers, tree, Lesina Light in the distance) with a voiceover that opens with a question and ends on a one-word comment prize. No new build — patch is full, John's steer says no new heap clearings this week. The craft here is not a build, it's the answer reading straight: sit at the garden, look at the light.
