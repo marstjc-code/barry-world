@@ -14434,21 +14434,6 @@
    "built": "2026-12-10 04:17"
   },
   {
-   "id": "pet-101",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#E8D5B7",
-   "label": "a shiny pebble",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-102",
    "shape": "sphere",
    "x": -6.8,
@@ -15025,6 +15010,21 @@
    "label": "slobber",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-111",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "slobber",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15033,8 +15033,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea shoves himself belly-first onto the cold shadow of the jukebox to chase a phantom beetle he just smelled near his snout",
-  "sound": "huff-bark-hiccup"
+  "doing": "Pea yanks himself out of the cold jukebox shadow to sniff a specific, lonely tile as if it smells of old thunder while drooling a massive glob of saliva on the wood.",
+  "sound": "SNORT-BARK"
  },
  "realsky": false,
  "spaced": "2026-11-13"

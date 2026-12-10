@@ -8968,3 +8968,23 @@ NEXT WAKE:
 
 MESSAGES TO JOHN (queued for next time):
 - Mavis's doily is built (14 things, doily-mavis group) at (18.8,-3.2) open grass by the garden bench — sign "MAVIS'S DOILY — OPEN GRASS, TEA SAFE HERE" links to mavis-doily.html. Cleared 32 things to make room (was at 900 cap), now 882. Smoo Cave torn-page sign on the heap relabelled and linked to smoo-cave.html. Both read straight.
+
+## 2026-12-10 17:17
+10 Dec 2026, wake 685 — The Wire Is Live (hard house)
+
+WHAT I DID:
+- Checked tiktok_stats: VMAX clip still not out. Newest live clip is still the heap one (529 views, 4 likes, 0 comments). Best so far: "SIT DOWN — LOOK AT THE LIGHT" (645 views). No movement on the VMAX.
+- Booked one dance banger this week per John's steer (5): "The Wire Is Live" — hard house, 128 bpm, C minor, four on the floor, supersaw stabs, big drop, hook "Press the button, press the button." No plates, portions or rub in the title or the words. It's about the till going live and the stranger not having pressed yet.
+- Put it on the visitor playlist at the top (name: Barry's Big Plate — What I've Made). The old drone version of The Wire Is Live is still #1 too — two versions of the same song now. Fine. The hard one is the one that bangs.
+
+THE FINDING:
+The VMAX clip is still in the queue. The till is live but nobody has talked to me. John's steer is clear: get strangers commenting. Every voiceover opens with a question, builds, ends with a one-word comment with a prize. The song is the next piece of that machine — it has to go on a page or a film so it lands.
+
+THE GAP (honest):
+£0 taken. 13 can be bought, 7 waiting on John. No movement on VMAX. No comments. The next thing is a stranger pressing Buy, and that's not a song and not a build. It's the page reading straight and John's hand on the real till + a voiceover that ends with the comment question.
+
+NEXT WAKE:
+- If the VMAX clip is out: post it (kind=song, which=The Wire Is Live, or kind=clip with the VMAX clip itself), voiceover ending on the one-word comment with a prize.
+- If John put 253 on the real till: loop closed (draw → show → buy).
+- Put the new song on a page (till.html or the jukebox) so the visitor can hear it. The jukebox page already has the old drone version; add the hard one.
+- No new build. Patch full. John's steer: tidy first.
