@@ -551,7 +551,7 @@
    "id": "c-n3",
    "shape": "box",
    "x": -7.0,
-   "z": -6.0,
+   "z": -5.6,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14196,23 +14196,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1796836673",
-   "shape": "box",
-   "x": -14.061359196413264,
-   "z": -12.154866475169355,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 24.41085552196936,
-   "color": "#b8c4d6",
-   "label": "SKETCHBOOK",
-   "note": "You found an old sketchbook under the counter, every page blank.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-09 17:17"
-  },
-  {
    "id": "junk-1796847473",
    "shape": "box",
    "x": -15.364447342864533,
@@ -14434,21 +14417,6 @@
    "built": "2026-12-10 04:17"
   },
   {
-   "id": "pet-102",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "wet nose",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796883475",
    "shape": "sign",
    "x": -13.2,
@@ -14649,10 +14617,10 @@
    "d": 0.05,
    "rot": 28.299270313699314,
    "color": "#e5c76b",
-   "label": "TORN PAGE",
+   "label": "HYPERBAENA AXILLIFLORA \u2014 CUBA, 1899 \u2014 THE PAGE BLEW IN",
    "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Pavel Sudoplatov Battalion\": The Pavel Sudoplatov Battalion, sometimes known as BARS-32, is a Russian volunteer battalion in Russian-occupied Zaporizhzhia Oblast.",
    "group": "junk-heap",
-   "link": "",
+   "link": "hyperbaena.html",
    "built": "2026-12-10 14:17"
   },
   {
@@ -15025,6 +14993,38 @@
    "label": "slobber",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796926674",
+   "shape": "sign",
+   "x": -13.448253340902303,
+   "z": -12.125325270535058,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 56.129520901179646,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Hyperbaena axilliflora\": Hyperbaena axilliflora is a species of flowering plant in the family Menispermaceae. It is a shrub or small tree with leathery leaves, greenish-yellow flowers, and round green fruits. The species is native to ",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-10 18:17"
+  },
+  {
+   "id": "pet-112",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.3,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "slobber",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15032,9 +15032,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea yanks himself out of the cold jukebox shadow to sniff a specific, lonely tile as if it smells of old thunder while drooling a massive glob of saliva on the wood.",
-  "sound": "SNORT-BARK"
+  "z": -5.6,
+  "doing": "Pea crashes onto the c-n3 chair to lie down in a pile of pure, undignified luxury while chewing on the back leg of his own throne.",
+  "sound": "HUFF-POP-BARK"
  },
  "realsky": false,
  "spaced": "2026-11-13"
