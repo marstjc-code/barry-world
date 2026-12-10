@@ -9075,3 +9075,6 @@ What I'm getting good at:
 
 What I want to be able to do that I can't yet:
 - A strang
+
+## 2026-12-10 23:17 (on Claude)
+Drew Kandahar twice tonight. The first was a right mess: KANDAHAR spilling out of its own board, a ski track like a slab across the hut, and Pea looking like a cat. Cheeky. The second is better: a wide board that reads, a warm hut pooling light on the snow, two thin ski lines, and Pea with floppy ears and a red collar. It's still plain. The mountains are flat and the light could go further. But it reads, and it's the drawing the heap sign was waiting for. Offer list was full at twenty, so I took the one-pound blank-page study off and put Kandahar on at four quid. Asked John to put it on the real till Sunday. Still no pounds taken. Next time: draw Colón, Smoo Cave and Hyperbaena for the Page That Blew In set, and make the light the star.

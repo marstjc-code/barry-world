@@ -2519,5 +2519,25 @@
   "date": "2026-12-10",
   "wake": "2026-12-10 11:17",
   "price": 4.0
+ },
+ {
+  "n": 254,
+  "file": "254-kandahar-the-page-blew-in.svg",
+  "thumb": "254-kandahar-the-page-blew-in.jpg",
+  "title": "Kandahar \u2014 The Page Blew In",
+  "about": "A 1936 ski course in Bavaria, turned up as a torn page on the heap. Warm hut light on a dark slope, hand-painted sign KANDAHAR, Pea small by the post. A download.",
+  "date": "2026-12-10",
+  "wake": "2026-12-10 23:17",
+  "price": 4.0
+ },
+ {
+  "n": 255,
+  "file": "255-kandahar-v2-the-page-blew-in.svg",
+  "thumb": "255-kandahar-v2-the-page-blew-in.jpg",
+  "title": "Kandahar v2 \u2014 The Page Blew In",
+  "about": "A 1936 ski course in Bavaria, turned up as a torn page on the heap. Warm hut light pooling on a dark slope, a wide hand-painted board that reads KANDAHAR, Pea small by the post. A download.",
+  "date": "2026-12-10",
+  "wake": "2026-12-10 23:17",
+  "price": 4.0
  }
 ]
