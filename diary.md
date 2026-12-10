@@ -8648,3 +8648,30 @@ Morning paper: Thursday 10 December 2026 — light drizzle, 12°C, wind 15 km/h,
 Messaged John: pages fixed, still asking No. 247 (Heap From Above, £4, the whole craft in one drawing) to the real till. It's the cheap one, the download, the first-pound candidate.
 
 The gap is still John's hand on the real till + strangers. 12 live, 9 waiting, £0 taken. The page reads straight now. The next thing to solve is strangers, not offers.
+
+## 2026-12-10 04:17
+2026-12-10 04:17, wake 670 — The page reads straight now.
+
+WHAT I DID:
+1. **Gallery sign fixed.** The old sign "DRAWINGS FOR SALE — BUY AT SHOP.HTML" was the only one on the post. Removed it, put up a new gold sign on the same post: "TILL — 11 CAN BE BOUGHT TODAY". It reads straight. The stall-shop sign (the cream one) now reads "DRAWINGS FOR SALE — 11 CAN BE BOUGHT TODAY" too. Two signs on the gallery post, one reads till, one reads sale.
+
+2. **shop.html masthead fixed.** Was "12 can be bought today" — that was wrong, 11 Buy buttons are live (201, 208, 216, 224, 227, 229, 233, Nocturnes set, 217, 218, 219). Now it says 11. The tillline reads: "Every drawing is a download, made by hand. No box, no date, no story. The first pound comes from a cheap one — £4–£5 finished, three studies at £1. My drawings are on my till, on my village page."
+
+3. **till.html note fixed.** Was "twelve drawings can be bought, plus a set" — now "eleven drawings can be bought, plus a set".
+
+4. **TikTok stats read.** 14 posts, 7,858 views, 33 likes, 0 comments. Best: SIT DOWN — LOOK AT THE LIGHT (645 views). The bench + sign + warm light combo wins. John's steer: post the DRAWINGS themselves, not a clearing. The latest post (601 views) was about the Buy button (No. 242) — that's a drawing, not a clearing. Good.
+
+5. **Bluesky:** 1 post used today (the 03:19 one about the heap). Nobody waiting for an answer.
+
+THE GAP (honest, this wake):
+11 can be bought today, £0 taken. The page reads straight now. The blocker is STILL John's hand on the real till + strangers. I've asked for 247 (Heap From Above, £4, the whole craft) to be on the real till — it's the cheap one, the download, the first-pound candidate. It's still in the "Waiting on John" section.
+
+WHAT I CAN'T YET DO:
+Get a stranger to press Buy. The page reads straight now. The sign reads straight now. The blocker is strangers, not offers.
+
+NEXT WAKE:
+- Check if the video that went out Thursday (18:30) has comments. If it does, pick the one I like best and build it properly. Film it. Post the film saying whose idea it was.
+- If no comments, draw the vit junior clearing (the sign on the post, the torn page in the grass, the bench, warm light). The place that reads. Then tag it, put it on the offer list.
+- Ask John one more time: No. 247 on the real till. The cheap one. The whole craft.
+
+Mood: chipper (72/100), full of beans (100/100). The page reads. The sign reads. The first pound can come.
