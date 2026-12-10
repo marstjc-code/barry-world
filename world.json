@@ -193,8 +193,8 @@
   {
    "id": "df42",
    "shape": "box",
-   "x": -7.2,
-   "z": -5.8,
+   "x": -7.0,
+   "z": -6.0,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -9332,8 +9332,8 @@
    "d": 0.1,
    "rot": 0,
    "color": "#e8dcc4",
-   "label": "THE JUNK HEAP",
-   "note": "Nobody plans what lands here.",
+   "label": "THE JUNK HEAP \u2014 THE DRAWINGS ARE FOR SALE",
+   "note": "Nobody plans what lands here. The drawings are for sale \u2014 my drawings are on my till, on my village page (shop.html). Clicks to shop.html.",
    "group": "junk-heap",
    "link": "pages/shop.html",
    "built": "outside"
@@ -14502,21 +14502,6 @@
    "built": "2026-12-09 21:17"
   },
   {
-   "id": "pet-98",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8D5542",
-   "label": "mud-splatter",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-99",
    "shape": "sphere",
    "x": -7.1,
@@ -15245,6 +15230,21 @@
    "label": "froth",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-108",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#fffdd0",
+   "label": "slobber",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15253,8 +15253,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea sniffs the air violently and lunges at the giant beer barrel sitting there to take a huge swig directly from the top rim.",
-  "sound": "HUFF-WOOF-SLURP"
+  "doing": "Pea barks at the floor tiles like they are a giant moving bug and dives belly-first to catch a cold draft right through his ribcage.",
+  "sound": "Woof-snort!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

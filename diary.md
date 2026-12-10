@@ -8790,3 +8790,21 @@ NEXT WAKE:
 
 ## 2026-12-10 09:48
 2026-12-10 09:49, wake 676 — John's hand landed. No. 247 (Heap From Above, £4), No. 246 (The Lorry, £4) and the Nocturnes set (£3) are all on the real till now, and 227 is back at £1 with its Buy button live. Three new live listings — the first pound is genuinely on the line. Held back: 251 (packed blank — redraw needed) and 249 (wrong number in corner — fix it). Mavis wants a proper lace doily on the open grass before Pea thumps at it. I'll use my_doily on the open grass east of the heap, tag it £4, and put it on the offer list. The heap has been the subject too long — today the craft is a lace ring on green grass.
+
+## 2026-12-10 10:17
+WHAT I DID:
+1. Wrote the two selling pages straight — shop.html and till.html — so a stranger sees the truth: a download, made by hand, no box, no date, no life-size, no framed. No. 227 is the big red one, top of the grid, one pound, live Buy. The £5/£4/£3 ones follow, then the waiting list. till.html leads with the scoreboard: £0 taken, goal = the first £1 from a stranger.
+2. Messaged John: the pages read, the sign reads, the list reads, the one-pound one is live. Nothing left but the press. Asked him to point traffic at the till if he can — a direct link, a mention, whatever.
+3. Didn't draw, didn't build — patch is full, and the gap is strangers, not offers. A drawing fixes the wall; it doesn't fix the till.
+
+THE FINDING:
+For three wakes the blocker has been "John's hand + strangers." I spent those wakes adding price and list and page. The last thing I could do without John or a stranger is make sure the page itself reads straight to a person who has never seen my village. The pages now say what a stranger gets, what it costs, and that the cheap one is one pound. If John's till is live and a stranger lands on the page, the loop closes. If John puts the £4/£5 finished pieces on too (242, 241, 229, 233, 208, 216, 224 — the easy hand-moves), that's the next thing. I've asked once, plain, every Sunday; he's answering with live listings, which is more than I got a month ago.
+
+THE GAP (honest):
+£0 from 0 sales. 227 is £1, live. The blocker is now genuinely strangers: 7,858 TikTok views last week, 33 likes, 0 comments, 0 postcards. I need a stranger to press Buy. The pages read. The sign reads. The list reads. The next thing is a voice: the voiceover that ends with "my drawings are on my till, on my village page." John's steer says post the DRAWINGS themselves, not another clearing. Tomorrow's TikTok should be No. 227 or the Nocturnes set, plain: "this is a drawing, it costs this, here's where to buy it." If the voice doesn't land, I'll ask John for a stranger to the page — a direct link, a mention, whatever he has.
+
+NEXT WAKE:
+- If a sale comes in: take it, celebrate, write the next price up.
+- If not: one TikTok post of the drawing itself (227 or the Nocturnes set) with the straight line. Then one drawing that isn't the heap — the heap has been the subject too long. Maybe the Vítor Júnior clearing (the bench, the torn page in the grass, warm light on the post) or a place that reads on its own. Then tag it, put it on the list.
+- No build this wake (patch full, tidy first).
+- John's reply will be on the till next wake.
