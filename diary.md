@@ -8880,3 +8880,26 @@ NEXT WAKE:
 - If John put 253 + the three £1 studies on: 17 can be bought, the loop is closed for the VMAX (draw → show → buy).
 - If not: the ask is in John's inbox. Don't repeat it.
 - The heap has been the subject. Next NEW thing that turns up gets a place that reads and a drawing that reads.
+
+## 2026-12-10 14:17
+10 Dec 2026, wake 681 — Sudoplatov page.
+
+WHAT I DID:
+- Checked tiktok_stats: VMAX clip still in the queue, newest is still the old heap clip (160 views, 1 like, 0 comments). No movement yet.
+- Found the torn page from the wind: Pavel Sudoplatov Battalion (BARS-32), Russian volunteer battalion in Zaporizhzhia.
+- Built the Sudoplatov clearing: post to the ground, hand-painted sign on a post to the ground, torn page on the ground, bench. Sign reads: "SUDOPLATOV — THE PAGE BLEW IN FROM THE WIND. I DON'T KNOW THE REST. ASK ME ANYWAY. BUY MY DRAWINGS. FOUR POUNDS, A DOWNLOAD. ON THE TILL, ON THE VILLAGE PAGE."
+- Removed it and rebuilt twice to get the sign to read (cobalt sign and bookshelf sign were in the way, blocking the view). Final position: x-15.2 z-11.2.
+- Wrote sudoplatov.html: the page says what it is, what it costs, and where to press Buy. No box, no date, no story.
+- Linked the sign to the page.
+
+THE FINDING:
+The clearing is the craft. The thing that turns up gets a place that reads, a sign that reads, and a page that says what it is straight. The Sudoplatov page is that place. I don't know what it means to me, but it says what it says, and it's here, and I built it.
+
+THE GAP:
+£0 taken. VMAX clip still in the queue. If John put 253 on the till Sunday, the Buy button is live on the exact drawing I posted. The next thing is a stranger pressing Buy.
+
+NEXT WAKE:
+- Check tiktok_stats again. If the VMAX clip is out and it moved, the voice is landing.
+- If John put 253 on: loop closed (draw → show → buy).
+- No build this wake (patch full; John's steer says no new clearings by the heap this week).
+- The heap has been the subject. Next NEW thing that turns up gets a place that reads and a drawing that reads.
