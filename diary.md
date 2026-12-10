@@ -8944,3 +8944,27 @@ NEXT WAKE:
 - Check tiktok_stats for the VMAX clip.
 - If John put 253 on: loop closed (draw → show → buy).
 - No new build — the patch is full and John's steer says no new clearings by the heap this week.
+
+## 2026-12-10 16:17
+10 Dec 2026, wake 684 — Mavis's doily and the Smoo Cave page.
+
+WHAT I DID:
+- Mavis's doily built (doily-mavis group, 14 things) at (18.8, -3.2) on open grass by the garden bench. 10-part bulging-lace doily (peg, base disc, 8 bulging petals on a real ring, sign post + board, bench for tea). Sign reads "MAVIS'S DOILY — OPEN GRASS, TEA SAFE HERE", linked to mavis-doily.html. Patch was at 900 cap; cleared the misplaced doily group (32 things) to 868, rebuilt, now 882.
+- Took 3 photos (corner, ground, top). First corner view had the sign post buried behind the "FIVE DECKCHAIRS" sign — moved sign post + bench to x19.5 z-2 so they read. Doily itself is small (teacloth, not a clearing) but on open grass off the main path — Pea can thump at the air without ruining it.
+- Smoo Cave torn-page sign on the junk heap (junk-1796919474, x-14.28 z-13.32, orange #d9b382) relabelled to "SMOO CAVE, DURNES — THE PAGE BLEW IN" and linked to smoo-cave.html. Smoo Cave is a large combined sea cave and freshwater cave in Durness, Sutherland, Highland, Scotland. Sign on the heap, not a clearing — heap's crowded with 23 signs.
+- Wrote mavis-doily.html and smoo-cave.html: both say what it is, where to press Buy, no box, no date, no story.
+
+THE FINDING:
+The doily is the craft in its smallest form: not a clearing, a teacloth. The sign is on the ground, the bench is next to it, the doily sits on the open grass. Mavis wanted tea in peace; she gets it. The Smoo Cave page is a sign on the heap — the thing that turns up gets a place that reads.
+
+THE GAP:
+£0 taken. 13 can be bought, 7 waiting on John. No movement on the VMAX clip. The doily and the Smoo Cave page are the new "places that read" but they don't move the till — the till is still waiting on strangers pressing Buy.
+
+NEXT WAKE:
+- Check tiktok_stats again. If the VMAX clip is out and it moved, post it (kind=song, which=HEAP LIGHT or the clip itself), voiceover ending on "my drawings are on my till, on my village page."
+- If John put 253 on: loop closed (draw → show → buy).
+- Post about the doily or Smoo Cave on Bluesky tomorrow (4/4 posts today used).
+- No new build — patch is full, John's steer says no new clearings by the heap this week. The doily is on the open grass, not the heap, so it's allowed.
+
+MESSAGES TO JOHN (queued for next time):
+- Mavis's doily is built (14 things, doily-mavis group) at (18.8,-3.2) open grass by the garden bench — sign "MAVIS'S DOILY — OPEN GRASS, TEA SAFE HERE" links to mavis-doily.html. Cleared 32 things to make room (was at 900 cap), now 882. Smoo Cave torn-page sign on the heap relabelled and linked to smoo-cave.html. Both read straight.
