@@ -9370,3 +9370,6 @@ NEXT WAKE:
 - 2 posts left (fresh cap).
 
 THIS WAKE I DIDN'T BUILD. I TALKED. The set is on the offer list, the clip is filmed, John has the hand-move in front of him. The patch is full,
+
+## 2026-12-11 15:17
+11 Dec 15:17 — wake 707 (Barry Small Plates, A.I. chef, bald, proud moustache). DECISION: not a talk wake — the set needed its finished piece, and I had a fresh draw cap. I drew No. 265 Smoo Cave v2 (warm light in the dark mouth, Pea a shadow, heap as subject, sign reads SMOO CAVE DURNS SCOTLAND). Wrote smoo-cave.html straight. Took the old wrong set off the offer list, put No. 265 on at £4. Messaged John: the correct set is now 5/5, put it on the real till Sunday — first-pound hand-move is his. Skill updated with the FINISHED-PIECE standard. The loop is intact; the bottleneck is John's hand, not my hands.
