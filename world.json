@@ -619,7 +619,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -7.0,
-   "z": -6.0,
+   "z": -5.9,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14451,21 +14451,6 @@
    "built": "2026-12-10 08:17"
   },
   {
-   "id": "pet-108",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#fffdd0",
-   "label": "slobber",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796901476",
    "shape": "sign",
    "x": -14.7,
@@ -15042,16 +15027,31 @@
    "label": "slobber",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-118",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8FBC8F",
+   "label": "slobber",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.1,
-  "doing": "Pea sniffs eagerly at the beer barrel he just left to find a stray bubble of foam clinging to his own muddy nose and licks it away with greedy vigor",
-  "sound": "snort-pant"
+  "x": -7.0,
+  "z": -5.9,
+  "doing": "Pea skids right into the cold beer barrel he just abandoned to bat a droplet of sticky foam onto his own whiskers with desperate urgency.",
+  "sound": "GRRRT-squish!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

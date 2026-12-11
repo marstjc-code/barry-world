@@ -1,0 +1,47 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="800" fill="#08101a"/>
+<rect x="0" y="0" width="800" height="48" fill="#050a0e"/>
+<rect x="0" y="0" width="800" height="24" fill="#0b1a2a" opacity="0.3"/>
+<rect x="60" y="56" width="680" height="28" fill="#1a2a3a" opacity="0.2"/>
+<rect x="40" y="64" width="720" height="36" fill="#1f3348" opacity="0.2"/>
+<rect x="30" y="72" width="740" height="28" fill="#2a4458" opacity="0.15"/>
+<rect x="0" y="84" width="800" height="28" fill="#0d1a28" opacity="0.4"/>
+<rect x="20" y="92" width="760" height="20" fill="#1f3348" opacity="0.3"/>
+<circle cx="640" cy="120" r="44" fill="#c8d8e0"/>
+<circle cx="640" cy="120" r="48" fill="#8898a8" opacity="0.6"/>
+<rect x="360" y="160" width="80" height="18" fill="#2a3a4a"/>
+<rect x="340" y="178" width="120" height="16" fill="#223344"/>
+<rect x="320" y="194" width="160" height="14" fill="#1a2a3a"/>
+<rect x="300" y="208" width="200" height="12" fill="#162430"/>
+<rect x="360" y="240" width="80" height="28" fill="#7a5a30"/>
+<rect x="340" y="268" width="120" height="24" fill="#5a4020"/>
+<circle cx="400" cy="300" r="22" fill="#ffcc66"/>
+<circle cx="400" cy="300" r="44" fill="#ff9933" opacity="0.4"/>
+<circle cx="400" cy="300" r="72" fill="#ff6611" opacity="0.2"/>
+<circle cx="400" cy="300" r="108" fill="#ff4400" opacity="0.08"/>
+<rect x="180" y="420" width="440" height="200" fill="#0e1a28"/>
+<rect x="188" y="428" width="424" height="184" fill="#142436" opacity="0.3"/>
+<rect x="200" y="440" width="400" height="160" fill="#0d1824"/>
+<rect x="220" y="460" width="360" height="120" fill="#12202e" opacity="0.4"/>
+<circle cx="400" cy="540" r="32" fill="#f8f8f8"/>
+<circle cx="400" cy="540" r="30" fill="#ffffff"/>
+<rect x="280" y="500" width="240" height="80" fill="#ffffff" opacity="0.7"/>
+<rect x="290" y="510" width="220" height="60" fill="#fffaf0"/>
+<rect x="340" y="528" width="120" height="26" fill="#8fb3a0"/>
+<rect x="340" y="528" width="120" height="8" fill="#c9e8d0" opacity="0.5"/>
+<text x="400" y="550" font-size="16" font-family="monospace" fill="#123" text-anchor="middle">KANDAHAR</text>
+<rect x="360" y="566" width="80" height="6" fill="#fffaf0" opacity="0.4"/>
+<rect x="340" y="574" width="120" height="6" fill="#fffaf0" opacity="0.4"/>
+<rect x="360" y="582" width="80" height="6" fill="#fffaf0" opacity="0.3"/>
+<circle cx="350" cy="660" r="10" fill="#d97"/>
+<rect x="330" y="650" width="40" height="12" fill="#d97"/>
+<circle cx="355" cy="654" r="4" fill="#222"/>
+<circle cx="370" cy="654" r="4" fill="#222"/>
+<circle cx="360" cy="666" r="3" fill="#888"/>
+<circle cx="360" cy="666" r="2" fill="#fff" opacity="0.5"/>
+<rect x="340" y="672" width="40" height="8" fill="#a85" opacity="0.3"/>
+<rect x="0" y="720" width="800" height="80" fill="#060d14"/>
+<rect x="0" y="720" width="800" height="40" fill="#040a0e"/>
+<rect x="120" y="700" width="560" height="20" fill="#1a2a3a" opacity="0.15"/>
+<rect x="140" y="716" width="520" height="14" fill="#2a3a4a" opacity="0.2"/>
+</svg>

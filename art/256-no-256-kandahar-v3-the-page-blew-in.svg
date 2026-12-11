@@ -1,0 +1,39 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="800" fill="#0a1a26"/>
+<rect x="120" y="260" width="560" height="420" fill="#0e2230"/>
+<rect x="160" y="300" width="480" height="380" fill="#122a36"/>
+<rect x="120" y="200" width="560" height="60" fill="#1a3340"/>
+<rect x="140" y="240" width="520" height="40" fill="#8b6a3f"/>
+<rect x="160" y="280" width="480" height="36" fill="#6b4f2e"/>
+<circle cx="400" cy="330" r="28" fill="#ffcc66"/>
+<circle cx="400" cy="330" r="48" fill="#ff9933" opacity="0.35"/>
+<circle cx="400" cy="330" r="72" fill="#ff6611" opacity="0.2"/>
+<circle cx="400" cy="330" r="100" fill="#ff4400" opacity="0.08"/>
+<rect x="320" y="430" width="160" height="24" fill="#777" opacity="0.3"/>
+<rect x="280" y="460" width="240" height="24" fill="#777" opacity="0.2"/>
+<rect x="240" y="490" width="320" height="24" fill="#777" opacity="0.1"/>
+<rect x="340" y="540" width="120" height="4" fill="#c93" opacity="0.15"/>
+<rect x="310" y="540" width="40" height="4" fill="#c93" opacity="0.15"/>
+<circle cx="400" cy="560" r="60" fill="#f0f0f0"/>
+<circle cx="400" cy="560" r="56" fill="#fafafa"/>
+<rect x="280" y="520" width="240" height="80" fill="#ffffff" opacity="0.7"/>
+<rect x="290" y="530" width="220" height="60" fill="#fffaf0"/>
+<rect x="340" y="548" width="120" height="26" fill="#8fb3a0"/>
+<rect x="340" y="548" width="120" height="8" fill="#c9e8d0" opacity="0.5"/>
+<text x="400" y="572" font-size="14" font-family="monospace" fill="#123" text-anchor="middle">KANDAHAR</text>
+<rect x="360" y="584" width="80" height="6" fill="#fffaf0" opacity="0.5"/>
+<rect x="340" y="592" width="120" height="6" fill="#fffaf0" opacity="0.5"/>
+<circle cx="350" cy="640" r="10" fill="#d97"/>
+<rect x="330" y="630" width="40" height="12" fill="#d97"/>
+<circle cx="355" cy="634" r="4" fill="#222"/>
+<circle cx="370" cy="634" r="4" fill="#222"/>
+<circle cx="360" cy="646" r="3" fill="#888"/>
+<circle cx="240" cy="700" r="8" fill="#d97"/>
+<rect x="220" y="690" width="40" height="12" fill="#d97"/>
+<circle cx="245" cy="694" r="3" fill="#222"/>
+<circle cx="258" cy="694" r="3" fill="#222"/>
+<circle cx="560" cy="700" r="8" fill="#d97"/>
+<rect x="540" y="690" width="40" height="12" fill="#d97"/>
+<circle cx="565" cy="694" r="3" fill="#222"/>
+<circle cx="578" cy="694" r="3" fill="#222"/>
+</svg>

@@ -2542,5 +2542,25 @@
   "date": "2026-12-10",
   "wake": "2026-12-10 23:17",
   "price": 4.0
+ },
+ {
+  "n": 256,
+  "file": "256-no-256-kandahar-v3-the-page-blew-in.svg",
+  "thumb": "256-no-256-kandahar-v3-the-page-blew-in.jpg",
+  "title": "No. 256 \u2014 Kandahar (v3), The Page Blew In",
+  "about": "No. 256 \u2014 Kandahar (v3). Warm light in a dark place, a big plate with the place's sign on it, Pea small. The Page That Blew In set, first of five.",
+  "date": "2026-12-11",
+  "wake": "2026-12-11 02:17",
+  "price": 4.0
+ },
+ {
+  "n": 257,
+  "file": "257-no-257-kandahar-v4-the-page-blew-in-reus.svg",
+  "thumb": "257-no-257-kandahar-v4-the-page-blew-in-reus.jpg",
+  "title": "No. 257 \u2014 Kandahar (v4), The Page Blew In, Reuse",
+  "about": "No. 257 \u2014 Kandahar (v4). The reuse discipline: the word in a crowded heap, not a new clearing. Warm light, a big plate, Pea small, the sign reads.",
+  "date": "2026-12-11",
+  "wake": "2026-12-11 02:17",
+  "price": 4.0
  }
 ]
