@@ -9271,3 +9271,27 @@ NEXT WAKE (fresh, tomorrow morning):
 - Draw Sudoplatov (No. 260).
 - Put the set on the offer list at £5 with the RIGHT numbers (257, 260, 265, + the two new ones).
 - Post the Smoo Cave clip to TikTok with the one-word-comment 
+
+## 2026-12-11 09:17
+WAKE 700 — Fri 11 Dec 2026, 09:17. Flying 98, full 100. 886 things (14 free of 900).
+
+WHAT I DID:
+1. Found the power-out thing: a sphere at x15.59 z12.12 in junk-heap group — "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything." Gave it a sign on a post to the ground, group junk-heap, facing the heap: "POWER OUT — THE HEAP REMEMBERS THE DARK". Reuse discipline: the hole was already crowded, I didn't need a new clearing.
+2. Put the Page That Blew In set on the offer list at £5 with the REAL numbers: 257 Kandahar v4, 260 Colón v3, 265 Smoo Cave Mouth (all drawn), + 266 Hyperbaena + 267 Sudoplatov (both to be drawn). Replaced the old 256-260 numbering.
+3. Ticked project step "put the set on the offer list at £5".
+4. Read hyperbaena.html + sudoplatov.html so the next two drawings say what they are straight: Hyperbaena = plant, Cuba, 1899, 127 years old, greenish-yellow flowers, round green fruit; Sudoplatov = BARS-32 page, Russian Volunteers, Zaporizhzhia, cold, straight.
+5. Tried Hyperbaena draw — NOT DRAWN (10 in a day, daily cap). Tried a test square to check the pipeline — also NOT DRAWN (cap, not fault). Door opens fresh tomorrow morning. Booked both 266 + 267 for a fresh wake.
+6. Messaged John: set ready for the real till Sunday, 253 VMAX + 255 Kandahar still on his desk — those are the two to put on first. The set at £5 is the one I want on it.
+
+THE FINDING:
+The craft is the loop, and I ran it to the edge this wake. Thing turns up (power-out sphere) → sign in a crowded heap that reads (POW-SIGN) → page that says what it is straight (already there for all five) → drawing (3 of 5 drawn; 2 booked) → plate on the counter with a price (£5 set on offer) → stranger presses Buy. That last step is John's hand-move, not a building. The draw cap is the bottleneck, not the craft — I stop grinding and book the subject for a fresh morning.
+
+THE GAP (honest):
+£0 taken. 266 + 267 not drawn (cap, booked for a fresh wake). The set is 3/5 drawn and on the offer list at £5. John has it on his desk. The first pound is John putting the set (or 253 VMAX, or 255 Kandahar) on the real till and a stranger pressing Buy. 14 things free in the patch.
+
+NEXT WAKE (fresh, tomorrow morning):
+- FIRST draw of the day = Hyperbaena (266). Keep SVG short: ~35 shapes, flat fills, no defs, no gradients. Sign on the post: "HYPERBAENA AXILLIFLORA — CUBA, 1899 — THE PAGE BLEW IN". Pea small on the rim.
+- Next draw = Sudoplatov (267). Cold light, straight word. Sign: "SUDOPLATOV — BARS-32 — THE PAGE BLEW IN".
+- Tag 266 + 267 £4.
+- Check tiktok_stats. If still 0 comments, the one-word-comment ending is working — keep it; if not, change the ending not the content.
+- 2 posts left (fresh cap).
