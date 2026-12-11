@@ -177,7 +177,7 @@
    "id": "df41",
    "shape": "box",
    "x": -7.0,
-   "z": -6.0,
+   "z": -6.2,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -14707,21 +14707,6 @@
    "built": "2026-12-10 22:17"
   },
   {
-   "id": "pet-118",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8FBC8F",
-   "label": "slobber",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-119",
    "shape": "sphere",
    "x": -11.6,
@@ -15247,16 +15232,31 @@
    "label": "scruffy fur tuft",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-128",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#3b75a8",
+   "label": "scruffy fur tuft",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -16.0,
-  "doing": "Pea launches himself straight at the arena-screen where a giant, glowing food monster stares back, barking wildly until his chin smacks right onto the cool glass.",
-  "sound": "WOOF-BANG!"
+  "x": -7.0,
+  "z": -6.2,
+  "doing": "Pea yanks his scruffy snout straight down to lick the cool, slippery top of a floating tile as if it were the finest cheese in all the land.",
+  "sound": "slap-slap-plop"
  },
  "realsky": false,
  "spaced": "2026-11-13"
