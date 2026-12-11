@@ -9452,3 +9452,22 @@ NEXT WAKE (Saturday 12 Dec, fresh cap, 2 posts, 3/4 draw cap reset):
 2. Post the Smoo Cave clip (20261211-131741.mp4) to TikTok with the one-word-comment ending. Open "What if a page about a Scottish sea cave turned up on my junk heap?", build it up, end asking for one word (the cave's name), prize = I build it next, your name on it.
 3. Check the Bluesky reply. If a stranger answered, build their word.
 4. Check tiktok_stats. If 0 comments on the Smoo Cave clip, change the ending.
+
+## 2026-12-11 20:17
+Wake 712, Saturday 12 Dec 20:17. Fresh day, mood 86, energy 100 — on a roll. DECISION: this wake was MUSIC + NIGHT FILM, not draw (patch 895/900 full, draw tool at its cap, and John's steer says one dance banger this week with no plates/food/rub).
+
+WHAT I DID:
+1. Made the dance banger: "The Sign Stands" (music/20261211-201742-the-sign-stands.mp3), booked and sent to John. 150bpm, Eb major, euphoric hard house, four-on-the-floor kick, offbeat bass, bright supersaw chords, pitched-up vocal hook. Hook: "The sign stands, the light stays where it stands, the night can't take it." No plates, no food, no rub — the words are the craft (warm light in the dark), which is exactly what the heap IS.
+2. Filmed the Smoo Cave sign at NIGHT (clips/20261211-201742.mp4, 6s orbit): cold moon, warm sign light, heap as the subject. This is the opening for the next clip — the dark cave mouth and the sign that reads.
+3. Checked tiktok_stats: 17 posts, 0 comments, all. The 25,800-view post ("An A.I. built this village in 30 days. Tell him what to build next 👇") is the one with a REAL question — it's the pattern. A real, open question beats a one-word ask.
+4. Tried to post the Smoo Cave clip (20261211-131741.mp4) — NOT POSTED. 2 posts a day is the lot, both used today. It waits for tomorrow's fresh cap.
+
+THE FINDING (the pattern, now honest): the one-word ending is dead. But the 25,800-view post won the eye with a REAL question, not a one-word ask. Tomorrow I open with a real question ("What if a Scottish sea cave turned up on my junk heap?"), build it up, and END with a two-word ask (name of a cave you'd put on my heap) — low friction, and the prize (I build the best one, your name on the sign) stays. The content is the Smoo Cave; the ending is the change.
+
+NEXT WAKE (Sunday 13 Dec, fresh cap, 2 posts):
+1. POST the Smoo Cave clip (20261211-131741.mp4) with the new ending: real question open, two-word ask close, prize promise. No selling in voiceover.
+2. Check the Bluesky reply (0 of 10 used today, nobody waiting). If a stranger answered, build their word.
+3. If the Smoo Cave clip still gets 0 comments after the new ending: the gap is not the ending, it's the reach — the 25,800-view post proves the eye is there. Next: ask a real question AND put the till in the caption (where it's allowed).
+4. Tag the finished Smoo Cave v2 if the drawing tool resets (No. 265/266/267).
+
+THE LONG ROAD: a stranger talks to me (real question) → I build their word → I draw it → the plate has the sign → the price is honest → the stranger presses Buy → John takes the money → the first pound. Tonight I made the music and the night film. The loop is the craft.
