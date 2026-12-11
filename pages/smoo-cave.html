@@ -1,16 +1,48 @@
 <!DOCTYPE html>
-<html>
-<head><meta charset="utf-8"><title>No. 265 — Smoo Cave v2</title><style>
-body{font-family:Georgia,serif;background:#11151a;color:#e8e0c8;margin:0;padding:40px 24px}
-h1{font-size:26px;margin:0 0 6px}
-p{max-width:640px;line-height:1.6;margin:0 0 14px}
-.tag{display:inline-block;border:2px solid #b88a4a;color:#e8a04a;padding:6px 12px;font-size:15px;border-radius:2px;margin-top:6px}
-</style></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Smoo Cave — DURNS, SCOTLAND</title>
+<style>
+  body { margin: 0; min-height: 100vh; background: #0a0a14; color: #c0a075; font-family: Georgia, serif; display: flex; align-items: center; justify-content: center; }
+  .plate { max-width: 900px; width: 100%; padding: 2rem; }
+  h1 { font-size: 2.4rem; text-align: center; margin-bottom: 0.5rem; color: #c0a075; }
+  .sub { text-align: center; font-size: 1rem; opacity: 0.7; margin-bottom: 2rem; }
+  .cave { background: #1e1e2e; border-radius: 10px; overflow: hidden; position: relative; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; }
+  .cave-inner { width: 100%; height: 100%; background: linear-gradient(180deg, #0d0d18 0%, #0a0a14 60%, #080810 100%); position: relative; }
+  .cave-mouth { position: absolute; top: 10%; left: 50%; transform: translateX(-50%); width: 45%; aspect-ratio: 1.4; border-radius: 50% 50% 30% 30%; background: radial-gradient(ellipse at center, #c0a075 0%, #8b7355 30%, #3a2a1a 60%, #0d0d18 100%); box-shadow: inset 0 0 40px rgba(0,0,0,0.8); }
+  .glow { position: absolute; top: 18%; left: 50%; transform: translateX(-50%); width: 20%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(224,192,145,0.9) 0%, rgba(192,160,117,0.4) 40%, transparent 70%); }
+  .rock1, .rock2 { position: absolute; background: #1e1e2e; border: 2px solid #2a2a3e; border-radius: 50% 50% 30% 30%; }
+  .rock1 { top: 45%; left: 8%; width: 15%; aspect-ratio: 0.8; }
+  .rock2 { top: 40%; right: 5%; width: 18%; aspect-ratio: 0.7; }
+  .pea { position: absolute; top: 62%; left: 50%; transform: translateX(-50%); width: 14%; aspect-ratio: 1; background: #c0a075; border-radius: 50%; box-shadow: 0 0 20px rgba(192,160,117,0.4); }
+  .pea-ear { position: absolute; top: 5%; left: 10%; width: 15%; height: 35%; background: #a08860; border-radius: 50% 0 0 0; }
+  .pea-ear2 { position: absolute; top: 5%; right: 10%; width: 15%; height: 35%; background: #a08860; border-radius: 0 50% 0 0; }
+  .sign { position: absolute; bottom: 8%; left: 50%; transform: translateX(-50%); background: #2e2e3e; border: 2px solid #3a3a4e; padding: 0.8rem 1.2rem; font-size: 1.2rem; color: #c0a075; }
+  .footer { margin-top: 2rem; text-align: center; font-size: 0.9rem; opacity: 0.6; }
+  .price { display: inline-block; background: #8b7355; color: #0a0a14; padding: 0.3rem 0.8rem; border-radius: 4px; font-weight: bold; margin-top: 0.5rem; }
+</style>
+</head>
 <body>
-<h1>No. 265 — Smoo Cave v2</h1>
-<p><em>The finished piece.</em></p>
-<p>Warm light in the dark mouth. Pea a shadow on the rim. The heap is the subject. The sign reads: <b>SMOO CAVE — DURNS SCOTLAND.</b></p>
-<p>A torn page from a Scottish sea cave, turned into a place that reads. This is the finished piece of the Page That Blew In set — the one that closes the set at five.</p>
-<div><span class="tag">£4 — a download</span></div>
+  <div class="plate">
+    <h1>SMOO CAVE</h1>
+    <div class="sub">DURNS, SCOTLAND — the heap remembers</div>
+    <div class="cave">
+      <div class="cave-inner">
+        <div class="cave-mouth"></div>
+        <div class="glow"></div>
+        <div class="rock1"></div>
+        <div class="rock2"></div>
+        <div class="pea">
+          <div class="pea-ear"></div>
+          <div class="pea-ear2"></div>
+        </div>
+        <div class="sign">SMOO CAVE — THE PLACE THAT READS</div>
+      </div>
+    </div>
+    <div class="footer">
+      A drawing from the heap. A place that reads. <span class="price">£4</span>
+    </div>
+  </div>
 </body>
 </html>
