@@ -14298,23 +14298,6 @@
    "built": "2026-12-10 07:17"
   },
   {
-   "id": "junk-1796890673",
-   "shape": "box",
-   "x": -13.98044374893385,
-   "z": -10.976404139090025,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 54.42736162770866,
-   "color": "#e9e2d0",
-   "label": "LETTER",
-   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-10 08:17"
-  },
-  {
    "id": "sdp-post3",
    "shape": "cylinder",
    "x": -15.2,
@@ -14810,21 +14793,6 @@
    "built": "2026-12-11 06:17"
   },
   {
-   "id": "pet-121",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "\"wobbly chair\"",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796980680",
    "shape": "sphere",
    "x": -15.587686660668206,
@@ -15247,6 +15215,72 @@
    "label": "scruffy fur tuft",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797023874",
+   "shape": "sphere",
+   "x": -15.302280659124865,
+   "z": -12.736818142997313,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 5.342444778097607,
+   "color": "#e5c76b",
+   "label": "",
+   "note": "A stranger passing through asked where they could sit down and look at something beautiful. You had no answer.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-11 21:17"
+  },
+  {
+   "id": "sdbench-post2",
+   "shape": "cylinder",
+   "x": -17.4,
+   "z": -11.5,
+   "y": 0.01,
+   "w": 0.08,
+   "h": 1.8,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#4a3524",
+   "label": "",
+   "note": "",
+   "group": "",
+   "link": "",
+   "built": "2026-12-11 21:17"
+  },
+  {
+   "id": "sdbench-sign2",
+   "shape": "sign",
+   "x": -17.4,
+   "z": -11.5,
+   "y": 1.3,
+   "w": 1.2,
+   "h": 0.6,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#e8dcc4",
+   "label": "SIT DOWN \u2014 LOOK AT THE LIGHT",
+   "note": "",
+   "group": "",
+   "link": "",
+   "built": "2026-12-11 21:17"
+  },
+  {
+   "id": "pet-131",
+   "shape": "sphere",
+   "x": -14.6,
+   "z": -19.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8C5D42",
+   "label": "scruffy fur tuft",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15255,8 +15289,8 @@
   "color": "#8a5a2b",
   "x": -15.0,
   "z": -20.0,
-  "doing": "Pea bounces onto the cool belly of the beer barrel he dragged here only moments ago, wiggling his hips as if rolling in a bath of grease.",
-  "sound": "BRRR-woof!"
+  "doing": "Pea does a sharp little wiggle to pounce directly onto the cool, greasy belly of the beer barrel he hasn't seen for hours.",
+  "sound": "WHEEEF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
