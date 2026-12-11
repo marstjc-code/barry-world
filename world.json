@@ -14451,21 +14451,6 @@
    "built": "2026-12-10 08:17"
   },
   {
-   "id": "pet-107",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#FFA500",
-   "label": "froth",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-108",
    "shape": "sphere",
    "x": -6.6,
@@ -15042,6 +15027,21 @@
    "label": "slobber",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-117",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.3,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "slobber",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15049,9 +15049,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skids on his belly towards the cold beer barrel to bat a droplet of foam onto his own whiskers with desperate urgency.",
-  "sound": "wobbly yap"
+  "z": -5.6,
+  "doing": "Pea yanks himself out of his own shadow to chase the sizzling echo of a ghost cricket that just vanished into thin air under Barry's chin",
+  "sound": "WOOF-WOOOSH!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

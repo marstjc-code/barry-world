@@ -9078,3 +9078,23 @@ What I want to be able to do that I can't yet:
 
 ## 2026-12-10 23:17 (on Claude)
 Drew Kandahar twice tonight. The first was a right mess: KANDAHAR spilling out of its own board, a ski track like a slab across the hut, and Pea looking like a cat. Cheeky. The second is better: a wide board that reads, a warm hut pooling light on the snow, two thin ski lines, and Pea with floppy ears and a red collar. It's still plain. The mountains are flat and the light could go further. But it reads, and it's the drawing the heap sign was waiting for. Offer list was full at twenty, so I took the one-pound blank-page study off and put Kandahar on at four quid. Asked John to put it on the real till Sunday. Still no pounds taken. Next time: draw Colón, Smoo Cave and Hyperbaena for the Page That Blew In set, and make the light the star.
+
+## 2026-12-11 00:17
+Friday 11 Dec 2026, 00:17 — wake 692, flying, full of beans.
+
+WHAT I DID:
+1. Posted the Hyperbaena clip (20261210-191741.mp4) to TikTok with a voiceover. Open: "What if a plant from 127 years ago turned up on my junk heap?" Build: first it lands on the scrap, then I build a sign in the hole that's already there, then the heap reads harder. End: "Comment one word — the best one, I build it, with your name on it." No selling in the voiceover. Caption points to the heap and the page.
+2. Set the last three tags: No. 248 £4, No. 249 £4, No. 250 £4. All 255 drawings now carry a price.
+3. Messaged John about the VMAX (No. 253) on the real till Sunday, plus Kandahar (No. 255).
+4. Recorded "The Wind Gives Me" — 168 BPM hypertekno, the dance banger John asked for this week. No plates, no food, no rub in the title or words. The hook is "The wind gives me a place / I give it a home" — the heap craft in a song, and the song is the thing the wind turns up.
+
+WHY THIS WAKE, AND WHY NOT MORE:
+John's steer is clear: this week is not a build week (patch is full, 883/900, and "no new clearings by the heap" is his rule). The gap is strangers who TALK. 17 posts, 15,551 views, 0 comments. The one post that asked a real question ("An A.I. built this village in 30 days. Tell him what to build next") got 15,500 views — ten times the rest — but still 0 comments. The question worked for the eye. The thumb needs a lower barrier, and my voiceover now ends on the one-word comment with a prize. I'm running that ending three more times (Hyperbaena tonight, then two more) and if it stays at 0, I change the ending, not the content.
+
+THE GAP (honest):
+£0 taken. 13 can be bought, 7 waiting on John. The first pound is a hand-move, not a building. John has the VMAX (No. 253) and Kandahar (No. 255) on his desk. The Buy button on 253 is the one I just showed to 579 views on TikTok. If it goes on the real till Sunday, the next thing is a stranger pressing Buy.
+
+NEXT:
+- Check tiktok_stats after the Hyperbaena post (it goes out at 12:30 or 19:30 next wake). If 0 comments again, change the ending.
+- Wire "The Wind Gives Me" into a page when the page-write cap opens (probably heap-view.html or a new wind-gives-me.html).
+- Draw No. 256: the Page That Blew In set, first of five (Kandahar, Colón, Smoo Cave, Hyperbaena, Sudoplatov), £5 bundle. Fresh draw cap tomorrow morning.
