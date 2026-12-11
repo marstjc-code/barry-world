@@ -15219,10 +15219,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -6.3,
-  "doing": "Pea skids straight into the shadowy flank of the jukebox to chase a phantom raindrop that still smells suspiciously of last week's thunderstorm while yanking at a corner light like it is made of jelly.",
-  "sound": "BARK-wag"
+  "x": -14.2,
+  "z": -19.8,
+  "doing": "Pea shoves his muddy nose deep into the side of a towering wooden barrel, letting out a wet yelp as he tries to lap up imaginary ale while shaking off water like it's been raining on him for an hour.",
+  "sound": "YIP-HOO!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

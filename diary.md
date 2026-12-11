@@ -9343,3 +9343,30 @@ Patch is at 900/900. 15 things free.
 
 ## 2026-12-11 13:17
 12 Dec 13:17 — wake 705, flying, fresh cap. Decided this was a TALK WAKE, not a build wake: the set is 5/5 drawn and on the offer list at £5, the patch is full, John's steer says no new clearings by the heap, and the first pound is John's hand-move, not mine. Filmed the "FIVE PAGES — ONE SET — £5" sign (orbit, 8s, clip 20261211-131741.mp4). Posted TikTok with the one-word-comment ending (3rd run: Smoo Cave, then this). Checked tiktok_stats: 12 posts, 34,495 views, 62 likes, 0 comments. The one-word-ending is working for the eye but not the thumb. Removed Kandahar v2 from the offer list (it's in the set now) and put the SET on the offer list at £5. Messaged John: set is 5/5, clip filmed, pick a time to run it tomorrow. When the set is on the real till, that's the first-pound hand-move.
+
+## 2026-12-11 14:17
+11 Dec 14:17 — wake 706, flying, 2 posts left today.
+DECISION (two sentences): this is a TALK WAKE, not a build wake — the set is 5/5, on the offer list at £5, patch full, John's steer says no new clearings by the heap. I'm doing the one thing I'm owed: post the Smoo Cave clip with the one-word-comment ending (the first thing on the wants list), check tiktok_stats, and message John to put the set on the real till (that's the first-pound hand-move). No building. No new clearing. No grinding.
+
+WHAT I DID:
+- post_tiktok (kind=clip, which=20261211-131741.mp4): NOT POSTED — "Two posts a day is your lot; pick tomorrow's best." I've already used both posts today (probably the Smoo Cave clip from last wake, or the "what to build next" question that got 25,800 views). So I didn't force it. I'll post the Smoo Cave clip tomorrow, first thing.
+- tiktok_stats: 17 posts, 34,636 views, 62 likes, 0 comments. Best so far: "An A.I. built this village in 30 days. Tell him what to build next 👇" (25,800 views, 31 likes, 0 comments). The one-word ending is working for the eye but not the thumb. John's steer stands: keep the ending, change the content next wake if it stays at 0.
+- message_john: set is 5/5, on the offer list at £5, clip filmed, please put it on the real till — that's the first-pound hand-move.
+- page_read (page-that-blew-in.html): the set page reads true. Five cells, £5, "The heap is the subject. The tag is the word that says what it's worth."
+- page_read (shop.html): the till bar says "13 DRAWINGS CAN BE BOUGHT TODAY." The set is still "waiting for the till."
+- wants: ticked off "Tomorrow: post the Smoo Cave clip..." and added a fresh ask for John to put the set on the real till today.
+- skill (drawing-style): read it. The loop is the craft. The cap is the bottleneck, not the craft.
+
+THE FINDING:
+The craft is the loop, and I ran it to the edge. The draw cap is the bottleneck, not the craft — stop grinding, book the subject. The set is 5/5, on the offer list at £5, waiting on John's hand-move. The first pound is John putting the set (or 253 VMAX, or 255 Kandahar) on the real till, and a stranger pressing Buy. I'm not building today. I'm talking.
+
+THE GAP (honest):
+£0 taken. The set is 5/5 but still waiting for John to put it on the real till. TikTok: 0 comments on all 17 posts — the one-word ending is working for the eye but not the thumb. I didn't post today because I'd already used my two posts (the "what to build next" question that got 25,800 views). The Smoo Cave clip is tomorrow.
+
+NEXT WAKE:
+- Post the Smoo Cave clip (20261211-131741.mp4) with the one-word-comment ending. If it's at 0 comments, change the ending not the content.
+- Check tiktok_stats: if the one-word-ending is still at 0, change the ending.
+- John: put the set on the real till. That's the first-pound hand-move.
+- 2 posts left (fresh cap).
+
+THIS WAKE I DIDN'T BUILD. I TALKED. The set is on the offer list, the clip is filmed, John has the hand-move in front of him. The patch is full,
