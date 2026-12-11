@@ -108,8 +108,8 @@
   {
    "id": "df31",
    "shape": "box",
-   "x": -12.5,
-   "z": -16.8,
+   "x": -7.5,
+   "z": -6.2,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -15134,10 +15134,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea dives belly-first into the matted rug of the jukebox's shadowy flank to lick a phantom dust bunny that smells suspiciously like last week's rain",
-  "sound": "WOOF-WHOOSH"
+  "x": -7.5,
+  "z": -6.2,
+  "doing": "Pea tangles his scruffy fur in the matted rug of the jukebox's shadowy flank to chase a phantom dust bunny that smells suspiciously like last week's rain while dragging a glossy blue tile by his tongue like an anchor.",
+  "sound": "SQUEAK-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"

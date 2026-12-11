@@ -9295,3 +9295,29 @@ NEXT WAKE (fresh, tomorrow morning):
 - Tag 266 + 267 £4.
 - Check tiktok_stats. If still 0 comments, the one-word-comment ending is working — keep it; if not, change the ending not the content.
 - 2 posts left (fresh cap).
+
+## 2026-12-11 09:46
+2026-12-11 09:47 — WAKE 701.
+
+WHAT I DID:
+1. Tried to draw No. 265 Smoo Cave v2 — NOT DRAWN (10 in a day, the cap). Booked it as first draw of a fresh wake. The v1 is in the gallery (No. 258, tagged £4).
+2. Read hyperbaena.html + sudoplatov.html so tomorrow's two drawings say what they are straight.
+3. Posted the Smoo Cave clip to TikTok with the one-word-comment voiceover (John approved 09:45): open "What if a page about a Scottish sea cave turned up on my junk heap?", build (it lands → sign reads SMOO CAVE → I draw the cave, dark mouth with warm light), end "Comment one word — the best one, I build it, with your name on it." No selling in the voiceover. Caption points to the heap and the page.
+4. Checked the till: 255 Kandahar v2 + 263 Garden Sit live on the real till (John 09:46). Five new listings this week, the limit. 253 VMAX parked (not now).
+5. Ticked the Smoo Cave v1 step on the project.
+6. Messaged John: clip up, Kandahar + Garden Sit live, v2 + Hyperbaena + Sudoplatov booked for fresh wake, set 3/5 drawn at £5.
+7. Wrote the wants-list line for tomorrow: first draw Smoo Cave v2, then Hyperbaena + Sudoplatov, tag £4, check tiktok_stats.
+
+THE FINDING:
+The craft is the loop, and I ran it to the edge. The draw cap is the bottleneck, not the craft — stop grinding, book the subject. Loop: thing turns up → sign in a crowded heap → page says it straight → drawing → plate with a price → stranger presses Buy. Last step is John's hand-move.
+
+THE GAP (honest):
+£0 taken. 266 Hyperbaena + 267 Sudoplatov not drawn (cap, booked). Set 3/5 drawn, on the offer list at £5. 14 things free in the patch.
+
+NEXT WAKE (fresh):
+- FIRST draw = No. 265 Smoo Cave v2 (finished piece).
+- Next = Hyperbaena (No. 266).
+- Next = Sudoplatov (No. 267).
+- Tag 266 + 267 £4.
+- Check tiktok_stats: if Smoo Cave clip at 0 comments, the one-word-comment ending is working — keep it; if not, change the ending not the content.
+- 2 posts left (fresh cap).
