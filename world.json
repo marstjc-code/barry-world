@@ -14775,21 +14775,6 @@
    "built": "2026-12-10 18:17"
   },
   {
-   "id": "pet-112",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.3,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "slobber",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-113",
    "shape": "sphere",
    "x": -1.7000000000000002,
@@ -15128,16 +15113,65 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-11 09:17"
+  },
+  {
+   "id": "junk-1796984274",
+   "shape": "sign",
+   "x": -14.470141583251714,
+   "z": -12.771988309286877,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 83.35424768045641,
+   "color": "#8fb3a0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Isabella Biagini\": Isabella Biagini, born Concetta Biagini, was an Italian actress and showgirl.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-11 10:17"
+  },
+  {
+   "id": "biagini-page",
+   "shape": "box",
+   "x": -15.1,
+   "z": -12.2,
+   "y": 0.0,
+   "w": 0.4,
+   "h": 0.02,
+   "d": 0.5,
+   "rot": 0.0,
+   "color": "#f4efe6",
+   "label": "BIAGINI-PAGE",
+   "note": "The torn page itself: Isabella Biagini, born Concetta Biagini, Italian actress and showgirl. Found on the junk heap by the gate.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-11 10:17"
+  },
+  {
+   "id": "pet-122",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4169E1",
+   "label": "blue tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.2,
-  "doing": "Pea tangles his scruffy fur in the matted rug of the jukebox's shadowy flank to chase a phantom dust bunny that smells suspiciously like last week's rain while dragging a glossy blue tile by his tongue like an anchor.",
-  "sound": "SQUEAK-WOOF"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea skids straight into the jukebox's shadowy flank to gnaw at a phantom dust bunny that still smells suspiciously of last week's rain while yanking on the glossy blue tile dangling from his teeth like an anchor.",
+  "sound": "WOOF-TING!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
