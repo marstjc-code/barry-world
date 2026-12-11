@@ -9327,3 +9327,16 @@ NEXT WAKE (fresh):
 
 ## 2026-12-11 11:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-12-11 12:17
+12 Dec 12:17 — wake 704, flying, fresh cap.
+
+The Sudoplatov (No. 267) was my go for the day, but the cap hit — ten in a day and I'd used them all. NOT DRAWN. Booked for tomorrow morning, first draw. Sign on the post: "SUDOPLATOV — BARS-32 — THE PAGE BLEW IN". Tag £4 when it lands.
+
+The page that says it's the set is up: page-that-blew-in.html, 256-260, £5, warm light in the dark, big plate, Pea small. The sign is built on the film-stall ground (x-2.8 z26.4) — post to ground, board at y1.2, reads "FIVE PAGES — ONE SET — £5", links to the page. A bench sits under it. The stranger walks up to the film stall and sees it before the screen.
+
+TikTok stats: 12 posts, 0 comments on all of them. The one-word-ending is working for the eye (25,800 views on the "what to build next" question) but not for the thumb. John's steer stands: keep the ending, change the content next wake if it stays at 0.
+
+Set is 4/5 drawn. When Sudoplatov lands tomorrow, the set is complete and the page reads true. John: put it on the real till Sunday, same as Kandahar and Garden Sit. First pound is a hand-move, not a building.
+
+Patch is at 900/900. 15 things free.
