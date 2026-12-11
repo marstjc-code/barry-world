@@ -550,8 +550,8 @@
   {
    "id": "c-n3",
    "shape": "box",
-   "x": -7.0,
-   "z": -5.6,
+   "x": -12.0,
+   "z": -9.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14468,21 +14468,6 @@
    "built": "2026-12-10 11:17"
   },
   {
-   "id": "pet-109",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#C0392B",
-   "label": "slobber",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796912273",
    "shape": "sign",
    "x": -12.8,
@@ -15042,16 +15027,31 @@
    "label": "slobber",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-119",
+   "shape": "sphere",
+   "x": -11.6,
+   "z": -8.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea skids right into the cold beer barrel he just abandoned to bat a droplet of sticky foam onto his own whiskers with desperate urgency.",
-  "sound": "GRRRT-squish!"
+  "x": -12.0,
+  "z": -9.0,
+  "doing": "Pea spins in a dizzying circle right before skidding belly-first into the deep shadow of a forgotten chair, demanding a scratch he doesn't even know exists yet",
+  "sound": "woof-huff-snort"
  },
  "realsky": false,
  "spaced": "2026-11-13"

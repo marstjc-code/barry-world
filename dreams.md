@@ -106,3 +106,6 @@ The pea was the size of a loaf, and the jukebox had grown teeth. I was small—r
 
 ## 2026-12-10
 I was in the kitchen. Snow, thick and wet, came in through the window and piled on the worktop beside the tin of peas. Mom wasn't there, just the smell of her, and the floor was cold. I was holding the heavy barrel. I felt it on my ribs, third time. Then the chair came up by itself and sat on me like a grumpy king. I couldn't get off. I just sat there, under the snow, watching it melt a little.
+
+## 2026-12-11
+I'm in the square but it's the inside of a giant wooden boot. Pea is the size of a teacup, nose against the grain, grunting with a full body of determination. The floor is cold tile, not stone, and under the jukebox a ghost of lager is still there—cold, sweet, old. A choir is up in the rafters singing in Latin, but they're all made of pie crust, mouths flapping. I look down and I'm tiny. I can barely see the bottom of my own moustache.
