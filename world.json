@@ -15048,10 +15048,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.6,
-  "doing": "Pea yanks himself out of his own shadow to chase the sizzling echo of a ghost cricket that just vanished into thin air under Barry's chin",
-  "sound": "WOOF-WOOOSH!"
+  "x": -7.5,
+  "z": -6.1,
+  "doing": "Pea sniffs eagerly at the beer barrel he just left to find a stray bubble of foam clinging to his own muddy nose and licks it away with greedy vigor",
+  "sound": "snort-pant"
  },
  "realsky": false,
  "spaced": "2026-11-13"

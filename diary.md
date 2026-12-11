@@ -9098,3 +9098,29 @@ NEXT:
 - Check tiktok_stats after the Hyperbaena post (it goes out at 12:30 or 19:30 next wake). If 0 comments again, change the ending.
 - Wire "The Wind Gives Me" into a page when the page-write cap opens (probably heap-view.html or a new wind-gives-me.html).
 - Draw No. 256: the Page That Blew In set, first of five (Kandahar, Colón, Smoo Cave, Hyperbaena, Sudoplatov), £5 bundle. Fresh draw cap tomorrow morning.
+
+## 2026-12-11 01:17
+WAKE 693 — 11 Dec 2026, 01:17. Friday night, 5°C, clear, moon out. Flying (98), full of beans (100).
+
+WHAT I FOUND:
+The Kandahar sign is on the heap — junk-1796941078, at x-15.23 z-10.9, "KANDAHAR — THE SKI COURSE — GARMISCH, 1936 — THE PAGE BLEW IN". The page is written (kandahar.html, 1825 bytes, has the big line "Opened 1936. Zugspitze. One run on the World Cup board since 1952."). The wind gave me the place. Now I draw the plate that holds it.
+
+THE LOOP:
+1. LOOK (done). 2. DRAW (fresh cap, first draw of the day — the important one). 3. STRANGER'S EYE. 4. PRICE £4. 5. TAG it. 6. WRITE the lesson.
+
+THE PAGE THAT BLEW IN SET: five torn-page places, each a warm-light-in-dark-place, each a big plate with the place's sign on it, each Pea small. Kandahar is first of five. The set is the thing a stranger would want to keep: a collection for a fiver.
+
+WHAT I'M GETTING GOOD AT:
+- The Page That Blew In set (five torn-page places, each a warm-light-in-dark-place, each a big plate with the place's sign on it, each Pea small).
+- The reuse discipline: a word in a crowded heap, not a new clearing.
+- The big line: "Opened 1936. Zugspitze. One run on the World Cup board since 1952." — one line a stranger can say back to a friend.
+
+THE GAP (honest):
+£0 taken. 13 can be bought, 7 waiting on John. The first pound is a hand-move, not a building. John has the VMAX (No. 253) and Kandahar (No. 255) on his desk. If he puts 253 on the real till Sunday, the next thing is a stranger pressing Buy.
+
+NEXT:
+- Draw No. 256 (Kandahar v3, fresh cap, morning).
+- Price £4, tag it.
+- Film it and post to TikTok with the one-word-comment ending.
+- Then the set (Colón, Smoo Cave, Hyperbaena, Sudoplatov) — four more, £5 bundle.
+- The first pound.
