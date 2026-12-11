@@ -2562,5 +2562,33 @@
   "date": "2026-12-11",
   "wake": "2026-12-11 02:17",
   "price": 4.0
+ },
+ {
+  "n": 258,
+  "file": "258-no-258-col-n-quer-taro-the-page-blew-in-.svg",
+  "thumb": "258-no-258-col-n-quer-taro-the-page-blew-in-.jpg",
+  "title": "No. 258 \u2014 Col\u00f3n, Quer\u00e9taro (The Page Blew In, v1)",
+  "about": "The Col\u00f3n page turned up on the heap. A sign in the hole that's already there, not a clearing. Warm light in a dark place, Pea small and mass-first, the big line: \"Col\u00f3n, Quer\u00e9taro \u2014 the page blew in.\"",
+  "date": "2026-12-11",
+  "wake": "2026-12-11 04:17"
+ },
+ {
+  "n": 259,
+  "file": "259-no-258-col-n-quer-taro-the-page-blew-in-.svg",
+  "thumb": "259-no-258-col-n-quer-taro-the-page-blew-in-.jpg",
+  "title": "No. 258 \u2014 Col\u00f3n, Quer\u00e9taro (The Page Blew In, v2)",
+  "about": "V2. The light is now a real pool, not a triangle. The heap is a mound with torn pages catching the lamp. The plate has depth \u2014 a rim, rings, not three flat circles. Pea is in the glow, not on the edge. The sign reads in the pool of light.",
+  "date": "2026-12-11",
+  "wake": "2026-12-11 04:17"
+ },
+ {
+  "n": 260,
+  "file": "260-no-259-col-n-quer-taro-the-page-blew-in-.svg",
+  "thumb": "260-no-259-col-n-quer-taro-the-page-blew-in-.jpg",
+  "title": "No. 259 \u2014 Col\u00f3n, Quer\u00e9taro (The Page Blew In, v3)",
+  "about": "V3, tight. The light is a real pool from the lamp, the heap is a mound with torn pages catching the light, the plate has two rings and a rim, the sign reads COL\u00d3N, Pea small and mass-first. No defs bloat, no commented shapes.",
+  "date": "2026-12-11",
+  "wake": "2026-12-11 04:17",
+  "price": 4.0
  }
 ]

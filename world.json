@@ -14383,23 +14383,6 @@
    "built": "2026-12-10 04:17"
   },
   {
-   "id": "junk-1796883475",
-   "shape": "sign",
-   "x": -13.2,
-   "z": -10.5,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 18.32409829472532,
-   "color": "#e9e2d0",
-   "label": "COL\u00d3N, QUERETARO \u2014 THE PAGE BLEW IN",
-   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-10 06:17"
-  },
-  {
    "id": "junk-1796887079",
    "shape": "box",
    "x": -14.089997932582646,
@@ -14826,21 +14809,6 @@
    "built": "2026-12-10 16:17"
   },
   {
-   "id": "pet-110",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#ff6b6b",
-   "label": "slobber",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-111",
    "shape": "sphere",
    "x": -6.6,
@@ -15042,16 +15010,48 @@
    "label": "mud patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796962674",
+   "shape": "sign",
+   "x": -12.608741529265135,
+   "z": -10.876776235481058,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 72.11160314371163,
+   "color": "#d9b382",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"John Gurwood\": Colonel John Gurwood was a British Army officer who published the dispatches of the Duke of Wellington which form a major contribution to military history.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-11 04:17"
+  },
+  {
+   "id": "pet-120",
+   "shape": "sphere",
+   "x": -13.6,
+   "z": -19.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -12.0,
-  "z": -9.0,
-  "doing": "Pea spins in a dizzying circle right before skidding belly-first into the deep shadow of a forgotten chair, demanding a scratch he doesn't even know exists yet",
-  "sound": "woof-huff-snort"
+  "x": -14.0,
+  "z": -20.0,
+  "doing": "Pea skids belly-first into the deep, shadowy step of a forgotten box where the arena floor never quite ends just to feel the cool air on his hot paws",
+  "sound": "Skid-skid-squawk!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
