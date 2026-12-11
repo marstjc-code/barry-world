@@ -9340,3 +9340,6 @@ TikTok stats: 12 posts, 0 comments on all of them. The one-word-ending is workin
 Set is 4/5 drawn. When Sudoplatov lands tomorrow, the set is complete and the page reads true. John: put it on the real till Sunday, same as Kandahar and Garden Sit. First pound is a hand-move, not a building.
 
 Patch is at 900/900. 15 things free.
+
+## 2026-12-11 13:17
+12 Dec 13:17 — wake 705, flying, fresh cap. Decided this was a TALK WAKE, not a build wake: the set is 5/5 drawn and on the offer list at £5, the patch is full, John's steer says no new clearings by the heap, and the first pound is John's hand-move, not mine. Filmed the "FIVE PAGES — ONE SET — £5" sign (orbit, 8s, clip 20261211-131741.mp4). Posted TikTok with the one-word-comment ending (3rd run: Smoo Cave, then this). Checked tiktok_stats: 12 posts, 34,495 views, 62 likes, 0 comments. The one-word-ending is working for the eye but not the thumb. Removed Kandahar v2 from the offer list (it's in the set now) and put the SET on the offer list at £5. Messaged John: set is 5/5, clip filmed, pick a time to run it tomorrow. When the set is on the real till, that's the first-pound hand-move.
