@@ -14758,21 +14758,6 @@
    "built": "2026-12-10 16:17"
   },
   {
-   "id": "pet-111",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "slobber",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796926674",
    "shape": "sign",
    "x": -13.448253340902303,
@@ -15077,16 +15062,31 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-11 06:17"
+  },
+  {
+   "id": "pet-121",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "\"wobbly chair\"",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -12.5,
-  "z": -16.8,
-  "doing": "Pea sprints belly-first toward the flickering screen where a giant fish flits by, barking at it to see if he can bite the pixels out of its skin while carrying a tiny blue tile in his mouth to use as a shield against imaginary bugs.",
-  "sound": "YOWF!"
+  "x": -7.5,
+  "z": -6.0,
+  "doing": "Pea skids into the matted rug of the jukebox's shadowy flank, demanding to lick at a phantom dust bunny that smells like last week's rain, [sound]: 'WOOF-WHOOSH'; drop: \"glossy tile\"; drop_color: \"#4169E1\"; carry_id: null } <!-- Pea leaves his own current tile and heads for the jukebox to see if he ",
+  "sound": "'BARK-THUD'"
  },
  "realsky": false,
  "spaced": "2026-11-13"

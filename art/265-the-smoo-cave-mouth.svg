@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="pool" cx="50%" cy="68%" r="75%">
+      <stop offset="0%" stop-color="#e8c171" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#7a5a26" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0b1118" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="60%" cy="38%" r="50%">
+      <stop offset="0%" stop-color="#dfe8f0"/>
+      <stop offset="70%" stop-color="#8fa3b8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0a1220" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c3440"/>
+      <stop offset="100%" stop-color="#0c0f14"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4efe6"/>
+      <stop offset="100%" stop-color="#8a8276"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#0a0e14"/>
+  <radialGradient id="moon2" cx="60%" cy="38%" r="50%"><stop offset="0%" stop-color="#dfe8f0"/><stop offset="100%" stop-color="#0a1220"/></radialGradient>
+  <circle cx="480" cy="180" r="60" fill="url(#moon2)"/>
+  <circle cx="465" cy="165" r="9" fill="#33404f" opacity="0.5"/>
+  <circle cx="495" cy="200" r="5" fill="#33404f" opacity="0.4"/>
+  <rect x="0" y="0" width="800" height="340" fill="url(#moon)" opacity="0.12"/>
+  <circle cx="150" cy="90" r="2" fill="#cfd8e6" opacity="0.6"/>
+  <circle cx="230" cy="140" r="1.5" fill="#cfd8e6" opacity="0.5"/>
+  <circle cx="620" cy="95" r="2" fill="#cfd8e6" opacity="0.6"/>
+  <circle cx="310" cy="60" r="1.5" fill="#cfd8e6" opacity="0.5"/>
+  <circle cx="520" cy="75" r="1.5" fill="#cfd8e6" opacity="0.5"/>
+  <path d="M0 540 Q160 520 320 540 Q480 560 640 535 Q760 525 800 535 L800 800 L0 800 Z" fill="#1a212b"/>
+  <path d="M0 575 Q200 560 420 575 Q640 585 800 572 L800 800 L0 800 Z" fill="#111822"/>
+  <path d="M60 620 Q140 600 230 620 L230 800 L60 800 Z" fill="#0e131b"/>
+  <path d="M180 660 Q260 640 320 655 L320 800 L180 800 Z" fill="#0a0e14"/>
+  <path d="M560 665 Q640 640 700 660 L700 800 L560 800 Z" fill="#0a0e14"/>
+  <ellipse cx="400" cy="560" rx="110" ry="120" fill="#080c12"/>
+  <path d="M270 560 Q400 500 530 560 Q540 640 400 680 Q260 640 270 560 Z" fill="url(#cave)"/>
+  <path d="M290 585 Q400 540 510 585 Q500 660 400 680 Q300 660 290 585 Z" fill="#05080d"/>
+  <radialGradient id="cavepool" cx="50%" cy="60%" r="50%"><stop offset="0%" stop-color="#e8c171"/><stop offset="60%" stop-color="#7a5a26"/><stop offset="100%" stop-color="#14191f" stop-opacity="0"/></radialGradient>
+  <ellipse cx="400" cy="615" rx="60" ry="22" fill="url(#cavepool)" opacity="0.9"/>
+  <circle cx="400" cy="595" r="5" fill="#f2d9a0"/>
+  <path d="M360 660 L360 600 M360 660 L380 660" stroke="#d9b266" stroke-width="3" fill="none"/>
+  <rect x="348" y="595" width="24" height="36" fill="#6b5a3a"/>
+  <ellipse cx="360" cy="598" rx="10" ry="6" fill="#e8c171" opacity="0.7"/>
+  <rect x="348" y="595" width="24" height="36" fill="#6b5a3a" rx="2"/>
+  <rect x="342" y="592" width="36" height="18" fill="#070a0e" opacity="0.5"/>
+  <ellipse cx="180" cy="700" rx="45" ry="24" fill="#1e2430"/>
+  <ellipse cx="188" cy="688" rx="15" ry="12" fill="#222936"/>
+  <rect x="200" cy="700" width="6" height="4" fill="#a8241f" transform="rotate(30 200 700)"/>
+  <path d="M190 682 L188 670 M198 682 L194 670" stroke="#2a3140" stroke-width="3" fill="none"/>
+  <circle cx="192" cy="690" r="2" fill="#f4efe6"/>
+  <rect x="370" y="620" width="160" height="8" fill="#2b3340"/>
+  <rect x="390" y="600" width="120" height="60" fill="#6b5a3a" rx="3"/>
+  <rect x="398" y="606" width="104" height="48" fill="#0c1017" opacity="0.4"/>
+  <text x="450" y="630" font-family="Georgia,serif" font-size="32" font-weight="bold" fill="#f4efe6" text-anchor="middle">SMOO CAVE</text>
+  <text x="450" y="650" font-family="Georgia,serif" font-size="16" fill="#e8d9a0" text-anchor="middle">DURNS · HEALAND · SCOTLAND</text>
+  <rect x="0" y="700" width="800" height="100" fill="#05080c"/>
+  <rect x="0" y="700" width="800" height="4" fill="#161c24" opacity="0.6"/>
+  <text x="400" y="780" font-family="Georgia,serif" font-size="13" fill="#9aa5b0" text-anchor="middle">Barry's Kitchen · No. 258</text>
+</svg>
