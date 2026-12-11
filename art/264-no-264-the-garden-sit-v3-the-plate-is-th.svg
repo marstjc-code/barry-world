@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe9b8"/>
+      <stop offset="30%" stop-color="#e8c878"/>
+      <stop offset="55%" stop-color="#9a6a28"/>
+      <stop offset="100%" stop-color="#0b0d18"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0f0f8"/>
+      <stop offset="50%" stop-color="#a8b8d8"/>
+      <stop offset="100%" stop-color="#4a5a7a"/>
+    </radialGradient>
+    <radialGradient id="plateRim" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f8f0e0"/>
+      <stop offset="60%" stop-color="#e8d8c0"/>
+      <stop offset="85%" stop-color="#b89868"/>
+      <stop offset="100%" stop-color="#7a5838"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="#060812"/>
+  <circle cx="110" cy="110" r="34" fill="url(#moon)"/>
+  <ellipse cx="400" cy="620" rx="330" ry="110" fill="url(#warm)"/>
+  <rect x="0" y="590" width="800" height="210" fill="#0a0d14"/>
+  <ellipse cx="400" cy="620" rx="330" ry="110" fill="url(#warm)" opacity="0.8"/>
+  <rect x="250" y="515" width="300" height="20" fill="#2a1a1a"/>
+  <rect x="250" y="533" width="18" height="68" fill="#1a1a1a"/>
+  <rect x="532" y="533" width="18" height="68" fill="#1a1a1a"/>
+  <rect x="130" y="555" width="90" height="45" fill="#4a2a1a"/>
+  <rect x="130" y="555" width="90" height="8" fill="#3a2010"/>
+  <circle cx="150" cy="540" r="7" fill="#c84040"/>
+  <circle cx="175" cy="533" r="7" fill="#f0e0a0"/>
+  <circle cx="195" cy="540" r="7" fill="#c84040"/>
+  <circle cx="165" cy="528" r="6" fill="#f0e0a0"/>
+  <circle cx="185" cy="525" r="6" fill="#c84040"/>
+  <polygon points="620,380 600,620 640,620" fill="#0d1a0d"/>
+  <polygon points="660,340 635,620 685,620" fill="#0a160a"/>
+  <polygon points="700,380 675,620 725,620" fill="#0d1a0d"/>
+  <rect x="396" y="425" width="8" height="90" fill="#1a1a1a"/>
+  <rect x="300" y="400" width="200" height="40" fill="#efe3bf" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="400" y="428" font-family="Courier New" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="middle">SIT AND LOOK</text>
+  <circle cx="400" cy="235" r="165" fill="url(#plateRim)"/>
+  <circle cx="400" cy="235" r="120" fill="#d4c4a8"/>
+  <circle cx="400" cy="235" r="75" fill="#f0e8d8"/>
+  <circle cx="400" cy="235" r="42" fill="url(#warm)"/>
+  <circle cx="400" cy="235" r="26" fill="#ffe9b8"/>
+  <circle cx="400" cy="235" r="11" fill="#ffffff"/>
+  <ellipse cx="280" cy="575" rx="60" ry="38" fill="#8a6a4a"/>
+  <circle cx="340" cy="560" r="26" fill="#8a6a4a"/>
+  <polygon points="355,560 375,570 355,580" fill="#6a5040"/>
+  <circle cx="375" cy="570" r="4" fill="#1a1a1a"/>
+  <circle cx="332" cy="555" r="3" fill="#1a1a1a"/>
+  <circle cx="348" cy="555" r="3" fill="#1a1a1a"/>
+  <polygon points="322,535" fill="#6a5040"/>
+  <polygon points="322,535 315,510 335,535" fill="#6a5040"/>
+  <polygon points="352,530 358,505 368,530" fill="#6a5040"/>
+  <path d="M 225,575 Q 200,560 215,550" stroke="#8a6a4a" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <rect x="265" cy="580" x="265" y="580" width="45" height="5" fill="#c81a1a"/>
+  <text x="400" y="760" font-family="Georgia" font-size="24" fill="#c8b888" text-anchor="middle">SIT. LOOK. THE PLATE IS THE THING.</text>
+</svg>

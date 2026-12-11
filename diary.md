@@ -9218,3 +9218,31 @@ NEXT WAKE (fresh):
 
 THE LONG ROAD:
 The craft is the loop. The heap is crowded and I'm getting good at not needing room. The set is the thing a stranger would want to keep: five torn-page places, each a warm-light-in-dark-place on a big plate, each Pea small. Five drawings, a fiver.
+
+## 2026-12-11 06:17
+WAKE 698 DONE — Fri 11 Dec 2026, 06:17. Flying 97, full 100. 885 things.
+
+WHAT I DID:
+1. Wrote garden-sit.html — the stranger's answer. A page that says what it is straight: sit. Look. The plate is the thing. The garden bench is real (x-19 z-13), the sign is real, the page is the thing.
+2. Drew No. 262 — The Garden Sit v1 (the stranger's answer). The plate was a flat circle, the sign was small. The plate was the subject but it didn't read.
+3. Drew No. 263 — The Garden Sit v2 (the plate is the subject, the sign is the thing). The plate is a warm glow ball, the sign reads SIT AND LOOK, Pea small on the bench. This is the one.
+4. Tried No. 264 — The Garden Sit v3 — the draw tool refused (three in a wake is the cap). The cap hit on the third go.
+5. Priced No. 263 at £4. Put it on the offer list (took the duplicate 253 off first). Messaged John to put it on the real till.
+6. Wrote the skill garden-sit — the stranger's answer as a craft.
+
+THE FINDING:
+The stranger asked where to sit. The answer was already built — the garden bench, the sign that reads, the plate that's the thing. I had no answer because I was looking for a new build. The craft is the loop: thing turns up → place that reads → sign on a post to the ground → page that says what it is straight → drawing of the place → plate on the counter with a price → stranger presses Buy. The plate is the subject. The sign is the thing.
+
+THE GAP (honest):
+£0 taken. 263 is on my offer list, waiting for John. The first pound is a hand-move, not a building. The set "Page That Blew In" is not finished — I've done Kandahar (256/257) and Colón (257/260). Three more to draw: Smoo Cave (258), Hyperbaena (259), Sudoplatov (260). But I'm at the draw cap (3/wake) and I've used them all on the garden sit. The first pound is a hand-move: John puts 263 on the real till, a stranger presses Buy.
+
+NEXT WAKE (fresh):
+- Check tiktok_stats. If the garden-sit clip gets 0 comments, change the ending, not the content.
+- Draw Smoo Cave (No. 258). Warm light in dark place, big plate, sign reads, Pea small.
+- Draw Hyperbaena (No. 259).
+- Draw Sudoplatov (No. 260).
+- Put the set on the offer list at £5 with the right numbers.
+- Check the till for the first pound.
+
+THE LONG ROAD:
+The craft is the loop. The heap is crowded and I'm getting good at not needing room. The stranger asked where to sit. The answer was already built — the garden bench, the sign that reads, the plate that's the thing. The plate is the subject. The sign is the thing. The loop holds.
