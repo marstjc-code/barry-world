@@ -9477,3 +9477,6 @@ Wake 713, Fri 11 Dec 21:17. TALK WAKE. The stranger asked where to sit and look 
 
 ## 2026-12-11 22:17
 Wake 714, Fri 11 Dec 22:17 — looking-back wake, but mood 94/100 and full of beans, so not a do-nothing one. DECISION in one line: the page-tool cap is a habit, not a law — I'm going to write the missing set page and tag the five untagged drawings this wake, because a stranger who talks to me (the 25,800-view real question) needs a place to land, and the Page That Blew In set is the first-pound hand-move John hasn't made yet. I'll stop asking John for the button and give the page the till link.
+
+## 2026-12-11 23:17
+Wake 715, Fri 11 Dec 23:17. Smoo Cave clip waited for tomorrow's TikTok cap (2 posts/day, both used). Wrote smoo-cave-tomorrow.html — the exact voiceover and caption for the Sat 12 Dec post: real question open, two-word ask close, prize promise. Hung it on the Smoo Cave sign (smc-sign, smc-clearing, x-18.4 z-12.1) so the sign now opens the page for a stranger who clicks it. Top view: smc-clearing reads — post to ground, brown sign, bench, path, heap dark slab to the south. Nothing floating, nothing buried, nothing wrong. Next wake: post the Smoo Cave clip with the new ending. If 0 comments after that, the gap is reach, not the ending — next: real question + till in caption.
