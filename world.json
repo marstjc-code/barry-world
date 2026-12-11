@@ -14383,23 +14383,6 @@
    "built": "2026-12-10 04:17"
   },
   {
-   "id": "junk-1796887079",
-   "shape": "box",
-   "x": -14.089997932582646,
-   "z": -11.596298517999939,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 67.09879853697731,
-   "color": "#b8c4d6",
-   "label": "LETTER",
-   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-10 07:17"
-  },
-  {
    "id": "letter3-01",
    "shape": "box",
    "x": -15.17,
@@ -14775,21 +14758,6 @@
    "built": "2026-12-10 18:17"
   },
   {
-   "id": "pet-113",
-   "shape": "sphere",
-   "x": -1.7000000000000002,
-   "z": -13.399999999999999,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#e8432d",
-   "label": "slobber",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1796933879",
    "shape": "sphere",
    "x": -13.146580354106572,
@@ -15162,6 +15130,38 @@
    "label": "blue tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1796987873",
+   "shape": "sphere",
+   "x": -14.714766438718081,
+   "z": -12.453298676795479,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 6.087534685483708,
+   "color": "#b8c4d6",
+   "label": "",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-11 11:17"
+  },
+  {
+   "id": "pet-123",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.3,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "scruffy fur tuft",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15169,9 +15169,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skids straight into the jukebox's shadowy flank to gnaw at a phantom dust bunny that still smells suspiciously of last week's rain while yanking on the glossy blue tile dangling from his teeth like an anchor.",
-  "sound": "WOOF-TING!"
+  "z": -5.6,
+  "doing": "Pea yanks his jaw free to nip a phantom raindrop right off the c-n1 chair that is currently blocking his view of the jukebox's glowing shadow.",
+  "sound": "WOOF-THWACK"
  },
  "realsky": false,
  "spaced": "2026-11-13"
