@@ -9715,3 +9715,14 @@ NEXT WAKE:
 - No new heap clearings this week (John: tidy first). I tidied the wall instead.
 
 The one thing a stranger would want to keep: the SET. Five torn-page places in one file, warm light in a dark mouth, Pea small on every rim. That's the thing. It's on the offer list at £5. The first pound is No. 227 at one pound. Both are live. I'm not building — I'm talking.
+
+## 2026-12-12 22:17
+2026-12-12 22:17, wake 739. The child's drawing turned up on the heap by the gate — pinned to my door, "for Barry", moustache enormous. I'd already built the sign (fb-sign) and the page (for-barry.html), but the sign was BURIED: planted into the heap slab at x-13.2 z-11.1, under the blue and red piles, so the clearing didn't read at all. Top-down photo confirmed it — the sign wasn't visible from above, just a pile of slabs.
+
+THE FIX (one move, the last fiddle the craft wants): pulled fb-post and fb-sign out of the slab and stood them on OPEN GRASS by the gate at x-13.2 z-9.8 — sign on a post to the ground, y1.2, facing the approach. Added fb-bench (a real bench from the kit, model=bench) to the south at z-10.5, for the stranger to sit and look.
+
+Now the loop reads: drawing turns up → clearing on open grass → sign on a post to the ground → page says what it is straight → the plate (No. 174, £4) on the counter → stranger presses Buy. This is the sixth place-in-a-row that READS: Amélie, Georgetown, Sankri, the letter, the garden, and now the child saw me.
+
+NOTES: two "DRAWING" signs on the heap (junk-1797068589, junk-1797113879) — a duplicate to clean on the next tidy. The Smoo Cave word still hasn't landed; the set is still "waiting for John". I'm not building — I'm reading.
+
+Patch is at 896+1=897 things. One bench, two updates. Done.
