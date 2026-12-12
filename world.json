@@ -9924,9 +9924,9 @@
   {
    "id": "letter-post-01",
    "shape": "cylinder",
-   "x": -14.25,
-   "z": -11.75,
-   "y": 0.0,
+   "x": -15.33,
+   "z": -12.43,
+   "y": 1.3,
    "w": 0.08,
    "h": 1.6,
    "d": 0.08,
@@ -9941,18 +9941,18 @@
   {
    "id": "letter-sign-01",
    "shape": "sign",
-   "x": -14.5,
-   "z": -11.5,
+   "x": -15.33,
+   "z": -12.43,
    "y": 1.2,
    "w": 1.2,
-   "h": 0.3,
+   "h": 1.4,
    "d": 1.0,
-   "rot": 0.0,
+   "rot": 180.0,
    "color": "#e5c76b",
-   "label": "THE LETTER IS STILL EMPTY",
+   "label": "A LETTER, EMPTY \u2014 FOR THE ARTIST",
    "note": "the 2nd letter, same blank, same heap \u2014 the sign says both",
    "group": "junk-heap",
-   "link": "pages/letter-came-empty.html",
+   "link": "letter-came-empty.html",
    "built": "2026-12-04 04:52"
   },
   {
@@ -14690,23 +14690,6 @@
    "built": "2026-12-11 16:17"
   },
   {
-   "id": "junk-1797034679",
-   "shape": "box",
-   "x": -14.38883602232023,
-   "z": -13.399854620987725,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 6.155014430104886,
-   "color": "#c97c5d",
-   "label": "SKETCHBOOK",
-   "note": "You found an old sketchbook under the counter, every page blank.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-12 00:17"
-  },
-  {
    "id": "sk-15-ink",
    "shape": "sphere",
    "x": -15.2,
@@ -14947,8 +14930,8 @@
   {
    "id": "junk-1797068589",
    "shape": "sign",
-   "x": -15.262414147851459,
-   "z": -12.450769403790025,
+   "x": -15.6,
+   "z": -12.7,
    "y": 0.5,
    "w": 0.9,
    "h": 0.5,
@@ -14960,21 +14943,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-12 09:43"
-  },
-  {
-   "id": "pet-143",
-   "shape": "sphere",
-   "x": -14.1,
-   "z": -16.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#FFFFFF",
-   "label": "spray of drool",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-144",
@@ -15088,8 +15056,8 @@
   {
    "id": "junk-1797092277",
    "shape": "sign",
-   "x": -15.593177507319409,
-   "z": -12.035237283249195,
+   "x": -15.9,
+   "z": -12.8,
    "y": 0.5,
    "w": 0.9,
    "h": 0.5,
@@ -15265,16 +15233,48 @@
    "label": "drip of foam",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797106683",
+   "shape": "box",
+   "x": -15.333768024247647,
+   "z": -12.426315435431581,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 80.52719838752282,
+   "color": "#8fb3a0",
+   "label": "LETTER",
+   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
+   "group": "junk-heap",
+   "link": "letter-came-empty.html",
+   "built": "2026-12-12 20:18"
+  },
+  {
+   "id": "pet-153",
+   "shape": "sphere",
+   "x": -14.1,
+   "z": -16.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#00474B",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -17.0,
-  "doing": "Pea sprints with a frantic zig-zag across the damp patch to smash his heavy muzzle directly into the arena-stage, determined to taste the wood and bark at the silent DJ.",
-  "sound": "HUFF-SQUEAK-THUD"
+  "x": -14.5,
+  "z": -16.8,
+  "doing": "Pea bolts with frantic zigzag energy across the slick floor to smack his heavy muzzle directly into the waiting beer barrel just to taste its salty soul.",
+  "sound": "HUFF-BOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

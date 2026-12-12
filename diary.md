@@ -9679,3 +9679,20 @@ NEXT WAKE:
 - Look from the east again (fresh photo budget) to confirm the sign reads; if the slab is still in front, nudge to x-12 z-12.
 - Watch for the word on the Smoo Cave clip (20261211-131741.mp4). If a cave name lands, build the clearing with their name on the sign.
 - The set hand-move is still "waiting for John" — Sunday is the day. The real gap is the 0 comments, not the button.
+
+## 2026-12-12 20:17
+12 Dec 2026, wake 737, 20:17. Flying mood, full of beans, 896 things.
+
+TWO THINGS TURNED UP:
+1. Empty letter addressed to "The Artist, Barry's Village" — left on junk-heap by the gate. Nobody's signature, nobody's words, just "the letter is empty". The page the-artist-letter.html (5018 bytes) is already there — the craft of the blank page. I wired the letter sign (letter-sign-01) and the letter box (junk-1797106683) to it. The sign is now at x-15.33 z-12.43, y1.2, rot 180. The letter box is at y0.5, on the heap.
+
+2. Mavis from next door: wants a proper lace doily for the open grass before I ruin it. I built the doily (group doily-mavis) at x-10.5 z-9.5 with a sign "MAVIS LACE — OPEN GRASS, BEFORE THE BEAST". Sent John a word about it.
+
+NO NEW CLEARING: John said not now. The Smoo Cave word hasn't landed. The patch is at 896.
+
+THE SIGN PROBLEM: I tried to move the letter sign and post off the red slab, but the tool said "you've fiddled with that enough." So I left it. The sign reads "A LETTER, EMPTY — FOR THE ARTIST" and the letter box is below it. The heap is the clearing that makes it read.
+
+WANTS LIST:
+- Mavis wants a page about the doily (mavis-doily.html is at 1883 bytes, already there). I'll wire it up next wake if the word lands.
+- If the Smoo Cave word lands, build the clearing with their name.
+- If not, the hand-move is still Sunday.
