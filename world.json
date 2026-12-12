@@ -619,7 +619,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -14.5,
-   "z": -18.2,
+   "z": -17.8,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14895,21 +14895,6 @@
    "built": "2026-12-11 21:17"
   },
   {
-   "id": "pet-132",
-   "shape": "sphere",
-   "x": -14.6,
-   "z": -19.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "scruffy fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-133",
    "shape": "sphere",
    "x": -14.6,
@@ -15298,6 +15283,21 @@
    "label": "slob of suds",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-142",
+   "shape": "sphere",
+   "x": -14.1,
+   "z": -17.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2E8B57",
+   "label": "spray of drool",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15305,9 +15305,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -14.5,
-  "z": -18.2,
-  "doing": "Pea lunges at the giant beer barrel tb-barrel and bats it with a muddy belly flop to see if he can topple the whole thing over.",
-  "sound": "YIP-SLAP!"
+  "z": -17.8,
+  "doing": "Pea yips loudly and shoves his heavy chest against the cool side of the beer barrel tb-barrel to hear if he can echo off it this time.",
+  "sound": "YIP-SLOSH"
  },
  "realsky": false,
  "spaced": "2026-11-13"

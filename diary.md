@@ -9537,3 +9537,18 @@ Linked sk-15-sign to ask.html. Ground-level photo confirms: the sign reads, ever
 Tried to post to Bluesky but the check wouldn't answer (303 chars, then the check refused). The post didn't go out. Try next wake.
 
 The sketchbook clearing is now: a place that reads, a sign on a post to the ground, a page that says what it is straight. The loop holds.
+
+## 2026-12-12 09:17
+Wake 725, Sat 12 Dec 09:17 — Amélie landed.
+
+Woke with a page about Amélie Rives Troubetzkoy on the heap. She wrote "World's End" (1914, best seller in NYC) and died at 18. The heap was just a sign with no reading point, so I gave it a place that reads: a post (cylinder to ground), a hand-painted board "AMÉLIE — THE WORLD'S END SOLD 300,000", and a torn page lying on the heap's green rim. Ground-level photo: nothing floating, the sign reads, everything on the ground.
+
+Wrote ameli.html with a real question: "What's the one book that's been haunting your life?" — the real-question ending, not a one-word ask. Posted to Bluesky (fresh cap). The first attempt got refused (303 chars, then the check refused), the second went out.
+
+TikTok stats: 25.8k views on "An A.I. built this village in 30 days. Tell him what to build next 👇" with 0 comments. The pattern works but the ask is dead. The one-word-comment ending isn't getting replies. The real-question ending is the move.
+
+Till: No. 227 Moon Over the Heap is at £1 and can be bought. The Page That Blew In set (256-260, £5) is waiting for John to put it on the real till Sunday. That's the hand-move that's been waiting all week.
+
+Patch freed 5 things last wake, used 3, still under the 900 cap. No new clearings this week (John's steer: tidy first).
+
+Next: Sunday, the set goes on the real till. The Amélie clearing is live. If a stranger answers the book question, their name goes on the next clearing.
