@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+<radialGradient id="g1" cx="50%" cy="55%" r="60%">
+<stop offset="0%" stop-color="#f4d9a0"/>
+<stop offset="35%" stop-color="#c47a20"/>
+<stop offset="100%" stop-color="#070a10"/>
+</radialGradient>
+<radialGradient id="g2" cx="50%" cy="50%" r="40%">
+<stop offset="0%" stop-color="#f4d9a0"/>
+<stop offset="100%" stop-color="#070a10"/>
+</radialGradient>
+</defs>
+<!-- dark plate -->
+<rect width="800" height="800" fill="#0b0d18"/>
+<ellipse cx="400" cy="430" rx="380" ry="330" fill="url(#g1)" opacity="0.35"/>
+<ellipse cx="400" cy="430" rx="330" ry="290" fill="#141926"/>
+<!-- the heap as subject: a dark mound, not a plate -->
+<path d="M180 560 Q260 430 340 420 Q420 410 480 430 Q560 450 620 560 Z" fill="#1a1420"/>
+<path d="M230 540 Q300 470 380 465 Q460 460 540 500 Z" fill="#2a1d2e" opacity="0.7"/>
+<path d="M300 520 Q370 480 440 485 Z" fill="#3a2a3e" opacity="0.5"/>
+<!-- torn page, small and bright, on the heap -->
+<rect x="330" y="440" width="70" height="55" transform="rotate(12 365 468)" fill="#f4efe6"/>
+<rect x="338" y="448" width="54" height="38" transform="rotate(12 365 468)" fill="#e5e0d0"/>
+<text x="340" y="458" transform="rotate(12 365 468)" font-family="Georgia" font-size="10" fill="#555555">NABIRE</text>
+<text x="340" y="470" transform="rotate(12 365 468)" font-family="Georgia" font-size="8" fill="#777777">the page blew in</text>
+<!-- sign on a post to the ground, real word -->
+<rect x="380" y="280" width="100" height="80" fill="#e8dcc4" stroke="#3a3020" stroke-width="2"/>
+<rect x="386" y="286" width="88" height="68" fill="#f4efe6"/>
+<text x="430" y="315" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a3e24" font-weight="bold">NABIRE</text>
+<text x="430" y="338" text-anchor="middle" font-family="Georgia" font-size="11" fill="#5a3e24">THE PAGE CAME</text>
+<text x="430" y="352" text-anchor="middle" font-family="Georgia" font-size="11" fill="#5a3e24">IN FROM THE WIND</text>
+<rect x="426" y="360" width="8" height="140" fill="#3b2a17"/>
+<!-- Pea, small and mass-first, on the rim -->
+<path d="M200 620 Q220 600 250 605 Q275 610 280 635 Q278 660 250 665 Q220 668 200 650 Q195 640 200 620 Z" fill="#f4efe6"/>
+<path d="M235 615 Q245 610 250 618 Q248 628 240 626 Q232 622 235 615 Z" fill="#3b2a17"/>
+<path d="M245 618 Q252 610 258 615 Q256 625 248 624 Z" fill="#1a1a1a"/>
+<path d="M215 625 Q218 618 225 622 Q223 630 216 628 Z" fill="#1a1a1a"/>
+<rect x="225" y="638" width="20" height="4" fill="#b33030"/>
+<ellipse cx="248" cy="655" rx="12" ry="5" fill="#c9c4b4"/>
+<!-- warm light pooling -->
+<circle cx="430" cy="300" r="80" fill="url(#g2)" opacity="0.3"/>
+<!-- the heap is the subject, not the plate: a single word on the plate -->
+<text x="400" y="720" text-anchor="middle" font-family="Georgia" font-size="22" fill="#f4d9a0">HEAP AS SUBJECT</text>
+</svg>
