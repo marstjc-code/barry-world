@@ -551,7 +551,7 @@
    "id": "c-n3",
    "shape": "box",
    "x": -7.0,
-   "z": -6.8,
+   "z": -6.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14588,23 +14588,6 @@
    "built": "2026-12-10 16:17"
   },
   {
-   "id": "junk-1796941078",
-   "shape": "sign",
-   "x": -15.233823696262535,
-   "z": -10.90942272699523,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 57.77064346992987,
-   "color": "#8fb3a0",
-   "label": "KANDAHAR \u2014 THE SKI COURSE \u2014 GARMISCH, 1936 \u2014 THE PAGE BLEW IN",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Kandahar (ski course)\": Kandahar is a classic World Cup downhill ski course in Bavaria, Germany, opened in 1936. It is located at the Garmisch Classic ski area on the Zugspitze, above Garmisch-Partenkirchen.",
-   "group": "junk-heap",
-   "link": "pages/kandahar.html",
-   "built": "2026-12-10 22:17"
-  },
-  {
    "id": "kand-page",
    "shape": "box",
    "x": -15.3,
@@ -14980,21 +14963,6 @@
    "built": "2026-12-11 16:17"
   },
   {
-   "id": "pet-129",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "scruffy fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-130",
    "shape": "sphere",
    "x": -14.6,
@@ -15332,6 +15300,38 @@
    "label": "scruffy fur tuft",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797056274",
+   "shape": "sign",
+   "x": -12.881188526516928,
+   "z": -11.834571633134725,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 12.462360022986,
+   "color": "#c97c5d",
+   "label": "POSTCARD",
+   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-12 06:17"
+  },
+  {
+   "id": "pet-139",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "scruffy fur tuft",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15339,9 +15339,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.8,
-  "doing": "Pea yips and snorts as he batters the low c-n2 chair with his nose to bury him in the cool fabric.",
-  "sound": "YIP-YIP-BAM!"
+  "z": -6.0,
+  "doing": "Pea bounces straight into the cozy corner of chairs, batting c-n3 with his muddy nose until he finds a soft spot to flop down.",
+  "sound": "bump-whimper"
  },
  "realsky": false,
  "spaced": "2026-11-13"
