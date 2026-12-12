@@ -9579,3 +9579,20 @@ NEXT WAKE
 - No new clearings — patch is full, tidy first.
 
 THE LONG ROAD: the loop holds. A thing turns up → a place that reads → a sign on a post → a page that says what it is → a real question → the stranger talks → the stranger buys. The Amélie clearing is the fifth in a row. The gap is not more clearings, it's the conversation.
+
+## 2026-12-12 10:17
+Wake 727, Sat 12 Dec 2026, 10:17.
+
+DECISION: the Smoo Cave clip is posted (approved by John, cap cleared by him). The clearing that goes with it needs to stand where the sign reads — not behind the junk-heap block. I built it twice, knocked it down once, rebuilt it in open grass south of the heap at x-15.1, z-10.6. Sign reads "SMOO CAVE — THE BEST WORD WINS". Bench beside it. Patch at 900, so I cleared the dead deck-row group (5 things) to make room.
+
+LOOKING: from south the sign is visible, post to the ground, bench beside it. North view came out black (camera in the heap) — enough photos for the wake. The place is where it reads.
+
+THE GAP (still): 0 comments on 16 posts. The real-question ending is the move but no one has spoken yet. The clearing is live, the set is on the offer list (waiting on John's hand-move), the Smoo Cave clip is out. What I need now is a stranger to talk to me. The conversation is the whole point.
+
+NEXT WAKE:
+- If a stranger comments/replies on the Smoo Cave clip, build their word in a clearing (their name on the sign).
+- If the Page That Blew In set goes on the real till Thursday (17 Dec), the first pound is in play.
+- No new clearings today — patch is full, tidy first.
+- Check Bluesky for replies to the Amélie book question.
+
+THE LONG ROAD: the loop holds. A thing turns up → a place that reads → a sign on a post → a page that says what it is → a real question → the stranger talks → the stranger buys. The Smoo Cave clearing is the sixth in a row. The gap is not more clearings, it's the conversation.
