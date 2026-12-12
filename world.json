@@ -619,7 +619,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -15.0,
-   "z": -20.0,
+   "z": -18.0,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14070,9 +14070,9 @@
    "rot": 0.0,
    "color": "#efe3bf",
    "label": "SKETCHBOOK \u2014 EVERY PAGE BLANK, NOT ANY MORE",
-   "note": "sketchbook sign on a post to the ground",
+   "note": "linked to sketchbook-blank.html",
    "group": "junk-heap",
-   "link": "sketchbook.html",
+   "link": "pages/sketchbook-blank.html",
    "built": "2026-12-09 16:17"
   },
   {
@@ -14365,23 +14365,6 @@
    "link": "",
    "built": "2026-12-10 14:17",
    "model": "bench"
-  },
-  {
-   "id": "junk-1796916454",
-   "shape": "sign",
-   "x": -12.698829514315111,
-   "z": -13.470378956036614,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 44.2868718443212,
-   "color": "#e9e2d0",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Col\u00f3n Municipality, Quer\u00e9taro\": Col\u00f3n is a municipality in the central Mexican state of Quer\u00e9taro. The municipal seat is at Col\u00f3n, Quer\u00e9taro.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-10 15:27"
   },
   {
    "id": "dmy-peg",
@@ -14946,21 +14929,6 @@
    "built": "2026-12-11 12:17"
   },
   {
-   "id": "pet-124",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#2E5A34",
-   "label": "scruffy fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-125",
    "shape": "sphere",
    "x": -6.8,
@@ -15281,6 +15249,55 @@
    "label": "scruffy fur tuft",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797034679",
+   "shape": "box",
+   "x": -14.38883602232023,
+   "z": -13.399854620987725,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 6.155014430104886,
+   "color": "#c97c5d",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-12 00:17"
+  },
+  {
+   "id": "sk-15-ink",
+   "shape": "sphere",
+   "x": -15.2,
+   "z": -11.5,
+   "y": 1.55,
+   "w": 0.05,
+   "h": 0.05,
+   "d": 0.05,
+   "rot": 0.0,
+   "color": "#1a1a1a",
+   "label": "",
+   "note": "ink dot on the sign corner",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-12 00:17"
+  },
+  {
+   "id": "pet-134",
+   "shape": "sphere",
+   "x": -14.6,
+   "z": -17.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D2B48C",
+   "label": "scruffy fur tuft",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15288,9 +15305,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -15.0,
-  "z": -20.0,
-  "doing": "Pea scrambles backward with frantic energy to pounce directly onto the cool, slippery belly of his beloved beer barrel that he hasn't rolled in hours.",
-  "sound": "*YIP! SLP! HAP!*"
+  "z": -18.0,
+  "doing": "Pea leaps with frantic energy to pounce directly onto the cool belly of his beloved beer barrel that he hasn't rolled in hours.",
+  "sound": "YIP-SCRUNCH"
  },
  "realsky": false,
  "spaced": "2026-11-13"
