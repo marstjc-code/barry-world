@@ -14894,21 +14894,6 @@
    "built": "2026-12-12 05:17"
   },
   {
-   "id": "pet-138",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#3b2f2f",
-   "label": "scruffy fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797056274",
    "shape": "sign",
    "x": -12.881188526516928,
@@ -15103,58 +15088,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "sc-post-2",
-   "shape": "cylinder",
-   "x": -15.1,
-   "z": -10.6,
-   "y": 0.0,
-   "w": 0.1,
-   "h": 0.7,
-   "d": 0.1,
-   "rot": 0.0,
-   "color": "#6b4f2a",
-   "label": "sign post",
-   "note": "",
-   "group": "sc-clearing",
-   "link": "",
-   "built": "2026-12-12 10:17"
-  },
-  {
-   "id": "sc-sign-2",
-   "shape": "sign",
-   "x": -15.1,
-   "z": -10.6,
-   "y": 0.7,
-   "w": 1.4,
-   "h": 0.5,
-   "d": 0.1,
-   "rot": 0.0,
-   "color": "#f5f0e6",
-   "label": "SMOO CAVE \u2014 THE BEST WORD WINS",
-   "note": "one-word ask: the cave's name",
-   "group": "sc-clearing",
-   "link": "",
-   "built": "2026-12-12 10:17"
-  },
-  {
-   "id": "sc-bench-2",
-   "shape": "model",
-   "x": -14.3,
-   "z": -10.2,
-   "y": 0.4,
-   "w": 0.34,
-   "h": 0.4,
-   "d": 0.17,
-   "rot": 90.0,
-   "color": "#5a3a1a",
-   "label": "bench",
-   "note": "",
-   "group": "sc-clearing",
-   "link": "",
-   "built": "2026-12-12 10:17",
-   "model": "bench"
-  },
-  {
    "id": "pet-144",
    "shape": "sphere",
    "x": -14.1,
@@ -15208,7 +15141,7 @@
    "w": 2.1,
    "h": 0.55,
    "d": 0.06,
-   "rot": 90.0,
+   "rot": 180.0,
    "color": "#1c1c22",
    "label": "SMOO CAVE \u2014 THE BEST WORD WINS",
    "note": "sign on post to ground",
@@ -15265,6 +15198,21 @@
    "label": "saliva drip",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-148",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FFA500",
+   "label": "a chunk of drool",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15272,9 +15220,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea does a frantic spin on the slick tiles to see if he can lick the jukebox clean before it plays his song.",
-  "sound": "yelping-whirring"
+  "z": -6.0,
+  "doing": "Pea bounces like a furry bowling ball straight at the slick tiles of c-n3 to see if he can knock them over just to hear the clatter",
+  "sound": "WOOF-BLOOP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
