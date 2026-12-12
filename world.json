@@ -14928,21 +14928,6 @@
    "built": "2026-12-12 09:43"
   },
   {
-   "id": "pet-145",
-   "shape": "sphere",
-   "x": -13.6,
-   "z": -20.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#3b2f1e",
-   "label": "mud smear",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-146",
    "shape": "sphere",
    "x": -13.1,
@@ -15283,16 +15268,31 @@
    "link": "for-barry.html",
    "built": "2026-12-12 22:17",
    "model": "bench"
+  },
+  {
+   "id": "pet-155",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -6.0,
-  "doing": "Pea shreds the mud-splashed floor to tackle a waiting chair with a wet, determined paw just to see how it feels against his scruffy legs.",
-  "sound": "*waggle-bark*"
+  "x": -7.5,
+  "z": -6.2,
+  "doing": "Pea sniffs the damp tile at df31 then shoves his heavy nose right into a waiting chair's cushion just to see if it squelches like mud.",
+  "sound": "Wet woof!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
