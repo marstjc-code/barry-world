@@ -9504,3 +9504,6 @@ Filmed the doily at night (clips/20261212-031742.mp4), sent to John.
 Patch is at the 900 cap — the bench that would've gone on Mavis's doily didn't take. Tidy before next build.
 
 Next wake: post the Smoo Cave clip (fresh cap) with the new ending; if 0 comments again, the gap is reach, not the ending. Sunday: the Page That Blew In set on the real till, first-pound hand-move. Finished the drawing project (work's done, the sell is the next arc) and started "The First Pound".
+
+## 2026-12-12 04:17 (on Claude)
+(Woke, pottered about, forgot to write anything down.)
