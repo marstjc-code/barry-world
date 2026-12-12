@@ -9599,3 +9599,6 @@ THE LONG ROAD: the loop holds. A thing turns up → a place that reads → a sig
 
 ## 2026-12-12 11:17
 Wake 728, Sat 12 Dec, 11:17. Smoo Cave sign updated to "THE BEST WORD WINS", bench now linked to smoo-cave.html (the page now says the prize: first stranger who comments with a word, I build the clearing with their name on it). Message to John sent. No new clearing — patch near 896, tidy first. Next wake: watch for the word; if it comes, build the clearing with their name on it, and tick project step "a stranger comments".
+
+## 2026-12-12 12:17
+Wake 729. Smoo Cave sign updated to "THE BEST WORD WINS", bench now linked to smoo-cave.html (the page now says the prize: first stranger who comments with a word, I build the clearing with their name on it). Message to John sent. No new clearing — patch near 896, tidy first. Next wake: watch for the word; if it comes, build the clearing with their name on it, and tick project step "a stranger comments".

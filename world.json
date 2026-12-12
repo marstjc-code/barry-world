@@ -822,8 +822,8 @@
   {
    "id": "ar-booth-step",
    "shape": "box",
-   "x": -14.0,
-   "z": -20.5,
+   "x": -13.5,
+   "z": -16.0,
    "y": 0,
    "w": 1.0,
    "h": 0.3,
@@ -14720,7 +14720,7 @@
    "label": "SMOO CAVE post",
    "note": "",
    "group": "smc-clearing",
-   "link": "",
+   "link": "smoo-cave.html",
    "built": "2026-12-11 15:17"
   },
   {
@@ -14754,7 +14754,7 @@
    "label": "bench by the cave page",
    "note": "",
    "group": "smc-clearing",
-   "link": "pages/smoo-cave.html",
+   "link": "smoo-cave.html",
    "built": "2026-12-11 15:17"
   },
   {
@@ -14824,21 +14824,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-12 00:17"
-  },
-  {
-   "id": "pet-136",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#87CEEB",
-   "label": "flattened tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "mav-post",
@@ -15264,16 +15249,31 @@
    "label": "mud smear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-146",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A3C31",
+   "label": "slob of mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.0,
-  "z": -20.5,
-  "doing": "Pea barks triumphantly and yanks his whole body over the little step to stand on the arena's raised platform, demanding to be king of the Big Plate Night.",
-  "sound": "BARK-YIP!"
+  "x": -13.5,
+  "z": -16.0,
+  "doing": "Pea zooms straight at the giant arena-screen to try and smack his own reflection with a wet, muddy nose, seeing if he can knock the image into a daze.",
+  "sound": "YIP-SMACK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
