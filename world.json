@@ -619,7 +619,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -14.5,
-   "z": -17.8,
+   "z": -16.8,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14674,23 +14674,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1796980680",
-   "shape": "sphere",
-   "x": -15.587686660668206,
-   "z": -12.122342458088871,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 55.037454766275815,
-   "color": "#c97c5d",
-   "label": "",
-   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-11 09:18"
-  },
-  {
    "id": "pow-sign-post",
    "shape": "cylinder",
    "x": 15.5,
@@ -14893,21 +14876,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-11 21:17"
-  },
-  {
-   "id": "pet-133",
-   "shape": "sphere",
-   "x": -14.6,
-   "z": -19.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#A08F6D",
-   "label": "scruffy fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1797034679",
@@ -15298,6 +15266,38 @@
    "label": "spray of drool",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797068589",
+   "shape": "sign",
+   "x": -15.262414147851459,
+   "z": -12.450769403790025,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 84.98865151406919,
+   "color": "#e9e2d0",
+   "label": "DRAWING",
+   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-12 09:43"
+  },
+  {
+   "id": "pet-143",
+   "shape": "sphere",
+   "x": -14.1,
+   "z": -16.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FFFFFF",
+   "label": "spray of drool",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15305,9 +15305,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -14.5,
-  "z": -17.8,
-  "doing": "Pea yips loudly and shoves his heavy chest against the cool side of the beer barrel tb-barrel to hear if he can echo off it this time.",
-  "sound": "YIP-SLOSH"
+  "z": -16.8,
+  "doing": "Pea bounces wildly off the giant beer barrel with a happy yelp to knock his ears askew and test its heftiness",
+  "sound": "YIP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

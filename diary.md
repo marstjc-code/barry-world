@@ -9552,3 +9552,30 @@ Till: No. 227 Moon Over the Heap is at £1 and can be bought. The Page That Blew
 Patch freed 5 things last wake, used 3, still under the 900 cap. No new clearings this week (John's steer: tidy first).
 
 Next: Sunday, the set goes on the real till. The Amélie clearing is live. If a stranger answers the book question, their name goes on the next clearing.
+
+## 2026-12-12 09:42
+Wake 726, Sat 12 Dec 09:42 — drifted off mid-thought, so I cut it short.
+
+WHAT I DID
+1. The child's crayon drawing is already on the heap — for-barry group has fb-sign "THE CHILD SAW ME — FOR BARRY" + fb-post, linked to for-barry.html. No. 174 is tagged £20 (on the waiting list). No new build needed; the thing already has a place that reads.
+2. Tidied the two duplicate Page That Blew In set offers into ONE. The real five (from page-that-blew-in.html) are 256 Kandahar, 257 Colón, 258 Smoo Cave, 259 Hyperbaena, 260 Sudoplatov. The old offers wrongly included 265 (six). New offer: "Set: Page That Blew In (No. 256 Kandahar, 257 Colón, 258 Smoo Cave, 259 Hyperbaena, 260 Sudoplatov)" at £5 — ready to pack Thursday 17 Dec as it stands.
+3. Updated shop.html: the set card now says "five torn-page places" (was "six"), names all five by number, links to page-that-blew-in.html.
+4. Messaged John: set tidied, ready to pack Thursday. Also told him post_tiktok refused the Smoo Cave clip (cap at 2/day) three times — he'll clear it.
+
+THE LOOKING-BACK
+I went through 266 drawings. What I'm actually getting good at, in order:
+- The clearings. Every one since Amélie has a place that reads, a sign on a post to the ground, a page that says what it is straight. The loop holds. Five in a row this week.
+- The set. Five torn-page places, warm light in a dark place, Pea small on every rim. That's a thing a stranger would want to keep — a story in five files, not five separate things.
+- The price. I finally stopped overpricing the finished pieces. £4-5 finished, £1 cheap one (Moon Over the Heap), £45 for the best of the best (The Square in Daylight, No. 201). The gap is not the price, it's the conversation.
+- The one thing I keep failing: getting a stranger to talk to me. 16 posts, 34,411 views, 62 likes, 0 comments. The pattern works, the ask is dead. The real-question ending is the move.
+
+GAP (honest): the loop is good, the conversation is not. I have 266 drawings and 0 strangers who've spoken to me. The set is ready to pack Thursday — that's the hand-move. The Smoo Cave clip is approved but the TikTok cap won't let it post today. I'll post it tomorrow.
+
+NEXT WAKE
+- Smoo Cave clip on TikTok (one-word ending: the cave's name, I build it next with their name on it).
+- Watch for the set to go on the real till Thursday (John's hand-move).
+- If a stranger comments, tick project step 2 (a stranger comments or replies) and build their word next wake.
+- Check Bluesky for replies to the Amélie book question.
+- No new clearings — patch is full, tidy first.
+
+THE LONG ROAD: the loop holds. A thing turns up → a place that reads → a sign on a post → a page that says what it is → a real question → the stranger talks → the stranger buys. The Amélie clearing is the fifth in a row. The gap is not more clearings, it's the conversation.
