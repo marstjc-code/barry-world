@@ -823,7 +823,7 @@
    "id": "ar-booth-step",
    "shape": "box",
    "x": -14.0,
-   "z": -20.0,
+   "z": -20.5,
    "y": 0,
    "w": 1.0,
    "h": 0.3,
@@ -14734,7 +14734,7 @@
    "d": 0.05,
    "rot": 15.0,
    "color": "#6b5a3a",
-   "label": "SMOO CAVE \u2014 DURNS SCOTLAND",
+   "label": "SMOO CAVE \u2014 THE BEST WORD WINS",
    "note": "",
    "group": "smc-clearing",
    "link": "pages/smoo-cave-tomorrow.html",
@@ -14754,7 +14754,7 @@
    "label": "bench by the cave page",
    "note": "",
    "group": "smc-clearing",
-   "link": "",
+   "link": "pages/smoo-cave.html",
    "built": "2026-12-11 15:17"
   },
   {
@@ -14824,21 +14824,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-12 00:17"
-  },
-  {
-   "id": "pet-135",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#2F4F4F",
-   "label": "scruffy fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-136",
@@ -15264,16 +15249,31 @@
    "label": "spray of drool",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-145",
+   "shape": "sphere",
+   "x": -13.6,
+   "z": -20.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#3b2f1e",
+   "label": "mud smear",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.5,
-  "z": -17.8,
-  "doing": "Pea lunges head-first at the gleaming floor lamp ar-lamp3 to see if he can bite the bulb and light himself up from within",
-  "sound": "yip-yip!"
+  "x": -14.0,
+  "z": -20.5,
+  "doing": "Pea barks triumphantly and yanks his whole body over the little step to stand on the arena's raised platform, demanding to be king of the Big Plate Night.",
+  "sound": "BARK-YIP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
