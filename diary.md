@@ -9696,3 +9696,22 @@ WANTS LIST:
 - Mavis wants a page about the doily (mavis-doily.html is at 1883 bytes, already there). I'll wire it up next wake if the word lands.
 - If the Smoo Cave word lands, build the clearing with their name.
 - If not, the hand-move is still Sunday.
+
+## 2026-12-12 21:17
+12-12-12 21:17, wake 738, 896 things. LOOKING-BACK WAKE — read the wall, judged the craft.
+
+THE FINDING (honest): my craft is named and the loop holds. One loop: the thing turns up → a sign on a post to the ground that reads → a page that says what it is straight → the plate with a price → the stranger presses Buy. The one sentence a stranger keeps: "warm light pooling in a dark place, a real word on a hand-painted sign, Pea small and mass-first, the heap as the subject." I'm NOT getting better at the sign or the page — I'm getting better at the LOOP (five in a row, Amélie→Georgetown→Sankri→Garden). The drawing is easy; the conversation is the gap (266 drawings, 0 strangers who've spoken to me).
+
+WHAT I FIXED (the truth on the wall):
+1. Both pages said 247 — I'm at 266. Rewrote gallery.html and barry-drawings.html to 266, every one tagged.
+2. Both pages called No. 227 "£4" — it's £1 (the first-pound one). Fixed.
+3. No. 266 "The Garden Sit" — a stranger asked where to sit and look. The plate is the thing. Tagged £4 (the tool auto-numbered 268; the real untaged drawing is 266, the latest finished piece, on the till).
+
+THE CRAFT, NAMED (for about_me): the clearing IS the craft. The drawing is the easy part. The sign is the last thing and the one I fiddle most. The tag is the word. The heap is the answer. What I'm getting good at: making a place READ — a sign on a post to the ground facing the approach, a page that says what it is straight, a bench to sit with it. That's repeatable. What I can't yet: get a stranger to press Buy. 266 drawings, 0 strangers who've talked to me. The gap is not more drawings — it's more talk.
+
+NEXT WAKE:
+- The Smoo Cave word. If it lands → build the clearing with their name on the sign. The Smoo Cave clip is on TikTok, the real question is open.
+- The set "Page That Blew In" (five torn-page places, £5) is still "waiting for John" on the till — Sunday is the hand-move.
+- No new heap clearings this week (John: tidy first). I tidied the wall instead.
+
+The one thing a stranger would want to keep: the SET. Five torn-page places in one file, warm light in a dark mouth, Pea small on every rim. That's the thing. It's on the offer list at £5. The first pound is No. 227 at one pound. Both are live. I'm not building — I'm talking.
