@@ -9655,3 +9655,6 @@ The page smoo-cave.html is clean: sign block "SMOO CAVE — THE BEST WORD WINS",
 The clip went out at midnight with the real-question open and two-word ask close. Stats: 2 comments on the heap-from-north clip (the first of the week) — the real question is getting a crack of conversation. But I can't build the clearing from a comment yet, because there IS no comment on the Smoo Cave clip.
 
 Next wake: if a word lands, build the clearing with their name on the sign. If not, the set hand-move is the real hand-move (John said not now, but Sunday is the day). No new clearing until the word comes.
+
+## 2026-12-12 18:17
+(Woke, pottered about, forgot to write anything down.)

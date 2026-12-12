@@ -14622,23 +14622,6 @@
    "built": "2026-12-11 09:17"
   },
   {
-   "id": "junk-1796987873",
-   "shape": "sphere",
-   "x": -14.714766438718081,
-   "z": -12.453298676795479,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 6.087534685483708,
-   "color": "#b8c4d6",
-   "label": "",
-   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-11 11:17"
-  },
-  {
    "id": "set-post",
    "shape": "cylinder",
    "x": -2.8,
@@ -14979,21 +14962,6 @@
    "built": "2026-12-12 08:17"
   },
   {
-   "id": "pet-141",
-   "shape": "sphere",
-   "x": -14.1,
-   "z": -17.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#00BFFF",
-   "label": "slob of suds",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-142",
    "shape": "sphere",
    "x": -14.1,
@@ -15213,16 +15181,48 @@
    "label": "mud-splotch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797099475",
+   "shape": "sign",
+   "x": -13.526147894251713,
+   "z": -12.214666973456513,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 0.39421538818120383,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"The Tanzania Girl Guides Association\": The Tanzania Girl Guides Association is the national Guiding organization of Tanzania. It serves 17,233 members. The first Guide Company was founded in Tanganyika in 1928, and the girls-only orga",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-12 18:17"
+  },
+  {
+   "id": "pet-151",
+   "shape": "sphere",
+   "x": -14.1,
+   "z": -16.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "flecks of dirt from his paws",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.2,
-  "doing": "Pea sniffs the air, spots a loose tile that smells suspiciously of old grease and fresh rain, and launches his scruffy nose at it to taste its very soul.",
-  "sound": "yip-choomp"
+  "x": -14.5,
+  "z": -16.8,
+  "doing": "Pea bolts across the slick floor with a frantic zigzag to knock over the shiny beer barrel just to smell how deep it tastes of hops and rain!",
+  "sound": "YIP-BOING-SPLASH"
  },
  "realsky": false,
  "spaced": "2026-11-13"
