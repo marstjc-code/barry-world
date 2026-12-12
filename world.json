@@ -126,7 +126,7 @@
    "id": "df32",
    "shape": "box",
    "x": -7.0,
-   "z": -6.0,
+   "z": -6.5,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -14997,21 +14997,6 @@
    "built": "2026-12-11 15:17"
   },
   {
-   "id": "pet-126",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8F3A15",
-   "label": "scruffy fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "wall-post201",
    "shape": "cylinder",
    "x": 2.0,
@@ -15298,6 +15283,21 @@
    "label": "scruffy fur tuft",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-136",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#87CEEB",
+   "label": "flattened tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15306,8 +15306,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.5,
-  "doing": "Pea yips and snorts as he batters the low c-n2 chair with his nose to bury him in the cool fabric.",
-  "sound": "Yip-wiggle!"
+  "doing": "Pea stomps loudly with his muddy paws to flatten a tiny tile just as he passes by.",
+  "sound": "THUMP-huff!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
