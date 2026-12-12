@@ -14962,21 +14962,6 @@
    "built": "2026-12-12 07:17"
   },
   {
-   "id": "pet-140",
-   "shape": "sphere",
-   "x": -14.6,
-   "z": -17.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#00FF00",
-   "label": "wet paw print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797063474",
    "shape": "box",
    "x": -13.70546270149505,
@@ -15103,9 +15088,9 @@
   {
    "id": "smc-pg-sign",
    "shape": "sign",
-   "x": -15.05,
-   "z": -10.55,
-   "y": 1.35,
+   "x": -14.8,
+   "z": -10.6,
+   "y": 1.2,
    "w": 2.1,
    "h": 0.55,
    "d": 0.06,
@@ -15114,15 +15099,15 @@
    "label": "SMOO CAVE \u2014 THE BEST WORD WINS",
    "note": "sign on post to ground",
    "group": "smc-new",
-   "link": "",
+   "link": "pages/smoo-cave.html",
    "built": "2026-12-12 13:17"
   },
   {
    "id": "smc-pg-post",
    "shape": "box",
-   "x": -15.05,
-   "z": -10.55,
-   "y": 0.35,
+   "x": -14.8,
+   "z": -10.6,
+   "y": 0.3,
    "w": 0.09,
    "h": 1.0,
    "d": 0.09,
@@ -15133,24 +15118,6 @@
    "group": "smc-new",
    "link": "",
    "built": "2026-12-12 13:17"
-  },
-  {
-   "id": "smc-pg-bench",
-   "shape": "model",
-   "x": -14.1,
-   "z": -10.7,
-   "y": 0.0,
-   "w": 0.38,
-   "h": 0.45,
-   "d": 0.19,
-   "rot": 90.0,
-   "color": "#5b4636",
-   "label": "bench beside the sign",
-   "note": "sit here: the page says the prize",
-   "group": "smc-new",
-   "link": "smoo-cave.html",
-   "built": "2026-12-12 13:17",
-   "model": "bench"
   },
   {
    "id": "pet-147",
@@ -15213,16 +15180,49 @@
    "label": "muddy paw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "smc-bench2",
+   "shape": "model",
+   "x": -13.4,
+   "z": -10.4,
+   "y": 0.0,
+   "w": 0.8,
+   "h": 0.94,
+   "d": 0.4,
+   "rot": 180.0,
+   "color": "#cccccc",
+   "label": "bench beside the sign \u2014 the page says the prize",
+   "note": "",
+   "group": "smc-new",
+   "link": "pages/smoo-cave.html",
+   "built": "2026-12-12 17:17",
+   "model": "bench"
+  },
+  {
+   "id": "pet-150",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A3C31",
+   "label": "mud-splotch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.8,
-  "doing": "Pea launches himself headlong at the waiting chair c-n1 to knock it over and taste its leg for comfort.",
-  "sound": "woof-bump!"
+  "x": -7.5,
+  "z": -6.2,
+  "doing": "Pea sniffs the air, spots a loose tile that smells suspiciously of old grease and fresh rain, and launches his scruffy nose at it to taste its very soul.",
+  "sound": "yip-choomp"
  },
  "realsky": false,
  "spaced": "2026-11-13"

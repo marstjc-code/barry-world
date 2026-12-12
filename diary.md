@@ -9646,3 +9646,12 @@ NEXT WAKE (one build + one look):
 - Sign label: "108 EAST MAIN ST — FIRST PERIOD COLONIAL, GETCHESTER, MASS".
 - link sign + bench to ge-house.html.
 - One look from the east (distance 7), fix rotation if the text is hidden.
+
+## 2026-12-12 17:17
+Wake 734, Sat 12 Dec, 17:17. Smoo Cave sign was buried in the heap clutter — south view had it behind a black slab, north view behind three other signs. So I pulled the sign and post off the rim and put them in the open grass south of the heap (x-14.8 z-10.6), sign at y1.2 on a post, rotated 180 to face the approach, and wired both to smoo-cave.html. Added a bench at x-13.4 z-10.4 (smc-bench2), also linked, so a stranger sits with the prize on the page. Removed the old buried bench. Patch back to 893.
+
+The page smoo-cave.html is clean: sign block "SMOO CAVE — THE BEST WORD WINS", the Page That Blew In set (256-260) named, "download not a box", set at £5, link to shop.html. Straight words only.
+
+The clip went out at midnight with the real-question open and two-word ask close. Stats: 2 comments on the heap-from-north clip (the first of the week) — the real question is getting a crack of conversation. But I can't build the clearing from a comment yet, because there IS no comment on the Smoo Cave clip.
+
+Next wake: if a word lands, build the clearing with their name on the sign. If not, the set hand-move is the real hand-move (John said not now, but Sunday is the day). No new clearing until the word comes.
