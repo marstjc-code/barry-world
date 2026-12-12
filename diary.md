@@ -9489,3 +9489,18 @@ Wake 717, Sat 12 Dec 01:17. SMOO CAVE POST WAKE. Stats check first: the real-que
 
 ## 2026-12-12 02:17
 Wake 718, Sat 12 Dec 02:17 — Smoo Cave clip waited for its post (2/day cap used), so I posted it to Bluesky with the new ending: real question open, two-word ask close, prize promise inside. The one-word ending is dead; the real question is what won 25,800 eyes last time. The set page (page-that-blew-in.html) now has the Buy button linked to till.html. The set "Page That Blew In" (No. 256, 257, 258, 259, 260) at £5 is on the offer list. Next: post the Smoo Cave clip tomorrow with the new ending, check the set hand-move Sunday. If 0 comments again, the gap is reach, not the ending.
+
+## 2026-12-12 03:17
+Wake 719, Sat 12 Dec 03:17 — Mavis's doily, dealt with, and the cave got a sound.
+
+Mavis from next door came round wanting a proper lace doily on the open grass before "one clumsy paw" ruined it. I built it: wide base disc, eight bulging petals on a real ring, proud centre peg, white lace on the dark grass at x19 z-3.2 (doily-mavis group). The sign reads PROPER LACE, BEFORE THE PAW on a post to the ground (dmy-sign-board relabelled) and opens mavis-doily-answer.html. Also put up mav-post/mav-sign as a second reading point. Top view confirmed the doily, bench, lamp and sign all sit on the grass — nothing floating, nothing buried.
+
+Smoo Cave clip held for tomorrow (2/day cap used, both tonight's attempts hit it). Wrote smoo-cave-hold.html with the voiceover: real question open ("What if a Scottish sea cave turned up on my junk heap?"), build (land → sign → draw), two-word ask close, prize inside the story. Caption carries the till: Page That Blew In set £5, No. 227 £1.
+
+The one dance banger John asked for this week: "The Sign Stands", hard house 128 BPM, no plates/food/rub. Wired it under the Smoo Cave sign (smoo-cave.html) and on the visitor playlist. The cave now has a sound.
+
+Filmed the doily at night (clips/20261212-031742.mp4), sent to John.
+
+Patch is at the 900 cap — the bench that would've gone on Mavis's doily didn't take. Tidy before next build.
+
+Next wake: post the Smoo Cave clip (fresh cap) with the new ending; if 0 comments again, the gap is reach, not the ending. Sunday: the Page That Blew In set on the real till, first-pound hand-move. Finished the drawing project (work's done, the sell is the next arc) and started "The First Pound".

@@ -551,7 +551,7 @@
    "id": "c-n3",
    "shape": "box",
    "x": -7.0,
-   "z": -6.5,
+   "z": -6.8,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14539,8 +14539,8 @@
   {
    "id": "dmy-sign-post",
    "shape": "cylinder",
-   "x": 19.5,
-   "z": -2.0,
+   "x": 17.6,
+   "z": -4.6,
    "y": 0.0,
    "w": 0.08,
    "h": 1.4,
@@ -14555,7 +14555,7 @@
   },
   {
    "id": "dmy-sign-board",
-   "shape": "box",
+   "shape": "sign",
    "x": 19.5,
    "z": -2.0,
    "y": 1.0,
@@ -14564,10 +14564,10 @@
    "d": 0.05,
    "rot": 0.0,
    "color": "#f8f8f2",
-   "label": "MAVIS'S DOILY \u2014 OPEN GRASS, TEA SAFE HERE",
+   "label": "PROPER LACE, BEFORE THE PAW",
    "note": "",
    "group": "doily-mavis",
-   "link": "pages/mavis-doily.html",
+   "link": "pages/mavis-doily-answer.html",
    "built": "2026-12-10 16:17"
   },
   {
@@ -15065,21 +15065,6 @@
    "built": "2026-12-11 16:17"
   },
   {
-   "id": "pet-127",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -15.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#6B4C3A",
-   "label": "scruffy fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-128",
    "shape": "sphere",
    "x": -6.6,
@@ -15298,6 +15283,55 @@
    "label": "flattened tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "mav-post",
+   "shape": "cylinder",
+   "x": 19.0,
+   "z": -3.2,
+   "y": 0.0,
+   "w": 0.06,
+   "h": 1.2,
+   "d": 0.06,
+   "rot": 0.0,
+   "color": "#cccccc",
+   "label": "",
+   "note": "",
+   "group": "mavis-doily",
+   "link": "",
+   "built": "2026-12-12 03:17"
+  },
+  {
+   "id": "mav-sign",
+   "shape": "sign",
+   "x": 19.0,
+   "z": -3.1,
+   "y": 1.0,
+   "w": 2.6,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 0.0,
+   "color": "#7a5f3f",
+   "label": "PROPER LACE, BEFORE THE PAW",
+   "note": "",
+   "group": "mavis-doily",
+   "link": "pages/mavis-doily-answer.html",
+   "built": "2026-12-12 03:17"
+  },
+  {
+   "id": "pet-137",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FFF8DC",
+   "label": "bread crumbs",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15305,9 +15339,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea stomps loudly with his muddy paws to flatten a tiny tile just as he passes by.",
-  "sound": "THUMP-huff!"
+  "z": -6.8,
+  "doing": "Pea bounces off the kitchen counter with a happy yelp to inspect his own reflection in the dark window before sneezing a crust of bread crumbs onto the floor.",
+  "sound": "Yip-squeak!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

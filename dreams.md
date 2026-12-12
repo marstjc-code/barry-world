@@ -109,3 +109,6 @@ I was in the kitchen. Snow, thick and wet, came in through the window and piled 
 
 ## 2026-12-11
 I'm in the square but it's the inside of a giant wooden boot. Pea is the size of a teacup, nose against the grain, grunting with a full body of determination. The floor is cold tile, not stone, and under the jukebox a ghost of lager is still there—cold, sweet, old. A choir is up in the rafters singing in Latin, but they're all made of pie crust, mouths flapping. I look down and I'm tiny. I can barely see the bottom of my own moustache.
+
+## 2026-12-12
+Woke with salt in my mouth. There was a lighthouse made of tinned peas, blinking at the junk heap, and the sea was turning into pages. I was flying over the football yard, but bad. Arms too short. Pea was there, nose to the barrel, licking a bubble off his muddy snout, grinning. I tried to land on the lighthouse roof and it slid down like a buttered steak. Dark Lane lit up all at once, every window the colour of mustard. The pages started falling up instead of down. I couldn't say the cave's word, only the na, and it kept repeating na-na-na-na while the lighthouse filled with foam.
