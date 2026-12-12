@@ -618,8 +618,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -15.0,
-   "z": -18.0,
+   "x": -14.5,
+   "z": -18.2,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14072,7 +14072,7 @@
    "label": "SKETCHBOOK \u2014 EVERY PAGE BLANK, NOT ANY MORE",
    "note": "linked to sketchbook-blank.html",
    "group": "junk-heap",
-   "link": "pages/sketchbook-blank.html",
+   "link": "ask.html",
    "built": "2026-12-09 16:17"
   },
   {
@@ -14674,23 +14674,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1796969876",
-   "shape": "sphere",
-   "x": -13.458825753344023,
-   "z": -13.416434413346934,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 32.48964272195977,
-   "color": "#c97c5d",
-   "label": "",
-   "note": "A stranger passing through asked where they could sit down and look at something beautiful. You had no answer.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-11 06:17"
-  },
-  {
    "id": "junk-1796980680",
    "shape": "sphere",
    "x": -15.587686660668206,
@@ -14910,21 +14893,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-11 21:17"
-  },
-  {
-   "id": "pet-131",
-   "shape": "sphere",
-   "x": -14.6,
-   "z": -19.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8C5D42",
-   "label": "scruffy fur tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-132",
@@ -15298,16 +15266,48 @@
    "label": "wet paw print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797063474",
+   "shape": "box",
+   "x": -13.70546270149505,
+   "z": -11.686220826473889,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 71.57082077699013,
+   "color": "#e9e2d0",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-12 08:17"
+  },
+  {
+   "id": "pet-141",
+   "shape": "sphere",
+   "x": -14.1,
+   "z": -17.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#00BFFF",
+   "label": "slob of suds",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -15.0,
-  "z": -18.0,
-  "doing": "Pea bounces wildly off the giant beer barrel with a happy yelp to knock his ears askew and test its heftiness.",
-  "sound": "*SPLAT-YELP*"
+  "x": -14.5,
+  "z": -18.2,
+  "doing": "Pea lunges at the giant beer barrel tb-barrel and bats it with a muddy belly flop to see if he can topple the whole thing over.",
+  "sound": "YIP-SLAP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
