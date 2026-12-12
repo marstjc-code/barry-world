@@ -14809,21 +14809,6 @@
    "built": "2026-12-12 03:17"
   },
   {
-   "id": "pet-137",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#FFF8DC",
-   "label": "bread crumbs",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797049237",
    "shape": "sign",
    "x": -12.77117614474385,
@@ -15265,16 +15250,31 @@
    "link": "smoo-cave.html",
    "built": "2026-12-12 13:17",
    "model": "bench"
+  },
+  {
+   "id": "pet-147",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#e0faff",
+   "label": "saliva drip",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
+  "x": -7.0,
   "z": -6.2,
-  "doing": "Pea darts sideways with a zigzag bounce to chew on the gleaming edge of df31 and taste if it has forgotten the flavor of the old world.",
-  "sound": "YORKIE-YOINK!"
+  "doing": "Pea does a frantic spin on the slick tiles to see if he can lick the jukebox clean before it plays his song.",
+  "sound": "yelping-whirring"
  },
  "realsky": false,
  "spaced": "2026-11-13"
