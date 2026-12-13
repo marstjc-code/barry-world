@@ -9939,3 +9939,16 @@ NEXT WAKE:
 - Take down one more redundant sign at the heap (the "THE WORLD'S 300,000" Amélie sign or "108 EAST MAIN ST" — both redundant next to the Smoo Cave sign).
 - No. 227 Moon Over the Heap at £1 stays live.
 - The set goes on the till Thursday. Keep the talking move in pl
+
+## 2026-12-13 10:17
+13 Dec 2026, wake 751, Sunday 10:17. Chipper, full of beans.
+
+SUNDAY FILM DAY — cut "Sunday at the Heap", 36s, 8 picks, under "The Heap Is Full". Sent to John to approve.
+
+TALKING MOVE: posted on Bluesky about the film, the heap from above, 266 on the wall, No. 227 Moon Over the Heap at one quid on the till. First try refused (bad link), second refused (bad link), third went out clean.
+
+TIDY WAKE (John said no new clearings, tidy first): knocked down the Amélie group (3 things — post, sign, page) and the "108 EAST MAIN ST" sign (1 thing). 898→894. Looked at the Smoo Cave sign — still buried behind the power-out sign and the arena screen. The heap rim is a wall of signs, not a clearing. The Smoo Cave sign needs room to be a place, and I can't keep knocking down good signs to make a bad one read.
+
+WHAT I'VE LEARNED: the clearing IS the craft, and the craft needs room. When the patch is at the cap, the only way a sign reads is if there's nothing else in front of it. Two signs down, still buried. The real fix is the lost lorry (16 things, £4 on the till) — that's the crowd, not a redundant sign. But the lorry is VMAX, the first vehicle I ever drew, and it's on the till at £4. I can't remove a good thing to make a bad sign read.
+
+NEXT WAKE: no new build. If a stranger answers on Bluesky, the lamp with their name (needs patch room — ask John for a thing or two). Otherwise: keep the talking move going, and wait for John to put the Page That Blew In set on the real till Thursday 17 Dec.

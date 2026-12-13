@@ -14775,57 +14775,6 @@
    "built": "2026-12-12 05:17"
   },
   {
-   "id": "ame-post",
-   "shape": "cylinder",
-   "x": -12.8,
-   "z": -11.8,
-   "y": 0.0,
-   "w": 0.08,
-   "h": 1.7,
-   "d": 0.08,
-   "rot": 0.0,
-   "color": "#5a3e24",
-   "label": "post for the Am\u00e9lie sign",
-   "note": "Post to the ground for the Am\u00e9lie Rives Troubetzkoy torn page.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-12 07:17"
-  },
-  {
-   "id": "ame-sign",
-   "shape": "sign",
-   "x": -12.8,
-   "z": -11.8,
-   "y": 1.3,
-   "w": 1.8,
-   "h": 0.5,
-   "d": 0.08,
-   "rot": 0.0,
-   "color": "#f3e9dc",
-   "label": "AM\u00c9LIE \u2014 THE WORLD'S END SOLD 300,000",
-   "note": "Am\u00e9lie Rives Troubetzkoy: \"World's End\" (1914) was reputed the best seller in New York City. A torn encyclopedia page that blew in on the wind.",
-   "group": "junk-heap",
-   "link": "ameli.html",
-   "built": "2026-12-12 07:17"
-  },
-  {
-   "id": "ame-page",
-   "shape": "box",
-   "x": -13.0,
-   "z": -11.9,
-   "y": 0.02,
-   "w": 0.3,
-   "h": 0.02,
-   "d": 0.22,
-   "rot": 0.0,
-   "color": "#f2ead8",
-   "label": "AM\u00c9LIE RIVES TROUBETZKOY \u2014 A TEAR FROM THE ENCYCLOPEDIA",
-   "note": "The page that landed on the heap by the gate.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-12 07:17"
-  },
-  {
    "id": "junk-1797063474",
    "shape": "box",
    "x": -13.70546270149505,
@@ -14980,23 +14929,6 @@
    "built": "2026-12-12 19:17"
   },
   {
-   "id": "ge-pg-sign",
-   "shape": "sign",
-   "x": -11.8,
-   "z": -12.0,
-   "y": 1.2,
-   "w": 2.2,
-   "h": 0.5,
-   "d": 0.08,
-   "rot": 90.0,
-   "color": "#e8e0d0",
-   "label": "108 EAST MAIN ST \u2014 A PAGE THAT BLEW IN",
-   "note": "",
-   "group": "ge-house",
-   "link": "ge-house.html",
-   "built": "2026-12-12 19:17"
-  },
-  {
    "id": "ge-pg-bench",
    "shape": "model",
    "x": -11.0,
@@ -15030,21 +14962,6 @@
    "group": "junk-heap",
    "link": "letter-came-empty.html",
    "built": "2026-12-12 20:18"
-  },
-  {
-   "id": "pet-154",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "drip of foam",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1797113879",
@@ -15300,16 +15217,31 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-164",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea dives headlong into the puddle at his feet to lap up a cold spot he smells nothing but yesterday's spilled lager, utterly ignoring the damp chair directly above him.",
-  "sound": "Gulp! Plop!"
+  "x": -13.5,
+  "z": -16.0,
+  "doing": "Pea skitters toward the big arena stage to slap a cold wet paw directly onto Barry's giant screen, completely ignoring the fact that his paws are still sticky from yesterday.",
+  "sound": "SLAP-WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
