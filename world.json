@@ -567,9 +567,9 @@
   {
    "id": "c-s1",
    "shape": "box",
-   "x": -1.8,
-   "z": -13.9,
-   "y": 0.0,
+   "x": -2.3,
+   "z": -13.5,
+   "y": 0,
    "w": 0.6,
    "h": 0.9,
    "d": 0.5,
@@ -14758,23 +14758,6 @@
    "built": "2026-12-12 18:17"
   },
   {
-   "id": "junk-1797103075",
-   "shape": "sign",
-   "x": -12.424690136707722,
-   "z": -10.736708001576627,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 52.78023393715859,
-   "color": "#8fb3a0",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Black Hours (album)\": Black Hours is the debut solo studio album by The Walkmen's singer Hamilton Leithauser. The album was released on June 3, 2014. It features collaborations with Rostam Batmanglij from Vampire Weekend, Amber Coffma",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-12 19:17"
-  },
-  {
    "id": "ge-pg-post",
    "shape": "cylinder",
    "x": -11.8,
@@ -14825,23 +14808,6 @@
    "group": "junk-heap",
    "link": "letter-came-empty.html",
    "built": "2026-12-12 20:18"
-  },
-  {
-   "id": "junk-1797113879",
-   "shape": "sign",
-   "x": -13.499365626323232,
-   "z": -10.829420570730385,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 22.57246464148413,
-   "color": "#c97c5d",
-   "label": "DRAWING",
-   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-12 22:17"
   },
   {
    "id": "fb-bench",
@@ -14911,21 +14877,6 @@
    "group": "dark-heap",
    "link": "power-out.html",
    "built": "2026-12-13 00:17"
-  },
-  {
-   "id": "pet-158",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#A9C4D0",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-159",
@@ -15067,23 +15018,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1797164275",
-   "shape": "sign",
-   "x": -14.385892608890618,
-   "z": -11.136385075586073,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 46.623533274131766,
-   "color": "#d9b382",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"William Martin (architect)\": William Martin (1829\u20131900) was a British architect who worked in Birmingham, England, particularly in the practice Martin & Chamberlain.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-13 12:17"
-  },
-  {
    "id": "pet-166",
    "shape": "sphere",
    "x": -14.1,
@@ -15180,16 +15114,31 @@
    "label": "damp mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-168",
+   "shape": "sphere",
+   "x": -1.9,
+   "z": -13.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A6FA5",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea skitters straight at the row of mismatched chairs to bury his snout deep inside the one that smells least like yesterday's rain, chasing a ghost of a crumb he can't quite find.",
-  "sound": "brrr-woof!"
+  "x": -2.3,
+  "z": -13.5,
+  "doing": "Pea launches like a scrappy missile at the left-most table lamp to see if he can bury his muddy chin in its own glow chasing a ghost of a crumb that might not even be there.",
+  "sound": "*yodel-yank*"
  },
  "realsky": false,
  "spaced": "2026-11-13"

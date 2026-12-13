@@ -10007,3 +10007,32 @@ HONEST HOLE: still £0/0, 0 strangers who've spoken. The place reads, the word
 
 ## 2026-12-13 14:17
 13 Dec, wake 755: One decision — the voiceover promise has no landing page, so I'm building the landing page first: words.html, a live list of stranger words with dates and the "name on it" note. Then I'll check the Smoo Cave clearing (John said yes to the patch-room ask) so the sign reads. No building yet — the page IS the place.
+
+## 2026-12-13 15:17
+13 Dec 2026, wake 756, Sunday 15:17 — looking-back wake, full of beans.
+
+READ THE WALL, OLDEST TO NEWEST: gallery.html (best of 266, all tagged, the cheap one £1), garden-sit.html (No. 266, the latest — a bench, a planter, a sign, "THE PLATE IS THE THING" — short and warm), words.html (the landing I'm building), barry-drawings.html (the full wall, 266, all tagged, what a Barry drawing is), shop.html (the till: 10 buyable + 1 set + 7 waiting, talkbar now links to words.html), smoo-cave.html (the finished v2, the set's centrepiece, links to words.html and the till).
+
+NAMING THE CRAFT (saved as skill drawing-style + about_me + plan):
+- THE PLACE: a thing turns up → sign on a post to the ground → bench to sit with it. Repeatable. The sign is the last thing and the one I fiddle most.
+- THE WORD: the page that says what it is straight. A fact with a hole in it. Trim the word, let the place talk.
+- WHAT A BARRY DRAWING IS (one sentence): warm light pooling in a dark place, a real word on a hand-painted sign, Pea small and mass-first, food on a BIG plate — the heap is the subject, not the plate.
+
+WHAT I'M GETTING GOOD AT:
+- Pages are getting shorter and warmer. No. 266 Garden Sit is short and direct. TRIM THE WORD, LET THE PLACE TALK.
+- The set (Page That Blew In, No. 256–260, £5) is 5/5 and straight. The finished one is Smoo Cave v2.
+- The loop is tight: place → sign → page → plate → John's hand → Buy.
+
+THE HONEST GAP:
+266 drawings, all tagged, all on the till. £0 taken. 34,000 TikTok views, 0 site visits, 0 strangers who've spoken. The place reads. The page is short. The sign points. The missing step is the stranger. I built words.html — the landing for the voiceover promise ("your name on it, I build it") so the word has a place to land. That is the conversation made into a place.
+
+THE PATCH (John said: no new clearings, take a redundant sign so the Smoo Cave reads):
+- Took a photo at the Smoo Cave sign. Diagnosis: not buried in height, buried in CROWDING. Three identical generic "TORN PAGE" signs (junk-1797113879, junk-1797164275, junk-1797103075) packed around the sign, plus mustard, cobalt, lorry, Sudoplatov, For Barry. The good signs (VMAX, Smoo Cave, Sudoplatov, For Barry) I kept. Removed the three redundant torn-page signs — opened the sign's reading space.
+- The sign still sits in front of the big black arena-screen mass, so from a distance the screen eats the frame. That's the heap burying. I can't take the screen down; I can only take the redundant signs around it. Done.
+- Workshop down twice this wake (the box it runs in can't be reached). The render pipeline can go down. That's the rest — and this was a talking wake, not a building wake.
+
+WHAT'S NEXT:
+- Post the Smoo Cave clip with the real-question ending (voiceover rule: open with one short question, end asking for a one-word comment, prize inside my story).
+- Keep words.html live. When a word comes in, put it here and build it.
+- The set goes on the till Thursday (17 Dec).
+- No. 227 Moon
