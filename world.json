@@ -9952,7 +9952,7 @@
    "label": "A LETTER, EMPTY \u2014 FOR THE ARTIST",
    "note": "the 2nd letter, same blank, same heap \u2014 the sign says both",
    "group": "junk-heap",
-   "link": "letter-came-empty.html",
+   "link": "the-artist-letter.html",
    "built": "2026-12-04 04:52"
   },
   {
@@ -14792,23 +14792,6 @@
    "built": "2026-12-12 05:17"
   },
   {
-   "id": "junk-1797056274",
-   "shape": "sign",
-   "x": -12.881188526516928,
-   "z": -11.834571633134725,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 12.462360022986,
-   "color": "#c97c5d",
-   "label": "POSTCARD",
-   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-12 06:17"
-  },
-  {
    "id": "junk-1797059879",
    "shape": "sign",
    "x": -14.337292195234058,
@@ -14978,21 +14961,6 @@
    "link": "pages/smoo-cave.html",
    "built": "2026-12-12 17:17",
    "model": "bench"
-  },
-  {
-   "id": "pet-150",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4A3C31",
-   "label": "mud-splotch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1797099475",
@@ -15317,6 +15285,38 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797146277",
+   "shape": "box",
+   "x": -15.089848963998945,
+   "z": -13.36945351579311,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 85.57609009183524,
+   "color": "#e9e2d0",
+   "label": "LETTER",
+   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-13 07:17"
+  },
+  {
+   "id": "pet-160",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15324,9 +15324,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skitters straight for the damp chair to bury his nose in its cushion and sniff out every ghost of yesterday's drink.",
-  "sound": "*wet whirrrp*"
+  "z": -5.8,
+  "doing": "Pea lunges at the slick, cold tile to lick its salty soul while ignoring the damp chair just beneath it",
+  "sound": "Gwet-squish!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
