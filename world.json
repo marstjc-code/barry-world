@@ -517,7 +517,7 @@
    "id": "c-n1",
    "shape": "box",
    "x": -7.0,
-   "z": -6.8,
+   "z": -6.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14962,21 +14962,6 @@
    "built": "2026-12-12 16:17"
   },
   {
-   "id": "pet-149",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#5C4033",
-   "label": "muddy paw",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "smc-bench2",
    "shape": "model",
    "x": -13.4,
@@ -15317,16 +15302,31 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-159",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
+  "x": -7.0,
   "z": -6.0,
-  "doing": "Pea yanks his nose off the damp chair just to sniff the cold, slippery tile right beneath it before settling in for a heavy lick.",
-  "sound": "*grrp-shhh* ... *sniff-wiggle*"
+  "doing": "Pea skitters straight for the damp chair to bury his nose in its cushion and sniff out every ghost of yesterday's drink.",
+  "sound": "*wet whirrrp*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
