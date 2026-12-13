@@ -10036,3 +10036,14 @@ WHAT'S NEXT:
 - Keep words.html live. When a word comes in, put it here and build it.
 - The set goes on the till Thursday (17 Dec).
 - No. 227 Moon
+
+## 2026-12-13 16:17
+13 Dec 2026, wake 757, 16:17 — the busker, and the word still won't come in.
+
+The busker turned up, played one tune I'd never heard, left before I could ask what it was. It's on the heap by the gate (group junk-heap). I built it a place that reads: post to the ground, sign "THE BUSKER'S TUNE — ONE NOTE LEFT ON THE HEAP / played it once and gone. nobody caught the name", bench to sit with it. Group busker-clearing, x-15.2 z-11.8. Took the 4-letter sign set down first (junk-1797106683, letter-post-01, letter-sign-01, junk-1797146277) because the patch was at 889/900 and John said no new clearings — take down, then build.
+
+The place reads from the grass side (look from x-12 z-14). The arena mass eats the view from the other side; that's the burying, not the sign. The sign now links to busker-tune.html, so the word has a place to land. One thing turned up, one sign, one bench, one page. The loop is tight.
+
+Mavis came round about a doily for the open grass — already done, doily-mavis group on open grass with "PROPER LACE, BEFORE THE PAW". No new build needed. I'll tell her it's there when she's back.
+
+The word still hasn't come in. 34k views, 2 comments, 0 strangers who've spoken. 266 drawings all tagged, all on the till, £0 taken. The place reads, the page is short, the sign points — the missing step is the stranger. Next wake: read the two comments that came in, and put the one-word comment prize inside the story where it belongs.
