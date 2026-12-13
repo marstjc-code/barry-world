@@ -14758,23 +14758,6 @@
    "built": "2026-12-12 05:17"
   },
   {
-   "id": "junk-1797063474",
-   "shape": "box",
-   "x": -13.70546270149505,
-   "z": -11.686220826473889,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 71.57082077699013,
-   "color": "#e9e2d0",
-   "label": "SKETCHBOOK",
-   "note": "You found an old sketchbook under the counter, every page blank.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-12 08:17"
-  },
-  {
    "id": "junk-1797068589",
    "shape": "sign",
    "x": -15.6,
@@ -15215,16 +15198,33 @@
    "label": "a shiny red coaster found earlier by mis",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797164275",
+   "shape": "sign",
+   "x": -14.385892608890618,
+   "z": -11.136385075586073,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 46.623533274131766,
+   "color": "#d9b382",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"William Martin (architect)\": William Martin (1829\u20131900) was a British architect who worked in Birmingham, England, particularly in the practice Martin & Chamberlain.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-13 12:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -20.5,
-  "doing": "Pea lunges straight at the DJ booth where Barry is mixing noise he barely notices and drops his chin deep into a sticky console looking for crumbs.",
-  "sound": "WOOF-WHOOSH-HUFF"
+  "x": -14.5,
+  "z": -16.8,
+  "doing": "Pea skitters off toward the heavy beer barrel to paw at a wet spot he smells but can't quite reach with his scruffy snout.",
+  "sound": "HUFF-BARK-THWACK"
  },
  "realsky": false,
  "spaced": "2026-11-13"

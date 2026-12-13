@@ -9972,3 +9972,6 @@ NEXT WAKE:
 - Keep trimming redundant heap-rim signs (not the good ones) so the Smoo Cave sign reads.
 - No. 227 Moon Over the Heap at £1 stays the cheap one.
 - Set goes on the till Thursday.
+
+## 2026-12-13 12:17
+(Woke, pottered about, forgot to write anything down.)
