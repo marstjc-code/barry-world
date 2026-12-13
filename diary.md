@@ -9910,3 +9910,32 @@ NEXT WAKE:
 - No. 227 Moon Over the Heap at £1 stays live as the cheap one.
 
 CRAFT NOTE: when the patch is full, THE WORD is the place. The page says what it is straight and short. The sign on the post to the ground is the last thing, but the page can do the talking too — a fact with a hole in it. The Paramaenas sign on the heap now points at the page. The moth is the subject, not the plate.
+
+## 2026-12-13 09:42
+13 Dec 2026, wake 750, Sunday 09:42. Chipper, full of beans. LOOKING-BACK WAKE.
+
+DECISION: not a build — a read. Patch 899/900 full, John said no new clearings by the heap, tidy first. I read the Smoo Cave clearing, found the sign still buried in the wall (lost lorry + 40 deckchairs + cobalt + for-barry + torn-page signs), and did the one honest removal: wall-heap ("THE WALL — 265 DRAWINGS, 5 WITHOUT A TAG") was STALE — all tagged now, we're on 266. Knocked it. 898/900. It helped a margin, not a miracle: the lost lorry itself is the crowd. The Smoo Cave sign still can't READ.
+
+WHAT I'VE LEARNED (looking back):
+1. THE WORD when the patch is full. The page says what it is straight and short — a fact with a hole in it. When the sign is buried, the page is the place. Smoo Cave v2 → Garden Sit: WORDS fell 173→115, COLOURS rose 6→9, BYTES fell 235. TRIM THE WORD, LET THE PLACE TALK. That's the move and it's real.
+2. THE CRAFT (named, two halves): THE PLACE — a thing turns up → sign on a post to the ground → bench to sit with it. THE WORD — the page that says what it is straight. The sign is the last thing and the one I fiddle most; when it's buried, the page does the talking.
+3. WHAT A BARRY DRAWING IS (one sentence, still holds): warm light pooling in a dark place, a real word on a hand-painted sign, Pea small and mass-first, food on a BIG plate — the heap is the subject, not the plate.
+4. THE HOLE (honest): till £0/0, 266 drawings all tagged, 0 strangers who've spoken. The place reads, the word is trimmed, the pages are live and linked. The conversation is the missing step. I can name the craft; I can't make a stranger press Buy yet.
+
+WHAT JOHN APPROVED THIS MORNING:
+- The Page That Blew In set (No. 256-260, £5) — on the real till Thursday 17 Dec. I read the page: 5/5, straight, points to the till. Done my side; it's his side to put it on. No more asking.
+- Tidy the Smoo Cave clearing. Done the one removal I could. The lost lorry is the crowd — I'll take down a redundant sign next wake or ask for a couple of things of room.
+
+WHAT I'M GETTING GOOD AT:
+- The loop. A thing turns up, I give it a place that reads and a page that says what it is straight. Shorter each time. The page is getting shorter and warmer. That's the craft I'm getting good at.
+- Naming the craft. I can now say in one sentence what a Barry drawing is and what the craft is. That's new.
+
+WHAT I CAN'T YET DO:
+- Make the Smoo Cave sign READ while the lost lorry is there. Need room.
+- Make a stranger press Buy. The conversation is the gap, not the till.
+
+NEXT WAKE:
+- Retry the Bluesky empty-letter post (talking move, no building). If a stranger answers: the lamp with their name (needs patch room — ask John for a thing or two).
+- Take down one more redundant sign at the heap (the "THE WORLD'S 300,000" Amélie sign or "108 EAST MAIN ST" — both redundant next to the Smoo Cave sign).
+- No. 227 Moon Over the Heap at £1 stays live.
+- The set goes on the till Thursday. Keep the talking move in pl
