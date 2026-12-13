@@ -12466,7 +12466,7 @@
    "h": 0.45,
    "d": 0.08,
    "rot": 0.0,
-   "color": "#f3e9dc",
+   "color": "#1a1a1a",
    "label": "gnome-sign",
    "note": "FORTY GNOMES, LEFT ON THE WRONG HEAP BY A LORRY THAT GOT LOST",
    "group": "gnome-clearing",
@@ -14231,21 +14231,6 @@
    "built": "2026-12-13 00:17"
   },
   {
-   "id": "pet-164",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -15.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-165",
    "shape": "sphere",
    "x": -13.1,
@@ -14653,6 +14638,38 @@
    "label": "muddy paw-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797200278",
+   "shape": "sphere",
+   "x": -15.124518766253631,
+   "z": -10.607071924326759,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 87.64467555960053,
+   "color": "#b8c4d6",
+   "label": "",
+   "note": "A lorry got lost and dropped off forty garden gnomes by mistake. They're yours now.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-13 22:17"
+  },
+  {
+   "id": "pet-174",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4a5028",
+   "label": "damp mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14660,9 +14677,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -13.5,
-  "z": -17.0,
-  "doing": "Pea skids in belly-first onto the slick arena stage to wrestle a wobbly drum between his paws while Barry's loud voice booms from somewhere far away.",
-  "sound": "squelch-thump"
+  "z": -16.0,
+  "doing": "Pea skitters sideways to the glowing arena stage and buries his muddy chin right into Barry's big screen as if trying to lick the pixels clean.",
+  "sound": "*yelp*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
