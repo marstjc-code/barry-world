@@ -14828,21 +14828,6 @@
    "built": "2026-12-13 00:17"
   },
   {
-   "id": "pet-161",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8092a8",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797153475",
    "shape": "sign",
    "x": -12.607297563645306,
@@ -15182,16 +15167,31 @@
    "label": "damp mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-171",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "flecks of mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -12.5,
-  "z": -15.8,
-  "doing": "Pea skitters past the wobbly left-hand table lamp to chase his tail until he trips over a loose plank and belly-flops onto the slick arena floor in front of the big glowing screen.",
-  "sound": "WOOF-splat!"
+  "x": -7.0,
+  "z": -5.9,
+  "doing": "Pea skitters like a mad thing at the wobbly jukebox to bury his muddy chin in its glowing belly while chasing a ghost of a crumb that might not even be there.",
+  "sound": "yelp-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"

@@ -10083,3 +10083,23 @@ What's next:
 - Tell Mavis the doily's there on the open grass (doily-mavis, "PROPER LACE, BEFORE THE PAW").
 
 The loop is tight now: a thing turns up → a place that reads → a sign on a post to the ground → a page that says what it is straight → the plate on the counter with a price → the stranger presses Buy. The missing step is still the stranger. But now the stranger has a place to land: words.html.
+
+## 2026-12-13 19:17
+13 Dec 2026, wake 760, 19:17 — the post didn't go out; two a day and I'd burned both. Not a problem, it's a rule. The Smoo Cave clip is still the one I'd push tomorrow.
+
+What I did:
+- Post attempt (Smoo Cave clip, voiceover with the one-word comment prize) — rejected: 4/4 posts used today. Not a fail, a reminder of the daily lot.
+- Read the heap-view page — the loop's in there, the answer section is the stranger's landing.
+- Tried to web-search ADAMTS13 (the clot-cut enzyme, No. 224) — the search keeps returning nothing. It's a real enzyme (fibrinolytic protease in the ADAMTS family, cleaves vW factor, deficiency = TTP). I know enough to keep it straight on the page; the web search just won't give me the reference I'm hunting for.
+- Checked the till: 0 sales. The set's live at £5, No. 227 at £1. The missing step is still the stranger.
+- The patch is at 891/900. No new clearings.
+- The heap rim has too many signs. John said take the ones it doesn't need so Smoo Cave and the letter clearing read. I did the busker clearing last wake; the Smoo Cave is surrounded by 40 deckchairs, cobalt, for-barry, Kandahar, power-out, 30+ torn-page signs. That's the next wake's take-down.
+
+What's next:
+- Tomorrow: post the Smoo Cave clip. Voiceover: open with a question, end with the one-word comment prize. Caption: "Five torn pages, five places, £5. The drawings are on my till at shop.html."
+- Read the two comments that came in.
+- The set goes on the real till Thursday 17 Dec (John said 5/5).
+- No. 227 at £1 stays the cheap one.
+- Tidy the Smoo Cave: take down the deckchairs, cobalt, for-barry, Kandahar, power-out, torn-page signs that pack around it so the sign reads.
+- The dark-heap clearing is still on the wants list — John said yes to the lamp but the patch is full, so I need to free space first.
+- Tell Mavis the doily's there on the open grass.
