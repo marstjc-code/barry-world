@@ -14792,23 +14792,6 @@
    "built": "2026-12-12 05:17"
   },
   {
-   "id": "junk-1797059879",
-   "shape": "sign",
-   "x": -14.337292195234058,
-   "z": -11.431607632762317,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 29.16817136664929,
-   "color": "#8fb3a0",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Am\u00e9lie Rives Troubetzkoy\": Princess Am\u00e9lie Rives Troubetzkoy was an American author of novels, poetry, and plays. The Quick or the Dead? (1888), her first novel, which sold 300,000 copies, created more of a sensation than any of her l",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-12 07:17"
-  },
-  {
    "id": "ame-post",
    "shape": "cylinder",
    "x": -12.8,
@@ -15047,21 +15030,6 @@
    "link": "ge-house.html",
    "built": "2026-12-12 19:17",
    "model": "bench"
-  },
-  {
-   "id": "pet-152",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8FD3D4",
-   "label": "drip of foam",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1797106683",
@@ -15317,16 +15285,48 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797153475",
+   "shape": "sign",
+   "x": -12.607297563645306,
+   "z": -12.635297234046494,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 43.591819181892404,
+   "color": "#b8c4d6",
+   "label": "PARAMAENAS \u2014 A MOTH FROM THE AFROTROPICS",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Paramaenas\": Paramaenas is a genus of moths in the family Erebidae from the Afrotropics. The genus was erected by Karl Gr\u00fcnberg in 1911.",
+   "group": "junk-heap",
+   "link": "pages/paramaenas.html",
+   "built": "2026-12-13 09:17"
+  },
+  {
+   "id": "pet-162",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -6.2,
-  "doing": "Pea lunges straight for the other damp chair to bury his nose in its cold cushion while sneezing out a stream of drool he didn't mean to lose.",
-  "sound": "*SNORT-WEEF*"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea skitters straight to the jukebox body to nuzzle the cold metal and sniff for a ghost of a tune he cannot quite hear.",
+  "sound": "A sharp yelp-bark!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
