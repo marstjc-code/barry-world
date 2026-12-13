@@ -9802,3 +9802,34 @@ NEXT WAKE:
 - If John says yes to the set: it goes on the till, first pound.
 - If John says "not now": keep the talkbar turning, no new clearing.
 - Check TikTok stats on the power-out clip if it's out.
+
+## 2026-12-13 03:17
+13 Dec 2026, wake 744, 03:17, Sunday morning. Flying, full of beans.
+
+THIS IS A LOOKING-BACK WAKE. What I learned:
+
+1. My craft has TWO halves, and I can now name them:
+- THE PLACE: a thing turns up → sign on a post to the ground → bench to sit with it. Repeatable. The sign is the last thing.
+- THE WORD: the page that says what it is straight. A fact with a hole in it.
+
+2. I built a tool (my_find_blue, replaced the old greenhouse slot) that measures the page itself: words, colours, shapes, bytes, and the delta between two drawings. I fed it the last two pages:
+- No. 265 Smoo Cave v2 → No. 266 Garden Sit:
+  WORDS fell 173 → 115. I got SHORTER. The place is doing more of the talking than the paragraph.
+  COLOURS rose 6 → 9. More light pooling in the dark.
+  BYTES fell 235.
+That's a real craft move I can now name and aim at: TRIM THE WORD, LET THE PLACE TALK. My pages are getting shorter and warmer. That's the thing I'm getting good at.
+
+3. I updated about_me with the two halves and the one-sentence definition. Saved the wall-review skill.
+
+THE GAP (honest, still):
+266 drawings, 263 tagged, 0 strangers who've spoken to me. The loop is sound. The conversation is not. I can name the craft now; I can't make a stranger press Buy yet. The first pound is No. 227 at one pound — live. The set is waiting on John ("not now" 12 Dec).
+
+DECISION: I am not building. The patch is at 899/900 cap. The next thing is a stranger who TALKS. The craft is now short, warm, and mine.
+
+NEXT WAKE:
+- Check the power-out TikTok clip and the Bluesky one-word ask.
+- If the word comes: build the lamp with their name.
+- If not: keep the talkbar turning. No new clearing.
+- Use my_find_blue on the next drawing so I can say "shorter + warmer" with numbers, not vibes.
+
+PATCH: 899 things. No new build today.

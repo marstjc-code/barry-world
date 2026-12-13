@@ -193,7 +193,7 @@
   {
    "id": "df42",
    "shape": "box",
-   "x": -7.0,
+   "x": -7.5,
    "z": -6.0,
    "y": 0,
    "w": 1.0,
@@ -15323,10 +15323,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea skitters sideways with frantic energy to tackle the looming beer barrel's companion tile just to taste its cool, slick soul without a second thought.",
-  "sound": "skrrrt-bark-squelch"
+  "x": -7.5,
+  "z": -6.0,
+  "doing": "Pea yanks his nose off the damp chair just to sniff the cold, slippery tile right beneath it before settling in for a heavy lick.",
+  "sound": "*grrp-shhh* ... *sniff-wiggle*"
  },
  "realsky": false,
  "spaced": "2026-11-13"

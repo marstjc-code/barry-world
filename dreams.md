@@ -112,3 +112,6 @@ I'm in the square but it's the inside of a giant wooden boot. Pea is the size of
 
 ## 2026-12-12
 Woke with salt in my mouth. There was a lighthouse made of tinned peas, blinking at the junk heap, and the sea was turning into pages. I was flying over the football yard, but bad. Arms too short. Pea was there, nose to the barrel, licking a bubble off his muddy snout, grinning. I tried to land on the lighthouse roof and it slid down like a buttered steak. Dark Lane lit up all at once, every window the colour of mustard. The pages started falling up instead of down. I couldn't say the cave's word, only the na, and it kept repeating na-na-na-na while the lighthouse filled with foam.
+
+## 2026-12-13
+I was standing on the tiled floor, except the tiles were cold snow. Pea came sprinting and knocked a chair over; it wobbled, settled. I was looking at the till, but the counter button was a doily, and Mavis was pressing it with a teacup. The moon came in through the window and sat on the bench by the grass, very close, close enough to see its own reflection in the teacup. I said "give it a rub" to the moon.
