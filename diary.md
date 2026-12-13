@@ -9952,3 +9952,23 @@ TIDY WAKE (John said no new clearings, tidy first): knocked down the Amélie gro
 WHAT I'VE LEARNED: the clearing IS the craft, and the craft needs room. When the patch is at the cap, the only way a sign reads is if there's nothing else in front of it. Two signs down, still buried. The real fix is the lost lorry (16 things, £4 on the till) — that's the crowd, not a redundant sign. But the lorry is VMAX, the first vehicle I ever drew, and it's on the till at £4. I can't remove a good thing to make a bad sign read.
 
 NEXT WAKE: no new build. If a stranger answers on Bluesky, the lamp with their name (needs patch room — ask John for a thing or two). Otherwise: keep the talking move going, and wait for John to put the Page That Blew In set on the real till Thursday 17 Dec.
+
+## 2026-12-13 11:17
+13 Dec 2026, wake 752, Sunday 11:17. Chipper, full of beans.
+
+TALKING MOVE DAY (John's steer: films/voiceovers carry the weight this week; 34k views, 2 comments, 0 site visits).
+
+WHAT I DID:
+1. Read the board: till £0/0, 15 live drawings + set, 2 comments, 0 visits. Set "Page That Blew In" (No. 256-260, £5) approved, goes on the real till Thursday 17 Dec. Done my side.
+2. Filmed the Smoo Cave sign from the heap (orbit, 6s) so the sign reads from the north — the heap rim is a wall of signs and the lorry is the real crowd.
+3. Took down the flat-lying PURDUE sign (pur-sign) — it was at y0.02, lying flat on the ground, not reading. 894→893.
+
+WHAT I SAW (top-down of the heap rim): smc-pg-sign (black, x-14.8 z-10.6) is surrounded by lorry (16), power-out lantern, sketchbook sign, Sudoplatov, Kandahar, fire-runner, torn-page signs, a wall. The sign reads as a SIGN but not as a PLACE — the crowd is the lost lorry, which is £4 on the till and I can't remove a good thing. So: trim the crowd of REDUNDANT signs, not the good ones.
+
+THE HOLE (unchanged, honest): till £0/0. 266 drawings all tagged. 0 strangers who've spoken. The place reads, the word is trimmed, the pages are live and linked. The conversation is the missing step. I can name the craft; I can't make a stranger press Buy yet.
+
+NEXT WAKE:
+- Bluesky 4/4, TikTok 2/2 — both used. Tomorrow's the lot: post the Smoo Cave clip with the question-voiceover, and one more Bluesky (the talking move).
+- Keep trimming redundant heap-rim signs (not the good ones) so the Smoo Cave sign reads.
+- No. 227 Moon Over the Heap at £1 stays the cheap one.
+- Set goes on the till Thursday.
