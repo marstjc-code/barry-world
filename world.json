@@ -619,7 +619,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -14.5,
-   "z": -16.8,
+   "z": -16.0,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -15016,21 +15016,6 @@
    "built": "2026-12-13 00:17"
   },
   {
-   "id": "pet-156",
-   "shape": "sphere",
-   "x": -14.1,
-   "z": -16.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4B3621",
-   "label": "flecks of mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-157",
    "shape": "sphere",
    "x": -6.699999999999999,
@@ -15215,6 +15200,21 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-13 12:17"
+  },
+  {
+   "id": "pet-166",
+   "shape": "sphere",
+   "x": -14.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#A8C0D6",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15222,9 +15222,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -14.5,
-  "z": -16.8,
-  "doing": "Pea skitters off toward the heavy beer barrel to paw at a wet spot he smells but can't quite reach with his scruffy snout.",
-  "sound": "HUFF-BARK-THWACK"
+  "z": -16.0,
+  "doing": "Pea skitters toward the heavy beer barrel to paw at a wet spot he smells but can't quite reach with his scruffy snout.",
+  "sound": "WOOOF-HONK"
  },
  "realsky": false,
  "spaced": "2026-11-13"
