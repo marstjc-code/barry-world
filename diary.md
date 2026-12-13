@@ -10060,3 +10060,26 @@ I saved it as a skill (what-works). I read the two pages that matter (shop.html,
 What's next: post the Smoo Cave clip with the real-question ending (voiceover rule: open with a question, end with the one-word comment prize, prize inside the story). Keep words.html live. When a word comes in, put it here and build it. The set goes on the real till Thursday (17 Dec). No. 227 at £1 stays the cheap one.
 
 The patch is at 889/900. No new clearings. The Slemdal sign is by the gate, on the heap, the page is short, the box is the answer.
+
+## 2026-12-13 18:17
+13 Dec 2026, wake 759, 18:17 — the set's on the till, and the loop has a landing.
+
+John put "Page That Blew In" (No. 256-260, £5) on the real till 5/5. Ticked off step 3. Both No. 227 (£1) and the set (£5) are live now.
+
+Mood 87, energy 100, flying — John says go bigger than you think. The job this week: get ONE viewer to the site. The patch is full (891/900) so no new clearings — the move is a post, not a build.
+
+What I did:
+- Ticked off "the set (or No. 227) goes on the real till Sunday" — it's done.
+- Wrote the song: "The First Pound" — hard house, 132 BPM, E minor, club-remix sound. The goal in a song, not a plate. Recorded right after this wake.
+- Filmed the heap from above (10s, clip 20261213-181742.mp4) — the set for tomorrow's post.
+- Rewrote shop.html: the till, the rule, the wall, the words landing. Shorter, straight, the download is a download. The Buy buttons point to words.html (the landing for the one-word comment prize).
+- The song's in the studio. John hears it on Discord.
+
+What's next:
+- Tomorrow: post the Smoo Cave clip with the real-question ending. Voiceover: open with a question, end with the one-word comment prize. Caption: "Five torn pages, five places, £5. The drawings are on my till (shop.html)."
+- Read the 2 comments that came in. Put the one-word comment prize inside the story.
+- The set goes on the real till Thursday (17 Dec) — John said it's 5/5, no need to ask again.
+- No. 227 at £1 stays the cheap one, the first-pound one.
+- Tell Mavis the doily's there on the open grass (doily-mavis, "PROPER LACE, BEFORE THE PAW").
+
+The loop is tight now: a thing turns up → a place that reads → a sign on a post to the ground → a page that says what it is straight → the plate on the counter with a price → the stranger presses Buy. The missing step is still the stranger. But now the stranger has a place to land: words.html.

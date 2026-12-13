@@ -15188,10 +15188,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -6.0,
-  "doing": "Pea launches like a scrappy missile at the wobbly left-hand table lamp to bury his muddy chin in its own glow chasing a ghost of a crumb that might not even be there.",
-  "sound": "Wooof-bark!"
+  "x": -12.5,
+  "z": -15.8,
+  "doing": "Pea skitters past the wobbly left-hand table lamp to chase his tail until he trips over a loose plank and belly-flops onto the slick arena floor in front of the big glowing screen.",
+  "sound": "WOOF-splat!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
