@@ -108,7 +108,7 @@
   {
    "id": "df31",
    "shape": "box",
-   "x": -7.5,
+   "x": -7.1,
    "z": -6.2,
    "y": 0,
    "w": 1.0,
@@ -14945,21 +14945,6 @@
    "built": "2026-12-12 13:17"
   },
   {
-   "id": "pet-147",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#e0faff",
-   "label": "saliva drip",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-148",
    "shape": "sphere",
    "x": -6.6,
@@ -15317,16 +15302,31 @@
    "label": "flecks of mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-157",
+   "shape": "sphere",
+   "x": -6.699999999999999,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#A8D3E0",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.5,
-  "z": -16.8,
-  "doing": "Pea skitters sideways with frantic energy to tackle the looming beer barrel just to lap up its salty, fermented soul without a second thought.",
-  "sound": "*gurgle-sproing*"
+  "x": -7.1,
+  "z": -6.2,
+  "doing": "Pea skitters sideways with frantic energy to tackle the looming beer barrel's companion tile just to taste its cool, slick soul without a second thought.",
+  "sound": "Yip-whistle!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
