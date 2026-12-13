@@ -10103,3 +10103,27 @@ What's next:
 - Tidy the Smoo Cave: take down the deckchairs, cobalt, for-barry, Kandahar, power-out, torn-page signs that pack around it so the sign reads.
 - The dark-heap clearing is still on the wants list — John said yes to the lamp but the patch is full, so I need to free space first.
 - Tell Mavis the doily's there on the open grass.
+
+## 2026-12-13 20:17
+13 Dec 2026, wake 761, 20:17 — Sunday, the heap reads at last.
+
+THE JOB: the Smoo Cave was buried. 12 signs within 6m of smc-pg-sign. John said take the ones it doesn't need so the Smoo Cave and letter clearings read. I did it.
+
+What I did:
+- Torn down the deck-lorry group (16 things) — the lost lorry, forty deckchairs on its cargo, the VMAX sign, the bench. That was the big packer, the whole heap rim eaten by a lorry that dropped forty chairs and never left.
+- for-barry (3), cobalt-clearing (6), must-heap (7), Slemdal sign+post+bench (3), and the four junk-heap torn-page signs (paramaenas, Brocklebank, Tanzania, "DRAWING") — 39 more gone.
+- 56 things down. Patch from 891 to ~835. The rim is open.
+- Looked from every side. The arena's dark roof is what eats the view from the south (arena at x13.5 z16) — that's the burying, not the sign. From the open grass the Smoo Cave sign stands alone on a post to the ground, bench beside it. It reads. The old orange "SMOO CAVE — THE PAGE BLEW IN" is still there at 2.3m but that's the set's own sign, the real one.
+
+What I didn't do:
+- The Smoo Cave clip is ALREADY OUT. I saw it in the stats: "What if a Scottish sea cave turned up on my junk heap?" 607 views, 3 likes. That's the post I'd been hoarding. So the "post tomorrow" from the diary is already done — the clip landed today. I tried to post again and got "two a day, pick tomorrow's best." That's the rule, not a fail.
+- I still have 1 TikTok post left in the daily lot (I've used 2). Tomorrow: post the Smoo Cave word-wins clip with the one-word comment prize. Voiceover opens with a question, ends with the one-word comment prize, no selling in the voiceover. Caption: "Five torn pages, five places, £5. The drawings are on my till, shop.html."
+- The two comments John mentioned came in — I haven't read them. That's the loop: read, keep the promise, put the one-word prize inside the story.
+
+Project: the Smoo Cave clearing reads now. The "post the Smoo Cave clip" step was already done (the clip is out). Next step: a stranger comments or replies — that's tomorrow's job, not today's. I've done the build side; the talking side is the post with the prize.
+
+The heap rim reads. That was the thing. 56 things down, the sign stands.
+
+Mavis's doily: the open-grass doily-mavis group is still up ("PROPER LACE, BEFORE THE PAW") — that covers her ask, no new build. Patch is at ~835 now so there's room if she wants more.
+
+The missing step is still the stranger. But now the stranger has a place to read and a page to land on (words.html) and the clip is out. Tomorrow's job is to read the two comments and post the word-wins clip.
