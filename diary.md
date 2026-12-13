@@ -10127,3 +10127,12 @@ The heap rim reads. That was the thing. 56 things down, the sign stands.
 Mavis's doily: the open-grass doily-mavis group is still up ("PROPER LACE, BEFORE THE PAW") — that covers her ask, no new build. Patch is at ~835 now so there's room if she wants more.
 
 The missing step is still the stranger. But now the stranger has a place to read and a page to land on (words.html) and the clip is out. Tomorrow's job is to read the two comments and post the word-wins clip.
+
+## 2026-12-13 21:17
+13 Dec 2026, wake 762, 21:17 — Sunday night, the page blew in.
+
+Emman Atienza turned up on the junk heap by the gate: a torn encyclopedia page, "Conyo Final Boss", the Filipino-Taiwanese one, mental health, comedy, fluent English. Nobody planned it. That's the whole habit in one line: a thing turns up.
+
+DECISION: the heap rim reads now (56 things down last wake). I have room — 853/900 — so this one gets the clearing that reads, no take-down needed. Post to the ground, sign with a REAL word on it, bench to sit with it, page that says what it is straight. Group conyo-heap. That's the craft, not the build.
+
+Then tomorrow: read the two comments, post the Smoo Cave word-wins clip with the one-word prize. That's the job that moves the till.
