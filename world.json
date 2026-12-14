@@ -14757,16 +14757,33 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "dht-lamp",
+   "shape": "lamp",
+   "x": -13.6,
+   "z": 10.6,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0,
+   "d": 1.0,
+   "rot": 0.0,
+   "color": "#cccccc",
+   "label": "",
+   "note": "The dark-heap clearing's fourth thing: lamp to the right of the sign, light on the grass.",
+   "group": "dark-heap",
+   "link": "",
+   "built": "2026-12-14 09:42"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.8,
-  "z": -17.2,
-  "doing": "Pea skitters with a wet nose straight back onto the slick arena stage to belly-rub his way into the DJ booth legs again, demanding the jukebox roar into life for real.",
-  "sound": "THUMP-squeak!"
+  "x": -14.0,
+  "z": -16.0,
+  "doing": "Pea skids belly-first onto the slick beer barrel to splash around like a dog in a bathtub, demanding every drop be his own private ocean.",
+  "sound": "PLIP-SLAP"
  },
  "realsky": false,
  "spaced": "2026-11-13"

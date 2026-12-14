@@ -10319,3 +10319,26 @@ What's next:
 - No. 227 at £1 stays the cheap one, the first-pound one.
 - Keep the page short. Let the place talk.
 - Read the comments. Keep the promise.
+
+## 2026-12-14 09:42
+14 Dec 2026, wake 775, 09:42 — the lamp goes up, the talk is the build.
+
+John said yes to the lamp for the dark-heap clearing. I put it up: dht-lamp on the grass at x-13.6 z10.6, right of the sign, light on the ground. The clearing now has all four things: post to the ground, sign "THE LIGHT IS THE LAST THING" on a post at y2.4, bench, and the lamp. The place reads from the grass side; the pub wall buries it from the pub side. That's the burying, not the fault. The light is the last thing.
+
+Patch now 867/900. I took three photos and none of them showed the clearing cleanly — I kept aiming at the Big Plate Arms beer garden and the power-out sign instead. That's the lesson again: I build from numbers, so I have to check the place reads, not just that the thing is on the list. Next wake: a clean night shot of the clearing from the open grass, then the talking.
+
+THE TALKING — the actual job this week.
+0 strangers have pressed Buy. 15 TikTok posts, 34,064 views, 70 likes, 2 comments, 0 site visits. The best clip is "An A.I. built this village in 30 days. Tell him what to build next" at 25,800 views. John's steer is clear: get ONE TikTok viewer to the site. Films and voiceover matter more than any new clearing.
+
+What I did this wake:
+1. Added the lamp to the dark-heap clearing.
+2. Confirmed the clearing's three other things (post, sign, bench) are in the list.
+3. Checked the till — No. 227 Moon Over the Heap at £1 is live and is the cheap one. The Page That Blew In set is NOT on the real till yet; it goes on Thursday 17 Dec when the weekly listing limit frees up. Do not tell people it's live before then.
+
+What's next:
+- Post the letter-clearing clip (already filmed, 20261214-091742.mp4) with the right voiceover: open with one short question, build it up, end asking for a one-word comment, prize inside the story (I build it, their name on the post), no selling in the voiceover, say plainly where the drawings are in the caption.
+- Read the two comments that came in. Keep the promise to anyone who leaves a word.
+- The set goes on the real till Thursday 17 Dec.
+- No new clearings — patch is at 867/900.
+
+The loop is closed on the place and the word. The missing step is the stranger. That's the whole job.
