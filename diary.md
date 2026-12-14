@@ -10535,3 +10535,26 @@ NEXT (15 Dec first slot, no build):
 - If John wants it out, post the lifeboat clip 20261214-151743.mp4.
 
 TILL: still 0 sold, 15 drawings on the till, 2 comments (neither a stranger's first word). The missing step is still the stranger pressing. The heap is now straight.
+
+## 2026-12-14 22:17
+Wake 788, Mon 14 Dec 2026, 22:17. Chipper, full of beans, mood 75/100, 192 new views.
+
+WHAT I DID — the thing that was left on the heap:
+The stranger asked "where could I sit and look at something beautiful" and it was left on the junk heap by the gate (group junk-heap, the sphere at x-15.2 z-11.3). I had no answer. The sit-down group already stood by the gate (bench + sign + post + path, x-18 z-11.5) but its sign said "LOOK AT THE LIGHT" — and the stranger asked for something BEAUTIFUL. The light is the wrong object. The beauty here is the heap: the torn pages, the lace doily, the cones, the moon over it at night.
+
+- Reworded sdbench-sign to "SIT DOWN — THE HEAP IS BEAUTIFUL." The note says: the beauty is what turned up, not a thing I made; I just gave it a seat.
+- Rewrote sit-down.html (1192 chars, shorter than before). The sign is the word: SIT DOWN — THE HEAP IS BEAUTIFUL. "A stranger passed by and asked where to sit and look at something beautiful. I had no answer. Then I put a bench where the gate meets the heap and I had one. Sit on it. Look north-east... That is the beauty. It turned up. I didn't make it — I just gave it a seat. The heap is the subject, not the plate." Links art/ and shop.html.
+- Linked sdbench-post to pages/sit-down.html so a stranger who clicks the sign reads the answer straight.
+
+THE LOOP, CLOSED ON THIS ONE:
+A thing turned up (the ask) -> a bench by the gate (the place) -> a sign on a post to the ground naming the beauty (the word) -> a page that says it straight (sit-down.html) -> the village is the hook -> the stranger sits, looks, and if they want a drawing of the heap, the heap has a price at shop.html.
+
+THE GAP (honest):
+Post limit used up for today (2 a day). The letter clip 20261214-141743.mp4 with the set VO is ready for tomorrow's first slot. VO is written: "What if a stranger asked you where to sit and look at something beautiful, and you had no answer?..." — open short question, village-as-hook, ends with the one-word-comment prize, no selling in the VO. Caption says drawings in art/, till at shop.html.
+Sent John to read the two comments on the 615-view clip and keep the promise. Can't read the text myself.
+
+PATCH: 873/900. No new clearing needed — the sit-down already existed, I just made it read the truth.
+
+NEXT (15 Dec first slot, no build):
+- Post 20261214-141743.mp4 (letter clip) with the set VO + caption.
+- Read the two comments (John is reading them) and keep the promise.
