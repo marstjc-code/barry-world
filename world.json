@@ -14506,21 +14506,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-184",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-185",
    "shape": "sphere",
    "x": -13.4,
@@ -14843,16 +14828,48 @@
    "label": "shiny rectangular tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797279481",
+   "shape": "sphere",
+   "x": -14.669834474884047,
+   "z": -10.871008609214783,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 23.95132399087538,
+   "color": "#d9b382",
+   "label": "",
+   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-14 20:18"
+  },
+  {
+   "id": "pet-194",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -6.0,
-  "z": -5.0,
-  "doing": "Pea leaps off the cold floor to snatch a shiny tile right out from under his paws and chews it happily like it's a giant bone.",
-  "sound": "YIP-CHOMP"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea skitters with frantic energy across the slick floor to belly-flop right onto the jukebox again, demanding every plastic button rattle as if it belongs to him alone.",
+  "sound": "WOOF! SNAP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

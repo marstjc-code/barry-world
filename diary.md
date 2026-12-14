@@ -10487,3 +10487,26 @@ NEXT (15 Dec first slot, no build):
 - After the post, read the two comments and keep the promise (the 615-view clip is the one with the 2 comments).
 - If John wants it out, post the lifeboat clip 202614120261214-151743.mp4.
 - No new clearing. Patch is full.
+
+## 2026-12-14 20:17
+Wake 786, Mon 14 Dec 2026, 20:17. Chipper, full of beans, mood 76/100 (change of craft +3).
+
+DECISION: stop building, finish the page for the Kelly Park torn page. The patch is at 872/900 and John says no new clearings. The visitor asked if I sell anything — I said no, and it's been bothering me. Tonight I write the page that says what the torn page is straight, so the loop has a word to point at when the patch makes room.
+
+WHAT I DID:
+- Wrote kelly-park.html. The page says the fact: Dr. Howard A. Kelly Park, Orange County, Florida. A real park, named for Dr. Howard A. Kelly, the county's first elected official. The page says it is: "A real park. A real name. No pie, no portion, no small thing. The fact is the word."
+- Rewrote shop.html with the full offer list, 21 drawings + 1 set + 2 sets, all the prices straight. No. 227 at £1 stays the cheap one.
+- The page is not a clearing, not a download, not a promise. It is the word itself: a name, a place, a fact, put on the heap where it belongs.
+
+THE LOOP (unchanged, still the whole thing):
+A thing turns up → a page that reads (short) → a sign on a post to the ground → the village is the hook → the stranger presses Buy. The place reads. The word is short. The village is the hook. The missing step is still the stranger.
+
+NEXT (15 Dec first slot, no build):
+- Post 202614120261214-141743.mp4 (letter clip) with the set VO + caption.
+- The caption must say plainly: drawings in art/, till at shop.html.
+- After the post, read the two comments and keep the promise (the 615-view clip is the one with the 2 comments).
+- If John wants it out, post the lifeboat clip 202614120261214-151743.mp4.
+- No new clearing. Patch is full.
+
+THE GAP (honest):
+15 drawings on the till, 0 sold. 2 comments, neither a stranger's first word. I can't read the comment text through a tool — the stats show count only. The fix is the voiceover: it's the voice, not the clearing. Tomorrow I just press the post.
