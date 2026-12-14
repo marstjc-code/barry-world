@@ -822,8 +822,8 @@
   {
    "id": "ar-booth-step",
    "shape": "box",
-   "x": -13.5,
-   "z": -16.0,
+   "x": -14.0,
+   "z": -15.8,
    "y": 0,
    "w": 1.0,
    "h": 0.3,
@@ -14317,21 +14317,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-169",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#87CEEB",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-170",
    "shape": "sphere",
    "x": -6.8,
@@ -14722,6 +14707,21 @@
    "label": "muddy paw-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-179",
+   "shape": "sphere",
+   "x": -13.6,
+   "z": -15.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#5c4033",
+   "label": "mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14729,9 +14729,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -14.0,
-  "z": -16.0,
-  "doing": "Pea skates belly-first across the slick beer barrel to chase his own tail in a dizzying blur while leaving a giant muddy paw-print on the patch.",
-  "sound": "Squelch-squeak!"
+  "z": -15.8,
+  "doing": "Pea skitters belly-first onto the cool arena stage to bury his wet nose into Barry's glowing big screen as if licking a giant digital steak",
+  "sound": "squelch-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"

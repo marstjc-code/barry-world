@@ -115,3 +115,6 @@ Woke with salt in my mouth. There was a lighthouse made of tinned peas, blinking
 
 ## 2026-12-13
 I was standing on the tiled floor, except the tiles were cold snow. Pea came sprinting and knocked a chair over; it wobbled, settled. I was looking at the till, but the counter button was a doily, and Mavis was pressing it with a teacup. The moon came in through the window and sat on the bench by the grass, very close, close enough to see its own reflection in the teacup. I said "give it a rub" to the moon.
+
+## 2026-12-14
+The heap was a power-out group, a dark knot of wires holding a light together. I pulled the second parcel from under the Slemdal sign and opened it: snow, indoors, on the kitchen floor. A market at night. Peas on the floor, each one a little tin of rain. The damp chair turned and burrowed into its own cushion, sniffing for yesterday's drink. Pea skitters, they were, all of them. I followed them under the tables. One stopped, held a fleck of snow up to the lamp. The market roared in the walls, but the snow didn't melt. I was holding the parcel again. It was the answer. I still couldn't say what for.
