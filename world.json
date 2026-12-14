@@ -14403,21 +14403,6 @@
    "built": "2026-12-13 22:17"
   },
   {
-   "id": "pet-174",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -15.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4a5028",
-   "label": "damp mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-175",
    "shape": "sphere",
    "x": -6.699999999999999,
@@ -14757,16 +14742,31 @@
    "label": "wet nose",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-184",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -20.5,
-  "z": -16.8,
-  "doing": "Pea thunders down the dim arena path to slam his chest against the cool leg of the DJ booth like he's trying to wake up a sleeping giant, demanding the jukebox roar into life.",
-  "sound": "BARK-THUD!"
+  "x": -13.5,
+  "z": -17.0,
+  "doing": "Pea thuds belly-first onto the slick arena stage to belly-rub his way into the DJ booth like he's trying to wake a sleeping giant from their nap.",
+  "sound": "*thump-squeak*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
