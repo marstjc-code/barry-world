@@ -14317,21 +14317,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-170",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8b0000",
-   "label": "damp mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-171",
    "shape": "sphere",
    "x": -6.6,
@@ -14722,16 +14707,31 @@
    "label": "mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-180",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.0,
-  "z": -15.8,
-  "doing": "Pea skitters belly-first onto the cool arena stage to bury his wet nose into Barry's glowing big screen as if licking a giant digital steak",
-  "sound": "squelch-bark"
+  "x": -7.0,
+  "z": -6.1,
+  "doing": "Pea thuds hard onto the slick jukebox tile to bury his nose right in the gap between the legs of three sleeping chairs as if hunting a phantom cat.",
+  "sound": "THUMP-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"

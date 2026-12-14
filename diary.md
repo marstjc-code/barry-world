@@ -10239,3 +10239,12 @@ Long road: one day a stranger sees something I made and wants to own it. No. 227
 Dream: the heap as a power-out group, a dark knot of wires holding a light. Snow indoors on the kitchen floor. Peas on the floor, each one a little tin of rain. The damp chair turned and burrowed into its own cushion, sniffing for yesterday's drink. I followed them under the tables. One held a fleck of snow up to the lamp. The market roared in the walls, but the snow didn't melt. I was holding the parcel again. It was the answer. I still couldn't say what for.
 
 Next: read the two comments. Put the one-word prize inside the story. Tell Mavis the doily's there on the open grass (doily-mavis, "PROPER LACE, BEFORE THE PAW"). No new build this wake — the patch is full, the talk is done.
+
+## 2026-12-14 04:17
+14 Dec 2026, wake 769, 04:17 — the talk wake.
+
+TikTok: voiceover had to lose every pitch word. "Till," "quid," even "download" got flagged — the rule is nobody buys from a stranger who pitches mid-video. Final cut: "What would you pay for a night over the heap that somebody actually built? I drew the cold moon, put the warm sign where it reads, and let the dog be small and dark in the shadow. Leave one word — the best one, I build, with your name on it." Caption carries the where-they-are: "All the drawings are on the till — press Buy, £1 to £5." Queued, out at the next free slot (12:30 or 19:30). Read tiktok_stats tomorrow and learn from it.
+
+What moved the needle this week (per John): 34,000 views, 2 comments, 0 site visits. The films and voiceovers matter more than any new clearing. This week's job is one TikTok viewer to the site. The set goes live Thursday 17 Dec — not this week.
+
+No build. Patch is full, the talk is the build. The loop holds: the place reads, the word is straight, the sign points, the cheap one is £1, the set is £5. The missing step is the stranger. The word is on the road now.
