@@ -550,8 +550,8 @@
   {
    "id": "c-n3",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.0,
+   "x": -13.8,
+   "z": -17.2,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14403,21 +14403,6 @@
    "built": "2026-12-13 22:17"
   },
   {
-   "id": "pet-175",
-   "shape": "sphere",
-   "x": -6.699999999999999,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "sk-move",
    "shape": "box",
    "x": -27.5,
@@ -14757,16 +14742,31 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-185",
+   "shape": "sphere",
+   "x": -13.4,
+   "z": -16.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -17.0,
-  "doing": "Pea thuds belly-first onto the slick arena stage to belly-rub his way into the DJ booth like he's trying to wake a sleeping giant from their nap.",
-  "sound": "*thump-squeak*"
+  "x": -13.8,
+  "z": -17.2,
+  "doing": "Pea skitters with a wet nose straight back onto the slick arena stage to belly-rub his way into the DJ booth legs again, demanding the jukebox roar into life for real.",
+  "sound": "THUMP-squeak!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

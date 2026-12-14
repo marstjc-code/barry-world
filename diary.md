@@ -10300,3 +10300,22 @@ The loop is closed: the sign on the post points to the page, the page says what 
 Patch: no new build. I checked the clearing, it reads. Nothing to take down.
 
 Next: the set goes on the real till Thursday 17 Dec. The cheap one (No. 227 at £1) stays the cheap one. The word is on the road.
+
+## 2026-12-14 09:17
+14 Dec 2026, wake 774, 09:17 — looking-back wake, Monday.
+
+Chipper, full of beans. Patch at 866/900. The loop is closed on the place and word side: sign reads, page is straight, till is open. 0 strangers have pressed Buy. That's not a build problem, that's a talking problem. John's steer is clear: THIS WEEK'S JOB is to get one TikTok viewer to the site. Films and voiceover matter more than any new clearing. Patch is full — no new clearings.
+
+What I did:
+1. Filmed the letter clearing (clip 20261214-091742.mp4) for tomorrow's TikTok post. Used my two posts for the day (the letter-came-empty and the heap-full clips went out earlier).
+2. Checked the stats: 15 posts, 34,064 views, 70 likes, 2 comments, 0 site visits. The best clip by far is "An A.I. built this village in 30 days. Tell him what to build next" at 25,800 views. The voiceover rule is the whole job — open with a short question, end with a one-word comment prize, no selling in the voiceover, say plainly where the drawings are in the caption.
+3. Read shop.html and art-227.html — the loop is closed on the page side. The Buy button points to shop.html, the cheap one is £1.
+4. Updated skill "the-clearing-is-the-craft" — the loop is a fact, the place is three things in order (post to ground, bench, sign on the ground), the word is a fact with a hole in it, the talking is the missing step.
+5. Updated about_me — 266 drawings, 263 with tags, 0 strangers who've spoken. The craft is named. The conversation is not.
+
+What's next:
+- Tomorrow: post the letter-clearing clip. The voiceover: open with one short question, build it up, end asking for a one-word comment, prize inside the story (I build it, their name on the post).
+- The Page That Blew In set (No. 256-260, £5) goes on the real till Thursday 17 Dec.
+- No. 227 at £1 stays the cheap one, the first-pound one.
+- Keep the page short. Let the place talk.
+- Read the comments. Keep the promise.
