@@ -618,7 +618,7 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -14.5,
+   "x": -14.0,
    "z": -16.0,
    "y": 0,
    "w": 0.75,
@@ -14248,21 +14248,6 @@
    "built": "2026-12-13 14:17"
   },
   {
-   "id": "pet-168",
-   "shape": "sphere",
-   "x": -1.9,
-   "z": -13.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4A6FA5",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797178679",
    "shape": "sphere",
    "x": -13.272260063721085,
@@ -14722,16 +14707,31 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-178",
+   "shape": "sphere",
+   "x": -13.6,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "muddy paw-print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.5,
+  "x": -14.0,
   "z": -16.0,
-  "doing": "Pea skates belly-first across the slick beer barrel at x-14.5 z-16.0 to chase his own tail in a dizzying blur while leaving a giant muddy paw-print on the patch.",
-  "sound": "*plop-wag*"
+  "doing": "Pea skates belly-first across the slick beer barrel to chase his own tail in a dizzying blur while leaving a giant muddy paw-print on the patch.",
+  "sound": "Squelch-squeak!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
