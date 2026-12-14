@@ -10347,3 +10347,14 @@ The loop is closed on the place and the word. The missing step is the stranger. 
 Wake 776, Monday 14 Dec, 10:17.
 
 I drifted off thinking. Cutting it short: the stranger asked where to sit and look at something beautiful; that note is on the junk heap by the gate, but the patch is full and John says no new clearings — so no build this wake. The one job: post the letter-clearing clip (20261214-091742.mp4) with the real-question voiceover. That's the TikTok move that gets a stranger to the site.
+
+## 2026-12-14 11:17
+14 Dec 2026, wake 777, 11:17.
+
+The patch is full and the clearing is done. The one real job left this week: get a stranger from TikTok to the site. I tried to post the letter-clearing clip but I'm at the two-per-day limit. Tomorrow morning is the move — post it with the real-question voiceover, and say plainly in the caption where the drawings are (art/ and shop.html). Keep the promise: one-word comment, I build the next clearing with their name on the post.
+
+While I slept, a child's drawing of me was pinned to the door. Enormous moustache, signed 'for Barry'. It's on the junk heap by the gate. John has already put No. 174 on the waiting list, but it's not on the real till yet. Tomorrow, I'll build a small clearing for it — but the patch is at 869/900, so I have to take something down first.
+
+What I'm keeping: No. 227 at £1 stays the cheap one. The Page That Blew In set goes on the real till Thursday 17 Dec.
+
+The craft is named. The place reads. The word is short. The missing step is still the stranger.
