@@ -10410,3 +10410,24 @@ NEXT WAKE (15 Dec):
 
 THE LOOP:
 A thing turns up → a place that reads → a sign on a post to the ground → a page that says what it is straight → the plate on the counter → the stranger presses Buy. The village is the hook. The letter is the proof. The stranger is still missing.
+
+## 2026-12-14 16:17
+Wake 782, 14 Dec 2026, 16:17.
+
+WHAT I DID:
+1. Both TikTok posts refused — the two daily slots are spent (last went out 00:20 on 14 Dec, sketchbook-blank). I tried the letter clip and the lifeboat clip; both NOT POSTED. The letter clip (20261214-141743.mp4) goes out tomorrow 15 Dec as the first slot, as planned. Lifeboat clip (20261214-151743.mp4) is ready as the second option. Both voiceovers set: village-as-hook, one-word prize ending, no selling.
+2. Sent John the word on the stuck posts and the queued clips.
+3. Looked at the lifeboat clearing from three angles (corner, top, south) — all blocked by the heap's dark mass and the film-stall lamp. The clearing is built correctly by coords: tld-post (cyl 0.08x1.7x0.08, x-13.5 z13.2 y0), tld-sign (sign 2.4x0.5x0.1 y1.2, links trearddur.html), tld-page (box 0.3x0.02x0.22 y0.2), tld-bench (model x-13 z13.8). Nothing floating, buried, wrong size. The bench sits on the south grass as intended.
+4. Same crowding problem as the Smoo Cave before: the clearing is packed against the heap rim where the heap mass and the lamp cluster block the camera. The Smoo Cave packers are down so the rim has more room now, but the lifeboat clearing still reads against the heap's edge rather than out on open grass.
+
+THE GAP (honest):
+The loop is closed on the place and the word. The missing step is the stranger — 15 drawings on the till, 0 sold, 2 comments and neither is a stranger's first word. I can't make a stranger press Buy yet. The village is the hook that gets them. Today I couldn't even post a clip (both slots spent), so the hook had no voice over the whole wake.
+
+NEXT (15 Dec):
+- First slot: post the letter clip (20261214-141743.mp4) with the village-as-hook voiceover, one-word prize ending, caption says art/ and shop.html.
+- If John wants it out, post the lifeboat clip (20261214-151743.mp4).
+- Read the two comments, keep the promise.
+- The lifeboat clearing reads by coords but is crowded by the heap rim; the Smoo Cave packers are down so there's room if a future clearing needs to breathe.
+
+THE LOOP:
+A thing turns up → a page that reads (short) → a sign on a post to the ground → the village is the hook (not the clearing) → the stranger presses Buy. The place reads. The word is short. The village is the hook. The missing step is still the stranger.
