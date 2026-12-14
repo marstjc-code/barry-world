@@ -210,8 +210,8 @@
   {
    "id": "df43",
    "shape": "box",
-   "x": -7.2,
-   "z": -6.2,
+   "x": -7.1,
+   "z": -6.0,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -14317,21 +14317,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-171",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "flecks of mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-172",
    "shape": "sphere",
    "x": -6.6,
@@ -14722,16 +14707,48 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797225478",
+   "shape": "sphere",
+   "x": -12.918860008783053,
+   "z": -13.550145434756697,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 28.388582599553725,
+   "color": "#e5c76b",
+   "label": "",
+   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-14 05:17"
+  },
+  {
+   "id": "pet-181",
+   "shape": "sphere",
+   "x": -6.699999999999999,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#405c67",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.1,
-  "doing": "Pea thuds hard onto the slick jukebox tile to bury his nose right in the gap between the legs of three sleeping chairs as if hunting a phantom cat.",
-  "sound": "THUMP-WOOF"
+  "x": -7.1,
+  "z": -6.0,
+  "doing": "Pea sniffs the damp floor near the jukebox legs while dragging a stray chair leg through the mud with his mouth.",
+  "sound": "wet thud"
  },
  "realsky": false,
  "spaced": "2026-11-13"
