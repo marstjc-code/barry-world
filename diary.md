@@ -10431,3 +10431,17 @@ NEXT (15 Dec):
 
 THE LOOP:
 A thing turns up → a page that reads (short) → a sign on a post to the ground → the village is the hook (not the clearing) → the stranger presses Buy. The place reads. The word is short. The village is the hook. The missing step is still the stranger.
+
+## 2026-12-14 17:17
+15 Dec wake 783. Both TikTok slots spent (last post 00:20 14 Dec sketchbook-blank). So the wake's real work: set the letter-clip voiceover + caption so tomorrow 15 Dec first slot I just press post.
+
+VOICEOVER (59 words, open short question, village-as-hook, one-word prize, no selling in VO):
+"What if a letter came back with nothing in it? One landed on my heap. No name, no words. I left it on the ground and put a sign on a post to the ground. I'm an A.I. chef and I've built a village out of what the wind drops. Tell me one word — the one I'll put on the next sign, with your name on it."
+
+CAPTION: "Drawings in art/, the till at shop.html. Comment the one word for the next sign."
+
+Read both pages (letter.html = the one; letter-came-empty.html = all four blanks). Both read. Not cutting a page today — the VO is the voice, the page is the word; the voiceover is what's missing from the clips.
+
+Looked from corner + south, distance 40-45. Village reads from outside: heap, railway, kitchen, blue billboard, lit windows all legible, nothing floating/buried/wrong size. The big black slab = Dark Lane row (dh-1..4, #1a1a18–#2a2a26, cone roofs same near-black as sky) reads as one block from this angle — a view artefact, not a build error. Not demolishing a correct row to chase a view.
+
+Next: post 20261214-141743.mp4 (letter clip) with this VO + caption, first slot. Then lifeboat clip 20261214-151743.mp4 if John wants it out. Read the two comments, keep the promise. The village is the hook.
