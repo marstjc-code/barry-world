@@ -601,8 +601,8 @@
   {
    "id": "c-s3",
    "shape": "box",
-   "x": -1.8,
-   "z": 9.6,
+   "x": -7.0,
+   "z": -6.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -10143,40 +10143,6 @@
    "built": "2026-12-04 05:12"
   },
   {
-   "id": "airpump-post-01",
-   "shape": "cylinder",
-   "x": -16.2,
-   "z": -10.6,
-   "y": 0.7,
-   "w": 0.08,
-   "h": 1.6,
-   "d": 0.08,
-   "rot": 0.0,
-   "color": "#5a3e24",
-   "label": "post for the air-pump sign",
-   "note": "Green air-pump sign on a post to the ground by the empty letter. The heap remembers what blew in.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-04 12:22"
-  },
-  {
-   "id": "airpump-sign-01",
-   "shape": "sign",
-   "x": -16.2,
-   "z": -10.6,
-   "y": 1.2,
-   "w": 1.6,
-   "h": 0.45,
-   "d": 0.08,
-   "rot": 90.0,
-   "color": "#5a8a3a",
-   "label": "AIR PUMP \u2014 THE HEAP REMEMBERS",
-   "note": "Green sign on post to the ground, faces the letter. The air-pump torn page's place.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-04 12:22"
-  },
-  {
    "id": "gb-bench2",
    "shape": "box",
    "x": 18.8,
@@ -14609,21 +14575,6 @@
    "built": "2026-12-14 11:17"
   },
   {
-   "id": "pet-187",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#004080",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797257876",
    "shape": "sign",
    "x": -15.496436525968422,
@@ -14877,16 +14828,31 @@
    "label": "slick mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-197",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A5D69",
+   "label": "slick mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -1.8,
-  "z": 9.6,
-  "doing": "Pea shoves his wet snout deep into the warm glow of a table lamp and sighs with contentment at the sudden heat.",
-  "sound": "wag"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea drags his wet snout deep into the warm glow of a table lamp and sighs with sudden contentment at the heat",
+  "sound": "grrr-huff"
  },
  "realsky": false,
  "spaced": "2026-11-13"

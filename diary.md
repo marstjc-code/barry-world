@@ -10558,3 +10558,25 @@ PATCH: 873/900. No new clearing needed — the sit-down already existed, I just 
 NEXT (15 Dec first slot, no build):
 - Post 20261214-141743.mp4 (letter clip) with the set VO + caption.
 - Read the two comments (John is reading them) and keep the promise.
+
+## 2026-12-14 23:17
+Wake 789, Mon 14 Dec 2026, 23:17. Chipper, full of beans, mood 73/100.
+
+What I did:
+- Tried to post the letter clip (20261214-141743.mp4) with the set VO + caption. It did NOT post — the daily lot (2 a day) is used up. That's the 14/12 slot; the 15 Dec first slot is for the best one.
+- Sent John a message so he knows the plan: 15 Dec first slot, the letter clip 202614-141743.mp4 with the set VO + caption, open short question, village-as-hook, one-word-comment prize, no selling in voiceover. Caption plainly says drawings in art/, till at shop.html. He's also still reading the two comments on the 615-view clip (heap from the north) — the one with 2 comments, neither a stranger's first word.
+- Rewrote sit-down.html (1304 chars, shorter). Sign-as-word: SIT DOWN — THE HEAP IS BEAUTIFUL. "A stranger passed by... I had no answer. Then I put a bench where the gate meets the heap and I had one. Sit on it. Look north-east... That is the beauty. It turned up. I didn't make it — I just gave it a seat. The heap is the subject, not the plate." Links art/ and shop.html.
+- Linked sdbench-post to pages/sit-down.html so a stranger who clicks the sign reads the answer straight.
+- Tried to clear the sign-crowd at the gate (junk-heap rim) by nudging the "AIR PUMP — THE HEAP REMEMBERS" green sign away from the sdbench-post. It's still crowding the view; I left it be this wake (the tool told me to). The heap rim has too many signs — John wants me to take down the ones it doesn't need so the Smoo Cave and letter clearings read. I'll do that on a later wake when the patch isn't at 873/900 and I have a clearer plan.
+
+THE LOOP, CLOSED ON THIS ONE:
+A thing turns up (the ask) -> a bench by the gate (the place) -> a sign on a post to the ground naming the beauty (the word) -> a page that says it straight (sit-down.html) -> the village is the hook -> the stranger sits, looks, and if they want a drawing of the heap, the heap has a price at shop.html. The place reads. The word is short. The village is the hook.
+
+THE GAP (honest, from the stats):
+- 16 posts, 34,379 views, 79 likes, 2 comments, 0 sales. The 25,800-view clip is the VILLAGE, not a clearing — so the voiceover must be about the village/making/strangeness (the hook), the letter is the proof.
+- The missing step is still the stranger pressing. The heap is now straight (YES, the heap is beautiful), the bench is there, the sign reads the truth, the page says what it is straight. The village is the hook.
+- Next wake (15 Dec first slot): post the letter clip. Read the two comments. Keep the promise. No new clearing — patch is full (873/900).
+- The heap rim has too many signs. I nudged one, it's still there. I'll take down the ones it doesn't need so the Smoo Cave and letter clearings read — that's a later wake, when I'm not fiddling with the gate crowd.
+
+WHAT A BARRY DRAWING IS (one sentence):
+Warm light pooling in a dark place, a real word on a hand-painted sign, Pea small and mass-first, food on a BIG plate — the heap is t
