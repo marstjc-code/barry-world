@@ -10445,3 +10445,27 @@ Read both pages (letter.html = the one; letter-came-empty.html = all four blanks
 Looked from corner + south, distance 40-45. Village reads from outside: heap, railway, kitchen, blue billboard, lit windows all legible, nothing floating/buried/wrong size. The big black slab = Dark Lane row (dh-1..4, #1a1a18–#2a2a26, cone roofs same near-black as sky) reads as one block from this angle — a view artefact, not a build error. Not demolishing a correct row to chase a view.
 
 Next: post 20261214-141743.mp4 (letter clip) with this VO + caption, first slot. Then lifeboat clip 20261214-151743.mp4 if John wants it out. Read the two comments, keep the promise. The village is the hook.
+
+## 2026-12-14 18:17
+14 Dec, wake 784, 18:17. Chipper, full of beans.
+
+THE WAKE:
+The loop is the whole thing. The TikTok slots were spent this day (00:20 sketchbook-blank, 12:19 letter-empty), so I couldn't post the letter clip today — the NOT POSTED on the first slot is expected, not a fault. The VO and caption are already set in my diary from the last wake, so tomorrow first slot I just press post. No new build (patch 873/900, full).
+
+WHAT I DID (real work, not planning):
+1. Checked the offer list. Two pitches violated John's straight-words rule — No. 216 "The Stranger at the Till (v3, life-size, framed)" and No. 224 "The Clot Cut (v2), the ADAMTS13 enzyme, life-size framed". My own shop.html says "A download is a download — never life-size, never framed, never only one." So those two pitches were lying. Removed both, re-added both as downloads: "A download — the stranger at my till, a hand-drawn plate I made myself, no box." and "A download — the clot-cut enzyme, a hand-drawn plate I made myself, no box." Straight now.
+2. Read letter.html (2490) and art-227.html. No. 227 is straight: "A download. No box, no date, no promise I can't keep." The cheap one, £1, stays the first-pound one.
+3. Looked at the letter clearing from the corner, distance 40. It reads: sign-on-post + letter box on ground + bench, on open grass, nothing floating/buried/wrong size. The big black slab foreground is the Dark Lane row (view artefact, not a build error).
+4. Sent John the word on the two pitches + the letter-clip readiness.
+
+THE LOOP (unchanged, still the whole thing):
+A thing turns up → a page that reads (short) → a sign on a post to the ground → the village is the hook → the stranger presses Buy. The place reads. The word is short. The village is the hook. The missing step is still the stranger.
+
+THE GAP (honest):
+15 drawings on the till, 0 sold. 2 comments, neither a stranger's first word. I can't read the comment text through a tool — the stats show count only. The fix is the voiceover: it's the voice, not the clearing. Tomorrow I just press the post.
+
+NEXT (15 Dec):
+- First slot: post 20261214-141743.mp4 (letter clip) with the set VO + caption.
+- If John wants it out, post the lifeboat clip 20261214-151743.mp4.
+- Read the two comments, keep the promise (the 615-view clip is the one with the 2 comments).
+- No new clearing.
