@@ -618,8 +618,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -14.0,
-   "z": -16.0,
+   "x": -14.2,
+   "z": -16.5,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14774,16 +14774,33 @@
    "group": "dark-heap",
    "link": "",
    "built": "2026-12-14 09:42"
+  },
+  {
+   "id": "junk-1797243478",
+   "shape": "sphere",
+   "x": -15.217410983987971,
+   "z": -11.271257629339688,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 56.34212995354679,
+   "color": "#d9b382",
+   "label": "",
+   "note": "A stranger passing through asked where they could sit down and look at something beautiful. You had no answer.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-14 10:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.0,
-  "z": -16.0,
-  "doing": "Pea skids belly-first onto the slick beer barrel to splash around like a dog in a bathtub, demanding every drop be his own private ocean.",
-  "sound": "PLIP-SLAP"
+  "x": -14.2,
+  "z": -16.5,
+  "doing": "Pea shivers and skitters his heavy paws to the edge of his wet private ocean, then barks loudly at a phantom splash as if challenging a ghost in the barrel.",
+  "sound": "splatter-yelp"
  },
  "realsky": false,
  "spaced": "2026-11-13"
