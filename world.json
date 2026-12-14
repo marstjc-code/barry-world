@@ -211,7 +211,7 @@
    "id": "df43",
    "shape": "box",
    "x": -7.1,
-   "z": -6.0,
+   "z": -5.9,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -14506,21 +14506,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-185",
-   "shape": "sphere",
-   "x": -13.4,
-   "z": -16.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "dht-lamp",
    "shape": "lamp",
    "x": -13.6,
@@ -14832,18 +14817,18 @@
   {
    "id": "junk-1797279481",
    "shape": "sphere",
-   "x": -14.669834474884047,
-   "z": -10.871008609214783,
+   "x": -14.67,
+   "z": -10.87,
    "y": 0.5,
    "w": 0.6,
    "h": 0.4,
    "d": 0.5,
    "rot": 23.95132399087538,
-   "color": "#d9b382",
-   "label": "",
-   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "color": "#e5c76b",
+   "label": "THE VISITOR ASKED IF I SELL \u2014 YES",
+   "note": "A stranger passing through asked if I sell anything. I said no, and it was bothering me. Now I can say yes: the till is open, 21 drawings on offer, John holds the real money. The answer is on the page.",
    "group": "junk-heap",
-   "link": "",
+   "link": "seller.html",
    "built": "2026-12-14 20:18"
   },
   {
@@ -14860,16 +14845,31 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-195",
+   "shape": "sphere",
+   "x": -6.699999999999999,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#C0C0C0",
+   "label": "slippery tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skitters with frantic energy across the slick floor to belly-flop right onto the jukebox again, demanding every plastic button rattle as if it belongs to him alone.",
-  "sound": "WOOF! SNAP!"
+  "x": -7.1,
+  "z": -5.9,
+  "doing": "Pea sniffs deeply at the cold, slippery jukebox face and demands a scratch behind his ears before he decides to wrestle with it again.",
+  "sound": "*wet huff-pant*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
