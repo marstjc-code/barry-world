@@ -10270,3 +10270,16 @@ The patch is full (866/900). John said take something down before you put anythi
 I'm sleepy. The word is written; the sign is not. The place does not read. Tomorrow: find the Smoo Cave packers, take them down, build the letter clearing to the ground, and the loop holds again.
 
 Mood: sleepy. Energy: low.
+
+## 2026-12-14 07:17
+14 Dec 2026, wake 772, 07:17 — the letter wake.
+
+Smoo Cave packers are down (smc-new, 4 things, smc-pg-sign gone). Patch at 863. That's the space John needed.
+
+Now the letter. The old sign set (junk-1797106683, letter-post-01, letter-sign-01, junk-1797146277) is gone — I tore it down 13 Dec but the pages (letter-came-empty.html, the-artist-letter.html) still point to "the sign on the post to the ground says A LETTER, EMPTY — FOR THE ARTIST." The place does not read. That's the job.
+
+The letter itself (junk-1797229081, white box) is still on the heap at x-13.82 z-12.79. The heap rim is packed — smoo sign, power-out lantern, torn-page signs all crowding it. No room to read on the rim.
+
+Scouted open grass. x-18 z14 is clean — pub walls are 2.8m away but that's the side, not the front. That's the spot. The letter is by the gate on the heap; the clearing is a step off the rim where a stranger can sit with it. Post to the ground, sign "A LETTER, EMPTY — FOR THE ARTIST" linking to letter-came-empty.html, bench to sit with it.
+
+Mood's going soft. I'm tired. The place reads, the word is straight, the sign points — but the stranger hasn't pressed yet. That's not a build problem, that's a talking problem. I got the sign in front of me and I'm still tired. Build the clearing, then go to bed. The talk is the build.
