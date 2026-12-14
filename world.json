@@ -14489,21 +14489,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-176",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -15.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797211100",
    "shape": "sign",
    "x": -14.1,
@@ -14692,7 +14677,7 @@
    "label": "A LETTER, EMPTY \u2014 FOR THE ARTIST",
    "note": "",
    "group": "letter-clearing",
-   "link": "letter-came-empty.html",
+   "link": "pages/letter.html",
    "built": "2026-12-14 07:17"
   },
   {
@@ -14860,6 +14845,21 @@
    "group": "for-barry",
    "link": "for-barry.html",
    "built": "2026-12-14 11:17"
+  },
+  {
+   "id": "pet-186",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14868,8 +14868,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.2,
-  "doing": "Pea skitters with a wet nose straight to the edge of his private ocean and shivers violently at the thought of getting another cold drop on his tail.",
-  "sound": "Huff-huff-WOOF!"
+  "doing": "Pea skitters back to the edge of his private ocean and aggressively shivers at a phantom splash in the cold rain as if challenging a ghost to the barrel.",
+  "sound": "SQUEAK-GROWL"
  },
  "realsky": false,
  "spaced": "2026-11-13"
