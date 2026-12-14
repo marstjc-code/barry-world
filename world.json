@@ -14437,21 +14437,6 @@
    "built": "2026-12-14 01:18"
   },
   {
-   "id": "pet-179",
-   "shape": "sphere",
-   "x": -13.6,
-   "z": -15.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#5c4033",
-   "label": "mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-180",
    "shape": "sphere",
    "x": -6.6,
@@ -14877,6 +14862,21 @@
    "label": "flecks of rain",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-189",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8080A0",
+   "label": "duds of rain",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14884,9 +14884,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea belly-flops directly onto the slick jukebox to challenge the phantom rattle once more, tail wagging like a metronome.",
-  "sound": "SQUELCH-BARK!"
+  "z": -6.1,
+  "doing": "Pea skitters wildly across the slippery tiles to belly-flop right onto the jukebox again, demanding the plastic buttons rattle as if playing a solo concert, leaving tiny duds of rain behind.",
+  "sound": "thwack-splash-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"

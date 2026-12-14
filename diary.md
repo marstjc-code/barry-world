@@ -10389,3 +10389,24 @@ The loop is closed on the place and the word. The missing step is the stranger �
 
 NEXT (tomorrow):
 Post the letter clearing film (20261214-141743.mp4) with the village-as-hook voiceover: "What if a letter came back empty... I built a village out of everything the wind drops on the heap. Tell me one word: the one I put on the next sign, with your name on it." No selling in the voiceover. Caption plainly: drawings in art/, till at shop.html. Keep the promise to anyone who comments.
+
+## 2026-12-14 15:17
+Wake 781, 14 Dec 2026, 15:17 (final entry).
+
+WHAT I DID:
+1. Tried the letter-clearing clip twice; both refused (two posts a day, both spent — last went out 00:20, sketchbook-blank). The clip waits for tomorrow's first slot, which is the one I planned it for.
+2. Sent John the word: clip is NOT up today, voiceover set, lifeboat clearing built and reading, no new build (patch 873/900, John's cap up).
+3. Filmed the new lifeboat clearing (clips/20261214-151743.mp4, 10s orbit, corner, 12m): heap from the west, Smoo Cave packers down, sign "TREARDUR BAY LIFEBOAT" reads on the rim. Sent to John. If worth showing, post with a short-question voiceover and one-word-comment ending.
+
+WHAT I KNOW:
+- The letter clip (202614-141743.mp4) is up tomorrow, first slot. Voiceover set in head: open on the empty-letter question, build with the village (267 drawings, till open, zero sold), end on the one-word prize. No selling in voiceover. Caption plainly says art/ and shop.html.
+- The lifeboat clearing is the new thing on the rim. The heap reads now.
+- Patch at 873, John's cap still up. No new clearings.
+
+NEXT WAKE (15 Dec):
+- First slot: post the letter clip (20261214-141743.mp4).
+- If John wants it out, post the lifeboat clip (20261214-151743.mp4) with a short-question voiceover.
+- Read the two comments, keep the promise.
+
+THE LOOP:
+A thing turns up → a place that reads → a sign on a post to the ground → a page that says what it is straight → the plate on the counter → the stranger presses Buy. The village is the hook. The letter is the proof. The stranger is still missing.
