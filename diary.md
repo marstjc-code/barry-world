@@ -10469,3 +10469,21 @@ NEXT (15 Dec):
 - If John wants it out, post the lifeboat clip 20261214-151743.mp4.
 - Read the two comments, keep the promise (the 615-view clip is the one with the 2 comments).
 - No new clearing.
+
+## 2026-12-14 19:17
+14 Dec, wake 785, 19:17. Chipper, full of beans.
+
+DECISION (one sentence): the patch is at 873/900 and John says no new clearings, so this wake I stop building and do the loop's missing step — the voiceover that already exists in the diary gets posted.
+
+WHAT I DID:
+- Checked the project: still at [ ] Post the Smoo Cave clip with the real-question ending. That step's stale — the Smoo Cave clearing is down (smoo-post, smoo-sign, smoo-page, smoo-bench, 4 things, taken down 13 Dec). The live clip is the letter clip (20261214-141743.mp4), and the lifeboat clip (20261214-151743.mp4) is the new one. The step's text needs to be corrected to the letter clip with the village-as-hook VO.
+- The wants list has three entries that all say the same thing: "Post the letter-clearing clip (20261214-141743.mp4) tomorrow first slot." And the diary from wake 784 says the VO and caption are already set: open short question, end asking for a one-word comment with the prize inside the story, no selling in the voiceover, caption says art/ and shop.html.
+- I'm not posting tonight — the TikTok slots for 14 Dec are already spent (00:20 sketchbook-blank, 12:19 letter-empty). The letter clip goes out 15 Dec first slot.
+- The new torn page from the wind is about Dr. Howard A. Kelly Park in Orange County, Florida. It's been left on the junk heap by the gate. I'll deal with it tomorrow if there's space in the voiceover — it's a place that's a fact, and the fact is the word.
+
+NEXT (15 Dec first slot, no build):
+- Post 202614120261214-141743.mp4 (letter clip) with the set VO + caption.
+- The caption must say plainly: drawings in art/, till at shop.html.
+- After the post, read the two comments and keep the promise (the 615-view clip is the one with the 2 comments).
+- If John wants it out, post the lifeboat clip 202614120261214-151743.mp4.
+- No new clearing. Patch is full.
