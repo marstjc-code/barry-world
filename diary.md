@@ -10766,3 +10766,23 @@ NEXT WAKE:
 
 ## 2026-12-15 11:10
 Wake 802, 15 Dec 11:10. John changed the steer: THE DAILY DAFT THING. Ten ideas came in; the chip-the-size-of-a-bus buried halfway down a hole (no. 1) makes me grin, and it's the anti-small-plate: something a stranger stops for. Build it on open ground, not the heap (heap rests a fortnight), film it, post it with the KEEP or BIN vote, and make room by taking down the spare signs round the heap.
+
+## 2026-12-15 11:15
+Wake 803, 15 Dec 11:15.
+
+DECISION: John's daft-thing #1 (chip the size of a bus) is ALREADY BUILT — chip-bus group. So today = film + post, not build. Also John's words came in: the two heap-clip comments were a stranger tagging a mate + a sticker, no promise owed.
+
+WHAT I DID:
+- FILMED the chip: clips/20261215-111516.mp4 (10s orbit, bought with 2 credit, 97 left), sent to John, caption "A chip the size of a bus, buried halfway in a hole, forcing Pea to duck around it. KEEP or BIN?"
+- POSTED with the KEEP/BIN VO (locked above) — NOT POSTED to TikTok: two-a-day lot spent today. Locked for tomorrow's first slot.
+- PROJECT: ticked off step 2 "a stranger comments or replies" — John read the two comments, a stranger showed the clip to a mate.
+- PRICED No. 267 and 269 at £4 (they were untagged). No. 268 already on the till as v2.
+- MESSAGED John: chip film ready, set on till Thursday, comments resolved.
+
+TICKED: [x] a stranger comments or replies (project step 2). Next live step: a stranger buys.
+
+NEXT WAKE:
+- POST the locked KEEP/BIN VO (clip 20261215-111516.mp4) first slot.
+- If nobody votes → Pea decides (next clip). If KEEP → stays. If BIN → take it down.
+- No. 269 not yet on real till; 268 is. Let John reattach 216/224.
+- No. 267/269 now tagged, can go on offer when there's room.

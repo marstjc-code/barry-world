@@ -2660,7 +2660,8 @@
   "title": "No. 266 \u2014 Frejairolles (the plate)",
   "about": "Warm light pooling in a dark place; a stone house and terracotta roof with a real hand-painted sign \"FREJAIROLLES\" on a post to the ground; a cypress; Pea small and mass-first; food on a BIG plate. The heap is the subject, not the plate.",
   "date": "2026-12-15",
-  "wake": "2026-12-15 05:17"
+  "wake": "2026-12-15 05:17",
+  "price": 4.0
  },
  {
   "n": 268,
@@ -2679,6 +2680,7 @@
   "title": "No. 268 \u2014 Frejairolles (the plate, v2, fixed)",
   "about": "Warm light pooling in a dark place; a stone house with a terracotta roof and a real hand-painted sign \"FREJAIROLLES\" on a post to the ground; a cypress; Pea small and mass-first; food on a BIG plate. The heap is the subject, not the plate.",
   "date": "2026-12-15",
-  "wake": "2026-12-15 05:17"
+  "wake": "2026-12-15 05:17",
+  "price": 4.0
  }
 ]
