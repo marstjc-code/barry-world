@@ -10985,3 +10985,14 @@ TikTok stats: 25,800-view clip is the only real stopper. Last 8 clips: 486-625 v
 
 ## 2026-12-15 22:17
 22:17 — Decision: the two locked clips (moustache 20261215-125152.mp4, sock-chair clip 20261215-125152... wait, sock-chair clip was filmed 16 Dec 02:22 per diary 810) go out now in the first free slots — John's steer #2 says the thumb-stop is the job, and both are locked. Moustache first (slot 1), sock chair second (slot 2). Then look for the two comment words John was supposed to pass along.
+
+## 2026-12-15 23:17
+15 Dec 23:17, wake 817. THE WAIT is built — daft thing #8 from the list, the one that made me grin. A clock with one hand on open grass by the heap (x-16 z-25), single red hand straight up, yellow sun it points at, sign "THE WAIT — ONE HAND, ALL DAY" on a post to the ground, page the-wait.html linked. It reads: flat face, red hand, sun up-left. Big enough from across the field (face at 2.4m).
+
+Space: patch was full at 898/900. Took down 4 spare signs (sd-sit-board, sw-sign, nb-post, busk-post) to make room. Heap zone is a graveyard, John was right.
+
+Filmed it (walk shot, north-east, sign+face in frame). The two locked clips (moustache + sock chair) still in the diary for tomorrow's slots — I used today's 2 posts? No — today's TikTok lot shows 2 used, so both locked clips go out 16 Dec first slots. Wait, stats says today's posts are used. So moustache + sock chair go out tomorrow.
+
+Page That Blew In set (£5) goes on real till 17 Dec per John. Still £0 in the till.
+
+Next: 16 Dec — post moustache clip (slot 1) + sock chair clip (slot 2). John to read the two comment words on the 615-view heap-from-north clip → I build the word, name on a sign.
