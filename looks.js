@@ -1,7 +1,8 @@
-// Looks for Barry's village (15 Dec 2026). Opt-in only: nothing here runs unless the page is opened with ?look=toon | golden | night.
+// Looks for Barry's village (15 Dec 2026). Storybook (toon) is the village's look since John picked it that day: index.html applies it unless ?style=off.
+// ?style=golden and ?style=night are the other two. (The word is `style` because ?look= is already the camera's aim point.)
 // Each look is lighting + sky + post-processing on top of the same village, plus scenery that exists only in the look (grass tufts, clouds, mist).
 // Nothing he built is moved or removed and world.json is never touched.
-//   toon    storybook cartoon: stepped shading, ink outlines, bright sky
+//   toon    the village's look: storybook by day (stepped shading, ink outlines, bright sky), lantern night after dark (John, 15 Dec: "1", then "and 3 at night")
 //   golden  golden-hour miniature: low warm sun, long shadows, haze, sun rays, tilt-shift
 //   night   lantern night: deep blue, glowing lamps, ground mist, fireflies (open with &night=1 so the lamps are lit)
 import * as THREE from 'three';
@@ -41,8 +42,8 @@ const rays = () => new ShaderPass({
 
 // ink outlines: one extra draw of the scene as normals + depth, then edges where either jumps
 class OutlinePass extends Pass {
-  constructor(scene, cam, px) {
-    super(); this.scene = scene; this.cam = cam; this.px = px;
+  constructor(scene, cam, scale = 1) {
+    super(); this.scene = scene; this.cam = cam; this.scale = scale;
     this.rt = new THREE.WebGLRenderTarget(4, 4, {minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter});
     this.rt.depthTexture = new THREE.DepthTexture(4, 4); this.rt.depthTexture.type = THREE.UnsignedIntType;
     this.normalMat = new THREE.MeshNormalMaterial();
@@ -62,7 +63,7 @@ class OutlinePass extends Pass {
           gl_FragColor=vec4(mix(c,ink,edge*.9),1.);}`}));
     this.hide = []; this.tick = 0;
   }
-  setSize(w, h) { this.rt.setSize(w, h); this.fsq.material.uniforms.res.value.set(w, h); }
+  setSize(w, h) { const k = this.scale; this.rt.setSize(Math.max(2, Math.round(w * k)), Math.max(2, Math.round(h * k))); this.fsq.material.uniforms.res.value.set(Math.round(w * k), Math.round(h * k)); }
   render(renderer, writeBuffer, readBuffer) {
     if (this.tick++ % 90 === 0) {            // things with no solid surface are left out of the ink pass
       this.hide = []; this.scene.traverse(o => { const m = o.material;
@@ -81,11 +82,14 @@ class OutlinePass extends Pass {
 function toonify(BW) {
   const steps = new THREE.DataTexture(new Uint8Array([70, 70, 70, 255, 150, 150, 150, 255, 215, 215, 215, 255, 255, 255, 255, 255]), 4, 1);
   steps.minFilter = steps.magFilter = THREE.NearestFilter; steps.needsUpdate = true;
+  const ramp = new THREE.DataTexture(new Uint8Array(Array.from({length: 64}, (_, i) => { const v = Math.round(255 * i / 63); return [v, v, v, 255]; }).flat()), 64, 1);
+  ramp.minFilter = ramp.magFilter = THREE.LinearFilter; ramp.needsUpdate = true;   // soft shading for the night: same cheap material, no cartoon bands
+  let soft = false;
   const made = new Map();
   const conv = m => {
     if (!m || !m.isMeshStandardMaterial || m.transparent) return m;
     if (!made.has(m.uuid)) {
-      const t = new THREE.MeshToonMaterial({color: m.color.clone(), map: m.map, gradientMap: steps, emissive: m.emissive.clone(), emissiveMap: m.emissiveMap,
+      const t = new THREE.MeshToonMaterial({color: m.color.clone(), map: m.map, gradientMap: soft ? ramp : steps, emissive: m.emissive.clone(), emissiveMap: m.emissiveMap,
                                            emissiveIntensity: m.emissiveIntensity, side: m.side, alphaTest: m.alphaTest});
       const hsl = {}; t.color.getHSL(hsl); t.color.setHSL(hsl.h, Math.min(1, hsl.s * 1.18), Math.min(.92, hsl.l * 1.06));
       made.set(m.uuid, t);
@@ -94,6 +98,8 @@ function toonify(BW) {
   };
   const sweep = () => BW.scene.traverse(o => { if (o.isMesh && !o.userData.tooned) { o.userData.tooned = true; o.material = Array.isArray(o.material) ? o.material.map(conv) : conv(o.material); } });
   sweep(); let n = 0; BW.hooks.push(() => { if (n++ % 120 === 0) sweep(); });     // things he builds later get the look too
+  // The plain materials cost about three times as much once his 64 lamps are lit (measured 15 Dec: 10 against 28 frames a second), so the night keeps these and only softens them.
+  return on => { soft = !on; made.forEach(t => { t.gradientMap = soft ? ramp : steps; }); };
 }
 
 function mist(BW, color, n, opacity) {
@@ -106,7 +112,9 @@ function mist(BW, color, n, opacity) {
     m.rotation.x = -Math.PI / 2; m.rotation.z = Math.random() * 6.28; m.position.set((Math.random() - .5) * 110, .35 + i * .28, (Math.random() - .5) * 110); m.renderOrder = 5;
     m.userData.v = (Math.random() - .5) * .6; BW.scene.add(m); sheets.push(m);
   }
+  const show = on => sheets.forEach(m => m.visible = on);
   BW.hooks.push(dt => sheets.forEach(m => { m.position.x += m.userData.v * dt; if (Math.abs(m.position.x) > 80) m.userData.v *= -1; m.rotation.z += dt * .01; }));
+  return show;
 }
 
 // grass tufts on open ground only: a coarse map of what he has built keeps them off floors, paths and out of buildings
@@ -151,7 +159,7 @@ function clouds(BW, color, n, glow) {
     for (let k = 0, m = 4 + (Math.random() * 3 | 0); k < m; k++) { const b = new THREE.Mesh(ball, mat), s = 9 + Math.random() * 10; b.scale.set(s * 1.25, s * .62, s); b.position.set(x, Math.random() * 3, (Math.random() - .5) * 8); x += s * .95; b.userData.tooned = true; cl.add(b); }
     cl.position.set(Math.cos(a) * r, 58 + Math.random() * 60, Math.sin(a) * r); cl.rotation.y = Math.random() * 3; g.add(cl);
   }
-  BW.scene.add(g); BW.hooks.push(dt => { g.rotation.y += dt * .004; });
+  BW.scene.add(g); BW.hooks.push(dt => { g.rotation.y += dt * .004; }); g.userData.mat = mat;
   return g;
 }
 
@@ -161,13 +169,42 @@ export function apply(name, BW) {
   const sky = (top, hor, glow, glowCol) => { U.top.value.set(top); U.hor.value.set(hor); U.glow.value = glow; if (glowCol) U.glowCol.value.set(glowCol); };
   let keep = () => {};                       // the viewer resets sky and sun when the weather or his sky changes, so each look re-states its own
   if (name === 'toon') {
-    toonify(BW);
-    keep = () => { sky('#1668ea', '#8ccbff', 0); sun.color.set('#fff6e0'); sun.intensity = 2.7; sun.position.set(34, 42, 18); hemi.intensity = 1.25; hemi.color.set('#ffffff'); hemi.groundColor.set('#9aa7d8');
-                   fill.intensity = .3; if (scene.fog) { scene.fog.color.set('#dff1ff'); scene.fog.near = 140; scene.fog.far = 460; } U.sunDir.value.copy(sun.position).normalize(); };
-    bloom.strength = .18;
-    clouds(BW, '#ffffff', 11, .55); grass(BW, {n: BW.MOBILE ? 14000 : 42000, a: '#4f9a3a', b: '#9fd45a', flowers: ['#ffffff', '#ffd23a', '#ff6f91']});
-    const op = add(new OutlinePass(scene, cam, px)); const s = renderer.getDrawingBufferSize(new THREE.Vector2()); op.setSize(s.x, s.y);
-    add(grade({sat: 1.22, con: 1.06, vig: .12}));
+    const setToon = toonify(BW);
+    const cl = clouds(BW, '#ffffff', 11, .55), gr = grass(BW, {n: BW.MOBILE ? 14000 : 42000, a: '#4f9a3a', b: '#9fd45a', flowers: ['#ffffff', '#ffd23a', '#ff6f91']});
+    const showMist = mist(BW, '#4a5fa8', 5, .07); showMist(false);
+    const op = add(new OutlinePass(scene, cam, 1));   // a smaller ink buffer on phones was tried 15 Dec and looked blocky; the safety valve below covers slow ones
+    { const s = renderer.getDrawingBufferSize(new THREE.Vector2()); op.setSize(s.x, s.y); }
+    const gDay = add(grade({sat: 1.22, con: 1.06, vig: .12}));
+    const tH = add(tilt([1, 0], {focus: .48, band: .24, amt: .7})), tV = add(tilt([0, 1], {focus: .48, band: .24, amt: .7}));
+    const gNight = add(grade({sat: 1.15, con: 1.12, lift: '#04081a', gain: '#fff0dc', vig: .42}));
+    let wasDay = null, shed = 0;
+    const mode = day => {                     // one switch for everything that differs between the storybook day and the lantern night
+      setToon(day); op.enabled = day && shed < 1; gDay.enabled = day; tH.enabled = tV.enabled = !day && shed < 1; gNight.enabled = !day;
+      cl.visible = day && shed < 2; gr.visible = shed < 2; showMist(!day && shed < 2); gr.material.color.set(day ? '#ffffff' : '#5f86d2');
+      if (day) { bloom.strength = .18; bloom.radius = .7; bloom.threshold = .82; } else { bloom.strength = .68; bloom.radius = .85; bloom.threshold = .64; }
+      window.LOOK_MODE = day ? 'day' : 'night';
+    };
+    keep = () => {
+      const day = BW.DAY >= .6;                 // the same line the viewer uses to light the lamps
+      if (day !== wasDay) { wasDay = day; mode(day); }
+      if (day) { sky('#1668ea', '#8ccbff', 0); sun.color.set('#fff6e0'); sun.intensity = 2.7; sun.position.set(34, 42, 18); hemi.intensity = 1.25; hemi.color.set('#ffffff'); hemi.groundColor.set('#9aa7d8');
+                 fill.intensity = .3; if (scene.fog) { scene.fog.color.set('#dff1ff'); scene.fog.near = 140; scene.fog.far = 460; } U.sunDir.value.copy(sun.position).normalize(); }
+      else { sky('#050a1e', '#1b2c5c', .55, '#7f9cff'); sun.color.set('#8fa8ff'); sun.intensity = .62; hemi.color.set('#8ea2ff'); hemi.groundColor.set('#1a1430'); hemi.intensity = .5; fill.intensity = .1;
+             if (scene.fog) { scene.fog.color.set('#16224a'); scene.fog.near = 55; scene.fog.far = 300; } BW.stars.material.opacity = 1; BW.stars.material.size = 2.6; }
+    };
+    // slow-device safety valve (visitors only): if the look can't hold about 27 frames a second, shed the costly parts instead of juddering
+    if (!/[?&]shot/.test(location.search)) {
+      let n = 0, sum = 0, done = false;
+      BW.hooks.push(dt => {
+        if (done || shed > 1 || document.hidden) { n = 0; sum = 0; return; }
+        if (++n <= 90) return;                                         // let shaders compile and the page settle first
+        sum += dt; if (n < 90 + 150) return;
+        const fps = 150 / sum; n = 0; sum = 0;
+        if (fps >= 27) { done = true; return; }                        // fine: stop measuring (27, not 38: iPhones in low-power mode are capped at 30 and are not slow)
+        shed++; if (shed === 1) gr.count = Math.floor(gr.count / 2);
+        mode(BW.DAY >= .6); window.LOOK_SHED = shed;
+      });
+    }
   } else if (name === 'golden') {
     const dir = new THREE.Vector3(-70, 24, -34);
     scene.fog = new THREE.FogExp2('#e9b79c', .0032);

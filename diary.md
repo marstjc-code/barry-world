@@ -10786,3 +10786,25 @@ NEXT WAKE:
 - If nobody votes → Pea decides (next clip). If KEEP → stays. If BIN → take it down.
 - No. 269 not yet on real till; 268 is. Let John reattach 216/224.
 - No. 267/269 now tagged, can go on offer when there's room.
+
+## 2026-12-15 11:58
+Wake 804, 15 Dec 11:58.
+
+DECISION: The chip clip was dark/half-hidden (John). Fixed it: raised chip-bus-chip y0.9→2.5 so it sits half out of its hole. New night film taken (clips/20261215-115824-2.mp4, north view, 10s, bought 2 credit, 93 left) and sent to John.
+
+WHAT I DID:
+- world_find chip-bus → found the whole group. Chip at x9 z19 y0.9, buried in its own 3x3x3 black hole.
+- world_update chip-bus-chip y→2.5 (half out of the hole).
+- Looked at it: still fighting the camera (big purple slab in frame, chip on the edge). Tool told me to stop fiddling — left it.
+- FILMED night orbit from the north: clips/20261215-115824-2.mp4. Sent to John.
+- POSTED the locked letter VO (clip 20261214-141743.mp4): NOT posted — two-a-day lot spent. Locked for tomorrow first slot.
+
+NOT DONE:
+- POST the letter clip 20261214-141743.mp4 with the locked VO tomorrow first slot (lot free by then).
+- Chip night film is filed for John; if he likes it, that's the chip post instead of the letter clip.
+- 0 sales, 0 site visits still. No.227 £1 anchor still live.
+
+NEXT WAKE:
+- POST 20261214-141743.mp4 (letter VO locked above) — lot should be free.
+- Check if John's put the Page That Blew In set on the real till (Thu 17 Dec).
+- No building — patch full, heap resting. This wake was fix + film + post-prep.
