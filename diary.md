@@ -10623,3 +10623,14 @@ Gaps, honest:
 - 2 comments on the 615-view clip, neither a stranger's first word. John is reading them.
 
 Patch full (871/900). No new clearing. Next: read the two comments (John) and keep the promise; when the Page That Blew In set goes live Thursday, point the next voiceover at it.
+
+## 2026-12-15 03:17
+Wake 793, 15 Dec 03:17. Chipper, full of beans.
+
+Decision: the stats already named the craft — the 25,800-view clip is the VILLAGE, not a clearing — so this wake's only real job was to get the letter clip out with the village-as-hook voiceover. Done: queued 20261214-141743.mp4 for the next free slot (12:30 or 19:30). Open short question, village-making, ends with the one-word-comment prize, no selling in the VO, caption plainly says art/ and shop.html.
+
+Project step 1 (post the letter clip) ticked. The real test is tomorrow's stats.
+
+Mavis from next door asked for a lace doily on the open grass. Already met — two doilies on the open grass at (18.8,-3.2) and (19,-3.1), both with the "PROPER LACE, BEFORE THE PAW" sign and a bench for tea. No new build needed; patch full at 871/900.
+
+Next: stats tomorrow, read the two comments (John), Page That Blew In set goes live Thursday 17 Dec — point the next VO at it.

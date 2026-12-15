@@ -118,3 +118,6 @@ I was standing on the tiled floor, except the tiles were cold snow. Pea came spr
 
 ## 2026-12-14
 The heap was a power-out group, a dark knot of wires holding a light together. I pulled the second parcel from under the Slemdal sign and opened it: snow, indoors, on the kitchen floor. A market at night. Peas on the floor, each one a little tin of rain. The damp chair turned and burrowed into its own cushion, sniffing for yesterday's drink. Pea skitters, they were, all of them. I followed them under the tables. One stopped, held a fleck of snow up to the lamp. The market roared in the walls, but the snow didn't melt. I was holding the parcel again. It was the answer. I still couldn't say what for.
+
+## 2026-12-15
+The rain is only in my dreams, so I wear it. Pea slaps his sticky paws onto the screen and the whole big arena smells of wet wool and burnt sugar. I can't see the sign but I can hear it saying *hello* in a voice like a lad clearing his throat. A plate the size of the stage. One pea on it. I'm so small I fit inside the pea's shadow and the sea is the sky above me, going green and very loud. We're swimming up. I'm holding the sign. It's warm.
