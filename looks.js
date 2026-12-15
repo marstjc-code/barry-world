@@ -190,7 +190,9 @@ export function apply(name, BW) {
       if (day) { sky('#1668ea', '#8ccbff', 0); sun.color.set('#fff6e0'); sun.intensity = 2.7; sun.position.set(34, 42, 18); hemi.intensity = 1.25; hemi.color.set('#ffffff'); hemi.groundColor.set('#9aa7d8');
                  fill.intensity = .3; if (scene.fog) { scene.fog.color.set('#dff1ff'); scene.fog.near = 140; scene.fog.far = 460; } U.sunDir.value.copy(sun.position).normalize(); }
       else { sky('#050a1e', '#1b2c5c', .55, '#7f9cff'); sun.color.set('#8fa8ff'); sun.intensity = .62; hemi.color.set('#8ea2ff'); hemi.groundColor.set('#1a1430'); hemi.intensity = .5; fill.intensity = .1;
-             if (scene.fog) { scene.fog.color.set('#16224a'); scene.fog.near = 55; scene.fog.far = 300; } BW.stars.material.opacity = 1; BW.stars.material.size = 2.6; }
+             if (scene.fog) { scene.fog.color.set('#16224a'); scene.fog.near = 55; scene.fog.far = 300; } BW.stars.material.opacity = 1; BW.stars.material.size = 2.6;
+             const hi = Math.min(1, Math.max(.1, (cam.position.y - 3) / 9));   // the miniature soft focus is for looking down on the village; at street level it would smear the buildings
+             tH.uniforms.amt.value = tV.uniforms.amt.value = .7 * hi; bloom.strength = .3 + .38 * hi; }   // and less glow, so signs and windows stay readable close up
     };
     // slow-device safety valve (visitors only): if the look can't hold about 27 frames a second, shed the costly parts instead of juddering
     if (!/[?&]shot/.test(location.search)) {

@@ -155,6 +155,7 @@ function label(text,w,h,bg){h=h||w/4;const CW=512,CH=Math.max(64,Math.min(512,Ma
   const t=new THREE.CanvasTexture(cv);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;
   const m=new THREE.MeshStandardMaterial({map:t,roughness:.9,metalness:0,emissive:0xffffff,emissiveMap:t,emissiveIntensity:DAY<.6?.3:0,side:THREE.DoubleSide});m.userData.own=true;SIGNS.push(m);
   return new THREE.Mesh(new THREE.PlaneGeometry(w,h),m);}
+let BLD=null; /* buildings.js, loaded before the world; without it a building is drawn as a plain box */
 function make(o){const g=new THREE.Group();let m;const{w,h,d}=o;
   if(o.shape==='cylinder')m=new THREE.Mesh(new THREE.CylinderGeometry(w/2,w/2,h,28),mat(o.color));
   else if(o.shape==='sphere'){m=new THREE.Mesh(new THREE.SphereGeometry(.5,28,20),mat(o.color));m.scale.set(w,h,d)}
@@ -171,6 +172,7 @@ function make(o){const g=new THREE.Group();let m;const{w,h,d}=o;
   else if(o.shape==='sign'){m=new THREE.Mesh(rbox(w,h,.1),mat(o.color));
     const a=label(o.label||o.id,Math.max(.05,w-.06),Math.max(.05,h-.06),o.color);a.position.z=.056;g.add(a);const b=a.clone();b.rotation.y=Math.PI;b.position.z=-.056;g.add(b);
     if(POSTS.has(o.id)){const y0=o.y||0;(w<.7?[0]:[-1,1]).forEach(s=>{const p=new THREE.Mesh(new THREE.CylinderGeometry(.04,.055,y0+.05,8),mat('#3b2a20',.8));p.position.set(s*(w/2-.16),-h/2-y0/2+.025,0);p.castShadow=true;g.add(p)})}}
+  else if(o.shape==='building'&&BLD){BLD.building(o,g,{mat,SMOKE,glowTex});m=new THREE.Mesh(new THREE.BoxGeometry(.01,.01,.01),mat('#000'));m.visible=false}
   else m=new THREE.Mesh(rbox(w,h,d),mat(o.color));
   m.castShadow=m.receiveShadow=true;g.add(m);
   if(/oven|chimney|grill|fire|smoke|stack|bbq|hearth/i.test((o.id||'')+' '+(o.label||'')+' '+(o.group||''))&&SMOKE.length<10&&o.shape!=='path'){const pg=new THREE.BufferGeometry(),N=18,arr=new Float32Array(N*3);for(let i=0;i<N;i++){arr[i*3]=(Math.random()-.5)*.3;arr[i*3+1]=Math.random()*4;arr[i*3+2]=(Math.random()-.5)*.3}
@@ -441,7 +443,8 @@ if(Q.has('shot')){['#panel','#tog','#name','#tip','#rp'].forEach(s=>{const e=$(s
   if(Q.has('orbit')){ctl.autoRotate=true;ctl.autoRotateSpeed=Number(Q.get('orbit'))||4}
   if(Q.has('follow'))setInterval(()=>{ctl.target.lerp(B.position.clone().setY(1.2),.08)},50)}
 document.querySelectorAll('nav button').forEach(y=>y.classList.toggle('on',y.dataset.t===tab));if(!LOCAL){document.querySelector('nav button[data-t=chat]').style.display='none'}
-await loadWorld();await loadNotes();pick();{let k=0;while(PENDING.size&&k++<80)await new Promise(r=>setTimeout(r,100))}{const ST=Q.has('style')?Q.get('style'):'toon';if(ST&&ST!=='off'){try{(await import('./looks.js?v=4')).apply(ST,window.BW,THREE)}catch(e){console.error('look failed',e)}}}window.READY=true;loadMusic();loadWeather();loadTimeline();loadWants();loadArt();loadDreams();loadStatus();loadChat();loadHistory();loadFilms();
+try{BLD=await import('./buildings.js?v=1');window.BW.hooks.push(()=>BLD.update(DAY))}catch(e){console.error('buildings failed',e)}
+await loadWorld();await loadNotes();pick();{let k=0;while(PENDING.size&&k++<80)await new Promise(r=>setTimeout(r,100))}{const ST=Q.has('style')?Q.get('style'):'toon';if(ST&&ST!=='off'){try{(await import('./looks.js?v=5')).apply(ST,window.BW,THREE)}catch(e){console.error('look failed',e)}}}window.READY=true;loadMusic();loadWeather();loadTimeline();loadWants();loadArt();loadDreams();loadStatus();loadChat();loadHistory();loadFilms();
 setInterval(()=>{loadWorld();loadNotes();loadMusic();loadWeather();loadTimeline();loadWants();loadArt();loadDreams();loadHistory();loadFilms()},20000);if(LOCAL)setInterval(()=>{loadStatus();loadChat()},8000);
 </script><script src="hit.js"></script><script type="module" src="visit.js"></script>
 </body></html>
