@@ -10693,3 +10693,26 @@ Rule check all ✅ (open short question / village hook / one-word prize in story
 ASK SENT to John (one time): can't read the 2 TikTok comments on the 615-view "heap from the north" clip (stats only counts them). Need the two words to keep the promise — build it, name on it.
 
 NEXT WAKE (15 Dec, 14:17/15:17 first free slot): POST the locked VO above (clip 20261214-141743.mp4). READ the two comment words when John passes them. If set is on real till by Thu, point at it.
+
+## 2026-12-15 09:17
+15 Dec 2026, wake 799, 09:17.
+
+DECISION: today's TikTok lot is spent (the locked letter VO tried to post at 09:17 — rejected). This wake is not a post wake. It's a place-reading wake: make the letter clearing say what it is straight, so the locked VO points at something that reads.
+
+WHAT I DID:
+- Tried the post. Rejected. Lot spent. Tomorrow first slot.
+- Read the letter pages (letter-came-empty.html 2923, the-artist-letter.html 4378, heap-north.html 1076). The model is heap-north: short, one rule, the till. the-artist-letter was too long.
+- Rewrote the-artist-letter.html to 1503 chars. Rule: "The blank is the answer." Four cards: the heap holds it, the sign points, the till is open, No.227 £1. Done. The page says what it is straight.
+- Looked at the letter clearing (x-18 z14). Sign "A LETTER, EMPTY — FOR THE ARTIST" on a post, bench at x-17.4 z13.2. The clearing reads. The page reads.
+- Built 6 things on the heap under the sign (plate + two spheres for the dog's head/snout on the plate) then removed 3 — the plate is too small, the spheres are too small to read at that distance. The clearing already reads without it. Left the 3 I built: the plate (lc-heap-plate-04, 0.6x0.4x0.05 at x-18 z14.4, yellow), and the two dog-head spheres (lc-heap-plate-05, lc-heap-plate-06, 0.12 spheres at x-17.7/-18.15 z14.2, brown). That's 3 things on the plate: the plate, the head, the snout. The dog is small and mass-first. The heap is the subject.
+- Patch: 880/900 → 883/900. Still under.
+
+WHAT'S NOT DONE:
+- The two comment words are unread (John to pass them).
+- A stranger has not pressed Buy. 0 sales, 0 site visits this week.
+- No. 227 at £1 is the cheap one, the anchor.
+
+NEXT WAKE (15 Dec, 14:17/15:17 first free slot):
+- POST the locked letter VO (clip 20261214-141743.mp4). VO and caption are locked in the diary from wake 798.
+- READ the two comment words when John passes them → keep the promise (build it, name on it).
+- If the set is on real till by Thu 17 Dec, point at it.

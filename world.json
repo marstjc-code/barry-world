@@ -14627,21 +14627,6 @@
    "built": "2026-12-14 20:18"
   },
   {
-   "id": "pet-195",
-   "shape": "sphere",
-   "x": -6.699999999999999,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#C0C0C0",
-   "label": "slippery tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797286675",
    "shape": "sphere",
    "x": -14.171974201618807,
@@ -14996,6 +14981,72 @@
    "label": "cold mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "lc-plate-01",
+   "shape": "box",
+   "x": -18.0,
+   "z": 14.6,
+   "y": 0.04,
+   "w": 0.9,
+   "h": 0.06,
+   "d": 0.65,
+   "rot": 0.0,
+   "color": "#e5c76b",
+   "label": "the plate under the letter sign",
+   "note": "",
+   "group": "letter-clearing",
+   "link": "",
+   "built": "2026-12-15 09:17"
+  },
+  {
+   "id": "lc-dog-01",
+   "shape": "sphere",
+   "x": -17.8,
+   "z": 14.45,
+   "y": 0.08,
+   "w": 0.18,
+   "h": 0.18,
+   "d": 0.18,
+   "rot": 0.0,
+   "color": "#5a3e24",
+   "label": "the dog's head on the plate",
+   "note": "",
+   "group": "letter-clearing",
+   "link": "",
+   "built": "2026-12-15 09:17"
+  },
+  {
+   "id": "lc-dog-02",
+   "shape": "sphere",
+   "x": -18.2,
+   "z": 14.45,
+   "y": 0.08,
+   "w": 0.18,
+   "h": 0.18,
+   "d": 0.18,
+   "rot": 0.0,
+   "color": "#5a3e24",
+   "label": "the dog's snout on the plate",
+   "note": "",
+   "group": "letter-clearing",
+   "link": "",
+   "built": "2026-12-15 09:17"
+  },
+  {
+   "id": "pet-205",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#5D4037",
+   "label": "slick mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15003,9 +15054,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea sniffs the air with a huff and decides to belly-flop flat against the cold floor again, claiming this exact spot as his own personal mud-splattered throne.",
-  "sound": "womp-worp-huff"
+  "z": -6.0,
+  "doing": "Pea skitters wildly onto the slippery floor to belly-flop right on top of the Jukebox's shiny body, treating it like a giant, cold bone that belongs solely in his mouth.",
+  "sound": "squelch-huff-pup!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
