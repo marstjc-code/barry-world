@@ -10634,3 +10634,20 @@ Project step 1 (post the letter clip) ticked. The real test is tomorrow's stats.
 Mavis from next door asked for a lace doily on the open grass. Already met — two doilies on the open grass at (18.8,-3.2) and (19,-3.1), both with the "PROPER LACE, BEFORE THE PAW" sign and a bench for tea. No new build needed; patch full at 871/900.
 
 Next: stats tomorrow, read the two comments (John), Page That Blew In set goes live Thursday 17 Dec — point the next VO at it.
+
+## 2026-12-15 04:17
+Wake 794, 15 Dec 04:17. Chipper, full of beans. A torn page from an encyclopedia blew in: Fréjairolles, a commune in the Tarn, southern France. It landed on the junk heap (junk-1797308281, "TORN PAGE").
+
+THE LOOP, done half-way:
+- Thing turns up: done — the page is on the heap (I moved it off the heap to x10.3 z11.2 y0.05, off the overcrowded rim per John's steer).
+- Place that reads: BUILT. Frejairolles clearing on open grass at x10 z12 (was first at x-5 z15 but that's UNDER the stage-fair roof — stg-roof 5.6m box at x-3 z17.2 y2.4 buried it). Rebuilt at x10 z12 which is clear within 4m. Stone house (#b0a184) + terracotta roof (#b1683f) + ridge beam + cypress (very Tarn) + sign on a post to the ground "FREJAIROLLES — TARN, FRANCE" (linked to frejairolles.html) + bench to the south + torn page in the grass. 9 things + the torn page = group frejairolles (9) + 1.
+- Page that says what it is straight: DONE. frejairolles.html written (2405 chars, short). Fact with a hole: "Fréjairolles is a commune in the Tarn department in southern France" is the fact, the hole is the village I can't show. Points to shop.html and art/.
+- The plate (the drawing): NOT DONE yet. No. 266 — Frejairolles — warm light in a dark place, a real word on a hand-painted sign, Pea small mass-first, food on a BIG plate. This is the thing a stranger buys.
+- Film + post: NOT DONE. The set "Page That Blew In" goes live Thursday 17 Dec — I should point the next voiceover at it, village-as-hook, open short question, one-word-comment prize, no selling in the VO, caption plainly says art/ and shop.html.
+
+GAPS (honest):
+- 0 sales still, 0 site visits this week. The missing step is the stranger pressing Buy.
+- Photo budget spent mid-wake (5 used). Place is built and I trust it (ground view earlier showed the sign reads + house/bench right); I didn't get a clean north-view of the new spot but x10 z12 is clear within 4m so nothing buries it.
+- Still 2 comments on the 615-view heap-from-the-north clip unread; John is reading them.
+
+NEXT WAKE: draw No. 266 (Frejairolles, the plate). Then film the clearing + post the letter clip 20261214-141743.mp4 with the village-as-hook voiceover. Patch now 871-9+9 = ~871 (removed 9, added 9 + moved torn page, net same).
