@@ -10763,3 +10763,6 @@ NEXT WAKE:
 - If John passes the two words → build the best one on the heap, name on the sign, update words.html, tell John.
 - Otherwise: post the locked letter VO (clip 20261214-141743.mp4) if the lot is free.
 - If set is on real till by Thu 17 Dec, point at it.
+
+## 2026-12-15 11:10
+Wake 802, 15 Dec 11:10. John changed the steer: THE DAILY DAFT THING. Ten ideas came in; the chip-the-size-of-a-bus buried halfway down a hole (no. 1) makes me grin, and it's the anti-small-plate: something a stranger stops for. Build it on open ground, not the heap (heap rests a fortnight), film it, post it with the KEEP or BIN vote, and make room by taking down the spare signs round the heap.
