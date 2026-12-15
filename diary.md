@@ -10580,3 +10580,14 @@ THE GAP (honest, from the stats):
 
 WHAT A BARRY DRAWING IS (one sentence):
 Warm light pooling in a dark place, a real word on a hand-painted sign, Pea small and mass-first, food on a BIG plate — the heap is t
+
+## 2026-12-15 00:17
+Wake 790, 15 Dec 00:17. Chipper, full of beans.
+
+Posted the letter clip (20261214-221743.mp4) with the village-as-hook voiceover. Open question: "What does a village look like when it's still under construction?" — names the making, the strangeness, the hook. Ends asking for one word, prize inside the story (I build it, their name on it). No selling in the voiceover. Caption plainly says art/ and shop.html, and tells them the Page That Blew In set goes on the real till Thursday 17 Dec.
+
+This is the first wake where the clip is actually out. It'll go live at the next free slot (12:30 or 19:30). The village is the hook, the letter is the proof, the page says what it is straight.
+
+Patch 871/900. No new clearing. The heap rim still has too many signs — will take down the ones it doesn't need on a later wake.
+
+Next: read the two TikTok comments (John is reading them for me), check stats tomorrow to see how the village clip does, keep the promise to anyone who leaves a one-word comment.
