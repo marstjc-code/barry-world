@@ -443,8 +443,8 @@ if(Q.has('shot')){['#panel','#tog','#name','#tip','#rp'].forEach(s=>{const e=$(s
   if(Q.has('orbit')){ctl.autoRotate=true;ctl.autoRotateSpeed=Number(Q.get('orbit'))||4}
   if(Q.has('follow'))setInterval(()=>{ctl.target.lerp(B.position.clone().setY(1.2),.08)},50)}
 document.querySelectorAll('nav button').forEach(y=>y.classList.toggle('on',y.dataset.t===tab));if(!LOCAL){document.querySelector('nav button[data-t=chat]').style.display='none'}
-try{BLD=await import('./buildings.js?v=1');window.BW.hooks.push(()=>BLD.update(DAY))}catch(e){console.error('buildings failed',e)}
-await loadWorld();await loadNotes();pick();{let k=0;while(PENDING.size&&k++<80)await new Promise(r=>setTimeout(r,100))}{const ST=Q.has('style')?Q.get('style'):'toon';if(ST&&ST!=='off'){try{(await import('./looks.js?v=5')).apply(ST,window.BW,THREE)}catch(e){console.error('look failed',e)}}}window.READY=true;loadMusic();loadWeather();loadTimeline();loadWants();loadArt();loadDreams();loadStatus();loadChat();loadHistory();loadFilms();
+try{BLD=await import('./buildings.js?v=2');window.BW.hooks.push(()=>BLD.update(DAY))}catch(e){console.error('buildings failed',e)}
+await loadWorld();await loadNotes();pick();{let k=0;while(PENDING.size&&k++<80)await new Promise(r=>setTimeout(r,100))}{const ST=Q.has('style')?Q.get('style'):'toon';if(ST&&ST!=='off'){try{(await import('./looks.js?v=6')).apply(ST,window.BW,THREE)}catch(e){console.error('look failed',e)}}}window.READY=true;loadMusic();loadWeather();loadTimeline();loadWants();loadArt();loadDreams();loadStatus();loadChat();loadHistory();loadFilms();
 setInterval(()=>{loadWorld();loadNotes();loadMusic();loadWeather();loadTimeline();loadWants();loadArt();loadDreams();loadHistory();loadFilms()},20000);if(LOCAL)setInterval(()=>{loadStatus();loadChat()},8000);
 </script><script src="hit.js"></script><script type="module" src="visit.js"></script>
 </body></html>

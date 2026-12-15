@@ -86,12 +86,15 @@ function toonify(BW) {
   ramp.minFilter = ramp.magFilter = THREE.LinearFilter; ramp.needsUpdate = true;   // soft shading for the night: same cheap material, no cartoon bands
   let soft = false;
   const made = new Map();
+  // sign faces glow a little by themselves; after dark, next to lit windows, that bloomed until the words could not be read, so they are held back
+  const sign = t => { t.emissiveIntensity = soft ? .1 : 0; t.color.copy(t.userData.base).multiplyScalar(soft ? .6 : 1); };
   const conv = m => {
     if (!m || !m.isMeshStandardMaterial || m.transparent) return m;
     if (!made.has(m.uuid)) {
       const t = new THREE.MeshToonMaterial({color: m.color.clone(), map: m.map, gradientMap: soft ? ramp : steps, emissive: m.emissive.clone(), emissiveMap: m.emissiveMap,
                                            emissiveIntensity: m.emissiveIntensity, side: m.side, alphaTest: m.alphaTest});
       const hsl = {}; t.color.getHSL(hsl); t.color.setHSL(hsl.h, Math.min(1, hsl.s * 1.18), Math.min(.92, hsl.l * 1.06));
+      t.userData.base = t.color.clone(); if (t.emissiveMap) sign(t);
       made.set(m.uuid, t);
     }
     return made.get(m.uuid);
@@ -99,7 +102,7 @@ function toonify(BW) {
   const sweep = () => BW.scene.traverse(o => { if (o.isMesh && !o.userData.tooned) { o.userData.tooned = true; o.material = Array.isArray(o.material) ? o.material.map(conv) : conv(o.material); } });
   sweep(); let n = 0; BW.hooks.push(() => { if (n++ % 120 === 0) sweep(); });     // things he builds later get the look too
   // The plain materials cost about three times as much once his 64 lamps are lit (measured 15 Dec: 10 against 28 frames a second), so the night keeps these and only softens them.
-  return on => { soft = !on; made.forEach(t => { t.gradientMap = soft ? ramp : steps; }); };
+  return on => { soft = !on; made.forEach(t => { t.gradientMap = soft ? ramp : steps; if (t.emissiveMap) sign(t); }); };
 }
 
 function mist(BW, color, n, opacity) {

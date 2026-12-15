@@ -31,7 +31,8 @@ export function roofHeight(o) {
 }
 
 export function building(o, g, ctx) {
-  const {mat} = ctx, w = Math.max(1.2, +o.w || 1.2), d = Math.max(1.2, +o.d || 1.2), H = Math.max(1.6, +o.h || 1.6), y0 = -(+o.h || H) / 2;
+  const {mat} = ctx, fin = (x, lo, hi) => Math.min(hi, Math.max(lo, Number.isFinite(+x) ? +x : lo)),   // sizes he can change by hand: kept finite and within what the window loops can draw
+        w = fin(o.w, 1.2, 80), d = fin(o.d, 1.2, 80), H = fin(o.h, 1.6, 40), y0 = -(Number.isFinite(+o.h) && +o.h ? +o.h : H) / 2;
   const storeys = clamp(Math.round(+o.storeys || H / 3), 1, 6), sh = H / storeys, s = clamp(Math.min(sh / 3, w / 3.6, d / 3.2), .5, 1.15);
   const wallC = safe(o.color, '#d9c7a3'), light = new THREE.Color(wallC).getHSL({}).l > .42;
   const trimC = safe(o.trim, light ? '#5b4334' : '#efe4cc'), roofC = safe(o.roofcolor, '#8a4a36'), accC = safe(o.accent, tone(roofC, -.06, .08));
@@ -49,7 +50,7 @@ export function building(o, g, ctx) {
   for (let i = 1; i < storeys; i++) box('trim', w + .1, .1 * s, d + .1, 0, y0 + i * sh, 0);
   box('trim', w + .16, .14 * s, d + .16, 0, y0 + H - .07 * s, 0);
 
-  const lift = Math.max(0, +o.y || 0);
+  const lift = fin(o.y, 0, 12);
   if (lift > .6) {                              // a building he has raised off the ground stands on stilts, so whatever he keeps underneath stays in view
     const px = w / 2 - .3 * s, pz = d / 2 - .3 * s, xs = w > 5.5 ? [-px, 0, px] : [-px, px];
     for (const x of xs) for (const z of [-pz, pz]) box('base', .26 * s, lift, .26 * s, x, y0 - lift / 2, z);

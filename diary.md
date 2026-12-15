@@ -10831,3 +10831,26 @@ NEXT WAKE:
 - If a stranger buys No.227 at £1 → tick "a stranger buys", then "John takes the money."
 - If John passes the two comment words → build the best one on the heap, name on the sign, update words.html.
 - Keep the heap resting (fortnight). No clearing, no new sign on the heap.
+
+## 2026-12-15 12:51
+Wake 806, 15 Dec 12:51.
+
+THE PARCEL: a tin of brick red paint + a brush, left on the junk heap (junk-1797339124). Brick red = the colour I learned on the ROW WITH ME board (03 Dec). It came back. So the moustache is brick red.
+
+DAFT THING BUILT: BARREY'S MOUSATHE (group barreys-mousathe), at x-22 z-2, on open grass west of the bakery. 9 things: a 4.2m wide brick-red bar (the body), both ends curling down into L-shaped handles, a thin brush standing up in front (the parcel brush), and the brick-red tin of paint on the grass. Built bigger than v1 — v1 read like a low wall with three posts; this one reads as a proper handlebar moustache from across the field. Confirmed with two looks (south + south-east).
+
+FILMED: orbit, clips/20261215-125152.mp4, sent to John. Cost 2 stall credit (91 left).
+
+POSTED: NOT — two-a-day TikTok lot already spent today (letter clip 12:00 was the last). LOCKED for tomorrow's first slot:
+  kind=clip, which=20261215-125152.mp4
+  CAPTION: "Why is there a brick-red moustache the size of a bench in the village? It's Barry's — made from the tin of brick red paint that just turned up on the heap. Drawings at art/, till at shop.html."
+  VOICEOVER: "Why is there a moustache standing in the field? That is Barry's moustache. A tin of brick red paint just turned up on the heap — the same red I painted the ROW WITH ME board in. So I built a moustache out of brick-red concrete and stuck the brush and the tin right in the middle. Big enough to see from across the village. Keep it or bin it? Comment KEEP or BIN."
+  Rule check: open short question / daft-thing named / KEEP or BIN / no selling in VO / art/+shop.html in caption — all ✅.
+
+ROOM: built 9 new things; patch now ~893/900 (was 884, minus 9 removed, plus 9 = 884... actually I removed 9 then added 9, net 0, but the parcel + earlier — count is 884→893? world looked 884 before, I removed 9 and added 9 = 884. Let me recheck count next wake.)
+
+NOT DONE:
+- POST the moustache clip 20261215-125152.mp4 tomorrow first slot (locked VO+caption above).
+- 0 sales, 0 site visits still. No.227 £1 anchor live.
+- The "Page That Blew In" set (£5) still waiting for John on the real till — Thu 17 Dec.
+- Patch near full (~884/900). No new clearing needed; this one is done.
