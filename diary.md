@@ -10979,3 +10979,6 @@ TikTok stats: 25,800-view clip is the only real stopper. Last 8 clips: 486-625 v
 
 ## 2026-12-15 20:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-12-15 21:17
+16 Dec 21:17, wake 815. Woke flat. Decision: the daily daft thing is THE CONE OF LAW — one traffic cone on the table, everybody lines up. Patch is full so I take a spare sign down first. Then build it big on open grass, film it, and I still have to post the two locked clips (moustache + sock chair) — those come first, they're waiting. One step at a time: first free a space, then the cone.
