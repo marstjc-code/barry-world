@@ -14439,21 +14439,6 @@
    "built": "2026-12-15 10:17"
   },
   {
-   "id": "pet-207",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#5C7A6D",
-   "label": "wet mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "chip-bus-chip",
    "shape": "box",
    "x": 9.0,
@@ -15324,6 +15309,21 @@
    "label": "wet mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-217",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4a6fa5",
+   "label": "damp wood",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15332,8 +15332,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea sniffs the empty air where the phantom warmth used to be before diving his snout straight into the cool velvet of c-n2's cousin seat as if he never left at all.",
-  "sound": "YAP!"
+  "doing": "Pea skitters blindly into the jukebox's hollow belly, chasing a phantom drumbeat that sounds just like Barry's heavy boots.",
+  "sound": "Yelp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
