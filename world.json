@@ -574,7 +574,7 @@
    "id": "c-s2",
    "shape": "box",
    "x": -7.5,
-   "z": -13.0,
+   "z": -6.2,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14422,21 +14422,6 @@
    "built": "2026-12-15 09:17"
   },
   {
-   "id": "pet-205",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#5D4037",
-   "label": "slick mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-206",
    "shape": "sphere",
    "x": -6.6,
@@ -15255,6 +15240,38 @@
    "label": "wet mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797347878",
+   "shape": "box",
+   "x": -14.916751391106523,
+   "z": -10.474724803868792,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 6.829716223897164,
+   "color": "#c97c5d",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-15 15:17"
+  },
+  {
+   "id": "pet-215",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D3D3D3",
+   "label": "a few cold hairs",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15262,9 +15279,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.5,
-  "z": -13.0,
-  "doing": "Pea barks aggressively at a specific spot on the floor to claim it as his own throne before diving face-first into the cold tile just where he was only seconds ago.",
-  "sound": "WOP-BARK!"
+  "z": -6.2,
+  "doing": "Pea lunges blindly at the messy chair leg he just abandoned, barking a claim before burying his nose in the dusty fabric to chase a phantom warmth.",
+  "sound": "yowl-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"
