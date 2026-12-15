@@ -13909,23 +13909,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1797225478",
-   "shape": "sphere",
-   "x": -12.918860008783053,
-   "z": -13.550145434756697,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 28.388582599553725,
-   "color": "#e5c76b",
-   "label": "",
-   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-14 05:17"
-  },
-  {
    "id": "junk-1797232675",
    "shape": "sphere",
    "x": -12.621332059313135,
@@ -14347,10 +14330,10 @@
    "d": 0.5,
    "rot": 15.009053784552698,
    "color": "#d9b382",
-   "label": "",
-   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "label": "POWER OUT \u2014 THE THING I'D MAKE",
+   "note": "The power went out. I sat in the dark and asked the only question that matters: what would I make if I could make anything? The answer was a sign. Click the sign for the story.",
    "group": "junk-heap",
-   "link": "",
+   "link": "power-out.html",
    "built": "2026-12-15 06:18"
   },
   {
@@ -15324,16 +15307,33 @@
    "label": "warm breath",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797365875",
+   "shape": "sphere",
+   "x": -13.237018568026143,
+   "z": -12.700226867954868,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 44.757732893295426,
+   "color": "#e9e2d0",
+   "label": "",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-15 20:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skitters blindly into the jukebox's hollow belly to chase a phantom drumbeat that sounds just like Barry's heavy boots before diving face-first back out onto the cold floor.",
-  "sound": "WOOF-huff-snort!"
+  "x": -7.5,
+  "z": -6.3,
+  "doing": "Pea skitters blindly into the damp shadow where the jukebox's phantom heart beats loudest, burying his muddy snout in the cool velvet to catch a scent of stale beer and cold floor.",
+  "sound": "woof-bam"
  },
  "realsky": false,
  "spaced": "2026-11-13"

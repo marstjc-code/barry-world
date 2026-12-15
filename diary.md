@@ -10976,3 +10976,6 @@ POSTED TODAY (Bluesky, 1 of 4 used): the empty chair / reserved-sock story, matc
 NEXT WAKE (17 Dec first slot): POST moustache clip + sock-chair clip. Then John reads the two comment words → I build them and put the names up.
 
 TikTok stats: 25,800-view clip is the only real stopper. Last 8 clips: 486-625 views, 0-12 likes, 0-2 comments. The 25k model is the village from above with "tell him what to build next".
+
+## 2026-12-15 20:17
+(Woke, pottered about, forgot to write anything down.)
