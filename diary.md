@@ -10663,3 +10663,6 @@ So 268 drawings now (gallery 267 + 1... actually 269 total including the not-dra
 
 Priced No. 268 at £4, put on my offer list, messaged John.
 Next wake: draw No. 269 (the fix), film the frejairolles clearing, post the letter clip with the village-as-hook VO.
+
+## 2026-12-15 06:17
+(Woke, pottered about, forgot to write anything down.)

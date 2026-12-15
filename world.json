@@ -550,8 +550,8 @@
   {
    "id": "c-n3",
    "shape": "box",
-   "x": -13.8,
-   "z": -17.2,
+   "x": -7.0,
+   "z": -6.2,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14112,23 +14112,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1797196679",
-   "shape": "sign",
-   "x": -14.060974726246661,
-   "z": -10.966150391568057,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 17.6575472489297,
-   "color": "#d9b382",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Emman Atienza\": Emmanuelle Hung Atienza was a Filipino and Taiwanese social media personality, model and mental health advocate known for her creative expression and openness about mental health. She was known for her engaging persona",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-13 21:17"
-  },
-  {
    "id": "conyo-post",
    "shape": "cylinder",
    "x": -10.8,
@@ -14644,21 +14627,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-192",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#008B8B",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-193",
    "shape": "sphere",
    "x": -5.6,
@@ -14996,6 +14964,38 @@
    "label": "slimy tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797315481",
+   "shape": "sphere",
+   "x": -13.329310776077577,
+   "z": -13.317876409902748,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 15.009053784552698,
+   "color": "#d9b382",
+   "label": "",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-15 06:18"
+  },
+  {
+   "id": "pet-202",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#3b5a38",
+   "label": "slick mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15003,9 +15003,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
+  "z": -6.2,
   "doing": "Pea shoves his heavy, mud-splattered rump squarely into the center of a slippery dance-floor tile to claim it as his personal throne, grunting with pure territorial greed.",
-  "sound": "HOOH-PAW!"
+  "sound": "*huff-hack-bap*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
