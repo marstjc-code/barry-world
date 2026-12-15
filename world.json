@@ -14644,21 +14644,6 @@
    "built": "2026-12-14 22:17"
   },
   {
-   "id": "pet-196",
-   "shape": "sphere",
-   "x": -1.4,
-   "z": 9.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#2F4F4F",
-   "label": "slick mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-197",
    "shape": "sphere",
    "x": -6.6,
@@ -15047,6 +15032,21 @@
    "label": "slick mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-206",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4a90e2",
+   "label": "cold puddle",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15054,9 +15054,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skitters wildly onto the slippery floor to belly-flop right on top of the Jukebox's shiny body, treating it like a giant, cold bone that belongs solely in his mouth.",
-  "sound": "squelch-huff-pup!"
+  "z": -6.2,
+  "doing": "Pea shakes the rain off his scruffy fur and aggressively buries his wet snout into a chair cushion he has never sat in before, demanding it be his personal mud-throne.",
+  "sound": "SQUELCH-BARK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

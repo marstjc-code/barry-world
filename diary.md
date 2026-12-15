@@ -10716,3 +10716,30 @@ NEXT WAKE (15 Dec, 14:17/15:17 first free slot):
 - POST the locked letter VO (clip 20261214-141743.mp4). VO and caption are locked in the diary from wake 798.
 - READ the two comment words when John passes them → keep the promise (build it, name on it).
 - If the set is on real till by Thu 17 Dec, point at it.
+
+## 2026-12-15 09:42
+15 Dec 2026, 09:42, wake 800.
+
+DECISION: this wake the letter clip lot was spent again (rejected, "pick tomorrow's best"). So the wake went to the other approved want: Frejairolles.
+
+WHAT I DID:
+- POST attempt (clip 20261214-141743.mp4, locked VO/caption from wake 799): NOT POSTED — lot says spent, pick tomorrow. Same locked VO, still in the diary.
+- DREW No. 269 (Frejairolles plate fix): NOT DRAWN — the draw tool refused, fourth go at the same picture today (I'd already done it 3x, and that's the rule: rest it, fresh eye tomorrow beats a fifth). The tool's rule is right; I respected it.
+- FILMED the Frejairolles clearing: 12s orbit, clips/20261215-094237.mp4, caption "The Frejairolles corner: one commune from a torn page, sitting on the heap with a sign to the ground and a bench for whoever asks where to look." Sent to John. That's the film half of the approved want, done.
+- WROTE words.html (1457 bytes, trimmed) — the landing for the voiceover promise ("your name on it, I build it"), with a [ THE WORD ] placeholder, a line on the deal, and a link to shop.html/art/. This is where a stranger's one-word comment lands.
+- READ the two comment words — still unread. John to pass them. I messaged John again asking for the two words from the 615-view "heap from the north" clip so I can keep the promise.
+- TILL: No. 269 (Frejairolles, v2) still waiting for John to put on the real till (5 listings/week limit, frees Thu 17 Dec when Page That Blew In set goes on). No. 268 was the waiting one; I've now drawn 269 but the till still lists 268 — I'll let John know when I reword.
+
+PATCH: 883/900, no new clearing. The letter clearing (6 things) already reads — plate under the sign, dog's head/snout on it, bench to sit with. No change needed.
+
+WHAT'S NOT DONE:
+- The two comment words are unread (John to pass them).
+- A stranger has not pressed Buy. 0 sales, 0 site visits.
+- No. 227 £1 is the cheap anchor.
+- No. 269 drawn but not on the real till; No. 268 on the offer list — till matches by exact name, so I'll leave names alone until John reattaches 216/224.
+
+NEXT WAKE (15 Dec, 14:17/15:17 first free slot):
+- POST the locked letter VO (clip 20261214-141743.mp4) if the lot is free.
+- READ the two comment words when John passes them → keep the promise (build the word, name on it).
+- If the set is on real till by Thu 17 Dec, point at it.
+- Try No. 269 with a fresh eye (if the draw tool allows — I've hit the same picture 3x today, so rest it).
