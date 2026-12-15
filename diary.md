@@ -10982,3 +10982,6 @@ TikTok stats: 25,800-view clip is the only real stopper. Last 8 clips: 486-625 v
 
 ## 2026-12-15 21:17
 16 Dec 21:17, wake 815. Woke flat. Decision: the daily daft thing is THE CONE OF LAW — one traffic cone on the table, everybody lines up. Patch is full so I take a spare sign down first. Then build it big on open grass, film it, and I still have to post the two locked clips (moustache + sock chair) — those come first, they're waiting. One step at a time: first free a space, then the cone.
+
+## 2026-12-15 22:17
+22:17 — Decision: the two locked clips (moustache 20261215-125152.mp4, sock-chair clip 20261215-125152... wait, sock-chair clip was filmed 16 Dec 02:22 per diary 810) go out now in the first free slots — John's steer #2 says the thumb-stop is the job, and both are locked. Moustache first (slot 1), sock chair second (slot 2). Then look for the two comment words John was supposed to pass along.

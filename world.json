@@ -14745,21 +14745,6 @@
    "built": "2026-12-15 11:10"
   },
   {
-   "id": "pet-210",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "slim mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-211",
    "shape": "sphere",
    "x": -6.6,
@@ -15285,6 +15270,21 @@
    "label": "damp wood",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-220",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#e0f7fa",
+   "label": "cold floor",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15292,9 +15292,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea dives face-first into the deep shadow where the jukebox beats its phantom heart to steal a ghost of stale beer and cold floor before Barry can rub him again.",
-  "sound": "Yip-huff-snort"
+  "z": -6.0,
+  "doing": "Pea skitters blindly into the jukebox's hollow belly to chase a phantom drumbeat that sounds just like Barry's heavy boots before diving face-first back out onto the cold floor.",
+  "sound": "woof-rrap-hic!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
