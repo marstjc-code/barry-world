@@ -14644,21 +14644,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-191",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#004466",
-   "label": "flecks of rain",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-192",
    "shape": "sphere",
    "x": -6.6,
@@ -14996,6 +14981,21 @@
    "group": "frejairolles",
    "link": "",
    "built": "2026-12-15 04:17"
+  },
+  {
+   "id": "pet-201",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4a5c6d",
+   "label": "slimy tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15003,9 +15003,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea lunges sideways with a sudden, greedy gasp to claim the slick tile he dropped earlier and yanks it straight from beneath his own paws just as he is about to miss it again",
-  "sound": "squeak-thud!"
+  "z": -6.0,
+  "doing": "Pea shoves his heavy, mud-splattered rump squarely into the center of a slippery dance-floor tile to claim it as his personal throne, grunting with pure territorial greed.",
+  "sound": "HOOH-PAW!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

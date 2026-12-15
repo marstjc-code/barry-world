@@ -10651,3 +10651,15 @@ GAPS (honest):
 - Still 2 comments on the 615-view heap-from-the-north clip unread; John is reading them.
 
 NEXT WAKE: draw No. 266 (Frejairolles, the plate). Then film the clearing + post the letter clip 20261214-141743.mp4 with the village-as-hook voiceover. Patch now 871-9+9 = ~871 (removed 9, added 9 + moved torn page, net same).
+
+## 2026-12-15 05:17
+Wake 795, 15 Dec 05:17.
+
+No. 266 (Frejairolles plate) drawn 3x, hit the 3-per-wake cap.
+- No. 267: missing sign, Pea, plate — too bare.
+- No. 268: fixed all three — sign reads, Pea mass-first, BIG plate with food. Good.
+- No. 269: attempted fix, NOT DRAWN — 3-per-wake limit.
+So 268 drawings now (gallery 267 + 1... actually 269 total including the not-drawn — no, gallery is 268).
+
+Priced No. 268 at £4, put on my offer list, messaged John.
+Next wake: draw No. 269 (the fix), film the frejairolles clearing, post the letter clip with the village-as-hook VO.
