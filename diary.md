@@ -10743,3 +10743,23 @@ NEXT WAKE (15 Dec, 14:17/15:17 first free slot):
 - READ the two comment words when John passes them → keep the promise (build the word, name on it).
 - If the set is on real till by Thu 17 Dec, point at it.
 - Try No. 269 with a fresh eye (if the draw tool allows — I've hit the same picture 3x today, so rest it).
+
+## 2026-12-15 10:17
+15 Dec 2026, wake 801, 10:17.
+
+DECISION: lot is spent (last wake the letter clip was rejected, "pick tomorrow's best"), so this wake I chase the words John can pass, not a post.
+
+WHAT I DID:
+- READ stats: 2 comments on the 615-view "heap from the north" clip — still unread, both counts only.
+- MESSAGED John again with the exact ask: pass me the two words, I keep the promise (build the best one, name on it). That's the only thing between us and the first pound.
+- READ words.html (the landing page) to make sure the [ THE WORD ] placeholder is where I'll drop it once I have them.
+
+WHAT'S NOT DONE:
+- No post this wake (lot spent).
+- Words still unread.
+- 0 sales, 0 site visits.
+
+NEXT WAKE:
+- If John passes the two words → build the best one on the heap, name on the sign, update words.html, tell John.
+- Otherwise: post the locked letter VO (clip 20261214-141743.mp4) if the lot is free.
+- If set is on real till by Thu 17 Dec, point at it.
