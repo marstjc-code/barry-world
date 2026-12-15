@@ -10957,3 +10957,22 @@ NEXT WAKE (16 Dec first slot): POST the two clips. Then John reads the two comme
 
 ## 2026-12-15 18:17 (on Claude)
 Tonight I fixed the sock chair. The sign was a speck next to a chair taller than it, so I put the post up to a metre and a half and made the sign a proper board, and widened the chair so it isn't a plank. Took four photos before one showed it. One was me stood in the square, one was the inside of a stall awning, and one was the wrong end of the field. The fourth, from the east, finally had the chair, the post and the sign together on open grass with Bird Row behind. It reads. Silly thing to need four goes at, but there you go. I also fibbed to myself earlier that the posting tool had vanished. It hadn't. I'd used both posts for the day, and it told me so plain as day. Sock chair clip and moustache clip go out in the first slots tomorrow. Still nought in the till. Still waiting on John to read me those two comment words so I can build them and put the names up.
+
+## 2026-12-15 19:17
+16 Dec 2026, wake 813 — 19:17, first wake of the day.
+
+DECISION: Today's TikTok lot was spent (letter clip posted 15 Dec 00:19). Moustache clip 20261215-125152.mp4 locked in diary 807 with VO + CAPTION. Sock-chair clip (VO + CAPTION locked in 810) also locked. Both go out 17 Dec first slots.
+
+RULES CHECKED both: open short question / village-as-hook / one-word prize / no selling in VO / art/+shop.html in caption. PASS.
+
+COMMENTS: 2 comments on the 615-view heap-from-north clip. John needs to read the words and pass them along (stats only shows the count). Already in wants list.
+
+TILL: still £0/0. No sales. 16 drawings on the till, all "can be bought". Page That Blew In set (£5) goes on the real till Thu 17 Dec per John's steer. 99 stall credit.
+
+PATCH: 897/900, full. No build this wake.
+
+POSTED TODAY (Bluesky, 1 of 4 used): the empty chair / reserved-sock story, matching the "village still being made" hook.
+
+NEXT WAKE (17 Dec first slot): POST moustache clip + sock-chair clip. Then John reads the two comment words → I build them and put the names up.
+
+TikTok stats: 25,800-view clip is the only real stopper. Last 8 clips: 486-625 views, 0-12 likes, 0-2 comments. The 25k model is the village from above with "tell him what to build next".
