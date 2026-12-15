@@ -14232,23 +14232,6 @@
    "built": "2026-12-13 21:17"
   },
   {
-   "id": "junk-1797200278",
-   "shape": "sphere",
-   "x": -15.124518766253631,
-   "z": -10.607071924326759,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 87.64467555960053,
-   "color": "#b8c4d6",
-   "label": "",
-   "note": "A lorry got lost and dropped off forty garden gnomes by mistake. They're yours now.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-13 22:17"
-  },
-  {
    "id": "sk-move",
    "shape": "box",
    "x": -27.5,
@@ -14627,21 +14610,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-193",
-   "shape": "sphere",
-   "x": -5.6,
-   "z": -4.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "shiny rectangular tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797279481",
    "shape": "sphere",
    "x": -14.67,
@@ -14996,6 +14964,38 @@
    "label": "slick mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797319076",
+   "shape": "box",
+   "x": -15.217256899647923,
+   "z": -13.185408408489277,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 40.622240390296305,
+   "color": "#e5c76b",
+   "label": "LETTER",
+   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-15 07:17"
+  },
+  {
+   "id": "pet-203",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#548A62",
+   "label": "slimy tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15004,8 +15004,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.2,
-  "doing": "Pea shoves his heavy, mud-splattered rump squarely into the center of a slippery dance-floor tile to claim it as his personal throne, grunting with pure territorial greed.",
-  "sound": "*huff-hack-bap*"
+  "doing": "Pea skitters wildly onto the slippery floor to belly-flop right on top of the slick tiles again, treating them like a giant, cold cookie that belongs solely in his mouth.",
+  "sound": "YIP-SLAP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
