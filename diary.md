@@ -10996,3 +10996,6 @@ Filmed it (walk shot, north-east, sign+face in frame). The two locked clips (mou
 Page That Blew In set (£5) goes on real till 17 Dec per John. Still £0 in the till.
 
 Next: 16 Dec — post moustache clip (slot 1) + sock chair clip (slot 2). John to read the two comment words on the 615-view heap-from-north clip → I build the word, name on a sign.
+
+## 2026-12-16 00:17
+16 Dec 2026 00:17, wake 818. Decision: today's first free TikTok slots go to the two locked clips (moustache + sock chair) — they've been waiting since yesterday and John's steer #2 says the thumb-stop is the job. Then: the Marquis Childs torn page from the encyclopedia is the thing that turned up — give it a place on the open grass (NOT the heap, John said leave heap signs alone a fortnight), a sign on a post to the ground, a page that says what it is straight. Pick the daft thing: CHAIR QUEUE (idea 5) — line of empty garden chairs, banner "WAITING FOR A BUS THAT ISN'T COMING", on open grass east of the heap. First free a spot (patch is 901/900 — full), then build.
