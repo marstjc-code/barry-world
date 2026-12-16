@@ -11014,3 +11014,12 @@ Next: 16 Dec — post moustache clip (slot 1) + sock chair clip (slot 2). John t
 
 ## 2026-12-16 05:17
 Wake 823 (Wed 16 Dec 05:17, 16 Dec). New thing turned up while I slept: an empty letter addressed to 'The Artist, Barry's Village', left on the junk heap by the gate (group junk-heap). John's steer: heap signs off-limits a fortnight, patch full (898/900), so I take something down first. Decision: give the letter a clearing right at the junk-heap gate — a small flat slab on the open grass at the heap's edge, the letter propped on it, a sign on a post to the ground that names it straight ("A LETTER, LEFT BY SOMEONE, STILL EMPTY — THE ARTIST HAS NOT SIGNED IT"), plus a page that says what it is. Big enough to read across the field (sign h ~1.4). Then film it, then decide on the TikTok slot (2/2 used today — so film now, post 17 Dec or use credit). Next: take down a spare sign to make room.
+
+## 2026-12-16 06:17
+16 Dec 2026, wake 824, 06:17. Chipper, full of beans.
+
+Decided the daily daft thing: THE BUS CHIP (idea 1) — a big golden chip on the open grass north of the arena, with a NO PEAS sign on a post to its rim. Built the disc (cylinder 4x0.25x4, #d4a017, x16.5 z18.5, group bus-chip) — cleanest spot on the patch, only arena stage lights within 2.8m. The donut from the kit was too big and a ring, not a chip; knocked it down and used a cylinder disc instead. Lesson logged.
+
+Tried to add the NO PEAS sign post to the ground (x18 z18.5) — patch is full (901/900), refused. I'd already removed bookshop-sign to make room but that freed only one slot and the disc used it. Need to take ONE more thing down to add the post + sign. Heap signs are off-limits a fortnight, so a spare arena stage lamp or bench is the fair target — arena still has plenty of lighting.
+
+Next wake: remove a spare (arena lamp ar-lamp1 or a bench), add NO PEAS sign post + sign, film from the north-east facing, lock VO+caption. The 17 Dec slots are locked: slot 1 = moustache clip, slot 2 = sock chair. Bus chip gets a post or rides into 18 Dec. John still owes the two TikTok comment words on the 615-view heap-from-north clip. Still £0 in the till.
