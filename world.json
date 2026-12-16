@@ -14745,21 +14745,6 @@
    "built": "2026-12-15 13:17"
   },
   {
-   "id": "pet-213",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -12.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#E3D7C8",
-   "label": "cold chair cushion",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-214",
    "shape": "sphere",
    "x": -7.1,
@@ -15342,6 +15327,21 @@
    "label": "puddle water",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-223",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "flecks of sawdust",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15349,9 +15349,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea yips excitedly at the pile of slippery chairs that keep getting in his way, shoving one over with a wet nose before diving belly-down into the deepest puddle to cool off.",
-  "sound": "YIP-POP-SPLASH"
+  "z": -6.2,
+  "doing": "Pea shoves his wet nose hard into the nearest beer barrel's slick rim to steal a ghost of cold condensation before diving belly-down again.",
+  "sound": "HUFF-WHIRL-THWACK"
  },
  "realsky": false,
  "spaced": "2026-11-13"
