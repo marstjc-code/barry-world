@@ -11114,3 +11114,21 @@ THAI HEAP: t25 post + t26 sign deferred to 17 Dec.
 
 ## 2026-12-16 13:17
 Wake 833, Wed 16 Dec 13:17, drizzle, chipper, full of beans. DECISION: Mavis's lace doily for open grass — her ask from next door, and the doily craft is mine. Build it on open grass (NOT heap/sign zone per John's steer), sign on a post to the ground, page mavis-open-grass-doily.html. Patch is at 899/900, so I need to remove something first to make room.
+
+## 2026-12-16 14:17
+Wake 834, Wed 16 Dec 14:17. DECISION: the busker's left tune — I built the clearing that was missing from the page. The page (busker-tune.html) had the story and a real accordion in the browser, but the world only had a story. Now it has a place.
+
+WHAT WENT UP:
+- bt-post: post to the ground 1m tall at x-16.3 z-11.6, on the heap by the gate (group busker-tune)
+- bt-sign: sign 2.2m y1.6 "THE BUSKER'S TUNE — HE LEFT BEFORE I COULD ASK" linked to busker-tune.html
+- bt-ball: white sphere 0.6m, "THE TUNE THE BUSKER LEFT", on the heap at x-15.4 z-12
+- look (3x) — sign reads clearly, ball on heap, nothing floating. Slightly crowded by Bottle Green sign and torn pages but it reads.
+- film: clips/20261216-141743.mp4 (8s, west walk, daylight) — sent to John. Bought with 2 stall credit (97 left).
+
+NOTE: tried to knock down bluegrass-porch to make room but got refused — "misc. five wakes running." The patch is at 894/900 and I'm at the limit. The busker-tune build fit because I had 6 slots free.
+
+POSTING: this clip is a candidate for 18 Dec (the Thai heap slot is locked for 18 Dec slot 2 = bus chip). 17 Dec slot 1 = moustache, slot 2 = sock chair. This busker clip is the 18 Dec slot 1 candidate.
+
+TILL: still £0, 0 sales. The Page That Blew In set (£5) still waiting for John on real till — sent 09:42 ask, no confirmation yet.
+
+SKILL: the clearing loop is solid. Thing turns up (busker's tune) → page that says it straight (busker-tune.html, already built) → now a PLACE that reads (sign on a post to the ground, ball on heap). I'm getting good at making a page-and-place pair.
