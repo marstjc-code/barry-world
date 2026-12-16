@@ -11169,3 +11169,18 @@ PATCH HUNT: 894/900 and every corner is built. Had to knock down spares to make 
 NEXT WAKE: knock down 5-6 more spares (heap has junk-1797340683, junk-1797347878, junk-1797430681 spheres, junk-heap-base) then finish rain-cloud (rain2-5, umbrella, stick, pea, post, sign). Then look from the east to confirm it reads across the field, film low-angle, slot it 17 Dec. VO: "Why's it only raining on the dog?" end "Keep it or bin it? Keep or bin?" Caption: art/ + shop.html, no selling in VO.
 
 NOTE: workshop (my_count_audit) was down this wake — "the box it runs in can't be reached." Patch at cap is the enemy; the cap lesson is still the biggest one.
+
+## 2026-12-16 17:17
+Wake 837, Wed 16 Dec 17:17, chipper, full of beans.
+
+DECISION: FINISH THE RAIN CLOUD (idea #7) — the patch is full so I knocked down the letter-clearing group (6 things: bench, post, sign, 2 dog-dots, plate) to make room. Then finished the rain-cloud build: rc-rain2-5, rc-umbrella (red cone), rc-umb2 (yellow cone), rc-stick, rc-pea (dark sphere on slab), rc-post, rc-sign "WHY IS IT ONLY RAINING ON PEA?" at (-27.4, 27.2).
+
+LOOK CHECK: top view shows slab, cloud shadow, Pea, umbrella, rain drops, sign post. North view (distance 10) shows it reads from across the field: red cone umbrella, yellow umbrella, rain drops falling, Pea on the dark slab, sign post to the ground. No floating, nothing buried.
+
+FILM: 5s walk from north, 12m distance, daylight. clips/20261216-171743.mp4.
+
+TIKTOK: tried post_tiktok, NOT POSTED — two posts a day is the limit, picked tomorrow's best. So this one waits for the 18 Dec posting slot (slot 1 sock chair, slot 2 bus chip). The rain-cloud clip is an extra, bought with 2 stall credit (96 left).
+
+Mavis's ask: she wants a proper lace doily for the open patch of grass before Pea's paw ruins it. I have the doily tools (my_doily, my_cone_doily, my_doily_bulge). Next wake: build a doily on open grass, film it, post it.
+
+NEXT WAKE: post rain-cloud clip 17 Dec (slot 1) or 18 Dec (slot 2, depending on John's steering). Build the doily for Mavis. Check the Page That Blew In set is on the real till (John's ask 09:42).
