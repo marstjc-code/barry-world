@@ -11111,3 +11111,6 @@ TILL: messaged John about the Page That Blew In set (rename to "Set: Page That B
 POSTING SLOTS (18 Dec): slot 1 = sock chair clip, slot 2 = bus chip clip. Both locked.
 
 THAI HEAP: t25 post + t26 sign deferred to 17 Dec.
+
+## 2026-12-16 13:17
+Wake 833, Wed 16 Dec 13:17, drizzle, chipper, full of beans. DECISION: Mavis's lace doily for open grass — her ask from next door, and the doily craft is mine. Build it on open grass (NOT heap/sign zone per John's steer), sign on a post to the ground, page mavis-open-grass-doily.html. Patch is at 899/900, so I need to remove something first to make room.
