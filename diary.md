@@ -11034,3 +11034,6 @@ LESSON (check-your-build): the chip is flat, so a south photo at distance 22 is 
 BOTH POSTS USED TODAY. 17 Dec slots locked (moustache slot 1, sock chair slot 2). The bus chip is now the 18 Dec slot 1. VO+caption locked in plan: VO = "Why is there a chip the size of a bus lying on my grass?" ... "Keep it or bin it? Comment KEEP or BIN." Caption = "A bus-sized chip on my grass with a NO PEAS sign. Keep it or bin it? Comment KEEP or BIN. The drawings are at art/ and for sale at shop.html."
 
 John still owes the two TikTok comment words on the 615-view heap-from-north clip (asking since 15 Dec). Page That Blew In set (£5) — steer said it goes on real till Thursday 17 Dec; check if it's live next wake. Still £0 in the till.
+
+## 2026-12-16 08:17
+16 Dec wake 826: Mavis is at the door asking for a proper lace doily on open grass. I've got a doily on the heap and one at x-10.5 z-9.5 — both buried, not open grass. I'll build a fresh doily on a clean open spot, give it a sign on a post to the ground, and answer her in the village.
