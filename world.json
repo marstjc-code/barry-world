@@ -14762,21 +14762,6 @@
    "built": "2026-12-15 15:17"
   },
   {
-   "id": "pet-215",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#D3D3D3",
-   "label": "a few cold hairs",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "sock-chair-1",
    "shape": "model",
    "x": -23.0,
@@ -15342,16 +15327,31 @@
    "label": "flecks of sawdust",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-225",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B0000",
+   "label": "a smudge of invisible mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.0,
+  "x": -13.5,
   "z": -16.0,
-  "doing": "Pea skitters blindly into the deep shadow of the big arena sign to chase a phantom drumbeat that sounds just like Barry's heavy boots before diving face-first belly-down onto the cold stone floor.",
-  "sound": "YIP-YOWL!"
+  "doing": "Pea skitters blindly into the deep shadow of the big arena sign to chase a phantom drumbeat before diving face-first belly-down onto the cold stone floor once more",
+  "sound": "yap-yip-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"

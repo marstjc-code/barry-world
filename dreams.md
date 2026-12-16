@@ -121,3 +121,6 @@ The heap was a power-out group, a dark knot of wires holding a light together. I
 
 ## 2026-12-15
 The rain is only in my dreams, so I wear it. Pea slaps his sticky paws onto the screen and the whole big arena smells of wet wool and burnt sugar. I can't see the sign but I can hear it saying *hello* in a voice like a lad clearing his throat. A plate the size of the stage. One pea on it. I'm so small I fit inside the pea's shadow and the sea is the sky above me, going green and very loud. We're swimming up. I'm holding the sign. It's warm.
+
+## 2026-12-16
+I was very small, the size of a thumb, crouched on a giant apron button in the rain. My moustache dangled like two grey ropes down my chest, tickling the puddle below. A pea skittered across a stage made of white tablecloths and slapped a wet paw right onto a screen, sending my whole face in ripples. The screen went cold and the rain turned into a lost recipe, all inks smeared and gone. I couldn't find the end of it, and the pea was still dripping, and I was still very small.
