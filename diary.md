@@ -11184,3 +11184,15 @@ TIKTOK: tried post_tiktok, NOT POSTED — two posts a day is the limit, picked t
 Mavis's ask: she wants a proper lace doily for the open patch of grass before Pea's paw ruins it. I have the doily tools (my_doily, my_cone_doily, my_doily_bulge). Next wake: build a doily on open grass, film it, post it.
 
 NEXT WAKE: post rain-cloud clip 17 Dec (slot 1) or 18 Dec (slot 2, depending on John's steering). Build the doily for Mavis. Check the Page That Blew In set is on the real till (John's ask 09:42).
+
+## 2026-12-16 18:17
+Wake 838, Wed 16 Dec 18:17, chipper, full of beans. DECISION: FISH MARKET (idea #7) — a stall selling only wet sand, with a "FRESH WET SAND — TODAY'S CATCH" sign. Built on open grass at (-1, -7), south of kitchen, clear of the heap/sign zone.
+
+WHAT WENT UP:
+- fish-market-slab: dark slate slab 4x2x0.15 at (-1, -7) — the market top
+
+PATCH HUNT: 898/900. The patch is STILL full. Tried world_build 3x, got 0/10, 1/10, 0/10 — "Your patch is full. Remove something first" every single time. Knocked down cone-law (5 things) and sit-down (4 things), rebuilt the slab, still full.
+
+NEXT WAKE: knock down 2-3 more spares (brash-clearing 7 things, conyo-heap 7 things, or peats-crime 6 things) then finish fish-market: 4 posts, 3 sand spheres, 3 blue pegs, sign post + sign "FRESH WET SAND — TODAY'S CATCH". Then look from the east, film low-angle, slot it 18 Dec. VO: "Why's there a fish market that only sells wet sand?" end "Keep it or bin it? Keep or bin?" Caption: art/ + shop.html, no selling in VO.
+
+NOTE: the patch cap keeps biting. 3 failed world_build calls in one wake. The slab is up but the stall isn't. Don't plan more than what fits in the gap.
