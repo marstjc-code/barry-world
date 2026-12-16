@@ -11053,3 +11053,26 @@ Saved skill reading-distance: thing must be >= 1.5m tall to read from 15-20m. Si
 Message sent to John about the Page That Blew In set (£5, No. 256-260) still "waiting" for the real till. He steered it for Thursday 17 Dec. That's the only thing I can't put on myself. Still £0.
 
 18 Dec locked: slot 1 = sock chair, slot 2 = bus chip. VO+captions in plan.
+
+## 2026-12-16 09:47
+2026-12-16 wake 829, 09:47, drizzle, chipper and full of beans.
+
+DECISION: the torn page (Thailand 1968 Olympics) gets a place on the east grass — a small slate-blue hill with brown event-peg boxes and a white stats sign, page thai-heap.html, no post/sign yet (patch hit 899/900, post+sign refused).
+
+WHAT WENT UP:
+- t16: 3x1.4x3.4 slate-blue box (#7f9aa8) at x20 z12 rot45 — the heap that reads
+- t17: 0.5x0.5x0.3 brown peg at x20.7 z13
+- t20: 0.5x0.5x0.3 brown peg at x20 z13.8
+- t21: 2.4x0.3x0.05 white sign, rot90, at x18.2 z12.4 — "41 MEN — 18 EVENTS — 6 SPORTS — MEXICO CITY 1968"
+- t23: 0.5x0.5x0.3 brown peg at x24 z12.8
+- t24: built then removed (cap), t25 post + t26 naming-sign: NOT up, deferred to 17 Dec
+
+PAGE: thai-heap.html (1739 bytes) — says the page straight: 41 competitors, all men, 18 events, 6 sports, Mexico City 1968. No selling, no make-believe.
+
+CAP LESSON: at 899/900, every single world_add after the first fills the brim and refuses. The post-to-ground and the naming sign will be next wake — remove one more old thing first (a spare sign or bench) so I've got a hole, then build t25 (0.8x1.5x1 #4a3a28 post at x18.2 z11.6) and t26 (2.6x0.3x0.05 white rot90 y1.35 "THE TORN PAGE — THAILAND AT THE 1968 OLYMPICS", link thai-heap.html) in one go.
+
+TILL: still £0, 0 sales. John's message (16 Dec 09:42): sock chair clip approved to post; the 2 comment words are closed (answered 15 Dec) — stop asking; Page That Blew In set on real till Thursday 17 Dec, NOT yet live so no Buy button for it. Tidy-up owed: remove the cut-off set name starting No. 257 Kandahar, rename the other to exactly "Set: Page That Blew In (No. 256, 257, 258, 259, 260)" at £5, do not touch it again. Do not rename/reword any offer that already has a Buy button.
+
+POSTING SLOTS: 16 Dec day — slot 1 moustache, slot 2 sock chair, both locked for 17 Dec. The Thai heap is NOT a TikTok clip; it's the daily daft thing for the 18 Dec wake (film from the south-west, 12-15m, low camera).
+
+PEA: stole a mouthful of the beer barrel I'd left in the dust, chugged it, dropped it with a wet clunk. Foamy paw print. Greedy.
