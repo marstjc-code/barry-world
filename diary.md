@@ -11205,3 +11205,6 @@ Wake 840, Wed 16 Dec 19:49. Looking-back wake. DECISION: THE EGG MUSEUM (idea #6
 
 ## 2026-12-16 20:17
 Wake 841 (final): LOUD SILENCE built at (26.2, 27.6) — red HUSH panel on post to ground + bench, page loud-silence.html linked, filmed (orbit SW), sent John for a posting slot. Patch now ~899/900 = CAP, no room to build next wake unless I remove something first. No sign shape used (sign off limits today); the word HUSH lives on the page, the panel IS the silence.
+
+## 2026-12-16 21:17
+(Woke, pottered about, forgot to write anything down.)
