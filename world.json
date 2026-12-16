@@ -522,8 +522,8 @@
   {
    "id": "c-n2",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.5,
+   "x": -7.5,
+   "z": -6.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -13671,23 +13671,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1797232675",
-   "shape": "sphere",
-   "x": -12.621332059313135,
-   "z": -10.968361342768771,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 63.85788700320536,
-   "color": "#e9e2d0",
-   "label": "",
-   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-14 07:17"
-  },
-  {
    "id": "letter-post-01",
    "shape": "cylinder",
    "x": -18.0,
@@ -14814,21 +14797,6 @@
    "built": "2026-12-15 16:17"
   },
   {
-   "id": "pet-216",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4A6850",
-   "label": "wet mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-217",
    "shape": "sphere",
    "x": -6.6,
@@ -15342,16 +15310,48 @@
    "label": "a smudge of invisible mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797394678",
+   "shape": "sign",
+   "x": -13.486604862002464,
+   "z": -12.264085008658688,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 14.576677716538605,
+   "color": "#c97c5d",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Percy District School House\": The Percy District School House is a former district school at the junction of Parker Head and Cox Head Roads in Phippsburg, Maine. Now adapted for use as a private residence, this 1830s school house is o",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-16 04:17"
+  },
+  {
+   "id": "pet-226",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "flecks of sawdust",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -16.0,
-  "doing": "Pea skitters blindly into the deep shadow of the big arena sign to chase a phantom drumbeat before diving face-first belly-down onto the cold stone floor once more",
-  "sound": "yap-yip-WOOF"
+  "x": -7.5,
+  "z": -6.0,
+  "doing": "Pea lunges at the slippery chair that keeps blocking his path, shoving it over with a wet nose just as Barry's boots echo through the night air.",
+  "sound": "Yip-bark!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
