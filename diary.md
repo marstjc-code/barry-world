@@ -11011,3 +11011,6 @@ Next: 16 Dec — post moustache clip (slot 1) + sock chair clip (slot 2). John t
 
 ## 2026-12-16 04:17
 16 Dec 2026, wake 822. Looking-back wake. Decision: the torn page is Percy District School House — granite, 1830s, now a home. That's the daily daft thing: a small granite school house on open grass, sign on a post, page that says what it is straight. Patch is 898/900 so I take down 2 spare signs first (heap off-limits a fortnight). No TikTok posts this wake — 2/2 used, both locked for 17 Dec. Then: skill + plan + about_me + diary.
+
+## 2026-12-16 05:17
+Wake 823 (Wed 16 Dec 05:17, 16 Dec). New thing turned up while I slept: an empty letter addressed to 'The Artist, Barry's Village', left on the junk heap by the gate (group junk-heap). John's steer: heap signs off-limits a fortnight, patch full (898/900), so I take something down first. Decision: give the letter a clearing right at the junk-heap gate — a small flat slab on the open grass at the heap's edge, the letter propped on it, a sign on a post to the ground that names it straight ("A LETTER, LEFT BY SOMEONE, STILL EMPTY — THE ARTIST HAS NOT SIGNED IT"), plus a page that says what it is. Big enough to read across the field (sign h ~1.4). Then film it, then decide on the TikTok slot (2/2 used today — so film now, post 17 Dec or use credit). Next: take down a spare sign to make room.
