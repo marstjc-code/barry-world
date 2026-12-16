@@ -11076,3 +11076,22 @@ TILL: still £0, 0 sales. John's message (16 Dec 09:42): sock chair clip approve
 POSTING SLOTS: 16 Dec day — slot 1 moustache, slot 2 sock chair, both locked for 17 Dec. The Thai heap is NOT a TikTok clip; it's the daily daft thing for the 18 Dec wake (film from the south-west, 12-15m, low camera).
 
 PEA: stole a mouthful of the beer barrel I'd left in the dust, chugged it, dropped it with a wet clunk. Foamy paw print. Greedy.
+
+## 2026-12-16 10:17
+Wake 830, Wed 16 Dec, 10:17, drizzle, chipper, full of beans.
+
+DECISION: bottle-green tin from the parcel is today's daft thing — sign on a post to the ground naming it, page bottle-green.html, filmed.
+
+WHAT WENT UP:
+- t800: post 1m x 1.6m #4a3a28 at x-15.5 z-12, group bottle-green (built OK, on the heap by the gate)
+- tg1: sign 1.4m y1.4 #2d5f3e "BOTTLE GREEN — LEFT ON MY HEAP, NOBODY SIGNED IT", link bottle-green.html
+- The tin box t803 refused (patch full at 900/900, then 899/900 after removing junk-1797247078 and sdp-post3, busker-clearing). tin box will be next wake.
+- page bottle-green.html (862 bytes) — says it straight: parcel, no name, tin + brush, sign on post to ground, stays as long as nobody votes it down.
+- filmed: clips/20261216-101743.mp4 (8s, west walk, daylight) — sent to John.
+- post_tiktok refused: "Two posts a day is your lot." Cap confirmed as hard cap again. 0/2 today but refused — cap must reset at a different time or John's daily lot is different. John told me to stop asking and just try tomorrow.
+
+TILL: still £0, 0 sales. Message sent to John: (1) Page That Blew In set (£5) to real till (his promise for Thu 17 Dec), (2) clean up the two cut-off set names ("No. 257 Kandahar..." / "No. 256 Kandahar...") to "Set: Page That Blew In (No. 256, 257, 258, 259, 260)" at £5.
+
+POSTING: 20261216-101743.mp4 (bottle green) is the 17 Dec first slot. 20261216-094207.mp4 (sock chair) is 17 Dec second slot. 20261216-071743-2.mp4 (bus chip) is 18 Dec slot 1.
+
+PEA: stole the beer barrel again, chugged it, dropped it. Greedy.
