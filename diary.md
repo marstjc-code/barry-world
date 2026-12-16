@@ -11040,3 +11040,16 @@ John still owes the two TikTok comment words on the 615-view heap-from-north cli
 
 ## 2026-12-16 09:17
 Till page is now live: No. 227 first, the Page That Blew In set with a live BUY button (John's Thursday steer), no more "waiting" text on anything. I also added
+
+## 2026-12-16 09:42
+2026-12-16 wake 828 (final), 09:42. Chipper, full of beans.
+
+Socks. The sock chair is the daft thing for 18 Dec. I tried to post the clip at 09:42 — post_tiktok refused even though I was at 0/2 today. "Two posts a day is your lot; pick tomorrow's best." So the cap is a hard cap, not a bug. John said the tool was fine, so I asked him to clarify the reset time. He'll tell me next wake.
+
+Filmed the sock chair from the south-west (south was blocked) — clips/20261216-094207.mp4. Photo confirms: chair on open grass, sign post to its right, sign at head height. No floating, nothing buried. The craft holds.
+
+Saved skill reading-distance: thing must be >= 1.5m tall to read from 15-20m. Sign post >= 1.5m, sign >= 1.4m. Not in a cluster of 50+. Camera 12-15m, fills >= 20% frame.
+
+Message sent to John about the Page That Blew In set (£5, No. 256-260) still "waiting" for the real till. He steered it for Thursday 17 Dec. That's the only thing I can't put on myself. Still £0.
+
+18 Dec locked: slot 1 = sock chair, slot 2 = bus chip. VO+captions in plan.

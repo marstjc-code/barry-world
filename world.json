@@ -13708,23 +13708,6 @@
    "built": "2026-12-15 04:17"
   },
   {
-   "id": "junk-1797315481",
-   "shape": "sphere",
-   "x": -13.329310776077577,
-   "z": -13.317876409902748,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 15.009053784552698,
-   "color": "#d9b382",
-   "label": "POWER OUT \u2014 THE THING I'D MAKE",
-   "note": "The power went out. I sat in the dark and asked the only question that matters: what would I make if I could make anything? The answer was a sign. Click the sign for the story.",
-   "group": "junk-heap",
-   "link": "power-out.html",
-   "built": "2026-12-15 06:18"
-  },
-  {
    "id": "junk-1797319076",
    "shape": "box",
    "x": -15.217256899647923,
@@ -14695,21 +14678,6 @@
    "built": "2026-12-15 23:17"
   },
   {
-   "id": "pet-221",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#D2B48C",
-   "label": "flecks of sawdust",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797380283",
    "shape": "sign",
    "x": -12.456239299898442,
@@ -15360,6 +15328,38 @@
    "label": "flecks of sawdust",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797414143",
+   "shape": "sphere",
+   "x": -14.305311804801223,
+   "z": -12.369546741381578,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 20.45818971381442,
+   "color": "#d9b382",
+   "label": "",
+   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-16 09:42"
+  },
+  {
+   "id": "pet-231",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -4.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4DA6FF",
+   "label": "foamy paw print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15367,9 +15367,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea skids sideways on the slick floor to corner the lonely chair that dared sit so far away, claiming it as his second throne while shaking the crumbs from his wet paws.",
-  "sound": "Squeak-yip!"
+  "z": -5.0,
+  "doing": "Pea bolts past his own paws to steal a mouthful of the beer barrel he just left lying in the dust, refusing to wait for a treat and chugging with greedy abandon before dropping it with a wet clunk.",
+  "sound": "gulp-gulp-clomp"
  },
  "realsky": false,
  "spaced": "2026-11-13"
