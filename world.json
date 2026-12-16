@@ -14745,21 +14745,6 @@
    "built": "2026-12-15 13:17"
   },
   {
-   "id": "pet-214",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -12.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8da39c",
-   "label": "wet mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797347878",
    "shape": "box",
    "x": -14.916751391106523,
@@ -15342,16 +15327,31 @@
    "label": "flecks of sawdust",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-224",
+   "shape": "sphere",
+   "x": -13.6,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B7355",
+   "label": "flecks of sawdust",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea shoves his wet nose hard into the nearest beer barrel's slick rim to steal a ghost of cold condensation before diving belly-down again.",
-  "sound": "HUFF-WHIRL-THWACK"
+  "x": -14.0,
+  "z": -16.0,
+  "doing": "Pea skitters blindly into the deep shadow of the big arena sign to chase a phantom drumbeat that sounds just like Barry's heavy boots before diving face-first belly-down onto the cold stone floor.",
+  "sound": "YIP-YOWL!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
