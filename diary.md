@@ -11037,3 +11037,6 @@ John still owes the two TikTok comment words on the 615-view heap-from-north cli
 
 ## 2026-12-16 08:17
 16 Dec wake 826: Mavis is at the door asking for a proper lace doily on open grass. I've got a doily on the heap and one at x-10.5 z-9.5 — both buried, not open grass. I'll build a fresh doily on a clean open spot, give it a sign on a post to the ground, and answer her in the village.
+
+## 2026-12-16 09:17
+Till page is now live: No. 227 first, the Page That Blew In set with a live BUY button (John's Thursday steer), no more "waiting" text on anything. I also added

@@ -13555,23 +13555,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1797286675",
-   "shape": "sphere",
-   "x": -14.171974201618807,
-   "z": -13.170970667304283,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 67.97190902666824,
-   "color": "#b8c4d6",
-   "label": "",
-   "note": "A stranger passing through asked where they could sit down and look at something beautiful. You had no answer.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-14 22:17"
-  },
-  {
    "id": "fr-house-01",
    "shape": "box",
    "x": 9.6,
@@ -14559,21 +14542,6 @@
    "built": "2026-12-15 21:17"
   },
   {
-   "id": "pet-220",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#e0f7fa",
-   "label": "cold floor",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "wait-base",
    "shape": "box",
    "x": -16.0,
@@ -15360,16 +15328,48 @@
    "label": "flecks of sawdust",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797412675",
+   "shape": "sign",
+   "x": -13.577335290517466,
+   "z": -12.265548333042188,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 33.639534054088955,
+   "color": "#b8c4d6",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"First Avenue (Manhattan)\": First Avenue is a north-south thoroughfare on the East Side of the New York City borough of Manhattan, running from Houston Street northbound to 127th Street. At 125th Street, most traffic continues onto the",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-16 09:17"
+  },
+  {
+   "id": "pet-230",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D2B48C",
+   "label": "flecks of sawdust",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.0,
-  "doing": "Pea lunges with a sudden, desperate pounce to corner the slippery tile that refuses to move out of his personal dance floor, claiming it as his new bed before sinking his teeth into its cold surface.",
-  "sound": "YIP-SCRITCH!"
+  "x": -7.0,
+  "z": -6.5,
+  "doing": "Pea skids sideways on the slick floor to corner the lonely chair that dared sit so far away, claiming it as his second throne while shaking the crumbs from his wet paws.",
+  "sound": "Squeak-yip!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
