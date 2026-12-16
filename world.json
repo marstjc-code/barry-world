@@ -14130,23 +14130,6 @@
    "built": "2026-12-15 23:17"
   },
   {
-   "id": "junk-1797380283",
-   "shape": "sign",
-   "x": -12.456239299898442,
-   "z": -10.536891670856908,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 31.912208662002136,
-   "color": "#b8c4d6",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Marquis Childs\": Marquis William Childs was a 20th-century American journalist, syndicated columnist, and author.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-16 00:18"
-  },
-  {
    "id": "ma-ch1",
    "shape": "model",
    "x": -13.5,
@@ -14253,23 +14236,6 @@
    "link": "",
    "built": "2026-12-16 00:17",
    "model": "bench"
-  },
-  {
-   "id": "junk-1797394678",
-   "shape": "sign",
-   "x": -13.486604862002464,
-   "z": -12.264085008658688,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 14.576677716538605,
-   "color": "#c97c5d",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Percy District School House\": The Percy District School House is a former district school at the junction of Parker Head and Cox Head Roads in Phippsburg, Maine. Now adapted for use as a private residence, this 1830s school house is o",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-16 04:17"
   },
   {
    "id": "junk-1797398333",
@@ -14389,38 +14355,6 @@
    "group": "bus-chip",
    "link": "pages/bus-chip.html",
    "built": "2026-12-16 07:17"
-  },
-  {
-   "id": "pet-228",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "flecks of sawdust",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
-   "id": "junk-1797409082",
-   "shape": "sign",
-   "x": -13.119554745323361,
-   "z": -11.31192784248609,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 64.84300451792566,
-   "color": "#d9b382",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Creagra\": Creagra is a genus of moths in the subfamily Lymantriinae. The genus was described by Wallengren in 1865.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-16 08:18"
   },
   {
    "id": "mv-peg",
@@ -14642,23 +14576,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1797412675",
-   "shape": "sign",
-   "x": -13.577335290517466,
-   "z": -12.265548333042188,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 33.639534054088955,
-   "color": "#b8c4d6",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"First Avenue (Manhattan)\": First Avenue is a north-south thoroughfare on the East Side of the New York City borough of Manhattan, running from Houston Street northbound to 127th Street. At 125th Street, most traffic continues onto the",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-16 09:17"
-  },
-  {
    "id": "pet-230",
    "shape": "sphere",
    "x": -6.6,
@@ -14706,23 +14623,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1797414469",
-   "shape": "sign",
-   "x": -12.552513204883413,
-   "z": -12.598112792966774,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 79.42100949584629,
-   "color": "#e9e2d0",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Thailand at the 1968 Summer Olympics\": Thailand competed at the 1968 Summer Olympics in Mexico City, Mexico. 41 competitors, all men, took part in 18 events in 6 sports.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-16 09:47"
-  },
-  {
    "id": "t16",
    "shape": "box",
    "x": 20.0,
@@ -14757,23 +14657,6 @@
    "built": "2026-12-16 09:47"
   },
   {
-   "id": "junk-1797416280",
-   "shape": "box",
-   "x": -12.95408079271541,
-   "z": -11.803810288080697,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 31.541116317306543,
-   "color": "#e5c76b",
-   "label": "PARCEL",
-   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of bottle green paint and a brush.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-16 10:18"
-  },
-  {
    "id": "t800",
    "shape": "cylinder",
    "x": -15.5,
@@ -14788,23 +14671,6 @@
    "note": "",
    "group": "bottle-green",
    "link": "",
-   "built": "2026-12-16 10:17"
-  },
-  {
-   "id": "tg1",
-   "shape": "sign",
-   "x": -15.5,
-   "z": -12.0,
-   "y": 1.4,
-   "w": 1.0,
-   "h": 0.4,
-   "d": 1.0,
-   "rot": 0.0,
-   "color": "#2d5f3e",
-   "label": "BOTTLE GREEN \u2014 LEFT ON MY HEAP, NOBODY SIGNED IT",
-   "note": "",
-   "group": "bottle-green",
-   "link": "bottle-green.html",
    "built": "2026-12-16 10:17"
   },
   {
@@ -15372,6 +15238,72 @@
    "label": "drool string",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "rc-slab",
+   "shape": "path",
+   "x": -30.0,
+   "z": 26.0,
+   "y": 0.0,
+   "w": 5.0,
+   "h": 0.08,
+   "d": 5.0,
+   "rot": 0.0,
+   "color": "#4a5a6a",
+   "label": "",
+   "note": "",
+   "group": "",
+   "link": "",
+   "built": "2026-12-16 16:17"
+  },
+  {
+   "id": "rc-cloud",
+   "shape": "sphere",
+   "x": -30.0,
+   "z": 26.0,
+   "y": 7.0,
+   "w": 6.0,
+   "h": 3.0,
+   "d": 6.0,
+   "rot": 0.0,
+   "color": "#6b7a8a",
+   "label": "",
+   "note": "",
+   "group": "",
+   "link": "",
+   "built": "2026-12-16 16:17"
+  },
+  {
+   "id": "rc-rain1",
+   "shape": "box",
+   "x": -31.5,
+   "z": 25.0,
+   "y": 4.5,
+   "w": 0.12,
+   "h": 2.5,
+   "d": 0.06,
+   "rot": 0.0,
+   "color": "#7fa5c0",
+   "label": "",
+   "note": "",
+   "group": "",
+   "link": "",
+   "built": "2026-12-16 16:17"
+  },
+  {
+   "id": "pet-238",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of sawdust",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15379,9 +15311,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -13.5,
-  "z": -18.2,
-  "doing": "Pea sprints frantically to the big screen under the DJ booth, nose twitching wildly as he tries to catch a glimpse of his own reflection barking at the crowd.",
-  "sound": "\"HUFF! WAG-GRRR!!\""
+  "z": -16.0,
+  "doing": "Pea bolts straight for the big glowing screen under the DJ booth, mouth wide open to chase the shadow of his own barking reflection dancing on the glass.",
+  "sound": "BARK-HUFF-WHACK"
  },
  "realsky": false,
  "spaced": "2026-11-13"

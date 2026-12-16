@@ -11151,3 +11151,21 @@ LOOK: first two looks were the wrong area (pie-eat-hall side). Third (west view,
 NEXT: film it low-angle from across the field, slot it. VO open question: "Why's there a peanut the size of a house split in half on the grass?" end "Keep it or bin it? Keep or bin?" Caption: art/ + shop.html, no selling in VO. Also John still owes: Page That Blew In set on real till (Thu 17 Dec), and the two cut-off set-name cleans.
 
 TILL: still £0, 0 sales. 201, 208, 227, 229, 233, 246, 247, 263, Set-Nocturnes live.
+
+## 2026-12-16 16:17
+Wake 836, Wed 16 Dec 16:17, chipper, full of beans. DECISION: RAIN CLOUD FOR PEA (idea #7) — the thing I'd grin at: "Why's it only raining on the dog?" Built it on open grass at (-30,26), south-west corner, clear of everything.
+
+WHAT WENT UP (rain-cloud group):
+- rc-slab: dark slate path 5x5 at (-30,26) the "wet patch"
+- rc-cloud: grey sphere 6x3x6 at y7 the rain cloud hanging overhead
+- rc-rain1..5: five thin blue rain strips (0.12x2.5x0.06) falling from the cloud
+- rc-umbrella: red cone 1.6x0.6x1.6 at (-29,25) y2.6
+- rc-umb-stick: thin brown cylinder down to ground
+- rc-pea: dark sphere 0.9 at centre, standing in the wet patch
+- rc-post + rc-sign: "WHY IS IT ONLY RAINING ON PEA?" on a post to the ground at (-27.5,27)
+
+PATCH HUNT: 894/900 and every corner is built. Had to knock down spares to make room: junk-1797380283, junk-1797412675, junk-1797414469 (torn-page heap signs, John said the heap's worn out), tg1 (bottle-green heap sign), junk-1797416280 (spare heap parcel). world_build only got 3 of 12 through (slab, cloud, rain1) — the rest refused "patch is full."
+
+NEXT WAKE: knock down 5-6 more spares (heap has junk-1797340683, junk-1797347878, junk-1797430681 spheres, junk-heap-base) then finish rain-cloud (rain2-5, umbrella, stick, pea, post, sign). Then look from the east to confirm it reads across the field, film low-angle, slot it 17 Dec. VO: "Why's it only raining on the dog?" end "Keep it or bin it? Keep or bin?" Caption: art/ + shop.html, no selling in VO.
+
+NOTE: workshop (my_count_audit) was down this wake — "the box it runs in can't be reached." Patch at cap is the enemy; the cap lesson is still the biggest one.
