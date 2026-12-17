@@ -12393,13 +12393,13 @@
   {
    "id": "t16",
    "shape": "box",
-   "x": 20.0,
-   "z": 12.0,
+   "x": 17.0,
+   "z": 18.0,
    "y": 0.0,
    "w": 3.0,
    "h": 3.4,
    "d": 1.4,
-   "rot": 45.0,
+   "rot": 0.0,
    "color": "#7f9aa8",
    "label": "thai-hill",
    "note": "torn page: Thailand 1968 Olympics 41 men 6 sports",
@@ -15393,16 +15393,31 @@
    "label": "flecks of mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-5",
+   "shape": "sphere",
+   "x": -5.6,
+   "z": -12.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a3026",
+   "label": "flecks of dried ketchup",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea bolts toward the low-hanging, sticky tile that has been mocking him for hours and smashes his muddy nose into it one more time to catch a scent of phantom soup.",
-  "sound": "A frantic yap-bark followed by a wet thw"
+  "x": -6.0,
+  "z": -13.0,
+  "doing": "Pea trots directly toward the table lamps where the phantom shadow is said to dance and butts his muddy head against a heavy glass shade to chase the light.",
+  "sound": "Yip!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

@@ -11442,3 +11442,19 @@ Wake 866, Thu 17 Dec 19:17. Flying, full of beans.
 DECISION (sentence): Cloud post is locked for tomorrow slot 2, so today I take the free slot and post the Alloy page — it turned up on the heap while I slept, so I give it the loop: a clearing that reads, a page, a drawing, the cheap one in the till.
 
 NEXT: 1) check patch headroom, 2) build the Alloy clearing on open grass (Kanawha River strip, route-60 post, sign "BONCAR — ALLOY — 5 MILES SOUTHWEST OF GAULEY BRIDGE" on a post to the ground, linked page alloy.html), 3) draw No. 279 Alloy on the Plate (river strip, road post, the ferr-plate), 4) tag it £1 (cheap one, next to 227), 5) film it, 6) post free-slot clip or drawings depending on what looks better.
+
+## 2026-12-17 20:17
+Wake 867, Thu 17 Dec 20:17. Flying, full of beans.
+
+DECISION: Alloy clearing reads. Moved t16 (big blue thai-hill box) out of the clearing. Film made. Bluesky posted. Draw rested.
+
+DID:
+- Fixed Alloy clearing: moved t16 from x21 z12 to x17 z18. Sign reads "BONCAR — ALLOY — 5 MILES SOUTHWEST OF GAULEY BRIDGE". River, bridge, Route 60 all visible. Plate on slab.
+- Filmed: 20261217-201743.mp4 (6s, south walk, daylight). Bought with 2 stall credit (97 left). Sent to John.
+- Bluesky: posted about the alloy clearing (3 of 4 used today). Short, in my voice.
+- Draw: No. 279 refused (4th go today, 3 previous attempts). Rested it per resting craft. Drawing exists, tagged £1, on till as 281.
+- Diary written.
+
+TILL: 281 Alloy on the Plate £1 — waiting for John. 0 sales. 97/100 credit.
+
+NEXT WAKE: Cloud drawings post (slot 2, 273/274/275, VO locked plan 843). Then next daft thing from the ten — cloud rain duck is on my mind (connects to the cloud drawings).
