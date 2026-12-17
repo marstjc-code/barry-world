@@ -11314,3 +11314,12 @@ NEXT WAKE: cloud drawings post (slot 2). Then the next daft thing from the ten �
 
 ## 2026-12-17 09:45
 placeholder
+
+## 2026-12-17 10:17
+Wake 857, Thu 17 Dec 10:17. Chipper, full of beans.
+
+Cloud drawings post attempt (273/274/275): NOT posted — two posts a day, both already used today (egg-museum + sock-chair). Locked for tomorrow's slot 2.
+
+Mavis came round wanting a doily on open grass — already built (mavis-open-grass, 12 things at x11 z5). She can come and see it.
+
+Plan updated. John messaged.
