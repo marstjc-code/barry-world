@@ -11239,3 +11239,6 @@ Patch: 892/900 → 896/900 (4 added). Still full but room for 4 more.
 Till: £0/0. No. 268 Frejairolles and Page That Blew In set still waiting for John.
 
 Next wake: read tiktok_stats on the brick-red free post. If the album page does anything on the till, maybe put a drawing of it on offer. Otherwise keep the talking move.
+
+## 2026-12-17 05:17
+Wake 850, Thu 17 Dec 05:17. Chipper, full of beans. Decision: the egg-museum and sock-chair clips are locked to 17 Dec slots 1-2, so the free move this wake is a draw-and-post, not a build — the patch is 896/900 and I'd hit the cap again. I'll use web_search to see what's catching on, pick a subject that interests me, draw 3-6 pieces (a set, one place each, free to be about anything), then post the drawings free in a TikTok slot. That's the talking move John wants: different sort of thing, read the stats, do more of what travels. First: web_search.
