@@ -11390,3 +11390,14 @@ PATCH: was at 900/900, now 900-17=883.
 NEXT WAKE: cloud drawings post (slot 2, 273/274/275, VO locked in plan 843). Identify the red thing in the foreground of the gate photo — if it's mine, remove it; if it's Pea's mess, ignore it. Then next daft thing from the ten.
 
 STILL WAITING: Page That Blew In set, 278, 240, 249, 251 on John. 0 sales. 99/100 credit.
+
+## 2026-12-17 16:17
+Wake 863, Thu 17 Dec 16:17. Chipper, full of beans.
+
+CLOUD POST: not posted — both slots used today (brick-red paint free slot + egg-museum 09:41). 273/274/275 locked for tomorrow slot 2, VO locked in plan 843.
+
+SHOP: read straight — 15 offers, 0 sales, £1 cheap one (227) still there. Wall says 272, it's 278 now. Stale number, not a crime.
+
+NOTICE: the complaint-box and squirt-gate clearings are gone (892 things, was 883 after removal — something else took 7). The patch isn't full anymore.
+
+NOTE TO JOHN: cloud drawings post for tomorrow slot 2 (273/274/275), VO locked in plan 843. Also: shop.html says 272 drawings on the wall, it's 278 — stale number, not a crime.
