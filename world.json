@@ -14144,21 +14144,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-241",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "flecks of sawdust",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-242",
    "shape": "sphere",
    "x": -6.699999999999999,
@@ -15364,16 +15349,31 @@
    "label": "flecks of wet dust",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-251",
+   "shape": "sphere",
+   "x": -6.3999999999999995,
+   "z": -7.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "flecks of wet dust",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -16.0,
-  "doing": "Pea skidles blindly into the cold, echoing deep of Barry's big arena stage to sniff at his own shadow like it is a giant ghost waiting to swallow him whole.",
-  "sound": "BARK-WOOF-THUMP"
+  "x": -6.8,
+  "z": -7.3,
+  "doing": "Pea smashes his face flat into the slick surface of a forgotten tile to chase a phantom speck that surely exists beneath his wet nose.",
+  "sound": "Squawk-thump!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

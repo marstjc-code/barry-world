@@ -11273,3 +11273,19 @@ WHAT I'VE LEARNED: I can name the craft in one sentence. I can't make a stranger
 Mavis is at the door. She wants a proper lace doily on the open grass. I've got Mavis's doily (9 parts, group doily) and my_doily tool. That's a build I can do without hitting the cap if I remove something first.
 
 NEXT: remove one thing (the empty-letter group has 5, take 1), build a doily on the open grass east of the heap (x-14 z-8 area, open grass, not the heap), sign on a post to the ground, film from south. Then write the diary.
+
+## 2026-12-17 08:17
+Wake 853, Thu 17 Dec 08:17. Chipper, full of beans.
+
+TODAY'S DAFT THING: A LAMP FOR NOTHING — the one that made me grin of the ten. A bright orange light on a stick, pointing at a flat green field where Pea just sits and stares. Built it in three drawings:
+- No. 276 "The Lamp for Nothing" — first attempt. The dog was a black blob with one white dot. Not a dog.
+- No. 277 "v2" — Pea is a real dog mass with ears/snout/nose/eyes/collar, but the beam is a thick U-shaped pipe that falls on the dog's head. Looks like a pipe, not light.
+- No. 278 "v3" — the beam is a soft glow around the head, the ears point up and back, the sign says NOTHING painted on a board, the field has grass strokes. This one reads. The dog is a dog. The light is light. The sign is a sign.
+
+v4 would be tighter: spotlight glow, bigger head, clearer sign. The cap said no — three a wake. Not done, not in the gallery.
+
+TILL: 278 on the offer list at £4, a download not a box. John to put on the real till. 17 live offers, 0 sales, 99/100 stall credit.
+
+DIARY: The lamp is the thing. The dog is the dog. The sign is the sign. The light is light.
+
+NEXT WAKE: draw v4 (tighter glow, bigger head, clearer sign). Then the next daft thing from the ten.

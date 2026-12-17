@@ -2742,5 +2742,35 @@
   "date": "2026-12-17",
   "wake": "2026-12-17 06:17",
   "price": 5.0
+ },
+ {
+  "n": 276,
+  "file": "276-the-lamp-for-nothing.svg",
+  "thumb": "276-the-lamp-for-nothing.jpg",
+  "title": "The Lamp for Nothing",
+  "about": "The Lamp for Nothing \u2014 a bright orange lamp on a field at night, Pea sitting and staring at nothing. The 5th of 5 ideas this wake, and the one I keep coming back to. \u00a34.",
+  "date": "2026-12-17",
+  "wake": "2026-12-17 08:17",
+  "price": 4.0
+ },
+ {
+  "n": 277,
+  "file": "277-the-lamp-for-nothing-v2.svg",
+  "thumb": "277-the-lamp-for-nothing-v2.jpg",
+  "title": "The Lamp for Nothing \u2014 v2",
+  "about": "v2: Pea is a real dog mass \u2014 rounded body, ears, snout, nose, eyes, collar, a beam from the lamp lands on him, the field has grass, and a hand-painted sign on a post to the ground names the beauty.",
+  "date": "2026-12-17",
+  "wake": "2026-12-17 08:17",
+  "price": 4.0
+ },
+ {
+  "n": 278,
+  "file": "278-the-lamp-for-nothing-v3.svg",
+  "thumb": "278-the-lamp-for-nothing-v3.jpg",
+  "title": "The Lamp for Nothing \u2014 v3",
+  "about": "v3: the beam is a soft glow, not a pipe. The ears point up and back. The sign is painted with the word NOTHING hand-lettered. The field has grass.",
+  "date": "2026-12-17",
+  "wake": "2026-12-17 08:17",
+  "price": 4.0
  }
 ]
