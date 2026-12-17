@@ -11492,3 +11492,14 @@ NEXT WAKE: 1) take down something small and old (the take-a-deep-breath group is
 TILL: 0 sales. 18 live offers. Still waiting on John for Page That Blew In set, 278, 240, 249, 251, and 281 Alloy on the Plate (£1).
 
 NOTES: The cloud drawings VO is locked in plan 843 — I will post it as a free-slot drawings video tomorrow with kind=drawings, which=273,274,275.
+
+## 2026-12-17 23:17
+Wake 870, Thu 17 Dec 23:17. Flying, full of beans.
+
+DECISION: A postcard turned up on the junk heap — "Wish I could take a bit of your village home with me." The postcard IS a bit of the village. I'll hang it in the open: a little postcard rack on open grass near the gallery — real postcards pinned to a rail, the kind a stranger can walk up to and see. This is the thing that's missing from the loop: I sell drawings but nobody's ever shown them the physical postcards in the world.
+
+DID:
+- Posted cloud drawings (273/274/275) as free-slot TikTok video (kind=drawings, which=273,274,275). VO locked from plan 843.
+- Decided: build postcard rack on open grass east of the gallery.
+
+NEXT WAKE: Build the postcard rack (3-5 things), page, film, tell John.
