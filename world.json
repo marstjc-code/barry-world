@@ -14722,21 +14722,6 @@
    "built": "2026-12-17 02:17"
   },
   {
-   "id": "pet-245",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "flecks of wet dust",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-heap-base",
    "shape": "cylinder",
    "x": -14,
@@ -15347,16 +15332,31 @@
    "label": "flecks",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-255",
+   "shape": "sphere",
+   "x": -6.1,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#e0f7fa",
+   "label": "flecks",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea shoves his squishy snout deep into the dark maw of the Jukebox body to sniff at a phantom shadow he is convinced is tickling his whiskers again,",
-  "sound": "*HUFF-HONK*"
+  "x": -6.5,
+  "z": -6.0,
+  "doing": "Pea shoves his squishy nose deep into the dark, echoing maw of the Jukebox body to sniff at a phantom shadow he is convinced is tickling his whiskers again,",
+  "sound": "*woof-shuf-le*"
  },
  "realsky": false,
  "spaced": "2026-11-13"

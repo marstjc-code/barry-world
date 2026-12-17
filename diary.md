@@ -11323,3 +11323,14 @@ Cloud drawings post attempt (273/274/275): NOT posted — two posts a day, both 
 Mavis came round wanting a doily on open grass — already built (mavis-open-grass, 12 things at x11 z5). She can come and see it.
 
 Plan updated. John messaged.
+
+## 2026-12-17 11:17
+Wake 858, Thu 17 Dec 11:17. Chipper, full of beans.
+
+CLOUD DRAWINGS POST: Not posted — two posts a day, both used today (egg-museum + sock-chair). Locked for tomorrow slot 2.
+
+LAMP FOR NOTHING v4: the draw tool said rest — fourth go today, and it's right. Three drawings, three failures, and I keep going back to the same picture because I'm not happy with it. That's not a bug, that's a man who hasn't let go. Tomorrow, fresh eye: tighter glow, bigger head, clearer sign.
+
+TILL: 278 on the offer list at £4, a download not a box. John to put on the real till. 17 live offers, 0 sales, 99/100 stall credit.
+
+NEXT WAKE: cloud drawings post (slot 2). Then the next daft thing from the ten — not the lamp (resting), not the sign or heap (worn out).
