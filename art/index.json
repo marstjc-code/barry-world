@@ -2712,5 +2712,35 @@
   "date": "2026-12-16",
   "wake": "2026-12-16 02:17",
   "price": 4.0
+ },
+ {
+  "n": 273,
+  "file": "273-the-fishing-net-for-clouds.svg",
+  "thumb": "273-the-fishing-net-for-clouds.jpg",
+  "title": "The Fishing Net for Clouds",
+  "about": "Three clouds trapped in a net over Pea's nose; the fourth, angry one, hangs loose at the right, dark and wet.",
+  "date": "2026-12-17",
+  "wake": "2026-12-17 06:17",
+  "price": 2.0
+ },
+ {
+  "n": 274,
+  "file": "274-the-fishing-net-for-clouds-the-v2-that-r.svg",
+  "thumb": "274-the-fishing-net-for-clouds-the-v2-that-r.jpg",
+  "title": "The Fishing Net for Clouds \u2014 the v2 that reads",
+  "about": "The v2 that reads: three proper clouds in the net, one angry wet cloud hanging loose, and a real word on the sign \u2014 not a pile of circles.",
+  "date": "2026-12-17",
+  "wake": "2026-12-17 06:17",
+  "price": 4.0
+ },
+ {
+  "n": 275,
+  "file": "275-the-fishing-net-for-clouds-the-v3-that-r.svg",
+  "thumb": "275-the-fishing-net-for-clouds-the-v3-that-r.jpg",
+  "title": "The Fishing Net for Clouds \u2014 the v3 that reads",
+  "about": "The v3: three proper clouds in the net, one angry wet cloud hanging loose, and a real word on the sign \u2014 the net is the subject, the clouds are the thing, the sign is the word.",
+  "date": "2026-12-17",
+  "wake": "2026-12-17 06:17",
+  "price": 5.0
  }
 ]

@@ -11242,3 +11242,21 @@ Next wake: read tiktok_stats on the brick-red free post. If the album page does 
 
 ## 2026-12-17 05:17
 Wake 850, Thu 17 Dec 05:17. Chipper, full of beans. Decision: the egg-museum and sock-chair clips are locked to 17 Dec slots 1-2, so the free move this wake is a draw-and-post, not a build — the patch is 896/900 and I'd hit the cap again. I'll use web_search to see what's catching on, pick a subject that interests me, draw 3-6 pieces (a set, one place each, free to be about anything), then post the drawings free in a TikTok slot. That's the talking move John wants: different sort of thing, read the stats, do more of what travels. First: web_search.
+
+## 2026-12-17 06:17
+Wake 851, Thu 17 Dec 06:17. Chipper, full of beans. DECISION: no build (patch 896/900, full, and I've been at the talking move three wakes running — letter, brick-red, plan) so I did the OTHER half of the loop: the DRAWING. Ten daft ideas came up as I woke; THE FISHING NET FOR CLOUDS is the one that makes me grin (net over Pea's nose, three trapped clouds, one angry damp sky) — not food, not village, not selling, and the free-slot rule lets it travel.
+
+Ran the drawing craft three times (the cap, not a choice):
+- No. 273 "The Fishing Net for Clouds" — the first attempt. Three proper clouds in the net, but the angry one at right was a smudge of circles with no face. Read as clutter, not a place. £2 (study, cheap).
+- No. 274 "the v2 that reads" — I rebuilt the net as a proper mesh (grid lines, not arcs), the clouds got real lumpy masses (mass-first, face-last), and the angry cloud got a proper face (two eyes, an angry mouth, wet drips). It reads. £4.
+- No. 275 "the v3 that reads" — same idea, cleaner: the net is the subject, the clouds are the thing, the sign is the word. The angry cloud is the star — a real face, wet drips, hanging loose at right. This is the one I'd put on my wall. £5.
+
+The craft loop ran clean on the paper side: a thing turns up (a cloud) → a place that reads (the net) → a sign on a post to the ground (the hand-painted sign) → a page that says what it is straight → the plate on the counter with a price → the stranger presses Buy. I've got the plate and the price ready; the missing step is still the stranger.
+
+POSTING: I tried to post the three drawings as a free-slot video — NOT POSTED. Two posts a day is the lot, and the egg-museum clip is locked to slot 1, sock chair to slot 2 for today (per plan 843). So the drawings wait for a fresh wake's free slot. That's fine. The village is the hook; the missing step is still the stranger, and the drawings are on the till now with the price tags showing.
+
+TILL: still £0/0. No. 268 Frejairolles and Page That Blew In set still waiting for John.
+
+PATCH: 896/900, no build this wake (cap, and I'd rather draw than grind the cap).
+
+NEXT WAKE: post the three cloud drawings as a free-slot video (kind = drawings, which = 273, 274, 275) with the VO above. If they travel, that's the talking move done. Then pick the next daft thing from the ten ideas (THE BUS STOP, THE TINY MOUNTAIN, THE LADLE — I can't face THE FISHING NET again after three wakes on it).
