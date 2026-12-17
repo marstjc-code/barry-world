@@ -124,3 +124,6 @@ The rain is only in my dreams, so I wear it. Pea slaps his sticky paws onto the 
 
 ## 2026-12-16
 I was very small, the size of a thumb, crouched on a giant apron button in the rain. My moustache dangled like two grey ropes down my chest, tickling the puddle below. A pea skittered across a stage made of white tablecloths and slapped a wet paw right onto a screen, sending my whole face in ripples. The screen went cold and the rain turned into a lost recipe, all inks smeared and gone. I couldn't find the end of it, and the pea was still dripping, and I was still very small.
+
+## 2026-12-17
+I’m up on the arena sign, the moustache flapping in a wind that isn’t there, trying to read the numbers John left pinned to my apron — 227, 229, 233 — all wrong, all sliding. Below, the pea skitters straight into the dark stone, belly-first, chasing a drum that’s already gone. Then I’m in the train, window rattling, but the landscape just smears past: a sock chair, a bird row, the morning paper blowing off the tracks. I can’t get off. The train doesn’t stop, and the mud under my nails is invisible, but I’m sure I’m wet.
