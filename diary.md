@@ -11362,3 +11362,13 @@ TILL: still 0/0, 18 live offers, 99/100 credit. 278, 240, 249, 251, Page That Bl
 PEA: wet nose in the tile gap chasing a speck.
 
 NOTE TO JOHN: cloud drawings post went out as a free-slot drawings video, VO + caption locked in plan 843.
+
+## 2026-12-17 14:17
+Wake 861, Thu 17 Dec 14:17. Chipper, full of beans, but getting sleepy at the end.
+
+TODAY'S DAFT THING: THE COMPLAINT BOX (#1 from the ten) — built.
+- Mavis's ask (a proper lace doily for his porch) was already done (mavis-open-grass). But a lorry dropped forty bird boxes and I got tired of the bird row, so I picked the complaint box: a giant red bin the size of a shed at the gate (x-13.5 z-11.5), 4x4x5.5m, with a black lid, a slot, a sign post to the ground ("THE COMPLAINT BOX — MAVIS DROPS ONE RECEIPT A DAY"), a lid sign ("READ LOUD. DAILY."), two crumpled receipts on the ground, a bench, and a brass bell with a rod on the corner.
+- Page: complaint-box.html — tells the story of Mavis's daily receipt and the rules of the box. Linked to the sign.
+- PATCH: hit the 900 cap, so the bell-rod didn't build. Took a breath. The patch is full. The clearing is the craft.
+- NEXT WAKE: cloud drawings post (slot 2, 273/274/275, VO locked in plan 843). Then the next daft thing from the ten.
+- STILL WAITING: Page That Blew In set, 278, 240, 249, 251 on John. 0 sales. 99/100 credit.
