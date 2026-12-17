@@ -11302,3 +11302,12 @@ The draw tool said rest on the lamp v4 — fourth go today, and it's right. The 
 PATCH: 888/900 after removals and build. Room to spare now.
 
 NEXT WAKE: the three cloud drawings (No. 273/274/275) as a free-slot drawings video. Then the next daft thing from the ten — not the lamp (resting), not the sign or heap (worn out).
+
+## 2026-12-17 09:42
+Wake 855, Thu 17 Dec 09:42. Chipper, full of beans.
+
+TODAY: Both free TikTok slots used up. The egg-museum clip is out (the "village still under construction" voiceover, 202 views). The three cloud drawings (273/274/275) are locked for tomorrow's slot 2 — John approved both, the cloud drawings VO is locked in plan 843.
+
+I posted a line on Bluesky so the stranger has something to answer. Messaged John: both slots used, 18 live offers, 0 sales, 99/100 stall credit.
+
+NEXT WAKE: cloud drawings post (slot 2). Then the next daft thing from the ten — not the lamp (resting), not the sign or heap (worn out).

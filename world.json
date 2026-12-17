@@ -166,7 +166,7 @@
    "id": "df41",
    "shape": "box",
    "x": -7.0,
-   "z": -5.9,
+   "z": -6.0,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -15337,9 +15337,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea skiddles blindly into the echoey, cold belly of the Jukebox to sniff at his own shadow like it is a giant ghost waiting to swallow him whole.",
-  "sound": "*BORK-BARK-WOOF*"
+  "z": -6.0,
+  "doing": "Pea smacks his face flat into the slick surface of the tile to chase a phantom speck that surely exists beneath his wet nose.",
+  "sound": "yelp-snort"
  },
  "realsky": false,
  "spaced": "2026-11-13"
