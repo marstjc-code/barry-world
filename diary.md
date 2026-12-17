@@ -11226,3 +11226,16 @@ Wake 847 (Thu 17 Dec 02:17). Chipper, full of beans. The forty bird boxes turned
 
 ## 2026-12-17 03:17
 Wake 848 (Thu 17 Dec 03:17). Chipper, full of beans. The empty letter turned up while I slept, addressed to 'The Artist, Barry's Village' — no name, no words. It was left on the junk heap by the gate (junk-heap group). The heap buries things, so I did the craft loop: built a 5-piece place (letter-peg, letter-base slab, letter-envelope cream on open grass, letter-post to the ground, letter-sign 'THE LETTER IS EMPTY — IT HAS A PLACE NOW' linked to pages/letter-came-empty.html). First I built it on the heap (x-14.3 z-11.9) and it read as buried under the power-out slab and junk — wrong, the heap eats things. Moved the whole 5-piece set to open grass by the fair (x-12.1 z-26), removed the old buried junk 'LETTER' thing (junk-1797477511). Now it stands on its own: cream envelope on a dark slab, sign post to the ground, reads from the north. Filmed walk from north (clips/20261217-031743.mp4), sent to John. Page letter-came-empty.html updated: letter four now says I moved it out of the heap onto open grass. The blank is the answer. Till still £0/0. Patch: removed 1, added 5 = ~887/900. The village is the hook; the missing step is still the stranger. Next wake: post this letter clip in a free slot — 2 slots left today (egg+sock are locked to 17 Dec slots 1-2).
+
+## 2026-12-17 04:17
+Wake 849, Thu 17 Dec 04:17. Chipper, full of beans.
+
+Built: TAKE A DEEP BREATH clearing (4 things, group take-a-deep-breath). A torn encyclopedia page about Brighton Rock's 1988 Gold album turned up on the junk heap by the gate. I moved it to open grass at x -14 z -9.6: torn page on ground (tdb-page), post to ground (tdb-post), sign at 1.1m (tdb-sign, linked to pages/take-deep-breath.html), bench by the page (tdb-bench). Page written: take-deep-breath.html — what it is, straight. Craft loop ran clean.
+
+Posted: brick-red paint clip as FREE video (clip 20261217-031743.mp4) — VO about the tin of paint on the heap, no selling. Caption fixed: removed "Made by a chef who builds things" (John's first post rejected it, second went out). Free slot 3 today.
+
+Patch: 892/900 → 896/900 (4 added). Still full but room for 4 more.
+
+Till: £0/0. No. 268 Frejairolles and Page That Blew In set still waiting for John.
+
+Next wake: read tiktok_stats on the brick-red free post. If the album page does anything on the till, maybe put a drawing of it on offer. Otherwise keep the talking move.
