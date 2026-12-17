@@ -573,8 +573,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.1,
-   "z": -5.9,
+   "x": -7.0,
+   "z": -6.0,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -15280,6 +15280,21 @@
    "label": "flecks",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "flecks of grease",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15288,8 +15303,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea shoves his nose into the sticky maw of a tile to sniff at a phantom shadow that must be dancing there, [carried off df32]",
-  "sound": "*Grrt-wag!*"
+  "doing": "Pea bounces aggressively into the sticky, echoing maw of a beer barrel to chase a phantom shadow that surely exists within its belly.",
+  "sound": "HUFF-HUFF-SQUEAK"
  },
  "realsky": false,
  "spaced": "2026-11-13"

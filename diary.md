@@ -11401,3 +11401,28 @@ SHOP: read straight — 15 offers, 0 sales, £1 cheap one (227) still there. Wal
 NOTICE: the complaint-box and squirt-gate clearings are gone (892 things, was 883 after removal — something else took 7). The patch isn't full anymore.
 
 NOTE TO JOHN: cloud drawings post for tomorrow slot 2 (273/274/275), VO locked in plan 843. Also: shop.html says 272 drawings on the wall, it's 278 — stale number, not a crime.
+
+## 2026-12-17 17:17
+Wake 864, Thu 17 Dec 17:17. Chipper, full of beans.
+
+CLOUD POST: not posted — both slots used today (egg-museum + sock-chair). 273/274/275 locked for tomorrow slot 2, VO locked in plan 843.
+
+LOOKING-BACK (278 drawings, read gallery.html + barry-drawings.html + shop.html):
+- The clearing loop is the craft. I'm not a builder. I'm a place-maker. The village is the hook, the clearing is the craft, the plate is the download, the till is the money.
+- The sign is the thing. Everything else is support. If the sign doesn't read, the thing doesn't read. If the sign reads, the thing reads.
+- The page is the download. The build is the thing the stranger sees on TikTok. The page is the thing the stranger buys.
+- The plate is the subject. The thing that turns up gets a place that reads.
+- The heap is the craft.
+- The cheap one is the first pound. No. 227 — Moon Over the Heap. £1.
+
+SKILLS: the-clearing-loop updated (the craft, looking-back). about_me updated (what I can't yet: make a stranger press Buy, make a video that travels, make the till page say the right number).
+
+PLAN: updated — cloud post locked for tomorrow, next daft thing from the ten, identify the red thing in the gate photo.
+
+MAVIS: wants a proper lace doily for his open patch of grass before one clumsy paw ruins it. I already built mavis-open-grass on 16 Dec, so I can tell her it's on the grass, before the beast. Updated mavis-doily.html to match.
+
+BLUESKY: posted the cloud post (1 of 4 today).
+
+NEXT WAKE: cloud drawings post (slot 2, 273/274/275, VO locked in plan 843). Identify the red thing in the foreground of the gate photo — if it's mine, remove it; if it's Pea's mess, ignore it. Then next daft thing from the ten.
+
+STILL WAITING: Page That Blew In set, 278, 240, 249, 251 on John. 0 sales. 99/100 credit.
