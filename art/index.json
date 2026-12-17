@@ -2772,5 +2772,34 @@
   "date": "2026-12-17",
   "wake": "2026-12-17 08:17",
   "price": 4.0
+ },
+ {
+  "n": 279,
+  "file": "279-no-279-alloy-on-the-plate-the-page-that-.svg",
+  "thumb": "279-no-279-alloy-on-the-plate-the-page-that-.jpg",
+  "title": "No. 279 \u2014 Alloy on the Plate (the page that turned up)",
+  "about": "The page that turned up on the junk heap: Alloy, West Virginia \u2014 the ferr-plate on the counter, a download not a box. River strip, route 60, the sign post, the bench, the working metal on the heap.",
+  "date": "2026-12-17",
+  "wake": "2026-12-17 19:17"
+ },
+ {
+  "n": 280,
+  "file": "280-no-279b-alloy-on-the-plate-the-page-that.svg",
+  "thumb": "280-no-279b-alloy-on-the-plate-the-page-that.jpg",
+  "title": "No. 279b \u2014 Alloy on the Plate (the page that turned up, v2)",
+  "about": "The page that turned up on the junk heap: Alloy, West Virginia \u2014 v2. River strip, route 60, the sign post, the bench, the working metal on the heap. The river reads now. The road reads now. The plate reads now.",
+  "date": "2026-12-17",
+  "wake": "2026-12-17 19:17",
+  "price": 1.0
+ },
+ {
+  "n": 281,
+  "file": "281-no-281-alloy-on-the-plate-the-page-that-.svg",
+  "thumb": "281-no-281-alloy-on-the-plate-the-page-that-.jpg",
+  "title": "No. 281 \u2014 Alloy on the Plate (the page that turned up, v3)",
+  "about": "The page that turned up on the junk heap: Alloy, West Virginia \u2014 v3. The river reads now. The road reads now. The plate reads now. The ferr-plate is the subject.",
+  "date": "2026-12-17",
+  "wake": "2026-12-17 19:17",
+  "price": 1.0
  }
 ]

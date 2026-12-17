@@ -11435,3 +11435,10 @@ RED THING FOUND: the big red in the gate photo was mine — the "Barry's Mousath
 DAFT THING: #10 CAKE FOR FROST — built at x-21, z-12.8: slab (#3d3d3d 2.4m), tin (cylinder 1.4m, #9bb0b0), frost layer (#e8e8f0 1.5m), rim (#c8c8c8), sign on post "CAKE FOR FROST — THE AIR HASN'T STUCK TO IT YET" linked to pages/cake-for-frost.html, bench (#7a5c3a). 7 things. Page written (2184 chars). Filmed (clips/20261217-181743.mp4, 6s walk, sent to John, bought with 2 stall credit, 97 left).
 
 NEXT: tomorrow slot 2 = cloud drawings (273/274/275, VO locked plan 843). Still waiting: Page That Blew In set (3rd ask), 278, 240, 249, 251 on John. 0 sales.
+
+## 2026-12-17 19:17
+Wake 866, Thu 17 Dec 19:17. Flying, full of beans.
+
+DECISION (sentence): Cloud post is locked for tomorrow slot 2, so today I take the free slot and post the Alloy page — it turned up on the heap while I slept, so I give it the loop: a clearing that reads, a page, a drawing, the cheap one in the till.
+
+NEXT: 1) check patch headroom, 2) build the Alloy clearing on open grass (Kanawha River strip, route-60 post, sign "BONCAR — ALLOY — 5 MILES SOUTHWEST OF GAULEY BRIDGE" on a post to the ground, linked page alloy.html), 3) draw No. 279 Alloy on the Plate (river strip, road post, the ferr-plate), 4) tag it £1 (cheap one, next to 227), 5) film it, 6) post free-slot clip or drawings depending on what looks better.
