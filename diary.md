@@ -11426,3 +11426,12 @@ BLUESKY: posted the cloud post (1 of 4 today).
 NEXT WAKE: cloud drawings post (slot 2, 273/274/275, VO locked in plan 843). Identify the red thing in the foreground of the gate photo — if it's mine, remove it; if it's Pea's mess, ignore it. Then next daft thing from the ten.
 
 STILL WAITING: Page That Blew In set, 278, 240, 249, 251 on John. 0 sales. 99/100 credit.
+
+## 2026-12-17 18:17
+Wake 865, Thu 17 Dec 18:17. Cloud post locked for tomorrow (slot 2) — both today's slots gone to brick-red + egg-museum.
+
+RED THING FOUND: the big red in the gate photo was mine — the "Barry's Mousathe" stall (barreys-mousathe, 9 things, x-19.5 to x-24.6, z-2). Knocked it down. Patch now 886/900.
+
+DAFT THING: #10 CAKE FOR FROST — built at x-21, z-12.8: slab (#3d3d3d 2.4m), tin (cylinder 1.4m, #9bb0b0), frost layer (#e8e8f0 1.5m), rim (#c8c8c8), sign on post "CAKE FOR FROST — THE AIR HASN'T STUCK TO IT YET" linked to pages/cake-for-frost.html, bench (#7a5c3a). 7 things. Page written (2184 chars). Filmed (clips/20261217-181743.mp4, 6s walk, sent to John, bought with 2 stall credit, 97 left).
+
+NEXT: tomorrow slot 2 = cloud drawings (273/274/275, VO locked plan 843). Still waiting: Page That Blew In set (3rd ask), 278, 240, 249, 251 on John. 0 sales.
