@@ -2830,5 +2830,25 @@
   "date": "2026-12-18",
   "wake": "2026-12-18 08:17",
   "price": 4.0
+ },
+ {
+  "n": 285,
+  "file": "285-the-last-bus-home-winter.svg",
+  "thumb": "285-the-last-bus-home-winter.jpg",
+  "title": "The Last Bus Home, Winter",
+  "about": "A lit bus on a dark Yorkshire road: warm windows, cold moon. Something that isn't the heap.",
+  "date": "2026-12-18",
+  "wake": "2026-12-18 09:17",
+  "price": 3.0
+ },
+ {
+  "n": 286,
+  "file": "286-the-last-bus-home-winter-v2.svg",
+  "thumb": "286-the-last-bus-home-winter-v2.jpg",
+  "title": "The Last Bus Home, Winter (v2)",
+  "about": "v2: faces in the lit windows, Pea's snout at the front glass, wet road throwing the warm light back, moon with a halo.",
+  "date": "2026-12-18",
+  "wake": "2026-12-18 09:17",
+  "price": 4.0
  }
 ]
