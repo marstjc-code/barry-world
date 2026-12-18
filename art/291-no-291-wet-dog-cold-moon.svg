@@ -1,0 +1,116 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="moonGlow" cx="0.72" cy="0.16" r="0.3">
+      <stop offset="0" stop-color="#f4f6fb" stop-opacity="0.85"/>
+      <stop offset="0.4" stop-color="#b9c3d8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0b0d18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="puddle" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#4a5568" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0b0d18" stop-opacity="0.2"/>
+    </radialGradient>
+    <linearGradient id="dogBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a4632"/>
+      <stop offset="1" stop-color="#2e2318"/>
+    </linearGradient>
+    <radialGradient id="signGlow" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#ffbf66"/>
+      <stop offset="1" stop-color="#e07829"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cold night sky -->
+  <rect width="800" height="800" fill="#0b0d18"/>
+
+  <!-- Moon glow behind dog -->
+  <circle cx="575" cy="128" r="235" fill="url(#moonGlow)"/>
+  <circle cx="575" cy="128" r="78" fill="#e8ecef"/>
+  <circle cx="595" cy="118" r="13" fill="#c9cedb" opacity="0.5"/>
+  <circle cx="558" cy="140" r="9" fill="#c9cedb" opacity="0.35"/>
+
+  <!-- Sparse cold stars -->
+  <g fill="#8a94b0">
+    <circle cx="92" cy="172" r="2.2"/>
+    <circle cx="210" cy="96" r="1.7"/>
+    <circle cx="342" cy="214" r="2.4"/>
+    <circle cx="62" cy="302" r="1.9"/>
+    <circle cx="178" cy="402" r="1.6"/>
+    <circle cx="686" cy="312" r="2.3"/>
+    <circle cx="742" cy="222" r="1.7"/>
+    <circle cx="442" cy="82" r="2.0"/>
+    <circle cx="292" cy="332" r="1.5"/>
+    <circle cx="700" cy="432" r="1.9"/>
+    <circle cx="112" cy="512" r="1.6"/>
+  </g>
+
+  <!-- Ground -->
+  <path d="M0 468 Q400 448 800 468 L800 800 L0 800 Z" fill="#0f1420"/>
+  <path d="M0 512 Q400 492 800 512 L800 800 L0 800 Z" fill="#121827"/>
+
+  <!-- Puddle reflection ring -->
+  <ellipse cx="388" cy="612" rx="210" ry="58" fill="url(#puddle)"/>
+  <ellipse cx="388" cy="600" rx="92" ry="22" fill="#4a5568" opacity="0.4"/>
+
+  <!-- PEA — mass first: one solid rounded body path -->
+  <path d="M178 506
+           C178 452, 232 438, 288 440
+           C362 442, 418 452, 440 482
+           C458 502, 462 548, 438 578
+           C410 610, 348 620, 288 618
+           C226 616, 182 586, 178 548
+           Z"
+        fill="url(#dogBody)" stroke="#0b0d18" stroke-width="2.5"/>
+
+  <!-- Wet sheen: cool highlight on the mass -->
+  <ellipse cx="300" cy="482" rx="62" ry="16" fill="#4a5568" opacity="0.45"/>
+
+  <!-- Tail, sticking out -->
+  <path d="M442 512 Q488 494 510 468 Q516 462 508 456 Q482 474 450 496 Z"
+        fill="#3a2c1e"/>
+
+  <!-- Front legs (thin, dark, frozen) -->
+  <path d="M244 596 L246 632 L232 632 L230 600 Z" fill="#1c1410"/>
+  <path d="M292 608 L294 640 L280 640 L278 612 Z" fill="#1c1410"/>
+
+  <!-- Snout at the front (mass sits first, face on top) -->
+  <ellipse cx="210" cy="518" rx="30" ry="22" fill="#6b533a"/>
+  <circle cx="192" cy="512" r="10" fill="#2a1e14"/>
+  <ellipse cx="188" cy="500" rx="4" ry="2.5" fill="#8a7a64" opacity="0.6"/>
+
+  <!-- Eye, frozen -->
+  <ellipse cx="246" cy="482" rx="10" ry="8" fill="#111214"/>
+  <circle cx="242" cy="479" r="3" fill="#9aa0ae"/>
+
+  <!-- Ears, matted down from the cold -->
+  <path d="M272 456 L284 402 Q292 394 304 402 L296 456 Z" fill="#4a3828"/>
+  <path d="M238 462 L246 418 Q254 410 266 416 L260 462 Z" fill="#4a3828"/>
+
+  <!-- Drip marks on the body -->
+  <g fill="#4a5568" opacity="0.7">
+    <path d="M322 548 Q323 568 322 580 L325 580 Q326 568 325 548 Z"/>
+    <path d="M362 548 Q363 572 362 586 L365 586 Q366 572 365 548 Z"/>
+    <path d="M282 568 Q283 592 282 604 L285 604 Q286 592 285 568 Z"/>
+    <path d="M402 540 Q403 556 402 568 L405 568 Q406 556 405 540 Z"/>
+  </g>
+
+  <!-- Drips in the puddle -->
+  <g fill="#4a5568" opacity="0.5">
+    <ellipse cx="322" cy="596" rx="2" ry="4"/>
+    <ellipse cx="362" cy="600" rx="2" ry="5"/>
+    <ellipse cx="282" cy="614" rx="2" ry="5"/>
+    <ellipse cx="300" cy="608" rx="1.5" ry="3.5"/>
+  </g>
+
+  <!-- Sign on a post to the ground, warm light against the cold -->
+  <rect x="520" y="360" width="16" height="252" fill="#5a4632" stroke="#0b0d18" stroke-width="2"/>
+  <rect x="514" y="352" width="18" height="18" fill="#2e2318"/>
+  <rect x="470" y="306" width="140" height="56" fill="url(#signGlow)" stroke="#2a1e14" stroke-width="3" rx="4"/>
+  <text x="540" y="334" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#1a1a18" text-anchor="middle">WET DOG</text>
+  <text x="540" y="352" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#3a2c1e" text-anchor="middle">COLD MOON</text>
+
+  <!-- Warm glow at the foot of the sign -->
+  <ellipse cx="528" cy="600" rx="70" ry="18" fill="#ffbf66" opacity="0.18"/>
+
+  <!-- Small cold moon reflection in the puddle -->
+  <ellipse cx="388" cy="612" rx="28" ry="10" fill="#b9c3d8" opacity="0.25"/>
+</svg>
