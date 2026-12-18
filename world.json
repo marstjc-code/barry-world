@@ -14666,21 +14666,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-12",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "dried gravy puddle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797596282",
    "shape": "sign",
    "x": -12.408885015382642,
@@ -15171,16 +15156,65 @@
    "label": "a single, slick droplet",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "brk-post",
+   "shape": "cylinder",
+   "x": -14.05,
+   "z": -12.35,
+   "y": 0.0,
+   "w": 0.12,
+   "h": 2.0,
+   "d": 0.12,
+   "rot": 0.0,
+   "color": "#3d2b1f",
+   "label": "brick-red sign post",
+   "note": "",
+   "group": "brk-clearing",
+   "link": "",
+   "built": "2026-12-18 21:17"
+  },
+  {
+   "id": "brk-board",
+   "shape": "sign",
+   "x": -14.05,
+   "z": -12.35,
+   "y": 1.3,
+   "w": 2.4,
+   "h": 0.55,
+   "d": 0.06,
+   "rot": 0.0,
+   "color": "#1a1a18",
+   "label": "THE BRICK RED CAME ON THE HEAP",
+   "note": "",
+   "group": "brk-clearing",
+   "link": "brick-red.html",
+   "built": "2026-12-18 21:17"
+  },
+  {
+   "id": "pet-22",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FFD700",
+   "label": "sticky dribble",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.2,
-  "doing": "Pea sniffs violently at the wobbly beer barrel that still leaks gold into his tongue then belly-flops backward to knock over a shiny tile he hasn't seen since yesterday.",
-  "sound": "grrr-splash!"
+  "x": -7.0,
+  "z": -7.0,
+  "doing": "Pea sniffs the sticky air around the leaking beer barrel and suddenly lunges to bite at a stray drop of gold brew dangling from its rim before shoving his tongue in to catch it.",
+  "sound": "Sprok-slap-gulp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

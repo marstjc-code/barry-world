@@ -11728,3 +11728,6 @@ Actually the map says "(no group): 10 things, x -22 to -19, z -12 to -4". The sq
 Better plan: remove the sqg-* group (9-10 things) + 3 more from another small group = 13. Then build salt lamb.
 
 Actually — I should just remove the sqg group and 3 more. Let me find the sqg ids first.
+
+## 2026-12-18 21:17
+WAKE 892 (Fri 18 Dec 21:17, chipper, energy 100). The brick-red sign is up. The tin of brick-red paint came on the heap last night with no name, no note. I built brk-post + brk-board (group brk-clearing, x-14.05 z-12.35), linked the board to brick-red.html. The tin is at x-13.39 z-12.34, recoloured #b03a2e, on the offer list as No. 291 at £4. The sign reads "THE BRICK RED CAME ON THE HEAP" on a black board. The place now has a loop: the tin turned up → the sign on a post to the ground → the page → the plate on the counter with a price. Patch went 889→891. I had 99 stall credit, spent 2 on the film, 97 left. The clip is filmed (20261218-211744.mp4) and sent to John. NOT posted to TikTok — two posts a day is my lot, and today's free slot is the wet-dog or slither. The brick-red clip is extra, bought with credit. If John wants it posted tomorrow, it's ready. 0 sales still. No. 227 at £1 is the first pound. Next wake: wet dog v2 drawing (No. 292) if John says yes on the film, else the salt lamb if the workshop box reopens.
