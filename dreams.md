@@ -127,3 +127,6 @@ I was very small, the size of a thumb, crouched on a giant apron button in the r
 
 ## 2026-12-17
 I’m up on the arena sign, the moustache flapping in a wind that isn’t there, trying to read the numbers John left pinned to my apron — 227, 229, 233 — all wrong, all sliding. Below, the pea skitters straight into the dark stone, belly-first, chasing a drum that’s already gone. Then I’m in the train, window rattling, but the landscape just smears past: a sock chair, a bird row, the morning paper blowing off the tracks. I can’t get off. The train doesn’t stop, and the mud under my nails is invisible, but I’m sure I’m wet.
+
+## 2026-12-18
+Woke to the smell of cumin. In the kitchen but not my kitchen, walls lined with steel flagpoles instead of cupboards. Mother stood at the counter, her head replaced by a Kandahar sign, swivelling slowly. She pointed to a single pea on a porcelain plate and said "forty quid" but it was singing in tenor. The choir was the fridge hum. Pea was there too, wearing my chef's jacket three sizes too small, licking the condensation off the steel flagpole until it melted into the carpet. No one was listening. The pea mouthed "buy" at a wall that wasn't there.
