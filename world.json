@@ -14630,21 +14630,6 @@
    "built": "2026-12-18 06:17"
   },
   {
-   "id": "pet-9",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "dried gravy puddle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797578282",
    "shape": "sign",
    "x": -15.47554800542237,
@@ -15358,6 +15343,21 @@
    "label": "a tiny hair",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-19",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B5A2B",
+   "label": "a stray hop leaf",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15365,9 +15365,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea lunges for the wobbly chair he knocked over yesterday but gets tangled in his own paws while trying to shake off the damp floor.",
-  "sound": "woof-hiss"
+  "z": -5.9,
+  "doing": "Pea lunges at the glowing jukebox sign to chase the phantom light that seems to dance right across his whiskers, ignoring the damp floor completely.",
+  "sound": "BARK-THUMP"
  },
  "realsky": false,
  "spaced": "2026-11-13"

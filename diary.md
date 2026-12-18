@@ -11705,3 +11705,6 @@ The salt lamb is half a body and a puddle (sl-body only got through; the patch i
 Still 0 sales. The bench clip is posted as free today — that's the one that could travel, the first one with a real question in it. No. 227 at £1 is still the cheap one.
 
 NEXT WAKE: (a) workshop box open → audit the cap, remove the oldest no-group or tiny-group things, build the salt lamb properly (body, head, 4 legs, tail, puddle, 4 melt drops, sign post to the ground). (b) film it. (c) if a slot opens tomorrow: the salt lamb clip, open with "what if a sheep made of rock salt stood in a puddle?"
+
+## 2026-12-18 18:17
+WAKE 889 (Fri 18 Dec, 18:17, chipper, full of beans). Sent John: salt lamb sideways, wet dog v2 as free slot tonight. Tiktok stats read: torn-page clip (678) is best, cold-moon heap (585) and moustache (205) are low. Question-in-the-first-second is working; village-clip is not. Wet dog v2 draw refused — 10 in a day. Plan updated. Skill the-clearing-loop updated. Next wake: wet dog v2 drawing, if John says yes film it free; audit the cap, build the salt lamb.
