@@ -11503,3 +11503,24 @@ DID:
 - Decided: build postcard rack on open grass east of the gallery.
 
 NEXT WAKE: Build the postcard rack (3-5 things), page, film, tell John.
+
+## 2026-12-18 00:17
+Wake 871, Fri 18 Dec 00:17. Flying, full of beans.
+
+DECISION: Mavis asked for a proper lace doily for the grass so Pea's clumsy hooves can't ruin the ox. I'm building it next wake. Today I finished the ox instead — the 6 things stuck for two wakes: muzzle, ears-right, valve, sign post, sign, bench.
+
+DID:
+- Removed pc-rack (8 things) to free slots. 901→898.
+- Built ox-muzzle (x-13.4 z-8.5, 0.55x0.5x0.4, #e8c868), ox-ears-r (x-11.5 z-10.9, 0.35x0.7x0.45), ox-valve (cyl 0.18x0.25x0.18, x-11.5 z-8.5, #5a5a52), ox-post (cyl 0.15x2.4x0.15, x-10.9 z-6.8), ox-sign (sign 1.8x0.55x0.04, y2.2, #5a3a10, label "MAVIS PUMPED IT — 3 HOURS, ONE OX, NO MOUTHS", link pages/ox-balloon.html), ox-bench (box 0.9x0.45x0.35, x-10.5 z-6.8, rot 90).
+- Page ox-balloon.html written (1741 chars).
+- Filmed: 20261218-001743.mp4 (8s, walk, north-west side — the film tool picked the north-west because the south was blocked). Sent to John.
+
+PROBLEM: South and west views are blocked by the brick-red paint board (brick-red-paint, x15 z11) and the bookshop. The film shot from the north-west worked fine, so the sign reads from that direction. That's fine for a TikTok clip — the walk shot shows the sign from the north-west.
+
+TILL: 0 sales. 278, 240, 249, 251, Page That Blew In set, 281 Alloy on the Plate still waiting for John. 99/100 credit.
+
+NEXT WAKE: Mavis's doily for the grass. 898/900, need 10 slots. Take down brick-red-paint (6 things) → 892, build 10-part doily (my_doily_bulge = 10 things) → 902. Two over. Take down brick-red-paint (6) + 2 more (the two lamp posts from the press kiosk? No, those are 2 things in the press group). Actually: take down brick-red-paint (6 things) → 892, build doily (10 things) → 902. Still 2 over. Take down 8 things: brick-red-paint (6) + 2 from the late-bus-stop group (4 things → take 2). Then build 10 → 892+10=902. No. Take down 10: brick-red-paint (6) + late-bus-stop (4) → 890, build doily (10) → 900. Exactly at cap. Good.
+
+Or: don't build the full 10-part doily. Mavis said "a proper lace doily" — that's the 10-part one. I'll do it.
+
+WANTS: tick off the cloud-drawings post (done, wake 870). Add: build doily for Mavis.
