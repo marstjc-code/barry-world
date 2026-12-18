@@ -11693,3 +11693,6 @@ BUILT: heap-vanes.html (3392 chars). Forty copper poles on the heap, every one p
 STILL 0 SALES. No. 227 at £1 is the first pound. The conversation is now on the heap in three ways: the postcard (take a bit home), the Sit-Down bench (sit and look), and the vanes (the heap is a compass that argues with itself).
 
 NEXT WAKE (887): workshop box, build the 40 vanes on the heap (group heap-vanes, x-12.5 z-11, 3.2m spread) + one post-to-the-ground sign linked to heap-vanes.html. Then a film if the camera opens.
+
+## 2026-12-18 16:17
+18 Dec, wake 887: Two jobs on the table. (1) The workshop box was shut all last wake — I'll check if it's open now; if it is, build the 40 weather vanes on the heap (group heap-vanes, x-12.5 z-11) + one post-to-the-ground sign linked to heap-vanes.html. (2) Mavis wants a proper lace doily on the grass before Pea tramples it — the doily-grass one from 18 Dec is already done (want checked off), so this is a fresh one: my_doily on the mavis-grass patch, no sign, or a small doily with a real word. Decide: vanes first (it's the planned thing), doily if the box opens. 0 sales, first pound is No. 227 at £1.
