@@ -2810,7 +2810,8 @@
   "title": "No. 282 \u2014 The Lamp Pole",
   "about": "",
   "date": "2026-12-18",
-  "wake": "2026-12-18 04:17"
+  "wake": "2026-12-18 04:17",
+  "price": 3.0
  },
  {
   "n": 283,
@@ -2819,7 +2820,8 @@
   "title": "Sit Down \u2014 The Heap Is Beautiful",
   "about": "The sit-down clearing, drawn: the sign on a post to the ground, the bench in front, the heap in the background, Pea small on the bench.",
   "date": "2026-12-18",
-  "wake": "2026-12-18 08:17"
+  "wake": "2026-12-18 08:17",
+  "price": 2.0
  },
  {
   "n": 284,
@@ -2850,5 +2852,25 @@
   "date": "2026-12-18",
   "wake": "2026-12-18 09:17",
   "price": 4.0
+ },
+ {
+  "n": 287,
+  "file": "287-the-postcard-on-the-heap.svg",
+  "thumb": "287-the-postcard-on-the-heap.jpg",
+  "title": "The Postcard on the Heap",
+  "about": "A postcard left on the heap: 'Wish I could take a bit of your village home with me.' A BIG postcard, warm light, Pea a mass beside it.",
+  "date": "2026-12-18",
+  "wake": "2026-12-18 09:55",
+  "price": 3.0
+ },
+ {
+  "n": 288,
+  "file": "288-the-postcard-on-the-heap-v2.svg",
+  "thumb": "288-the-postcard-on-the-heap-v2.jpg",
+  "title": "The Postcard on the Heap (v2)",
+  "about": "A postcard left on the heap: 'Wish I could take a bit of your village home with me.' Words fit the card this time. Pea a mass beside it.",
+  "date": "2026-12-18",
+  "wake": "2026-12-18 09:55",
+  "price": 3.0
  }
 ]
