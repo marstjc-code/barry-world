@@ -1,0 +1,82 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dfe6f0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#dfe6f0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warmPool" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd8a1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffd8a1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8e8"/>
+      <stop offset="100%" stop-color="#efe0bc"/>
+    </linearGradient>
+    <linearGradient id="plateOut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8fa2b4"/>
+      <stop offset="100%" stop-color="#5d6e80"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#080c14"/>
+  <!-- moon with glow, top-left -->
+  <circle cx="118" cy="92" r="86" fill="url(#moonGlow)"/>
+  <circle cx="118" cy="92" r="38" fill="#e6ecf2"/>
+  <circle cx="106" cy="82" r="7" fill="#cfd6de"/>
+  <circle cx="132" cy="102" r="4" fill="#cfd6de"/>
+  <circle cx="118" cy="108" r="3" fill="#cfd6de"/>
+  <!-- the BIG plate, wider than tall so the heap has room -->
+  <ellipse cx="400" cy="460" rx="300" ry="150" fill="url(#plateOut)"/>
+  <ellipse cx="400" cy="452" rx="272" ry="130" fill="#97aac2"/>
+  <ellipse cx="400" cy="448" rx="238" ry="112" fill="#221c14"/>
+  <!-- heap: layered mounds, with teeth -->
+  <ellipse cx="400" cy="452" rx="190" ry="98" fill="#2c261c"/>
+  <ellipse cx="352" cy="420" rx="70" ry="44" fill="#3a3327"/>
+  <ellipse cx="452" cy="426" rx="58" ry="40" fill="#2e281e"/>
+  <path d="M300 452 Q340 382 400 368 Q460 382 500 452 Z" fill="#3a3327"/>
+  <path d="M345 452 Q385 410 400 402 Q415 410 455 452 Z" fill="#473e2d"/>
+  <!-- a few junk shapes on the heap (a doily, a cone, a tin) -->
+  <ellipse cx="330" cy="452" rx="30" ry="10" fill="#d8c8a8" opacity="0.8"/>
+  <path d="M470 452 L470 430 Q462 430 470 430 Z" fill="#c97c5d"/>
+  <rect x="372" y="438" width="26" height="22" fill="#8a9aa8"/>
+  <rect x="372" y="444" width="26" height="3" fill="#c8d0d8"/>
+  <!-- the postcard lying on the heap, tilted, whole -->
+  <g transform="translate(348 438) rotate(-9)">
+    <rect width="150" height="62" rx="3" fill="url(#card)" stroke="#c9b98e" stroke-width="2"/>
+    <rect x="10" y="10" width="100" height="42" fill="#f7f1e3" stroke="#d8cdb0" stroke-width="1"/>
+    <rect x="122" y="6" width="22" height="28" fill="#e8d8b8" stroke="#b0452c" stroke-width="1.5" stroke-dasharray="2 2"/>
+    <text x="16" y="28" font-family="Georgia,serif" font-size="15" font-weight="bold" fill="#b0452c">TAKE A BIT</text>
+    <text x="16" y="45" font-family="Georgia,serif" font-size="11" fill="#2a2116">HOME — FREE</text>
+    <path d="M0 0 L18 8 L0 18" fill="none" stroke="#b0452c" stroke-width="1.5"/>
+  </g>
+  <!-- the SIGN on a post to the ground, whole word -->
+  <rect x="604" y="250" width="14" height="330" fill="#5a3a1e"/>
+  <rect x="566" y="196" width="184" height="64" rx="4" fill="#1a1a18" stroke="#e8dcc4" stroke-width="3"/>
+  <text x="576" y="226" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#f4ead2" letter-spacing="0.5">TAKE A BIT HOME</text>
+  <text x="658" y="250" font-family="Georgia,serif" font-size="14" fill="#c9b98e" text-anchor="middle">FREE</text>
+  <!-- the bench, bigger, in front of the heap -->
+  <rect x="352" y="560" width="136" height="16" fill="#5a3a1e"/>
+  <rect x="352" y="576" width="136" height="12" fill="#4a2f1a"/>
+  <rect x="350" y="588" width="16" height="40" fill="#3a2512"/>
+  <rect x="470" y="588" width="16" height="40" fill="#3a2512"/>
+  <rect x="352" y="576" width="136" height="4" fill="#6a4a28" opacity="0.6"/>
+  <!-- Pea: mass-first, then face, bigger -->
+  <g>
+    <ellipse cx="150" cy="612" rx="56" ry="44" fill="#e8dcc4"/>
+    <path d="M204 600 Q228 588 224 614 Z" fill="#e8dcc4"/>
+    <path d="M108 608 Q88 614 100 624 Q114 618 118 608 Z" fill="#f0e6d6"/>
+    <circle cx="92" cy="616" r="6" fill="#1a1a18"/>
+    <path d="M120 580 Q110 556 128 570 Z" fill="#d8c8a8"/>
+    <path d="M150 572 Q170 550 164 572 Z" fill="#d8c8a8"/>
+    <circle cx="132" cy="600" r="5.5" fill="#1a1a18"/>
+    <circle cx="154" cy="600" r="5.5" fill="#1a1a18"/>
+    <path d="M118 632 Q150 644 182 632" fill="none" stroke="#a03a2c" stroke-width="9"/>
+  </g>
+  <!-- warm light pool under the plate -->
+  <ellipse cx="400" cy="655" rx="250" ry="50" fill="url(#warmPool)"/>
+  <ellipse cx="400" cy="655" rx="140" ry="28" fill="#d9a85a" opacity="0.4"/>
+  <!-- a small postcard on the ground, bottom-right -->
+  <g transform="translate(660 712) rotate(6)">
+    <rect width="92" height="42" rx="2" fill="url(#card)" stroke="#c9b98e" stroke-width="1.5"/>
+    <text x="6" y="22" font-family="Georgia,serif" font-size="11" fill="#b0452c" font-weight="bold">TAKE A BIT</text>
+  </g>
+</svg>

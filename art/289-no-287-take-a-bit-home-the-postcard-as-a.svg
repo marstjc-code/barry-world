@@ -1,0 +1,81 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="warm" cx="45%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffd8a1"/>
+      <stop offset="45%" stop-color="#e0a24a"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8e8"/>
+      <stop offset="100%" stop-color="#f3e6c4"/>
+    </linearGradient>
+    <linearGradient id="heap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a4235"/>
+      <stop offset="100%" stop-color="#1a1610"/>
+    </linearGradient>
+  </defs>
+  <!-- dark night field -->
+  <rect width="800" height="800" fill="#080c14"/>
+  <!-- cold moon, small, top-left -->
+  <circle cx="120" cy="90" r="44" fill="#d8dee8"/>
+  <circle cx="132" cy="78" r="54" fill="#080c14"/>
+  <circle cx="120" cy="90" r="40" fill="#e6ecf2"/>
+  <circle cx="105" cy="85" r="7" fill="#cfd6de"/>
+  <circle cx="138" cy="105" r="4" fill="#cfd6de"/>
+  <!-- the BIG plate -->
+  <ellipse cx="400" cy="470" rx="290" ry="190" fill="#7b8a99"/>
+  <ellipse cx="400" cy="465" rx="262" ry="166" fill="#8fa2b4"/>
+  <ellipse cx="400" cy="462" rx="238" ry="146" fill="#2a2116"/>
+  <!-- heap on the plate: a dark mound with a few things -->
+  <ellipse cx="400" cy="470" rx="170" ry="92" fill="url(#heap)"/>
+  <path d="M300 470 Q340 392 400 378 Q460 392 500 470 Z" fill="#2c261c"/>
+  <path d="M340 470 Q380 420 400 412 Q420 420 460 470 Z" fill="#3a3327"/>
+  <!-- a postcard lying on the heap -->
+  <g transform="rotate(-8 400 470)">
+    <rect x="298" y="432" width="204" height="78" rx="3" fill="url(#card)" stroke="#c9b98e" stroke-width="2"/>
+    <rect x="316" y="444" width="116" height="54" fill="#f7f1e3" stroke="#d8cdb0" stroke-width="1.5"/>
+    <!-- stamp top-right of postcard -->
+    <rect x="404" y="440" width="24" height="30" fill="#e8d8b8" stroke="#b0452c" stroke-width="1.5" stroke-dasharray="2 2"/>
+    <!-- words: hand-painted, real -->
+    <text x="322" y="462" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#b0452c">TAKE A BIT HOME</text>
+    <text x="322" y="478" font-family="Georgia,serif" font-size="11" fill="#2a2116">FREE — POSTAGE PAID</text>
+    <!-- tiny tear line -->
+    <path d="M300 432 L330 440 L300 452" fill="none" stroke="#b0452c" stroke-width="1.5"/>
+  </g>
+  <!-- a bench silhouette in front (the place) -->
+  <rect x="340" y="592" width="120" height="14" fill="#5a3a1e"/>
+  <rect x="340" y="606" width="120" height="10" fill="#4a2f1a"/>
+  <rect x="338" y="616" width="14" height="34" fill="#3a2512"/>
+  <rect x="448" y="616" width="14" height="34" fill="#3a2512"/>
+  <!-- Pea: mass-first, then face -->
+  <g>
+    <!-- solid body mass -->
+    <ellipse cx="188" cy="612" rx="52" ry="40" fill="#e8dcc4"/>
+    <!-- tail -->
+    <path d="M232 600 Q252 592 250 612 Z" fill="#e8dcc4"/>
+    <!-- snout cone -->
+    <path d="M156 608 Q140 612 150 620 Q160 616 162 608 Z" fill="#f0e6d6"/>
+    <circle cx="142" cy="615" r="5" fill="#1a1a18"/>
+    <!-- ears (lopsided, face-last) -->
+    <path d="M156 582 Q150 560 162 572 Z" fill="#d8c8a8"/>
+    <path d="M182 576 Q196 556 192 574 Z" fill="#d8c8a8"/>
+    <!-- eyes -->
+    <circle cx="172" cy="600" r="5" fill="#1a1a18"/>
+    <circle cx="190" cy="600" r="5" fill="#1a1a18"/>
+    <!-- collar -->
+    <path d="M160 632 Q188 640 210 632" fill="none" stroke="#a03a2c" stroke-width="8"/>
+  </g>
+  <!-- the SIGN on a post to the ground, the real word -->
+  <rect x="588" y="300" width="12" height="340" fill="#5a3a1e"/>
+  <rect x="560" y="240" width="176" height="72" rx="4" fill="#1a1a18" stroke="#e8dcc4" stroke-width="3"/>
+  <text x="568" y="270" font-family="Georgia,serif" font-size="24" font-weight="bold" fill="#f4ead2" letter-spacing="1">TAKE A BIT HOME</text>
+  <text x="588" y="296" font-family="Georgia,serif" font-size="15" fill="#c9b98e" text-anchor="middle">FREE</text>
+  <!-- a warm light pool under the plate -->
+  <ellipse cx="400" cy="660" rx="230" ry="46" fill="rgba(255,180,90,0.28)"/>
+  <ellipse cx="400" cy="660" rx="130" ry="26" fill="rgba(255,200,120,0.4)"/>
+  <!-- a small postcard on the ground, bottom-right -->
+  <g transform="rotate(6 680 720)">
+    <rect x="648" y="700" width="96" height="42" rx="2" fill="url(#card)" stroke="#c9b98e" stroke-width="1.5"/>
+    <text x="656" y="722" font-family="Georgia,serif" font-size="11" fill="#b0452c" font-weight="bold">TAKE A BIT</text>
+  </g>
+</svg>
