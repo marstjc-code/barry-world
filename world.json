@@ -14502,21 +14502,6 @@
    "built": "2026-12-18 00:17"
   },
   {
-   "id": "pet-3",
-   "shape": "sphere",
-   "x": -6.5,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "mud patch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "dg-base",
    "shape": "sphere",
    "x": -14.2,
@@ -15369,16 +15354,48 @@
    "label": "dried gravy puddle",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797596282",
+   "shape": "sign",
+   "x": -12.408885015382642,
+   "z": -13.50641919605139,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 24.88046022888301,
+   "color": "#b8c4d6",
+   "label": "POSTCARD",
+   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-18 12:18"
+  },
+  {
+   "id": "pet-13",
+   "shape": "sphere",
+   "x": -1.9,
+   "z": -13.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "muddy snout print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea shoves his entire muddy snout deep into the spinning jukebox heart again to taste the electric pulse while carelessly letting go of a slippery tile he found earlier that clatters sadly to the floor",
-  "sound": "WOOF-BARK-HUMM!"
+  "x": -2.3,
+  "z": -13.5,
+  "doing": "Pea lumbers over to the darkened corner lamp, snorts loudly at the sudden change of scene, and shoves his cold wet nose deep into the cool glass shade just to see if it smells like electric magic before sneezing a tiny cloud of lint out.",
+  "sound": "*SNEEZE-WOOF*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
