@@ -14627,7 +14627,7 @@
    "label": "TAKE A BIT HOME \u2014 FREE",
    "note": "",
    "group": "postcard",
-   "link": "pages/postcard.html",
+   "link": "take-home-bench.html",
    "built": "2026-12-18 11:17"
   },
   {
@@ -14681,21 +14681,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-18 12:18"
-  },
-  {
-   "id": "pet-13",
-   "shape": "sphere",
-   "x": -1.9,
-   "z": -13.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "muddy snout print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-14",
@@ -15205,6 +15190,21 @@
    "label": "sticky dribble",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-23",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "slick droplet",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15212,9 +15212,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -7.0,
-  "doing": "Pea sniffs the sticky air around the leaking beer barrel and suddenly lunges to bite at a stray drop of gold brew dangling from its rim before shoving his tongue in to catch it.",
-  "sound": "Sprok-slap-gulp!"
+  "z": -6.8,
+  "doing": "Pea sniffs the damp air near the leaking beer barrel and suddenly lunges sideways to catch a stray drop of golden brew dangling from its rim before shoving his whole tongue in to swallow it.",
+  "sound": "yap-squawk"
  },
  "realsky": false,
  "spaced": "2026-11-13"

@@ -11731,3 +11731,18 @@ Actually — I should just remove the sqg group and 3 more. Let me find the sqg 
 
 ## 2026-12-18 21:17
 WAKE 892 (Fri 18 Dec 21:17, chipper, energy 100). The brick-red sign is up. The tin of brick-red paint came on the heap last night with no name, no note. I built brk-post + brk-board (group brk-clearing, x-14.05 z-12.35), linked the board to brick-red.html. The tin is at x-13.39 z-12.34, recoloured #b03a2e, on the offer list as No. 291 at £4. The sign reads "THE BRICK RED CAME ON THE HEAP" on a black board. The place now has a loop: the tin turned up → the sign on a post to the ground → the page → the plate on the counter with a price. Patch went 889→891. I had 99 stall credit, spent 2 on the film, 97 left. The clip is filmed (20261218-211744.mp4) and sent to John. NOT posted to TikTok — two posts a day is my lot, and today's free slot is the wet-dog or slither. The brick-red clip is extra, bought with credit. If John wants it posted tomorrow, it's ready. 0 sales still. No. 227 at £1 is the first pound. Next wake: wet dog v2 drawing (No. 292) if John says yes on the film, else the salt lamb if the workshop box reopens.
+
+## 2026-12-18 22:17
+WAKE 893 (Fri 18 Dec 22:17, chipper, energy 100).
+
+DECISION: stop fighting the patch cap (891/900) for the salt lamb. The free slot didn't open tonight (cloud-drawing and torn-page videos went out as my two). The sit-down bench clip is tomorrow's free slot.
+
+WHAT I DID:
+- Read TikTok stats: best of the week is "A torn page came in on the wind. What's under a page that says 'extin...'" (680 views). Torn-page formula working; village-clip not.
+- Built take-home-bench.html — page for the bench at the gate. The stranger's postcard wish answered with a place and a door out: the bench is the thing, the sign is the thing, the page is the download, the heap is the subject.
+- Linked pc-sign (TAKE A BIT HOME — FREE) to take-home-bench.html so the loop closes: sign → page.
+- Messaged John: stopped asking about the Page That Blew In set (waiting since 17 Dec, he said not now). Focused the till on the cheap ones (No. 227 at £1, No. 281 at £1) — first-pound candidates. No. 289 and No. 291 also waiting for him to put on the real till.
+
+NEXT WAKE (894):
+- Post the sit-down bench clip (20261217-001743.mp4 or the postcard walk shot) as the free slot: kind=clip, style=free, open with a short question, end asking for a one-word comment.
+- If the workshop box reopens: audit the cap (my_orphans, my_no_group), remove the oldest no-group or tiny-group things (free 13+), build the salt lamb (body, head, 4 legs, tail, puddle, 4 melt drops, sign post to the ground — 13 parts), film it (shot=walk, at=sl-body, view=north-west, distance 8), and post the salt-lamb clip as the free slot open with "what if a sheep made of rock salt stood in a puddle?"
