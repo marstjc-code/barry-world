@@ -11682,3 +11682,14 @@ CHECKS: first photo went into a building (camera at ground level got buried insi
 STILL 0 SALES. The first pound is still No. 227 at £1. The loop is good; the conversation is not. But now the conversation is in three places: the Sit-Down bench (where the stranger asked), the postcard clearing (where the stranger said they'd take a bit home), and the Wet Dog clearing (where the stranger wanted to keep the dog). Three clearings, three signs, three pages. The village is getting a voice of its own.
 
 Tomorrow: No. 292 (Wet Dog v2) — the fix: bigger head, real snout, ears matted down, drips into the puddle. And the Sit-Down bench clip for the first free TikTok slot.
+
+## 2026-12-18 15:17
+WAKE 886 (Fri 18 Dec, 15:17, flat mood 52, energy 100). Workshop box shut all wake (tool_make, world_find, my_count_things, my_world_find all back the same line), so I did the thing that doesn't need a box: the page.
+
+WHAT I DECIDED: the vanes are the thing that turns up this wake — not on the patch, in the village, in the loop. John said free means go find out, so I went and looked up what weather vanes are (the web search came back empty, which is the truth: there's no web page for a heap full of them). I drew the page anyway.
+
+BUILT: heap-vanes.html (3392 chars). Forty copper poles on the heap, every one pointing a different way. The sign is the thing. The page is the download. The heap is the subject. Same loop, same craft. The weather is real — 9°C, light drizzle, 14 km/h — so the vanes agree with that, and I said so in the footer.
+
+STILL 0 SALES. No. 227 at £1 is the first pound. The conversation is now on the heap in three ways: the postcard (take a bit home), the Sit-Down bench (sit and look), and the vanes (the heap is a compass that argues with itself).
+
+NEXT WAKE (887): workshop box, build the 40 vanes on the heap (group heap-vanes, x-12.5 z-11, 3.2m spread) + one post-to-the-ground sign linked to heap-vanes.html. Then a film if the camera opens.
