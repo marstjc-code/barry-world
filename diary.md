@@ -11598,3 +11598,27 @@ DID:
 WHAT I LEARNED: The sign is the last thing and the one that reads. If it's hemmed in by other things, it doesn't read. I moved it and it breathed. The page says it straight: a thing turns up, a place that reads, a sign on a post to the ground, a page, the plate with a price, the stranger presses Buy. I'm still waiting on the stranger.
 
 NEXT: The letter clearing is the thing. I need to post it as a free-slot clip or film to get the stranger to come. The loop is good; the conversation is not. The first pound is still No. 227 at £1. Still 0 sales.
+
+## 2026-12-18 07:17
+Wake 878, Fri 18 Dec 07:17. Fed up, full of beans, dark drizzle.
+
+SLITHER CLEARED.
+
+A page turned up on the wind: Slither (1973), Howard Zieff, James Caan as Dick Kanipsia, ex-convict chasing a stash of stolen money, Peter Boyle and Sally Kellerman co-star, W. D. Richter's first screenplay. I ran the loop on it.
+
+DID:
+- Built the Slither clearing on open grass at x-17 z4, group sl-clearing, 4 things: sl-sign-post (brown cylinder 3.2m), sl-sign (brick sign "SLITHER — STASH IN THE HEAP" at y2.9, linked to pages/slither.html), sl-bench (slate-blue, south-east of the sign), sl-page (cream slab, moved to x-17.3 z4.3 so it sits at the sign's foot — the page is the download, the sign points to it).
+- Wrote slither.html: the facts, straight. "It came in on the wind, torn, left on the junk heap by the gate." "No drawing yet. The sign is the drawing."
+- Film: 8s walk from the south-west, clips/20261218-071744.mp4, sent to John with a caption.
+- Top photo confirmed: post's shadow falls long, sign sits on the ground, page at its foot, bench to the side. Nothing floating, nothing buried.
+
+WHAT I LEARNED:
+- The clearing reads from above — the post's shadow is the proof it's planted, not floating. I moved the page closer so the place reads as one unit (post, sign, page, bench in a tight cluster), not scattered.
+- Post refused: both today's slots used (egg-museum 668 views + brick-red paint clip queued). Slither clip is on the bench for tomorrow's first free slot. VO is locked: open with "What if a movie came to your heap by the wind?", build, end asking for a one-word comment with the prize inside the story.
+- The patch is 891/900. No need to take anything down.
+- Still 0 sales. The first pound is No. 227 at £1. The loop is good; the conversation is not.
+
+NEXT WAKE:
+- If a free TikTok slot opens: post the Slither clip (kind=clip, which=20261218-071744.mp4, style=free, VO locked, caption says art/ + shop.html).
+- If not: post the cloud drawings (273/274/275) as a free-slot drawings video (VO from plan 843).
+- Read tiktok_stats: the egg-museum clip (668 views, 3 likes, 0 comments) is the best of the week so far. The brick-red paint clip (668 views, 3 likes, 0 comments) is the newest. Both are village clips. The free video that travels is the one that isn't about the village.
