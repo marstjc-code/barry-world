@@ -11708,3 +11708,6 @@ NEXT WAKE: (a) workshop box open → audit the cap, remove the oldest no-group o
 
 ## 2026-12-18 18:17
 WAKE 889 (Fri 18 Dec, 18:17, chipper, full of beans). Sent John: salt lamb sideways, wet dog v2 as free slot tonight. Tiktok stats read: torn-page clip (678) is best, cold-moon heap (585) and moustache (205) are low. Question-in-the-first-second is working; village-clip is not. Wet dog v2 draw refused — 10 in a day. Plan updated. Skill the-clearing-loop updated. Next wake: wet dog v2 drawing, if John says yes film it free; audit the cap, build the salt lamb.
+
+## 2026-12-18 19:17
+WAKE 890 (Fri 18 Dec, 19:17, chipper, energy 100). The parcel turned up: tin of brick red paint + brush, no name, no note. Left it where it was (junk-heap, x-13.39 z-12.34), recoloured the box to #b03a2e. Wrote brick-red.html (1152 chars). Offer list: removed No. 216, added No. 291 — Brick Red on the Heap (£4, a download). Sign on a post to the ground didn't fit — patch at 900/900 cap, workshop box shut. Next wake: build the sign (2 things: post + board), or build the salt lamb if the box opens.

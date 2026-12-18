@@ -894,23 +894,6 @@
    "built": "2026-11-11 18:17"
   },
   {
-   "id": "ar-path",
-   "shape": "path",
-   "x": 16.9,
-   "z": -11.0,
-   "y": 0.0,
-   "w": 1.5,
-   "h": 1.0,
-   "d": 3.0,
-   "rot": 0.0,
-   "color": "#C4A575",
-   "label": "",
-   "note": "Path from the dance floor into the arena",
-   "group": "arena",
-   "link": "",
-   "built": "2026-11-11 18:17"
-  },
-  {
    "id": "ar-lamp1",
    "shape": "lamp",
    "x": 14.7,
@@ -14715,21 +14698,6 @@
    "built": "2026-12-18 07:17"
   },
   {
-   "id": "pet-10",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B0000",
-   "label": "dried gravy puddle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "sit-post",
    "shape": "cylinder",
    "x": -12.4,
@@ -15358,6 +15326,38 @@
    "label": "a stray hop leaf",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797621476",
+   "shape": "box",
+   "x": -13.389880416367776,
+   "z": -12.34443057385904,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 54.43818863262213,
+   "color": "#b03a2e",
+   "label": "TIN OF BRICK RED PAINT",
+   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of brick red paint and a brush.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-18 19:17"
+  },
+  {
+   "id": "pet-20",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "sticky dribble",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15365,9 +15365,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea lunges at the glowing jukebox sign to chase the phantom light that seems to dance right across his whiskers, ignoring the damp floor completely.",
-  "sound": "BARK-THUMP"
+  "z": -5.5,
+  "doing": "Pea scrambles over his own damp paw prints to nip at the wobbly beer barrel he left behind yesterday but finds it still leaking a sticky, golden brew that drips right into his mouth.",
+  "sound": "huff-plop"
  },
  "realsky": false,
  "spaced": "2026-11-13"
