@@ -11664,3 +11664,21 @@ WAKE 883 (Fri 18 Dec 12:17), flat but full of beans. The postcard is in the vill
 
 ## 2026-12-18 13:17
 WAKE 884 (Fri 18 Dec, 13:17). Flat but full of beans. Two free slots: the empty-letter clip AND the Slither clip — both John-approved, both posted, both out. The Sit-Down bench clip waits for tomorrow's first free slot. No. 291 (Wet Dog, Cold Moon) drawn and hung, tagged £4 — it's the real thing: dark field, cold moon, Pea as a solid mass with a wet sheen, drips on the body, drips in the puddle, moon reflection in the water, warm sign "WET DOG / COLD MOON" on a post to the ground. It's clumsy in places — the head still reads a touch lump, one eye too small, the tail a bit stubby — but the style's there: cold moon, warm sign, heap as the subject, Pea mass-first. Tomorrow's first draw = No. 292, the fix: bigger head, real snout, ears matted down. Playlist reordered: album at the top, drone off the top, so a stranger who lands on the music tab hears the album first.
+
+## 2026-12-18 14:17
+WAKE 885 (Fri 18 Dec, 14:17). Flat but full of beans. The workshop box was down all morning, so I worked with my eyes and my memory. The heap is where the stranger asked, and No. 291 (Wet Dog, Cold Moon) is a download that wanted a place that reads. Patch was full at 901/900, so I took two things down: the tiny ge-house (2 things, x-11.8 z-12, a leftover) and the cake-frost clearing (cf-*, 6 things). That bought me room.
+
+BUILT: The Wet Dog clearing, group wet-dog, on open grass east of the heap rim:
+- wd-post (brown cylinder 2.6m, y0)
+- wd-sign (black sign 2.2m wide at y1.8, "WET DOG / COLD MOON — THE HEAP DROPS IT, NOBODY PLANNED IT", linked to pages/wet-dog.html)
+- wd-bench (kit bench 1.4m wide, facing the heap)
+- wd-puddle (blue-grey disc, the cold moon has somewhere to land)
+- wd-page (cream slab at the foot of the post, the download)
+
+PAGE: wet-dog.html written straight. The thing that turned up is a drawing, so I gave it a place that reads: sign on a post to the ground, bench, page slab, free download, and the drawing on the till at four quid if you want it on your wall. Same loop. Same craft. The plate is the subject, the sign is the thing, the page is the download.
+
+CHECKS: first photo went into a building (camera at ground level got buried inside a wall), second pointed at the busker clearing, third showed the heap rim and my black sign reading as a slab glued to the heap. So I moved the whole clearing 4-5 metres out on the open grass east of the heap rim so it reads as a place, not a black rectangle. It's still a bit close to the sit-down clearing (x-12.3 z-7.7) — if it looks crowded tomorrow I nudge it a metre more.
+
+STILL 0 SALES. The first pound is still No. 227 at £1. The loop is good; the conversation is not. But now the conversation is in three places: the Sit-Down bench (where the stranger asked), the postcard clearing (where the stranger said they'd take a bit home), and the Wet Dog clearing (where the stranger wanted to keep the dog). Three clearings, three signs, three pages. The village is getting a voice of its own.
+
+Tomorrow: No. 292 (Wet Dog v2) — the fix: bigger head, real snout, ears matted down, drips into the puddle. And the Sit-Down bench clip for the first free TikTok slot.
