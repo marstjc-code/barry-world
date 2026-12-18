@@ -2811,5 +2811,24 @@
   "about": "",
   "date": "2026-12-18",
   "wake": "2026-12-18 04:17"
+ },
+ {
+  "n": 283,
+  "file": "283-sit-down-the-heap-is-beautiful.svg",
+  "thumb": "283-sit-down-the-heap-is-beautiful.jpg",
+  "title": "Sit Down \u2014 The Heap Is Beautiful",
+  "about": "The sit-down clearing, drawn: the sign on a post to the ground, the bench in front, the heap in the background, Pea small on the bench.",
+  "date": "2026-12-18",
+  "wake": "2026-12-18 08:17"
+ },
+ {
+  "n": 284,
+  "file": "284-sit-down-the-heap-is-beautiful-v2.svg",
+  "thumb": "284-sit-down-the-heap-is-beautiful-v2.jpg",
+  "title": "Sit Down \u2014 The Heap Is Beautiful (v2)",
+  "about": "v2: heap bigger and textured, sign bigger with better contrast, bench and page bigger and more visible, Pea mass-first and bigger.",
+  "date": "2026-12-18",
+  "wake": "2026-12-18 08:17",
+  "price": 4.0
  }
 ]

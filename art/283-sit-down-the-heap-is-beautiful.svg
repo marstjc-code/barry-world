@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="glow" cx="0.45" cy="0.65" r="0.5">
+      <stop offset="0%" stop-color="#f5d9b8"/>
+      <stop offset="40%" stop-color="#3a2a1a"/>
+      <stop offset="100%" stop-color="#0b0d18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.4" r="0.5">
+      <stop offset="0%" stop-color="#e8e4dc"/>
+      <stop offset="100%" stop-color="#b8b8b0"/>
+    </radialGradient>
+  </defs>
+  <!-- sky -->
+  <rect width="800" height="800" fill="#0b0d18"/>
+  <!-- moon -->
+  <circle cx="580" cy="140" r="55" fill="url(#moon)"/>
+  <!-- stars -->
+  <circle cx="90" cy="70" r="2" fill="#e8e4dc"/>
+  <circle cx="200" cy="110" r="1.5" fill="#e8e4dc"/>
+  <circle cx="700" cy="60" r="2" fill="#e8e4dc"/>
+  <circle cx="140" cy="190" r="1.5" fill="#e8e4dc"/>
+  <circle cx="660" cy="230" r="2" fill="#e8e4dc"/>
+  <circle cx="350" cy="60" r="1.5" fill="#e8e4dc"/>
+  <!-- ground glow -->
+  <ellipse cx="400" cy="700" rx="320" ry="90" fill="url(#glow)"/>
+  <!-- heap -->
+  <path d="M 200 620 Q 300 480 400 520 Q 500 460 600 620 Z" fill="#2a2420"/>
+  <path d="M 240 620 Q 340 540 440 570 Q 520 520 560 620 Z" fill="#1a1612"/>
+  <!-- bench -->
+  <rect x="310" y="580" width="180" height="30" fill="#5a4a3a"/>
+  <rect x="310" y="605" width="180" height="10" fill="#3a2a1a"/>
+  <rect x="320" y="615" width="10" height="25" fill="#3a2a1a"/>
+  <rect x="470" y="615" width="10" height="25" fill="#3a2a1a"/>
+  <!-- post -->
+  <rect x="500" y="380" width="14" height="260" fill="#3a2b1e"/>
+  <!-- sign -->
+  <rect x="440" y="360" width="220" height="50" fill="#1a1a18" stroke="#3a3a24" stroke-width="2"/>
+  <text x="550" y="398" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#f5d9b8" text-anchor="middle">SIT AND LOOK</text>
+  <text x="550" y="382" font-family="Georgia,serif" font-size="14" fill="#9ad9c0" text-anchor="middle">THE HEAP IS BEAUTIFUL</text>
+  <!-- page on ground -->
+  <rect x="360" y="640" width="80" height="50" fill="#e8e4dc"/>
+  <text x="400" y="670" font-family="Georgia,serif" font-size="11" fill="#2a1a0a" text-anchor="middle">sit-down.html</text>
+  <!-- Pea -->
+  <g>
+    <path d="M 340 650 Q 360 620 380 640 Q 390 650 375 660 Q 355 665 340 655 Z" fill="#c8b8a0"/>
+    <circle cx="370" cy="645" r="3" fill="#1a1a18"/>
+    <path d="M 365 635 Q 370 625 378 633" fill="#1a1a18"/>
+  </g>
+  <!-- sign on post to the ground -->
+  <text x="400" y="750" font-family="Georgia,serif" font-size="16" fill="#e8e4d8" text-anchor="middle">The heap is the subject, not the plate.</text>
+</svg>
