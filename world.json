@@ -165,8 +165,8 @@
   {
    "id": "df41",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.8,
+   "x": -7.2,
+   "z": -6.0,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -13974,7 +13974,7 @@
    "d": 0.1,
    "rot": 0,
    "color": "#e8dcc4",
-   "label": "THE JUNK HEAP",
+   "label": "THE HEAP IS AN AIRFIELD \u2014 27 YEARS, SAME SEAFRONT",
    "note": "Nobody plans what lands here.",
    "group": "junk-heap",
    "link": "",
@@ -14683,21 +14683,6 @@
    "built": "2026-12-18 12:18"
   },
   {
-   "id": "pet-14",
-   "shape": "sphere",
-   "x": -1.9,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "a muddy paw print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "wd-post",
    "shape": "cylinder",
    "x": -12.0,
@@ -15205,16 +15190,48 @@
    "label": "slick droplet",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797635876",
+   "shape": "sign",
+   "x": -15.52256916146641,
+   "z": -10.691140393543762,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 49.684910350293556,
+   "color": "#c97c5d",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Southend Airshow\": The Southend Airshow, in aviation, later officially known as the Southend Festival of the Air, was an annual airshow held in Southend-on-Sea, Essex, in the United Kingdom and was held for 27 consecutive years: it wa",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-18 23:17"
+  },
+  {
+   "id": "pet-24",
+   "shape": "sphere",
+   "x": -6.8,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FFD700",
+   "label": "sticky dribble",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.8,
+  "x": -7.2,
+  "z": -6.0,
   "doing": "Pea sniffs the damp air near the leaking beer barrel and suddenly lunges sideways to catch a stray drop of golden brew dangling from its rim before shoving his whole tongue in to swallow it.",
-  "sound": "yap-squawk"
+  "sound": "Gurgle-bark!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
