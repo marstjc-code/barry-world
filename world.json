@@ -199,7 +199,7 @@
   {
    "id": "df43",
    "shape": "box",
-   "x": -7.5,
+   "x": -7.0,
    "z": -6.0,
    "y": 0,
    "w": 1.0,
@@ -15390,6 +15390,21 @@
    "label": "dried gravy puddle",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-8",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#3a2e1c",
+   "label": "dried gravy puddle",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15398,8 +15413,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea lunges with a frantic zigzag to slam his wet snout into the spinning, humming heart of the jukebox while he still clings tightly to the stolen tile in his jaws,",
-  "sound": "whump-whimp"
+  "doing": "Pea shoves his sticky wet snout deep into the deep hole where the jukebox heart beats wildly while holding a slick tile in one claw and dropping the other one he had just stolen",
+  "sound": "WOOOOF! SNAP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
