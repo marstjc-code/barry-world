@@ -10595,8 +10595,8 @@
   {
    "id": "fb-bench",
    "shape": "model",
-   "x": -12.6,
-   "z": -14.2,
+   "x": -28.0,
+   "z": 11.2,
    "y": 0.0,
    "w": 0.68,
    "h": 0.8,
@@ -10613,8 +10613,8 @@
   {
    "id": "fb-post2",
    "shape": "cylinder",
-   "x": -12.6,
-   "z": -13.6,
+   "x": -28.0,
+   "z": 10.0,
    "y": 0.0,
    "w": 0.08,
    "h": 1.7,
@@ -10630,8 +10630,8 @@
   {
    "id": "fb-sign2",
    "shape": "sign",
-   "x": -12.6,
-   "z": -13.6,
+   "x": -28.0,
+   "z": 10.0,
    "y": 1.2,
    "w": 2.2,
    "h": 0.5,
@@ -14036,23 +14036,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1797585485",
-   "shape": "sign",
-   "x": -12.943109885752463,
-   "z": -12.683989046570026,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 9.292495320946111,
-   "color": "#d9b382",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"David Westlake\": David Westlake is an English singer/songwriter. He led indie band The Servants from 1985 to 1991.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-18 09:18"
-  },
-  {
    "id": "pc-post",
    "shape": "cylinder",
    "x": -13.9,
@@ -14613,21 +14596,6 @@
    "group": "salt-lamb",
    "link": "",
    "built": "2026-12-19 03:17"
-  },
-  {
-   "id": "pet-26",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#FFFF00",
-   "label": "sparkle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "sl-drop4",
@@ -15290,6 +15258,38 @@
    "label": "scratches",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797693479",
+   "shape": "sign",
+   "x": -13.334472467284929,
+   "z": -10.438137915606884,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 33.402378686660036,
+   "color": "#e5c76b",
+   "label": "DRAWING",
+   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-19 15:17"
+  },
+  {
+   "id": "pet-36",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B938A",
+   "label": "damp fur",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15297,9 +15297,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skitters sideways with a violent wiggle to pounce on the wobbly jk-body jukebox that seems determined to stay standing against all gravity, burying his wet nose right into its dusty speaker grille.",
-  "sound": "BARK-whirrrr-BLOOP"
+  "z": -6.2,
+  "doing": "Pea skitters sideways with a violent wiggle to pounce on the wobbly jukebox body that seems determined to stay standing against all gravity before burying his wet nose right into its dusty speaker grille just to taste the old electricity.",
+  "sound": "HUFF-WIGGLE-BARK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

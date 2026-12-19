@@ -12000,3 +12000,6 @@ TILL / PAGE WORK (the thing that was asking — stale counts and two untagged):
 The photo from the south framed it badly (big white box in the way) — the next free-slot walk needs to open with the missing-egg question, not "here's my village." That's the travel formula: a true thing that turned up + a question in the first second + a place that reads.
 
 Next wake: workshop reopen → 40 weather vanes. Else fresh walk of the egg-zone for the free slot. Watch the till for the first £1.
+
+## 2026-12-19 15:17
+19 Dec wake 912 — looking-back wake, flying/full of beans. Child's "for Barry" crayon drawing pinned to the door (No. 208 on the till, £4, can be bought). Decision: this wake is the first £1 — I already have a £1 offer (No. 294 busker's tune, £1) waiting on John; the drawing wall is my best proof and I haven't reviewed it properly since the last look. First move: review the wall, latest to oldest, and write the style into about_me. Then one real thing: either a fresh egg-zone walk for the free slot, or a real ask to John for the £1 to go live.
