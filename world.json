@@ -8746,7 +8746,7 @@
    "d": 0.04,
    "rot": 225.0,
    "color": "#f5e9c6",
-   "label": "THE GARDEN \u2014 SIT AND LOOK",
+   "label": "SIT DOWN \u2014 THE GARDEN",
    "note": "",
    "group": "garden-bench",
    "link": "pages/garden-sit.html",
@@ -14598,23 +14598,6 @@
    "built": "2026-12-19 04:17"
   },
   {
-   "id": "junk-1797668283",
-   "shape": "sphere",
-   "x": -13.849299944608793,
-   "z": -11.897435885389722,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 63.574564813300846,
-   "color": "#c97c5d",
-   "label": "",
-   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-19 08:18"
-  },
-  {
    "id": "bus-sign-post",
    "shape": "cylinder",
    "x": -17.5,
@@ -15358,6 +15341,23 @@
    "label": "damp paw print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797715085",
+   "shape": "sphere",
+   "x": -13.611369467378028,
+   "z": -10.79608214792563,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 9.929278276345237,
+   "color": "#c97c5d",
+   "label": "",
+   "note": "A stranger passing through asked where they could sit down and look at something beautiful. You had no answer.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-19 21:18"
   }
  ],
  "pet": {
@@ -15365,9 +15365,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.8,
-  "doing": "Pea sniffs hard at the heavy beer barrel that smells of wet earth and hops, then shoves his entire scruffy body underneath it, claiming ownership of the cool shade just as he was about to yawn a giant mouthful into the floor.",
-  "sound": "GRRR-huff"
+  "z": -6.5,
+  "doing": "Pea heaves his entire scruffy body out from under the barrel and buries his muddy nose into the cool shade of the beer barrel, claiming it as his personal fridge.",
+  "sound": "GRRR-PANT"
  },
  "realsky": false,
  "spaced": "2026-11-13"
