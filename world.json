@@ -506,7 +506,7 @@
    "id": "c-n3",
    "shape": "box",
    "x": -7.0,
-   "z": -6.0,
+   "z": -6.5,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14734,21 +14734,6 @@
    "built": "2026-12-18 17:17"
   },
   {
-   "id": "pet-18",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#F2D5A3",
-   "label": "a tiny hair",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-19",
    "shape": "sphere",
    "x": -6.6,
@@ -15324,6 +15309,21 @@
    "label": "sticky dribble",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-28",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8C4B17",
+   "label": "sticky dribble",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15331,9 +15331,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.8,
-  "doing": "Pea immediately barks at the leaking beer barrel just to assert his reign over the patch, then launches himself sideways with a wet splat to bat the sticky rim clean.",
-  "sound": "SPLAT-BARK!"
+  "z": -6.5,
+  "doing": "Pea stomps directly onto the chair leg he is currently wearing like a boot and barks at the jukebox because it refuses to play his song, [carried off c-n3]",
+  "sound": "BARK-SLAP-THUMP"
  },
  "realsky": false,
  "spaced": "2026-11-13"
