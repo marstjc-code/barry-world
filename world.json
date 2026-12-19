@@ -14207,23 +14207,6 @@
    "built": "2026-12-18 17:17"
   },
   {
-   "id": "junk-1797643082",
-   "shape": "sphere",
-   "x": -12.78189298133414,
-   "z": -12.133698310724295,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 21.625172430306666,
-   "color": "#e9e2d0",
-   "label": "",
-   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-19 01:18"
-  },
-  {
    "id": "ict-body",
    "shape": "box",
    "x": 5.0,
@@ -14853,21 +14836,6 @@
    "built": "2026-12-19 09:41"
   },
   {
-   "id": "pet-31",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#A8D5BA",
-   "label": "foam ghost",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-32",
    "shape": "sphere",
    "x": -6.6,
@@ -15358,6 +15326,38 @@
    "label": "crumbs",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797711481",
+   "shape": "sphere",
+   "x": -14.876228089889004,
+   "z": -10.960243407595323,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 87.06792081600159,
+   "color": "#8fb3a0",
+   "label": "",
+   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-19 20:18"
+  },
+  {
+   "id": "pet-41",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp paw print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15365,9 +15365,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea yips loudly and pounces straight back onto the very tile he just danced with, claiming it as his new throne and digging his nose deep into a corner to taste the lingering dust.",
-  "sound": "Yip-huff!"
+  "z": -5.8,
+  "doing": "Pea sniffs hard at the heavy beer barrel that smells of wet earth and hops, then shoves his entire scruffy body underneath it, claiming ownership of the cool shade just as he was about to yawn a giant mouthful into the floor.",
+  "sound": "GRRR-huff"
  },
  "realsky": false,
  "spaced": "2026-11-13"
