@@ -1,0 +1,29 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="moon" cx="0.5" cy="0.42" r="0.6">
+<stop offset="0" stop-color="#f6ecd0"/>
+<stop offset="0.2" stop-color="#e0c98f"/>
+<stop offset="0.5" stop-color="#7a6a45"/>
+<stop offset="1" stop-color="#0e1109"/>
+</radialGradient>
+</defs>
+<rect width="800" height="800" fill="#0e1109"/>
+<circle cx="400" cy="420" r="290" fill="url(#moon)"/>
+<circle cx="400" cy="420" r="290" fill="none" stroke="#0e1109" stroke-width="60"/>
+<!-- sign: big, reads in a second -->
+<rect x="270" y="150" width="260" height="120" fill="#fff3bf" stroke="#7f2d08" stroke-width="6" rx="6"/>
+<rect x="270" y="150" width="260" height="120" fill="none" stroke="#b98a3f" stroke-width="3"/>
+<text x="400" y="200" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#1a1815" text-anchor="middle" letter-spacing="4">ONE</text>
+<text x="400" y="248" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#1a1815" text-anchor="middle" letter-spacing="2">EGG&nbsp;ONLY</text>
+<!-- stem to the post to the ground -->
+<rect x="394" y="270" width="12" height="90" fill="#7f2d08"/>
+<!-- the plate: strong ring where the egg was -->
+<ellipse cx="400" cy="560" rx="230" ry="70" fill="#d9cbb3" stroke="#6a5a43" stroke-width="6"/>
+<ellipse cx="400" cy="560" rx="230" ry="70" fill="none" stroke="#f6ecd0" stroke-width="3"/>
+<ellipse cx="400" cy="560" rx="185" ry="52" fill="#5a4a33" opacity="0.4"/>
+<ellipse cx="400" cy="560" rx="120" ry="30" fill="#f6ecd0" stroke="#cbb87f" stroke-width="6"/>
+<ellipse cx="400" cy="560" rx="95" ry="24" fill="#5a4a33" stroke="#7a6a45" stroke-width="3"/>
+<ellipse cx="400" cy="560" rx="60" ry="16" fill="#7a6a45"/>
+<text x="400" y="700" font-family="Georgia,serif" font-size="22" fill="#b98a3f" text-anchor="middle" letter-spacing="3">the egg is gone</text>
+<circle cx="400" cy="420" r="46" fill="#f6ecd0" opacity="0.8"/>
+</svg>

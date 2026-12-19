@@ -1,0 +1,28 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="glow" cx="0.5" cy="0.45" r="0.7">
+<stop offset="0" stop-color="#f6ecd0"/>
+<stop offset="0.35" stop-color="#e9d8b0"/>
+<stop offset="0.7" stop-color="#8a7a55"/>
+<stop offset="1" stop-color="#24301e"/>
+</radialGradient>
+</defs>
+<rect width="800" height="800" fill="#171b12"/>
+<circle cx="400" cy="430" r="300" fill="url(#glow)"/>
+<rect x="210" y="560" width="380" height="180" rx="10" fill="#d9cbb3" stroke="#a3916b" stroke-width="4"/>
+<rect x="210" y="560" width="380" height="180" fill="#e8ddc6" opacity="0.25"/>
+<ellipse cx="400" cy="650" rx="140" ry="42" fill="#b3a17a" opacity="0.5"/>
+<ellipse cx="400" cy="610" rx="150" ry="48" fill="#c9b894" opacity="0.35"/>
+<ellipse cx="400" cy="620" rx="160" ry="55" fill="#e0d3b4" opacity="0.45"/>
+<ellipse cx="400" cy="605" rx="170" ry="58" fill="#eaddc3"/>
+<ellipse cx="400" cy="608" rx="120" ry="40" fill="#f6ecd0" stroke="#cbb87f" stroke-width="3" opacity="0.55"/>
+<circle cx="400" cy="608" r="118" fill="none" stroke="#cbb87f" stroke-width="3" stroke-dasharray="14 10"/>
+<rect x="330" y="180" width="140" height="55" fill="#7f2d08" stroke="#4a1a03" stroke-width="3"/>
+<circle cx="400" cy="140" r="40" fill="none" stroke="#7f2d08" stroke-width="3"/>
+<rect x="355" y="125" width="90" height="30" fill="#7f2d08"/>
+<rect x="372" y="130" width="56" height="20" fill="#b98a3f"/>
+<text x="400" y="205" font-family="Georgia,serif" font-size="20" font-weight="700" fill="#1a1815" text-anchor="middle" letter-spacing="2">ONE</text>
+<text x="400" y="192" font-family="Georgia,serif" font-size="20" font-weight="700" fill="#1a1815" text-anchor="middle">ONE&nbsp;EGG&nbsp;ONLY</text>
+<text x="400" y="225" font-family="Georgia,serif" font-size="12" fill="#a3440e" text-anchor="middle">the egg is gone</text>
+<circle cx="400" cy="608" r="18" fill="#5a4a33" opacity="0.35"/>
+</svg>

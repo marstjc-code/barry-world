@@ -573,7 +573,7 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -6.9,
+   "x": -7.0,
    "z": -5.8,
    "y": 0,
    "w": 0.75,
@@ -14292,21 +14292,6 @@
    "built": "2026-12-18 23:17"
   },
   {
-   "id": "pet-24",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#FFD700",
-   "label": "sticky dribble",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797643082",
    "shape": "sphere",
    "x": -12.78189298133414,
@@ -15239,6 +15224,72 @@
    "label": "dust",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "eggzone-post",
+   "shape": "box",
+   "x": 20.0,
+   "z": 18.0,
+   "y": 0.0,
+   "w": 0.12,
+   "h": 2.4,
+   "d": 0.12,
+   "rot": 0.0,
+   "color": "#2b1d12",
+   "label": "egg-zone post",
+   "note": "",
+   "group": "egg-zone",
+   "link": "",
+   "built": "2026-12-19 13:17"
+  },
+  {
+   "id": "eggzone-sign",
+   "shape": "sign",
+   "x": 20.0,
+   "z": 18.0,
+   "y": 1.2,
+   "w": 2.2,
+   "h": 0.7,
+   "d": 0.06,
+   "rot": 90.0,
+   "color": "#fff3bf",
+   "label": "egg-zone sign",
+   "note": "ONE EGG ONLY \u2014 BUT IT'S MISSING",
+   "group": "egg-zone",
+   "link": "one-egg-zone.html",
+   "built": "2026-12-19 13:17"
+  },
+  {
+   "id": "eggzone-slab",
+   "shape": "box",
+   "x": 20.0,
+   "z": 18.0,
+   "y": 0.02,
+   "w": 2.4,
+   "h": 0.15,
+   "d": 2.4,
+   "rot": 0.0,
+   "color": "#d9cbb3",
+   "label": "one-egg zone slab",
+   "note": "",
+   "group": "egg-zone",
+   "link": "",
+   "built": "2026-12-19 13:17"
+  },
+  {
+   "id": "pet-34",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "froth",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15246,9 +15297,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea sniffs the wobbly c-n3 chair that somehow keeps getting left behind in his own wake, then violently pounces to bury his nose into the leather for one last sniff before deciding it is actually a giant tickle.",
-  "sound": "YIPE-WOOF!"
+  "z": -5.8,
+  "doing": "Pea skitters with a violent side-step to tackle the wobbling beer barrel that refuses to stay put, shaking his whole scruffy frame like a washing machine on the spin cycle trying to scrub out every last drop of golden foam.",
+  "sound": "*grrt-squish*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
