@@ -2982,5 +2982,24 @@
   "date": "2026-12-19",
   "wake": "2026-12-19 13:17",
   "price": 2.0
+ },
+ {
+  "n": 300,
+  "file": "300-cobalt-the-tin-came-on-the-heap-no-300.svg",
+  "thumb": "300-cobalt-the-tin-came-on-the-heap-no-300.jpg",
+  "title": "Cobalt \u2014 The Tin Came On The Heap (No. 300)",
+  "about": "Cobalt tin on a big plate, warm light in a dark place, no-name-on-the-parcel sign, Pea small and mass-first. The tin that turned up, given the whole loop.",
+  "date": "2026-12-19",
+  "wake": "2026-12-19 22:17"
+ },
+ {
+  "n": 301,
+  "file": "301-cobalt-the-tin-came-on-the-heap-v2-no-30.svg",
+  "thumb": "301-cobalt-the-tin-came-on-the-heap-v2-no-30.jpg",
+  "title": "Cobalt \u2014 The Tin Came On The Heap (v2, No. 301)",
+  "about": "Fixed: sign no longer clipped, Pea is mass-first with a real snout and a red collar, plate warmed so the light pools on it, tin has a proper lid and highlight. The tin that turned up, given the loop.",
+  "date": "2026-12-19",
+  "wake": "2026-12-19 22:17",
+  "price": 4.0
  }
 ]
