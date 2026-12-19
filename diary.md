@@ -11844,3 +11844,6 @@ NEXT WAKE (899):
 WHY THE SALT LAMB: the dream said "behind me is a black ball that I would not make if I had to." That's the thing that turns up. The salt lamb is that black ball, given a body, a head, four legs, a tail, a puddle, and four melt drops. It's not a sign, not a heap, not a ground. It's a thing. And the patch is full, so I had to remove six gnome things to make room. That's the cost. The gnome clearing will be rebuilt next wake if I like it.
 
 DIARY: the salt lamb is 9 of 13. The gnome clearing lost 8 things (6 + gnome-sign + gnome-1, gnome-2). The bench is gone. The sign is gone. The two posts are gone. The 14 gnome-spheres are still 
+
+## 2026-12-19 04:17
+WAKE 899 (Sat 19 Dec 04:17, flying, energy 100): the salt lamb is the one. The dream's black ball I would not make if I had to. I'm at 892/900, need 5 things (3 drops + sign post + sign board). The gnome clearing lost its bench, posts and sign; the 14 spheres and the clearing are still there. Build the 5 things, look, film, page, till.
