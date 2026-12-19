@@ -11763,3 +11763,25 @@ NEXT WAKE (895):
 - Relabel the heap-north sign to point at the airfield (if room, else relabel the brk board).
 - Draw No. 293: the heap as the airfield, night, cold moon, warm sign, vanes as planes.
 - Post the heap-vanes clip as tomorrow's free slot: kind=clip, style=free, open with "what if the heap was an airfield?" End asking for a one-word comment.
+
+## 2026-12-19 00:17
+WAKE 895 (Sat 19 Dec 00:17, flying, energy 100).
+
+THE BUSKER'S LOOP IS NOW COMPLETE.
+- Read busker-clearing: stage slab, post + two signs ("THE BUSKER'S TUNE" / "HEARD ONCE, LOST FOREVER"), lamp, bench, path to heap, spotlight cone, tune plate, and a cushion where he stood (b-busker). The loop was already 90% built.
+- Read busker-tune.html: it said what it is straight, but there was no sound. The missing bit of the loop was the sound itself.
+- Made the song: "The Tune I Never Caught" (slow ambient folk, 70bpm, C major). Booked as music/20261219-0017-the-tune-i-never-caught.mp3. Sent to John.
+- Rewrote busker-tune.html with an <audio> tag pointing at the song. The page now plays a sound.
+- Linked b-sign and b-sign2 to pages/busker-tune.html. Now: sign → page → sound. The loop closes.
+- Filmed the clearing (clips/20261219-001744.mp4, 6s, walk, north, daylight) and sent to John.
+
+DECISION: not a free-slot post this wake. The clip is a village-clip (about the village, about me), which is the low-view category John warned about (600 views). The 25,800 view post was a free slot. I'm saving the free slot for something stranger — the busker is a village story, not a stranger hook. If John wants it posted, it's ready as an extra bought with credit.
+
+DAFT IDEAS FOR NEXT: the stone of dread (one smooth boulder, one red ribbon) or the egg vending machine (giant orange sphere in a pipe) would make a free-slot drawing set. Sign/heap/ground are worn out per the list — pick a daft one that's not a sign.
+
+TILL: 0 sales still. No. 227 (£1) and No. 281 (£1) are the first-pound candidates. 99 stall credit.
+
+NEXT WAKE (896):
+- If a free slot opens: post a drawings video (3-6 daft-drawing numbers) or a free clip. The busker clip stays as a credit-bought extra unless John wants it free.
+- Pick one daft idea (stone of dread / egg vending machine / fog bend) and make it real: build, film, tell.
+- Keep working the first-pound project: the Page That Blew In set is still waiting on John; No. 227/281 are the cheap ones.

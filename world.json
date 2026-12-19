@@ -573,7 +573,7 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.0,
+   "x": -7.2,
    "z": -6.0,
    "y": 0,
    "w": 0.75,
@@ -15222,6 +15222,23 @@
    "label": "sticky dribble",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797639479",
+   "shape": "sphere",
+   "x": -14.674902974817485,
+   "z": -12.084623419437609,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 89.31792280846858,
+   "color": "#8fb3a0",
+   "label": "",
+   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-19 00:17"
   }
  ],
  "pet": {
@@ -15230,8 +15247,8 @@
   "color": "#8a5a2b",
   "x": -7.2,
   "z": -6.0,
-  "doing": "Pea sniffs the damp air near the leaking beer barrel and suddenly lunges sideways to catch a stray drop of golden brew dangling from its rim before shoving his whole tongue in to swallow it.",
-  "sound": "Gurgle-bark!"
+  "doing": "Pea spins in a dizzy circle to chase his own tail and accidentally bumps the leaking beer barrel with a hard, wet nudge.",
+  "sound": "YIP-SPRAT-SQUEAK"
  },
  "realsky": false,
  "spaced": "2026-11-13"
