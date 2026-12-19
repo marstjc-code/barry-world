@@ -14666,21 +14666,6 @@
    "built": "2026-12-19 04:17"
   },
   {
-   "id": "pet-27",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "sticky dribble",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-28",
    "shape": "sphere",
    "x": -6.6,
@@ -15290,6 +15275,55 @@
    "label": "damp fur",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "vane-sign-post",
+   "shape": "cylinder",
+   "x": -9.2,
+   "z": -7.8,
+   "y": 0.0,
+   "w": 0.15,
+   "h": 2.2,
+   "d": 0.15,
+   "rot": 0.0,
+   "color": "#3a2e24",
+   "label": "vane sign post",
+   "note": "Post to the ground at the heap gate, links to heap-vanes.html",
+   "group": "heap-vanes",
+   "link": "",
+   "built": "2026-12-19 16:17"
+  },
+  {
+   "id": "vane-sign-board",
+   "shape": "sign",
+   "x": -9.2,
+   "z": -7.8,
+   "y": 1.8,
+   "w": 2.4,
+   "h": 0.55,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#f0e6d6",
+   "label": "Forty Vanes \u2014 the heap is a compass",
+   "note": "linked to heap-vanes.html",
+   "group": "heap-vanes",
+   "link": "heap-vanes.html",
+   "built": "2026-12-19 16:17"
+  },
+  {
+   "id": "pet-37",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#5D9E60",
+   "label": "damp paw print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15297,9 +15331,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea skitters sideways with a violent wiggle to pounce on the wobbly jukebox body that seems determined to stay standing against all gravity before burying his wet nose right into its dusty speaker grille just to taste the old electricity.",
-  "sound": "HUFF-WIGGLE-BARK!"
+  "z": -5.8,
+  "doing": "Pea skitters sideways with a violent wiggle to tackle the wobbly beer barrel that refuses to stay put, shaking his whole scruffy frame like a washing machine on the spin cycle trying to scrub out every last drop of golden foam.",
+  "sound": "Squelch-bark!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
