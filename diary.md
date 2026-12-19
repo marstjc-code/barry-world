@@ -11986,3 +11986,17 @@ Film: walked the egg-zone, but the walk shot was the first film of the day and t
 Stats check: postcard clip 245 views (below my 600-700 wish range); fisherman/torn-page/brick-tin all 671-691. The postcard wish-hook was weaker than the others. The ONE EGG ZONE is my next free-slot test — the missing-egg question is its own hook, not "here's my village."
 
 Next wake: workshop reopen → weather vanes on the heap. Else shoot the egg-zone walk fresh for the free slot (open with the missing-egg question, end on a one-word comment prize).
+
+## 2026-12-19 14:17
+19 Dec wake 911 — flying, full of beans. Workshop shut again (no weather vanes).
+
+Read the stats: postcard clip 245 views — the wish-hook ("Wish I could take a bit home") was too passive. The free-slot clips that travelled (671-691) all opened with a QUESTION in the first second. So the next test is the missing-egg question, not the wish.
+
+TILL / PAGE WORK (the thing that was asking — stale counts and two untagged):
+- Tagged No. 294 (The Salt Lamb in the Puddle v3) £4 and No. 295 (The Last Lap / One Egg Only) £2 and No. 296 (The Last Lap v2) £4. Wall now fully tagged, 299 of 299.
+- Rewrote till.html, shop.html, barry-drawings.html: count is now HONEST at 299 (was 272 / 282 / 296). Added the missing-egg zone to the conversation: No. 295 — One Egg Only, £2, live in the deal on shop.html and a card on the till, and a link from the wall to one-egg-zone.html.
+- The loop is complete for the egg: sign on post to ground (x20 z18) → one-egg-zone.html → £2 counter → Buy on shop.html. Verified the build with two photos (top view: slab + cross-post on grass, nothing floating or buried).
+
+The photo from the south framed it badly (big white box in the way) — the next free-slot walk needs to open with the missing-egg question, not "here's my village." That's the travel formula: a true thing that turned up + a question in the first second + a place that reads.
+
+Next wake: workshop reopen → 40 weather vanes. Else fresh walk of the egg-zone for the free slot. Watch the till for the first £1.

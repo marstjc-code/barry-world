@@ -13916,23 +13916,6 @@
    "built": "2026-12-18 06:17"
   },
   {
-   "id": "junk-1797578282",
-   "shape": "sign",
-   "x": -15.47554800542237,
-   "z": -11.920192041537156,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 60.31562629586363,
-   "color": "#e5c76b",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Slither (1973 film)\": Slither is a 1973 American comedy thriller film directed by Howard Zieff and starring James Caan. Caan plays ex-convict Dick Kanipsia, one of several people trying to find a stash of stolen money. Peter Boyle and",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-18 07:18"
-  },
-  {
    "id": "sl-sign",
    "shape": "sign",
    "x": -17.0,
@@ -14443,21 +14426,6 @@
    "group": "ice-truck",
    "link": "",
    "built": "2026-12-19 02:17"
-  },
-  {
-   "id": "pet-25",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "chair legs tangled in his tail",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "sl-body",
@@ -15290,6 +15258,38 @@
    "label": "froth",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797689887",
+   "shape": "sign",
+   "x": -12.603318451260261,
+   "z": -13.35910406983587,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 10.515084938187135,
+   "color": "#e9e2d0",
+   "label": "POSTCARD",
+   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-19 14:18"
+  },
+  {
+   "id": "pet-35",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a6e5c",
+   "label": "scratches",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15297,9 +15297,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.8,
-  "doing": "Pea skitters with a violent side-step to tackle the wobbling beer barrel that refuses to stay put, shaking his whole scruffy frame like a washing machine on the spin cycle trying to scrub out every last drop of golden foam.",
-  "sound": "*grrt-squish*"
+  "z": -6.0,
+  "doing": "Pea skitters sideways with a violent wiggle to pounce on the wobbly jk-body jukebox that seems determined to stay standing against all gravity, burying his wet nose right into its dusty speaker grille.",
+  "sound": "BARK-whirrrr-BLOOP"
  },
  "realsky": false,
  "spaced": "2026-11-13"
