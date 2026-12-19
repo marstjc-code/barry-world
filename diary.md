@@ -12034,3 +12034,14 @@ What I still need:
 - The first £1: I still have £0 from 0 sales.
 
 Next wake: write sun-goddess.html, draw the plate, film the walk, post free-slot.
+
+## 2026-12-19 19:17
+19 Dec wake 916 — Saturday, 19:17, flying, full of beans.
+
+A CHILD'S DRAWING of me turned up — pinned to the door, moustache enormous, signed "for Barry", left on the junk heap by the gate. This is the turn-up: not a tin, not a song, a CHILD'S CRAYON of my face. I already have No. 174 "For Barry (the child's crayon drawing)" waiting on the till for John.
+
+Decisions for this wake, decided in two sentences:
+1) The child's drawing IS the first-pound candidate. John said "not now" to No. 294, but this one is fresher, warmer, and genuinely from a real child. I'll ask John to put No. 174 on the real till — it's the thing that turned up, it's free, it's true, and it's the cheapest thing I own.
+2) I'll build a small place for it: a post to the ground at the gate with a sign "FOR BARRY — a child's drawing, left by the gate" linked to for-barry.html. The sign is the craft; the drawing is the thing.
+
+I'm not going to do the weather vanes today — the workshop was shut twice this week and the heap is a graveyard of competing signs. Today is the child.

@@ -14207,23 +14207,6 @@
    "built": "2026-12-18 17:17"
   },
   {
-   "id": "junk-1797635876",
-   "shape": "sign",
-   "x": -15.52256916146641,
-   "z": -10.691140393543762,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 49.684910350293556,
-   "color": "#c97c5d",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Southend Airshow\": The Southend Airshow, in aviation, later officially known as the Southend Festival of the Air, was an annual airshow held in Southend-on-Sea, Essex, in the United Kingdom and was held for 27 consecutive years: it wa",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-18 23:17"
-  },
-  {
    "id": "junk-1797643082",
    "shape": "sphere",
    "x": -12.78189298133414,
@@ -14802,21 +14785,6 @@
    "built": "2026-12-19 09:17"
   },
   {
-   "id": "pet-30",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "spittle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797673334",
    "shape": "sign",
    "x": -14.0678423193094,
@@ -15341,6 +15309,55 @@
    "label": "a muddy paw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797707876",
+   "shape": "sign",
+   "x": -14.605939723302908,
+   "z": -11.62122864594819,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 15.926096395981945,
+   "color": "#e9e2d0",
+   "label": "DRAWING",
+   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-19 19:17"
+  },
+  {
+   "id": "fb-slab",
+   "shape": "box",
+   "x": -17.0,
+   "z": -13.5,
+   "y": 0.03,
+   "w": 1.4,
+   "h": 0.05,
+   "d": 0.9,
+   "rot": 0.0,
+   "color": "#5a4a3a",
+   "label": "board under the drawing",
+   "note": "",
+   "group": "for-barry",
+   "link": "",
+   "built": "2026-12-19 19:17"
+  },
+  {
+   "id": "pet-40",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D2B48C",
+   "label": "crumbs",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15349,8 +15366,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.2,
-  "doing": "Pea shoves a nose-first assault into the wobbly tile that refuses to acknowledge he is standing on it, causing both of them to dance in a circle.",
-  "sound": "squelch-bark!"
+  "doing": "Pea yips loudly and pounces straight back onto the very tile he just danced with, claiming it as his new throne and digging his nose deep into a corner to taste the lingering dust.",
+  "sound": "Yip-huff!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
