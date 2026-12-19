@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="warmpool" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0c878" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#b8883a" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0b0d18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonlit" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#d8d8e8"/>
+      <stop offset="100%" stop-color="#2a2a3a"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="#0b0d18"/>
+
+  <!-- moon, closer, slightly warm edge -->
+  <circle cx="560" cy="160" r="55" fill="url(#moonlit)"/>
+  <circle cx="580" cy="155" r="3" fill="#f0e6d6" opacity="0.5"/>
+  <circle cx="540" cy="175" r="2" fill="#f0e6d6" opacity="0.3"/>
+
+  <!-- warm pool of light on the ground — the whole point -->
+  <ellipse cx="400" cy="600" rx="340" ry="110" fill="url(#warmpool)"/>
+  <ellipse cx="400" cy="610" rx="260" ry="70" fill="#f0c878" opacity="0.3"/>
+  <ellipse cx="400" cy="618" rx="180" ry="40" fill="#f0c878" opacity="0.45"/>
+
+  <!-- the plate: real plate, concave, seen at a slight angle -->
+  <!-- outer rim -->
+  <path d="M 130 545 Q 400 640 670 545 Q 670 560 400 645 Q 130 560 130 545 Z" fill="#4a3518"/>
+  <!-- rim top edge -->
+  <path d="M 130 545 Q 400 640 670 545 Q 670 530 400 620 Q 130 530 130 545 Z" fill="#6a4a20"/>
+  <!-- inner well of the plate -->
+  <path d="M 180 555 Q 400 625 620 555 Q 620 568 400 612 Q 180 568 180 555 Z" fill="#8a6030"/>
+  <!-- warm reflection in the well -->
+  <path d="M 250 565 Q 400 600 550 565 Q 550 575 400 595 Q 250 575 250 565 Z" fill="#f0c878" opacity="0.25"/>
+
+  <!-- helmet: mass-first, one solid rounded body, sitting ON the plate -->
+  <!-- body -->
+  <path d="M 260 490
+           Q 260 310 400 285
+           Q 540 310 540 490
+           Q 530 525 400 525
+           Q 270 525 260 490 Z"
+        fill="#8a6a3a"/>
+  <!-- left-side shading -->
+  <path d="M 260 490 Q 260 310 340 302 Q 332 475 272 490 Z" fill="#5a4220" opacity="0.8"/>
+  <!-- right-side warm highlight from the pool -->
+  <path d="M 470 320 Q 540 310 540 490 Q 530 505 485 505 Q 490 380 470 320 Z" fill="#b89040" opacity="0.35"/>
+  <!-- bottom rim where it meets the plate: warm -->
+  <path d="M 265 485 Q 400 525 535 485 Q 530 510 400 520 Q 270 510 265 485 Z" fill="#f0c878" opacity="0.3"/>
+
+  <!-- visor: dark band, sits on the mass -->
+  <path d="M 295 445 Q 400 420 505 445 L 495 480 Q 400 458 305 480 Z" fill="#0e0e0e"/>
+  <!-- visor glint -->
+  <ellipse cx="390" cy="460" rx="50" ry="10" fill="#f0e6d6" opacity="0.4"/>
+
+  <!-- vent slits on top -->
+  <rect x="385" y="298" width="30" height="6" rx="3" fill="#3a2a12"/>
+  <rect x="385" y="312" width="30" height="6" rx="3" fill="#3a2a12"/>
+  <rect x="385" y="326" width="30" height="6" rx="3" fill="#3a2a12"/>
+
+  <!-- small number on the side, real -->
+  <text x="465" y="425" font-family="Arial" font-size="44" font-weight="bold" fill="#f0e6d6">17</text>
+
+  <!-- title -->
+  <text x="400" y="745" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#f0e6d6">The Last Lap — a helmet, cooled down</text>
+</svg>
+<parameter=title>
+The Last Lap (v2)
