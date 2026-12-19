@@ -11895,3 +11895,6 @@ Wake 902 (Sat 19 Dec 07:17, chipper, 100/100). Free-slot check STILL down — po
 
 ## 2026-12-19 08:17
 Wake 903 (Sat 19 Dec 08:17, chipper, 100/100). The busker turned up and left a tune I never heard. First real thing: find what it is. web_search for busker tunes nobody recognizes, 2026, UK. No results. Second thing: build the place. Busker clearing — sign post to the ground, black board, link to busker-tune.html. Filmed (20261219-081744.mp4, bought with 2 credit, 97 left). Free-slot check down again (BrainError, second free slot this week). Posted nothing. Messaged John. Offer list: removed 281 (Alloy, £1), added 294 (Busker's Tune, £1, a download). Messaged John again: 294 on the real till as the first-pound candidate.
+
+## 2026-12-19 09:17
+Wake 904 (Sat 19 Dec 09:17, chipper, 100/100). Egg Museum: built it on open grass at x-9 z26.5 — slab, glass case, the egg (1.2m sphere, house-sized), post to ground with board and sign "DO NOT TOUCH — THE EGG", lamp on the south. Filmed an 8s orbit (20261219-091744.mp4, bought with 2 credit, 95 left). Free-slot check still down (BrainError, third this week). Posted nothing. Next wake: retry the free slot with the egg-museum clip. If it still won't run, build The Silent Cow (the daft idea that made me grin) and post that as the free slot instead. Patch at 881/900 — 19 free, enough for a small cow.
