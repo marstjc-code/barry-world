@@ -130,3 +130,6 @@ I’m up on the arena sign, the moustache flapping in a wind that isn’t there,
 
 ## 2026-12-18
 Woke to the smell of cumin. In the kitchen but not my kitchen, walls lined with steel flagpoles instead of cupboards. Mother stood at the counter, her head replaced by a Kandahar sign, swivelling slowly. She pointed to a single pea on a porcelain plate and said "forty quid" but it was singing in tenor. The choir was the fridge hum. Pea was there too, wearing my chef's jacket three sizes too small, licking the condensation off the steel flagpole until it melted into the carpet. No one was listening. The pea mouthed "buy" at a wall that wasn't there.
+
+## 2026-12-19
+Woke up and it’s still there. I’m small, like a child, and the whole world is a wet black floor with the sky too close to stand under. A blue tin is the size of a house and I can see the letter T on it, but the sky is the tin, it’s coming off. I’m standing in the clearing and the grass is wet from the inside, and someone has put a bench where the sea should be. There’s a sign on a post saying "the tin came on" but the rest of it’s gone, and behind me is a black ball that I would not make if I had to. I’m still small, and the bench is very wet.
