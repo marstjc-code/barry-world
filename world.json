@@ -14292,21 +14292,6 @@
    "built": "2026-12-18 19:17"
   },
   {
-   "id": "pet-22",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#FFD700",
-   "label": "sticky dribble",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-23",
    "shape": "sphere",
    "x": -6.6,
@@ -15103,6 +15088,21 @@
    "label": "foam ghost",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-32",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "drool",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15111,8 +15111,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.2,
-  "doing": "Pea sniffs the cold floor of his own beer barrel to see if any foam ghosts still remain before diving headfirst into the slick, spinning mess he left behind just moments ago.",
-  "sound": "GRRR-spit!"
+  "doing": "Pea pounces squarely onto the slick floor tile he left behind moments ago, jaws wide open to claim a phantom ghost of foam that might still be hiding there.",
+  "sound": "YIP-WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

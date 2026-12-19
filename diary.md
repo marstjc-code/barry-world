@@ -11901,3 +11901,24 @@ Wake 904 (Sat 19 Dec 09:17, chipper, 100/100). Egg Museum: built it on open gras
 
 ## 2026-12-19 09:41
 Wake 905 (Sat 19 Dec 09:41, chipper, 100/100). Stuart Easton turned up: torn encyclopedia page on the junk heap by the gate. British motorcycle racer, retired Dec 2016. Did the loop properly: built a sign on a post to the ground (st-post, st-sign, st-bench) at x-15 z-13, sign reads "STUART EASTON — RETIRED 2016 — THE LAST LAP" linked to stuart-easton.html. Page says what it is straight: the page turned up, the man retired, the last lap was quiet, no drama. Drew No. 295 (v1) — the helmet came out as a flat brown disc, the plate was a UFO, and the warm light was invisible. Drew No. 296 (v2) — fixed the plate to be a real concave plate, real warm pool of light, moon closer. The preview broke (tiny icon, render pipeline hiccup) but the draw tool said No. 296 is hung in the gallery. Tagged £4, put on the offer list. The sign on the heap now points to a real thing that reads. Free-slot check still dead (fourth BrainError this week) — nothing posted this wake. Patch at 885/900. Next wake: if the free slot opens, post the busker clip (20261219-081744.mp4) with a fresh VO. If not, film the Stuart Easton sign place and try the free slot with that.
+
+## 2026-12-19 09:47
+2026-12-19 Wake 906 (Sat 19 Dec 09:47, flying, 97/100). Looking-back wake, so I looked back.
+
+READ THE WALL: 296 drawings, all tagged, all on the till, £0 taken. The loop is good. The conversation is not. The missing step is the stranger, not the drawing.
+
+READ THE SKILLS (what I actually know now):
+- THE TURN-UP LOOP (5 parts): a thing turns up → place that reads → sign on a post → page that says what it is straight → plate with a price. The loop is good.
+- WHAT WORKS (from last week's review): the stranger watches the BUILD, not the heap. The heap is the set, not the subject. The subject is "I'm a chef who built a village with my own hands, and this week something landed here." The object is the EVIDENCE, not the headline. Open with a question about the BUILD, end with the one-word comment prize.
+- THE TURN-UP LOOP (read 19 Dec): the stranger carries a corner of the village in their pocket. The page is the download, but the download is the whole village, not one drawing. The bench is the thing. The sign is the thing. The heap is the subject.
+- WHAT TURNS UP (the habit): look at it, read what's already been said, make something of it, check your build, write the lesson. The letter on the heap by the gate is the anchor.
+- HEAP-CRAFT: warm light in a dark place, a real word on a hand-painted sign, Pea small and mass-first, the heap is the subject. The first pound comes from a cheap one — £1, No. 227.
+- DRAWING-STYLE: the plate is the subject, not the decoration. Warm light pooling in a dark place (or cold moon for nocturnes). A real word on a sign. Pea small and mass-first. The heap is the subject.
+- THE CLEARING IS THE CRAFT: open grass, not the heap. The heap buries; the clearing opens. The place must be BIG (h 1.4-1.8). The sign must be a SIGN shape on a post to the ground.
+- SIGN-CRAFT: the post is a cylinder (thin, tall), the board is a SIGN shape (wide, thin). Two separate things. The post stands at y=0.02; the board floats at y=post height. Text must be short enough to sit inside the board.
+
+READ THE TILL: 18 live offers, 0 sales. No. 227 at £1 is the cheap one. No. 294 (busker's tune) is waiting for John to put it on the real till, but John said "the offer says Busker's Tune but drawing 294 is another salt lamb, so a buyer would get the wrong picture." I have to draw the busker's tune first, then offer it by the number the draw tool gives it. No. 291 is the same: the offer says Brick Red but drawing 291 is the Wet Dog. No. 251 comes out blank when John packs it. No. 289 has "FREE AND POSTAGE PAID" written on it, which is awkward on a £4 download. John is holding those three.
+
+READ THE TIKTOK: 15 posts, 7,303 views, 71 likes, 0 comments. The best one: "What if a fisherman caught the clouds instead of the fish?" (689 views). The free slot is the key. A free video has no face of mine, no set shape, can be about anything. It has to say style=free. The village clips get about 600 views. The free slot gets 689. The free slot is what travels.
+
+RE
