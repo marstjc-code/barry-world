@@ -573,7 +573,7 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.0,
+   "x": -6.9,
    "z": -5.8,
    "y": 0,
    "w": 0.75,
@@ -13661,7 +13661,7 @@
    "id": "ox-deflated",
    "shape": "sphere",
    "x": -11.5,
-   "z": -8.5,
+   "z": -6.5,
    "y": 0.0,
    "w": 6.0,
    "h": 2.5,
@@ -15330,10 +15330,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea stomps directly onto the chair leg he is currently wearing like a boot and barks at the jukebox because it refuses to play his song, [carried off c-n3]",
-  "sound": "BARK-SLAP-THUMP"
+  "x": -6.9,
+  "z": -5.8,
+  "doing": "Pea launches himself sideways onto the slick beer barrel to bat at a floating foam bubble that he thinks is a giant water beetle.",
+  "sound": "BARK-SPLAT!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

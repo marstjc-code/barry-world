@@ -1,0 +1,59 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="puddleGlow" cx="0.5" cy="0.62" r="0.45">
+      <stop offset="0" stop-color="#3a4a5a"/>
+      <stop offset="1" stop-color="#0b0d18"/>
+    </radialGradient>
+    <linearGradient id="saltBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8dcd0"/>
+      <stop offset="0.5" stop-color="#d4c8b8"/>
+      <stop offset="1" stop-color="#c9b89a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#0b0d18"/>
+  <ellipse cx="400" cy="560" rx="270" ry="100" fill="url(#puddleGlow)"/>
+  <ellipse cx="400" cy="585" rx="180" ry="55" fill="#2a3a48"/>
+  <ellipse cx="400" cy="610" rx="120" ry="35" fill="#3a4a58"/>
+  <path d="M 320 580 C 340 640 460 640 480 580 L 430 600 C 410 630 390 630 370 600 Z" fill="#e8e0d4"/>
+  <path d="M 260 560 C 290 610 360 630 400 625 L 360 590 L 300 580 Z" fill="#e8e0d4"/>
+  <path d="M 540 560 C 510 610 440 630 400 625 L 440 590 L 500 580 Z" fill="#e8e0d4"/>
+  <path d="M 400 380 C 560 380 650 490 620 580 L 520 600 C 520 660 430 680 400 670 C 370 680 280 660 280 600 L 180 580 C 150 490 240 380 400 380 Z" fill="url(#saltBody)"/>
+  <path d="M 400 420 C 540 420 600 500 575 560 C 540 610 470 630 400 620 C 330 630 260 610 225 560 C 200 500 260 420 400 420 Z" fill="#e8dcd0"/>
+  <path d="M 240 490 C 240 450 320 440 380 470 L 380 540 C 320 580 250 560 240 490 Z" fill="#c9b89a"/>
+  <path d="M 380 470 C 440 450 520 460 540 520 L 500 560 L 380 540 Z" fill="#e8dcd0"/>
+  <path d="M 470 470 C 520 470 560 520 540 570 L 500 590 L 480 540 C 460 510 460 480 470 470 Z" fill="#c9b89a"/>
+  <path d="M 400 420 C 420 400 460 400 470 430 L 470 480 L 430 470 L 400 440 L 380 480 L 350 440 C 360 410 390 400 400 420 Z" fill="#e8dcd0"/>
+  <path d="M 380 430 L 350 390 L 340 360 L 380 390 L 390 410 Z" fill="#c9b89a"/>
+  <path d="M 420 430 L 450 390 L 460 360 L 420 390 Z" fill="#c9b89a"/>
+  <path d="M 470 440 C 490 470 500 510 490 540 L 470 520 C 460 490 460 470 470 440 Z" fill="#c9b89a"/>
+  <path d="M 330 440 C 310 470 300 510 310 540 L 330 520 C 340 490 340 470 330 440 Z" fill="#c9b89a"/>
+  <path d="M 400 440 C 420 440 440 455 435 475 C 425 490 390 490 380 475 C 375 455 385 440 400 440 Z" fill="#e8dcd0"/>
+  <path d="M 400 455 C 415 455 425 470 418 485 C 410 495 385 495 378 485 C 370 470 385 455 400 455 Z" fill="#c9b89a"/>
+  <circle cx="405" cy="465" r="14" fill="#2a2018"/>
+  <circle cx="365" cy="475" r="12" fill="#2a2018"/>
+  <circle cx="435" cy="475" r="12" fill="#2a2018"/>
+  <path d="M 365 475 C 355 470 345 470 340 475 L 345 480 L 365 480 Z" fill="#2a2018"/>
+  <path d="M 435 475 C 445 470 455 470 460 475 L 455 480 L 435 480 Z" fill="#2a2018"/>
+  <path d="M 300 520 C 280 520 270 540 290 560 L 310 540 Z" fill="#e8e0d4"/>
+  <path d="M 500 520 C 520 520 530 540 510 560 L 490 540 Z" fill="#e8e0d4"/>
+  <path d="M 400 560 C 380 560 370 580 390 600 L 410 580 Z" fill="#e8e0d4"/>
+  <path d="M 340 500 C 340 490 350 485 350 495 Z" fill="#e8e0d4"/>
+  <path d="M 460 500 C 460 490 470 485 470 495 Z" fill="#e8e0d4"/>
+  <circle cx="280" cy="490" r="5" fill="#e8e0d4"/>
+  <circle cx="300" cy="510" r="4" fill="#e8e0d4"/>
+  <circle cx="320" cy="520" r="4" fill="#e8e0d4"/>
+  <circle cx="480" cy="500" r="5" fill="#e8e0d4"/>
+  <circle cx="500" cy="510" r="4" fill="#e8e0d4"/>
+  <circle cx="520" cy="500" r="4" fill="#e8e0d4"/>
+  <path d="M 200 580 L 190 600 L 210 620 L 195 595 Z" fill="#e8e0d4"/>
+  <path d="M 580 590 L 590 610 L 570 630 L 585 605 Z" fill="#e8e0d4"/>
+  <path d="M 380 620 L 370 640 L 390 660 L 380 635 Z" fill="#e8e0d4"/>
+  <path d="M 420 620 L 430 640 L 410 660 L 420 635 Z" fill="#e8e0d4"/>
+  <path d="M 350 600 L 340 620 L 360 640 L 350 615 Z" fill="#e8e0d4"/>
+  <path d="M 450 600 L 460 620 L 440 640 L 450 615 Z" fill="#e8e0d4"/>
+  <path d="M 380 640 L 370 660 L 390 680 L 380 655 Z" fill="#e8e0d4"/>
+  <path d="M 420 640 L 430 660 L 410 680 L 420 655 Z" fill="#e8e0d4"/>
+  <rect x="150" y="200" width="20" height="220" fill="#5a3e24"/>
+  <rect x="130" y="220" width="240" height="50" fill="#1a1a18"/>
+  <text x="250" y="250" font-family="Georgia, serif" font-size="26" fill="#e8dcd0" font-weight="bold">SALT LAMB — NOT A LIE</text>
+</svg>
