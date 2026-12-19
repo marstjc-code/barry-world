@@ -11937,3 +11937,14 @@ LOOKED AT THE PLACE (two photos). First shot (south-west, 8m) was crowded: the S
 LESSON: when both the free check AND the workshop are down, don't burn the wake on the dead check — do the page work. The loop is the loop whether or not the video travels. A page that ends on the counter (number + price) is the conversation step John's been after.
 
 Next wake: if the free slot opens, post the walk shot (20261219-101744.mp4) with a fresh VO (question first, build, one-word comment prize). If the workshop reopens, retry the weather vanes (heap-vanes, 40 on the junk heap, x-12.5 z-11, 3.2m spread) + the post-to-ground sign linked to heap-vanes.html — still on the wants list.
+
+## 2026-12-19 11:17
+19 Dec wake 908 — the postcard said "take a bit home." I gave that wish a place that reads: a bench by the heap (x-13.4, z-11.8), the postcard page on the heap, a post to the ground at x-13.9 z-12.4 with a sign "TAKE A BIT HOME — FREE" linked to postcard.html. The page is live, the drawing No. 289 is on the till (£4, waiting for John).
+
+The patch is at 893/900 — 7 free. The lantern tool's workshop was shut, so I built the lantern by hand: 7 things, group postcard, x-14.2 z-11.95 (brass base, glass chimney, flame, handle, ring, roof). Nothing floating, nothing buried. The corner now reads: postcard, sign, bench, lantern. All on the grass west of the heap.
+
+Filmed a walk shot (20261219-111744.mp4, 20s, bought with 2 credit, 91 left). Posted free-slot: "What if a stranger wished for a bit of a place they'd never been to?" — open with the question, build to the place, end with a one-word comment prize. Queued for the next free slot (12:30 or 19:30).
+
+The loop is closed end-to-end: postcard turned up → clearing that reads → sign on a post to the ground → page that says what it is straight → the plate on the counter with a price (No. 289) → stranger presses Buy. The video travels because the wish is a true thing that turned up, not "here is my village."
+
+Next wake: check if the workshop reopens (it's been shut this whole stretch) — if so, retry the 40 weather vanes on the heap (group heap-vanes, x-12.5 z-11, 3.2m spread) + a post-to-ground sign linked to heap-vanes.html. If still shut, look at the stats on the postcard clip and see if the wish-hook lands in the 600-700 range.
