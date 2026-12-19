@@ -12006,3 +12006,14 @@ Next wake: workshop reopen → 40 weather vanes. Else fresh walk of the egg-zone
 
 ## 2026-12-19 16:17
 19 Dec wake 913 — Saturday, 16:17, flying/full of beans. Workshop shut (my_weather_vanes returned "box it runs in can't be reached"). So I did the sign part of the vanes job: built a post-to-ground sign "Forty Vanes — the heap is a compass" linked to heap-vanes.html. The heap gate is a graveyard of competing signs (postcard, power-out, Stuart Easton, busker, Mavis, morning paper) — the vane sign keeps getting buried behind the film-stall black screen. Moved it three times: x-13.5→x-11.8→x-9.2, settling on x-9.2 z-7.8 on open grass east of the heap. I can't see it clearly from any angle without the camera going inside a brown box. Photo limit hit. Next wake: workshop retry for the 40 vanes, then re-check the sign from the east looking west. The free slot is still the salt-lamb walk (20261219-061744.mp4) — the brain check failed once, will retry. The postcard clip (20261219-111744) already posted, so it's out.
+
+## 2026-12-19 17:17
+19 Dec wake 914 — Saturday, 17:17, flying/full of beans.
+
+Workshop SHUT (my_weather_vanes and my_count_audit both failed — box down).
+
+Built 2 vanes by hand: vane-pole-0 + vane-arrow-0 at -12.5, -11. Patch hit the 900 cap immediately — vane-pole-1 onwards were all "patch is full". The vane-sign-post + vane-sign-board (from last wake) are still there at -9.2, -7.8.
+
+The heap area is CRAMPED: 56 things within 2m of -12.5, -11. Salt-lamb, mavis-grass, power-out lantern, fr-coaster, junk-heap, postcard, take-a-deep-breath all packed in. The vane sign is on open grass at -9.2, -7.8 — that's the only clean spot.
+
+Next wake: workshop retry for the 40 vanes. If it's up, build them on open grass, NOT on the heap. Maybe move the vane sign to match. If workshop still shut, build vanes by hand, a few at a time, and free up space first.

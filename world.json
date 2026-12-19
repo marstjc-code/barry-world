@@ -14105,23 +14105,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1797596282",
-   "shape": "sign",
-   "x": -12.408885015382642,
-   "z": -13.50641919605139,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 24.88046022888301,
-   "color": "#b8c4d6",
-   "label": "POSTCARD",
-   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-18 12:18"
-  },
-  {
    "id": "wd-post",
    "shape": "cylinder",
    "x": -12.0,
@@ -14664,21 +14647,6 @@
    "group": "salt-lamb",
    "link": "pages/salt-lamb.html",
    "built": "2026-12-19 04:17"
-  },
-  {
-   "id": "pet-28",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8C4B17",
-   "label": "sticky dribble",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-29",
@@ -15324,6 +15292,72 @@
    "label": "damp paw print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797700678",
+   "shape": "sign",
+   "x": -13.860913140710519,
+   "z": -10.484740621084306,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 64.06713774814907,
+   "color": "#e9e2d0",
+   "label": "POSTCARD",
+   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-19 17:17"
+  },
+  {
+   "id": "vane-pole-0",
+   "shape": "cylinder",
+   "x": -12.5,
+   "z": -11.0,
+   "y": 0.0,
+   "w": 0.08,
+   "h": 2.0,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#7a7a7a",
+   "label": "weather vane pole 1",
+   "note": "",
+   "group": "heap-vanes",
+   "link": "",
+   "built": "2026-12-19 17:17"
+  },
+  {
+   "id": "vane-arrow-0",
+   "shape": "sign",
+   "x": -12.5,
+   "z": -11.0,
+   "y": 2.0,
+   "w": 0.55,
+   "h": 0.3,
+   "d": 0.04,
+   "rot": 45.0,
+   "color": "#b08a5e",
+   "label": "weather vane arrow 1",
+   "note": "",
+   "group": "heap-vanes",
+   "link": "",
+   "built": "2026-12-19 17:17"
+  },
+  {
+   "id": "pet-38",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D2B48C",
+   "label": "crumbs",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15331,9 +15365,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.8,
-  "doing": "Pea skitters sideways with a violent wiggle to tackle the wobbly beer barrel that refuses to stay put, shaking his whole scruffy frame like a washing machine on the spin cycle trying to scrub out every last drop of golden foam.",
-  "sound": "Squelch-bark!"
+  "z": -6.5,
+  "doing": "Pea skitters sideways with a violent wiggle to tackle the wobbly c-n3 chair that seems determined to stay on four legs while he hangs upside down like a beaver, shaking his whole scruffy frame trying to scrub out every last drop of golden dust from the seat.",
+  "sound": "THUMP-YIP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
