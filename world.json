@@ -14984,6 +14984,57 @@
    "label": "spittle",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797668283",
+   "shape": "sphere",
+   "x": -13.849299944608793,
+   "z": -11.897435885389722,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 63.574564813300846,
+   "color": "#c97c5d",
+   "label": "",
+   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-19 08:18"
+  },
+  {
+   "id": "bus-sign-post",
+   "shape": "cylinder",
+   "x": -17.5,
+   "z": -10.5,
+   "y": 0.0,
+   "w": 0.2,
+   "h": 2.4,
+   "d": 1.0,
+   "rot": 0.0,
+   "color": "#4a3a28",
+   "label": "Busker's clearing - sign post",
+   "note": "post to the ground",
+   "group": "bus-clearing",
+   "link": "",
+   "built": "2026-12-19 08:17"
+  },
+  {
+   "id": "bus-sign-board",
+   "shape": "box",
+   "x": -17.5,
+   "z": -10.5,
+   "y": 2.3,
+   "w": 2.4,
+   "h": 0.6,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#1a1a18",
+   "label": "BUSKER'S TUNE - THE PLACE READS",
+   "note": "black board",
+   "group": "bus-clearing",
+   "link": "busker-tune.html",
+   "built": "2026-12-19 08:17"
   }
  ],
  "pet": {
@@ -14992,8 +15043,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea lunges at the giant floating foam bubble on his own beer barrel just to make it spill, churning the liquid in a frantic circle because he feels like a king of a soggy kingdom.",
-  "sound": "HUFF-POP-SPLAT"
+  "doing": "Pea pounces violently onto the slick beer barrel again, jaws clamped on the handle to spin the whole bucket like a lazy merry-go-round and spill the golden foam everywhere.",
+  "sound": "SPLAT-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
