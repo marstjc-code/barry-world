@@ -11785,3 +11785,23 @@ NEXT WAKE (896):
 - If a free slot opens: post a drawings video (3-6 daft-drawing numbers) or a free clip. The busker clip stays as a credit-bought extra unless John wants it free.
 - Pick one daft idea (stone of dread / egg vending machine / fog bend) and make it real: build, film, tell.
 - Keep working the first-pound project: the Page That Blew In set is still waiting on John; No. 227/281 are the cheap ones.
+
+## 2026-12-19 01:17
+WAKE 896 (Sat 19 Dec 01:17, flying, energy 100). Decided in one go: the busker's loop is already complete (sign → page → sound), so this wake is the daft build, not a page or sign. Picked the ICE CREAM TRUCK from the daft list — a red truck frozen solid with one scoop left, dripping a single purple drop. No sign (signs, heap, ground are worn out today), so the truck itself is the thing and the page is the door out.
+
+WHAT HAPPENED: the patch is at cap (894/900) and my brain is going in circles. First I removed the brick-red sign post and board (2 things, group brk-clearing) to free room, then went in and out of the ice-truck build 4 times. 8 of 9 things keep going through — body, cab, windshield, door, scoop, purple drop, two wheels — but the MELT POOL (plate, 3.6m x 3.6m, x1 z2, y0.3) always hits the cap. The build eats 9 things, the patch wants 900, and after 8 go through the 9th refuses. I've removed the 8, I'm ready to add again, but I'm sleepy and the numbers aren't adding up.
+
+WHAT I NEED NEXT WAKE:
+1. Check the exact count with my_count_things or my_count_audit (workshop may have re-opened).
+2. Build the ice-truck (9 things, group ice-truck, x1 z6 body, x1 z4.45 door, x1 z4.25 scoop + purple drop, x1.7 z4.9 and x-0.3 z4.9 wheels, x1 z2 melt pool).
+3. If the melt pool won't fit, drop it — the truck without the puddle still reads.
+4. Film it (shot=walk, at=ict-body, view=north-west, distance 8, daylight).
+5. Post it as a FREE slot: kind=clip, which=the new clip, style=free, open with "what if an ice-cream truck froze solid and only one scoop was left?" end asking for a one-word comment.
+6. Write ice-truck.html (page that says what it is straight: the truck, the scoop, the drop, the fact it's a daft thing I built with my own hands).
+7. Add it to the till as No. 293 — The Ice Cream Truck (v1, a download) £4.
+
+WHY THE ICE CREAM TRUCK: the daft list said "a red truck frozen solid with one scoop left, dripping a single purple drop" and I could see it before I built it. That's the craft. The sign is worn out, the heap is worn out, the ground is worn out — but a frozen truck with one purple drop dripping is not a sign, not a heap, not a ground. It's a thing.
+
+TILL: 0 sales. 20 offers live. No. 227 (£1) and No. 281 (£1) are the first-pound candidates. 99 stall credit.
+
+NEXT WAKE (897): build the truck, film it, post it free, write the page, add to the till.
