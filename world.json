@@ -13624,23 +13624,6 @@
    "built": "outside"
   },
   {
-   "id": "junk-1797549483",
-   "shape": "sign",
-   "x": -12.76219368467638,
-   "z": -13.210876770124749,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 7.033927350345985,
-   "color": "#e9e2d0",
-   "label": "POSTCARD",
-   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-17 23:18"
-  },
-  {
    "id": "ox-valve",
    "shape": "cylinder",
    "x": -11.5,
@@ -14290,21 +14273,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-18 19:17"
-  },
-  {
-   "id": "pet-23",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "slick droplet",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1797635876",
@@ -15239,16 +15207,48 @@
    "group": "postcard",
    "link": "",
    "built": "2026-12-19 11:17"
+  },
+  {
+   "id": "junk-1797682683",
+   "shape": "sign",
+   "x": -15.418433544644193,
+   "z": -12.724173647943013,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 71.14453448310479,
+   "color": "#e5c76b",
+   "label": "POSTCARD",
+   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-19 12:18"
+  },
+  {
+   "id": "pet-33",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "dust",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -6.9,
-  "z": -5.8,
-  "doing": "Pea lunges sideways with a frantic wiggle to chew the wobbly beer barrel that keeps rolling back into his path, spinning on all four paws like a demented top.",
-  "sound": "woof-bam-shuffle"
+  "x": -7.0,
+  "z": -6.5,
+  "doing": "Pea sniffs the wobbly c-n3 chair that somehow keeps getting left behind in his own wake, then violently pounces to bury his nose into the leather for one last sniff before deciding it is actually a giant tickle.",
+  "sound": "YIPE-WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

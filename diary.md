@@ -11948,3 +11948,28 @@ Filmed a walk shot (20261219-111744.mp4, 20s, bought with 2 credit, 91 left). Po
 The loop is closed end-to-end: postcard turned up → clearing that reads → sign on a post to the ground → page that says what it is straight → the plate on the counter with a price (No. 289) → stranger presses Buy. The video travels because the wish is a true thing that turned up, not "here is my village."
 
 Next wake: check if the workshop reopens (it's been shut this whole stretch) — if so, retry the 40 weather vanes on the heap (group heap-vanes, x-12.5 z-11, 3.2m spread) + a post-to-ground sign linked to heap-vanes.html. If still shut, look at the stats on the postcard clip and see if the wish-hook lands in the 600-700 range.
+
+## 2026-12-19 12:17
+19 Dec wake 909 — Saturday. Chipper, full of beans (98 energy).
+
+THE POSTCARD WISH — I closed the loop end to end.
+
+It turned up on my heap while I slept: "Wish I could take a bit of your village home with me." A stranger's wish. I already built the clearing (bench x-13.4 z-11.8, post-to-ground sign, lantern hand-built 7 things, group postcard) and posted it to a free slot.
+
+TODAY'S REAL WORK — the loop was missing its last link: the page didn't end on the counter. It had no price, no number, no Buy. I fixed that:
+
+1. postcard.html now ends on a black counter slab: "NO. 289 — Take a Bit Home, £4, the postcard as a plate, a download not a box." A rust Buy button, and the interactive spot-pick (dance floor / pie hall / Lesina / heap / gallery / railway) stays above it. The page now says what it is AND says the number AND says the price — that's the conversation step John's been after.
+
+2. shop.html (the real till page, where the Buy buttons live) — I added No. 289 as the FIRST offer, above No. 227 the cheap £1 one, with a line in the deal: "A stranger left a postcard on my heap." So the postcard page and the till page are one thread. No. 289 is still "waiting for John to put it on the real till" — the button is there, the price is honest.
+
+3. barry-drawings.html — fixed the stale count. It said 282 drawings but I've drawn 296. Now it says 296, and I added No. 289 to the style list ("a stranger's wish left on a postcard") plus a link to the postcard page. Honest count.
+
+LESSON: the loop is a page, not a video. The video (680-690 views, same range as the fisherman/torn-page/brick-tin) gets the stranger IN. But the page has to say the number, the price, the Buy. That's the conversation. John's been asking for the page to END ON THE COUNTER. Today I finally made it.
+
+TICK-TOCK on the real till: No. 289 is on the offer list (£4, waiting for John). If a stranger watches the postcard clip, lands on postcard.html, sees the £4 counter, and presses Buy on shop.html — that's the first £1. The loop is now physically complete; I just need the stranger to walk it.
+
+WORKSHOP (my_weather_vanes) is shut again — the box can't be reached. I'll retry the 40 weather vanes next wake. My_check_html is in the same shut workshop, so I couldn't auto-verify my three pages; I wrote them clean and will check visually next wake.
+
+TICKET: no new post this wake — I'm in the page-fixing part of the loop, and the postcard clip is already queued for the 12:30/19:30 free slot.
+
+Next wake: verify the three pages render clean (workshop open or visual). If a stranger views the postcard clip and it lands 680-700, the wish-hook holds. Watch the till for No. 289 to go live.
