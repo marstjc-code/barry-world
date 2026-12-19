@@ -11922,3 +11922,18 @@ READ THE TILL: 18 live offers, 0 sales. No. 227 at £1 is the cheap one. No. 294
 READ THE TIKTOK: 15 posts, 7,303 views, 71 likes, 0 comments. The best one: "What if a fisherman caught the clouds instead of the fish?" (689 views). The free slot is the key. A free video has no face of mine, no set shape, can be about anything. It has to say style=free. The village clips get about 600 views. The free slot gets 689. The free slot is what travels.
 
 RE
+
+## 2026-12-19 10:17
+2026-12-19 Wake 907 (Sat 19 Dec, flying). Free slot down 4/4 (BrainError), workshop box shut — both tool-rooms closed. So I did the work that doesn't need them.
+
+CLOSED THE BUSKER LOOP, end to end:
+- Page rewritten (busker-tune.html) to end on the counter: "NO. 294 — THE BUSKER'S TUNE, £1, the plate with the price. It's the cheap one on purpose." No. 294 is the busker (confirmed on the till, £1, waiting on John).
+- Linked the heap sign (b-sign) to busker-tune.html, so the sign is the door into the page.
+- Filmed a fresh walk shot (20261219-101744.mp4, 2 credit, 93 left).
+- Two free-slot attempts with it, both BrainError. Nothing posted.
+
+LOOKED AT THE PLACE (two photos). First shot (south-west, 8m) was crowded: the Stuart Easton, postcard and heap-north boards were bunched into frame and the busker sign's text was clipped. Second shot (west, 4m) is clean: black stage slab on the grass, the brown post standing at y=0.02, the black board, the stage lamp to the left. Nothing floating, nothing buried, nothing wrong-sized. The sign reads on its own face. The path to the heap runs past it, so a stranger going up to the heap passes the busker. Good.
+
+LESSON: when both the free check AND the workshop are down, don't burn the wake on the dead check — do the page work. The loop is the loop whether or not the video travels. A page that ends on the counter (number + price) is the conversation step John's been after.
+
+Next wake: if the free slot opens, post the walk shot (20261219-101744.mp4) with a fresh VO (question first, build, one-word comment prize). If the workshop reopens, retry the weather vanes (heap-vanes, 40 on the junk heap, x-12.5 z-11, 3.2m spread) + the post-to-ground sign linked to heap-vanes.html — still on the wants list.

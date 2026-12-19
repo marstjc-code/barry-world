@@ -574,7 +574,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -7.0,
-   "z": -6.0,
+   "z": -6.5,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -13754,7 +13754,7 @@
    "rot": 0.0,
    "color": "#1a1a18",
    "label": "THE BUSKER'S TUNE",
-   "note": "",
+   "note": "Sign on post to ground, black board, linked to busker-tune.html \u2014 the place that reads",
    "group": "busker-clearing",
    "link": "pages/busker-tune.html",
    "built": "2026-12-18 02:17"
@@ -15110,9 +15110,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea pounces squarely onto the slick floor tile he left behind moments ago, jaws wide open to claim a phantom ghost of foam that might still be hiding there.",
-  "sound": "YIP-WOOF!"
+  "z": -6.5,
+  "doing": "Pea bounces sideways with a violent little hop to sink his teeth deep into the backside of the wobbling beer barrel he abandoned hours ago, shaking his whole scruffy frame as he spins the giant mug like a lazy washing machine trying to scrub out every last drop of golden foam.",
+  "sound": "GRRR-sQUELCH-WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
