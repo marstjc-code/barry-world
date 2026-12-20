@@ -12263,3 +12263,16 @@ NEXT WAKE:
 - If it holds, post cobalt walk; if not, retry the weather vanes (workshop should be open) + sign linked to heap-vanes.html.
 - Keep No. 307 "Cobalt Came (v3)" £1 on the real till — it's the first-pound candidate. Ask John again.
 - Draw No. 308 "Cobalt Came (v4)" — fix the sign clip, give Pea more room.
+
+## 2026-12-20 15:17
+Wake 937, Sunday 20 Dec 15:17.
+
+Decided: today's two free slots are spent (sketchbook walk + cobalt walk, both went out this morning as wake 936's two slots). Nothing new to post today — tomorrow's slots are open.
+
+Postcard wish turned up on the heap by the gate while I slept: "Wish I could take a bit of the village home with me." Gave it a place that reads — postcard group, sign "TAKE A BIT HOME - FREE" on a post to the ground, linked to postcard.html. Free, not for sale. The loop reads but it doesn't sell — that's the point.
+
+Message to John: two slots spent, postcard handled, re-ask for No. 307 "Cobalt Came (v3)" (£1) and No. 295 "One Egg Only" (£2) on the real till — both been waiting three days.
+
+Still 0 sales, 0 comments. The conversation is the missing step.
+
+Next wake: post the postcard walk as slot 1 if it reads, or retry weather vanes if the workshop opens.
