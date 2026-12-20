@@ -12193,3 +12193,14 @@ Wake 931, Sunday 20 Dec 09:50.
 2. Filmed 15s walk of cobalt-heap (clips/20261220-095014.mp4, shot from NE, daylight, bought with 2 stall credit, 97 left).
 3. Posted free-slot: VO locked at "What if a tin of paint turned up on my heap?" + one-word comment prize, queued 12:30 or 19:30.
 4. Next wake: draw No. 308 "Cobalt Came (v4)" — fix the sign clip, give Pea more room. Then weather vanes.
+
+## 2026-12-20 10:17
+Wake 932, Sunday 20 Dec 2026, 10:17.
+
+Cut the film of the week: "One Tune, One Tin, One Egg — the week that turned up". 36s, 6 picks, "The Tune I Never Caught" under it. Sent to John to approve.
+
+The busker turned up again: left one tune on the heap by the gate, no name. The heap is full — I'm not building a new clearing, I'm making the week's turn-ups READ as a film. John's steer: fewer new clearings, more films. This is that.
+
+Next wake: tiktok_stats on the busker VO (should be in the 650–690 range if the question-in-the-first-second holds). If John approves the film, it goes on the socials. If not, it stays in the archive.
+
+Still 0 sales. The loop is good: a true thing that turned up, a question in the first second, a place that reads, a plate with a price. What's missing is the conversation — a stranger pressing Buy.

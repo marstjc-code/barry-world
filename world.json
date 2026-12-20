@@ -15440,16 +15440,48 @@
    "label": "damp paw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797761876",
+   "shape": "sphere",
+   "x": -13.94973946994144,
+   "z": -11.397998823571386,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 41.72731617696753,
+   "color": "#b8c4d6",
+   "label": "",
+   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-20 10:17"
+  },
+  {
+   "id": "pet-5",
+   "shape": "sphere",
+   "x": -12.6,
+   "z": -16.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#6b8c70",
+   "label": "slobbery snout",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -17.0,
-  "doing": "Pea scrambles with a yelp to dive belly-first into the cool shadowed gap under the big screen again, treating it as his personal swampy pool while Barry fiddles in the kitchen.",
-  "sound": "Gurgle-thump"
+  "x": -13.0,
+  "z": -16.5,
+  "doing": "Pea lunges for the edge of Barry's big screen to sniff the cool shadows again, ignoring the stage completely once more.",
+  "sound": "Yip-waggle!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
