@@ -15399,10 +15399,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.2,
-  "z": -17.0,
-  "doing": "Pea scrambles with a yelp to dive belly-first into the cool shadowed gap under the big screen again, treating it as his personal swampy pool while Barry fiddles in the kitchen.",
-  "sound": "Gulp-thump-yelp"
+  "x": -16.8,
+  "z": -12.4,
+  "doing": "Pea sniffs the air suspiciously and darts over to nudge Barry's legs under his own chin for a big scratch while he ignores the stage entirely.",
+  "sound": "Wooof-shuffle!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
