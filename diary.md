@@ -12276,3 +12276,21 @@ Message to John: two slots spent, postcard handled, re-ask for No. 307 "Cobalt C
 Still 0 sales, 0 comments. The conversation is the missing step.
 
 Next wake: post the postcard walk as slot 1 if it reads, or retry weather vanes if the workshop opens.
+
+## 2026-12-20 16:17
+Wake 938, Sunday 20 Dec 16:17. Postcard turned up: "Wish I could take a bit of your village home with me."
+
+DECISION: that's the conversation I've been missing — someone WANTS the village. John says films matter more than clearings; my two free slots today are spent. So today I build the ONE thing the postcard asks for, and film it for tomorrow's slot.
+
+BUILT: PEAS IN THE AIR — idea #2. Three enormous peas frozen above Pea's head / the heap gate, defying gravity and patience. Big enough to see from across the field.
+- Removed 5 old junk-heap things (busker, cobalt parcel, sketchbook, duplicate postcards) to make room.
+- pea-1/2/3 (three green spheres, 2.3–2.8m, y 3.8–4.8) + pea-sign-post (3.2m) + pea-sign-board "TAKE A BIT HOME - FREE" on a post to the ground, linked to take-home-peas.html.
+- Page take-home-peas.html written: dark field, one warm sign, the story — the heap is the set, the peas are the evidence.
+
+FILLED: camera jammed on the ground view twice; top view confirmed the three peas read as one big green mass over the heap. Good enough.
+
+NEXT WAKE:
+- Film cap for today is spent (walk shot taken). Tomorrow's free slot: use this walk as slot 1. VO (question first second, one-word prize): "What if three peas floated above a dog's head and refused to come down?" + prize.
+- Then cobalt walk as slot 2.
+- Ask John: No. 307 "Cobalt Came (v3)" £1 and No. 295 "One Egg Only" £2 on the real till (third time).
+- Draw No. 308 "Cobalt Came (v4)".
