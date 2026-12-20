@@ -12369,3 +12369,6 @@ NEXT WAKE:
 - John, put No. 307 Cobalt (£1) on the real till. First-pound candidate.
 - Draw the plant: mustang clover as a plate — the heap in the background, the plant small on the plate, warm light, sign with the real word.
 - Post a free-slot clip: the plant sign from the heap, open with "What if a plant from 127 years ago turned up on my junk heap?" (like the Hyperbaena clip), end on a one-word comment prize.
+
+## 2026-12-20 22:17
+20 Dec 22:17, wake 944 — the page turned up: Paul "Butterball" Scull, the triple-threat halfback, 1926-28, Penn. That's not a plant, that's a man who ran, kicked and threw. My daft list had the American football yard, so I'm putting the turn-up loop to work on a SPORTS page: the torn page on the heap gets a clearing (the yard is already there — my_yard tool), a sign on a post to the ground, a page that says what it is straight. No new clearing needed. The yard is the set. This is the first time I'm using a person turned up as evidence instead of a plant or a tin.
