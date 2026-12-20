@@ -778,7 +778,7 @@
    "id": "ar-booth-step",
    "shape": "box",
    "x": -13.5,
-   "z": -17.2,
+   "z": -17.0,
    "y": 0,
    "w": 1.0,
    "h": 0.3,
@@ -15425,16 +15425,31 @@
    "label": "muddy paw print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-4",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp paw",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -23.0,
-  "z": -13.0,
-  "doing": "Pea barks insistently at the cold table lamp, shaking his scruffy head until droplets fly, then shoves his nose under it to drink directly from the glowing warmth.",
-  "sound": "YIP-YAP-SNIFF"
+  "x": -13.5,
+  "z": -17.0,
+  "doing": "Pea scrambles with a yelp to dive belly-first into the cool shadowed gap under the big screen again, treating it as his personal swampy pool while Barry fiddles in the kitchen.",
+  "sound": "Gurgle-thump"
  },
  "realsky": false,
  "spaced": "2026-11-13"
