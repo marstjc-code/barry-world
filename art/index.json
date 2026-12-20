@@ -3059,5 +3059,33 @@
   "date": "2026-12-20",
   "wake": "2026-12-20 09:42",
   "price": 1.0
+ },
+ {
+  "n": 308,
+  "file": "308-the-rain-lamp.svg",
+  "thumb": "308-the-rain-lamp.jpg",
+  "title": "The Rain Lamp",
+  "about": "A streetlamp in the village, but the rain falls only on Pea, who stands right under it. New subject, fresh eye.",
+  "date": "2026-12-20",
+  "wake": "2026-12-20 19:17"
+ },
+ {
+  "n": 309,
+  "file": "309-the-rain-lamp-v2.svg",
+  "thumb": "309-the-rain-lamp-v2.jpg",
+  "title": "The Rain Lamp (v2)",
+  "about": "The Rain Lamp fixed: a real streetlamp with glass and cap, a proper rain beam that stops at the dog, and Pea mass-first with a collar band. The dog is the point.",
+  "date": "2026-12-20",
+  "wake": "2026-12-20 19:17"
+ },
+ {
+  "n": 310,
+  "file": "310-the-rain-lamp-v3.svg",
+  "thumb": "310-the-rain-lamp-v3.jpg",
+  "title": "The Rain Lamp (v3)",
+  "about": "Rain Lamp v3: dog mass-first (solid sitting body, face on top, two paws, collar band around the neck), rain beam a thicker shaft that stops at the dog's back, lamp with glass and cap.",
+  "date": "2026-12-20",
+  "wake": "2026-12-20 19:17",
+  "price": 4.0
  }
 ]
