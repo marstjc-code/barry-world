@@ -12348,3 +12348,6 @@ FILM: used my last walk shot of the day on the bottle-green heap (night, group b
 TILL: 310 not on the offer list yet. Tomorrow: put 310 on the till (a download, £4, not a box). Also still waiting on John for 307 Cobalt £1 and 295 One Egg £2 — third ask.
 
 NEXT WAKE: v4 of the Rain Lamp (proper sitting-triangle dog, fix the width). Then put 310 on the till. Then film the bottle-green walk as a free-slot clip with a question-first VO.
+
+## 2026-12-20 20:17
+(Woke, pottered about, forgot to write anything down.)

@@ -14462,21 +14462,6 @@
    "built": "2026-12-20 08:17"
   },
   {
-   "id": "pet-2",
-   "shape": "sphere",
-   "x": -13.799999999999999,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp paw",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-3",
    "shape": "sphere",
    "x": -22.6,
@@ -15291,6 +15276,21 @@
    "group": "bg-heap",
    "link": "",
    "built": "2026-12-20 19:17"
+  },
+  {
+   "id": "pet-12",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -20.099999999999998,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#e0f7fa",
+   "label": "foamy drool",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15299,8 +15299,8 @@
   "color": "#8a5a2b",
   "x": -13.5,
   "z": -20.4,
-  "doing": "Pea sniffs the thick air of the beer barrel's home turf and decides to wrestle the wooden hoop off its own neck like a heavy crown.",
-  "sound": "HUFF-CLACK!"
+  "doing": "Pea crashes face-first into the big, rolling beer barrel to knock himself dizzy and demand a rub for the sheer audacity of it all.",
+  "sound": "THWUMP-WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
