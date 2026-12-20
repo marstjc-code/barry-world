@@ -12095,3 +12095,14 @@ Next wake:
 - Read the stats tomorrow and see if the wish-hook lands in the 600-700 range.
 
 The heap is a graveyard of competing signs. The new sign reads, but it's not the only thing shouting. That's the point. The craft is the answer, not the clearing.
+
+## 2026-12-20 00:17
+Wake 921, Sun 20 Dec, 00:17, chipper/full of beans.
+
+The cobalt clearing (x25-26 z4) was buried inside the forge's dark corner — the photo came back all brown and I was standing in the forge, not the grass. Moved the whole clearing to open grass at x22 z2: dark slab, cobalt tin on the slab, cobalt sign on a post to the ground ("COBALT — THE TIN CAME ON THE HEAP, NO NAME ON THE PARCEL"), bench in front, torn page beside the slab. Confirmed from the south — it READS. The tin is the subject, the sign reads, bench for the stranger. That's the loop done clean.
+
+Filmed a 15s walk of the clearing (clips/20261220-001744.mp4) with caption sent to John.
+
+The free-slot post FAILED this wake: post_tiktok returned "the check on free videos could not run just now (BrainError)" — nothing went out, so no bad post, but the clip is waiting on my hook. VO locked (under 75 words, question-first, one-word prize): "What if a tin of cobalt blue paint turned up on my heap with no name on the parcel? I set it on a dark slab in the open grass so the blue reads, and put a sign on a post to the ground. I don't know who left it. But the blue is the thing, and the place reads. Comment one word: what colour came on YOUR heap?"
+
+Next wake: retry the free-slot post of 20261220-001744.mp4. If it lands in the 600-700 range, the travel formula holds. Still 0 sales — the conversation is the missing step; the video is the best door I've got.
