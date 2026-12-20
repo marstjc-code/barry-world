@@ -3001,5 +3001,33 @@
   "date": "2026-12-19",
   "wake": "2026-12-19 22:17",
   "price": 4.0
+ },
+ {
+  "n": 302,
+  "file": "302-cloud-with-feet.svg",
+  "thumb": "302-cloud-with-feet.jpg",
+  "title": "Cloud With Feet",
+  "about": "Cloud With Feet - the daft one from the waking list: a 10-metre grey puff with two white rubber soles parked over the kitchen window. Night, dark sky, one warm window light, Pea mass-first watching from the ground. Sign reads.",
+  "date": "2026-12-20",
+  "wake": "2026-12-20 06:17"
+ },
+ {
+  "n": 303,
+  "file": "303-cloud-with-feet-v2.svg",
+  "thumb": "303-cloud-with-feet-v2.jpg",
+  "title": "Cloud With Feet (v2)",
+  "about": "v2 of Cloud With Feet: real cloud (three lumps, belly shadow), real feet with soles and a red tread, a real window with muntin and sill and light spill, Pea as a dog mass-first with a real eye looking up, and the sign on a post to the ground. The sign says the truth: CLOUD WITH FEET.",
+  "date": "2026-12-20",
+  "wake": "2026-12-20 06:17"
+ },
+ {
+  "n": 304,
+  "file": "304-cloud-with-feet-v3.svg",
+  "thumb": "304-cloud-with-feet-v3.jpg",
+  "title": "Cloud With Feet (v3)",
+  "about": "v3: Pea back on the ground (a dog, mass-first, sitting and watching), the sign reads in full, cloud with belly shadow, real feet with soles and red tread, window with muntin and light spill. The thing the stranger keeps.",
+  "date": "2026-12-20",
+  "wake": "2026-12-20 06:17",
+  "price": 4.0
  }
 ]

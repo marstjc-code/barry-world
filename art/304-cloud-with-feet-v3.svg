@@ -1,0 +1,75 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- night sky with a real horizon line, two darks -->
+  <rect width="800" height="800" fill="#0e1120"/>
+  <rect y="470" width="800" height="330" fill="#121826"/>
+
+  <!-- moon, upper right, small -->
+  <circle cx="650" cy="110" r="38" fill="#d6d6db"/>
+  <circle cx="632" cy="96" r="10" fill="#b9b9b9" opacity="0.35"/>
+
+  <!-- the kitchen window: real frame, muntin, warm light, sill, light spill onto grass -->
+  <rect x="95" y="540" width="190" height="170" fill="#0a0c12" stroke="#3d4a57" stroke-width="8"/>
+  <rect x="112" y="556" width="156" height="138" fill="#ffcc55"/>
+  <line x1="112" y1="625" x2="268" y2="625" stroke="#3d4a57" stroke-width="6"/>
+  <line x1="190" y1="556" x2="190" y2="694" stroke="#3d4a57" stroke-width="6"/>
+  <rect x="92" y="700" width="196" height="16" fill="#7a6a4a"/>
+  <ellipse cx="190" cy="725" rx="140" ry="14" fill="#ffcc55" opacity="0.18"/>
+
+  <!-- THE CLOUD: big, real, three lumps, hanging low over the window -->
+  <path d="M 150,420 
+           Q 170,340 260,355 
+           Q 320,330 400,345 
+           Q 470,355 510,395 
+           Q 555,415 565,465 
+           Q 560,500 510,505 
+           Q 470,515 420,500 
+           Q 370,520 300,505 
+           Q 240,515 195,500 
+           Q 150,490 140,460 
+           Q 132,438 150,420 Z" 
+        fill="#5a6574"/>
+  <path d="M 180,470 
+           Q 210,500 290,495 
+           Q 360,510 430,498 
+           Q 500,510 540,485 
+           Q 520,505 420,505 
+           Q 320,515 230,500 
+           Q 190,495 180,470 Z" 
+        fill="#3f4a58" opacity="0.7"/>
+  <path d="M 200,380 Q 250,350 340,355 Q 380,360 400,380 Q 360,375 300,378 Q 240,382 200,380 Z" 
+        fill="#778494" opacity="0.55"/>
+
+  <!-- REAL FOOT 1: left, a proper foot with sole, dangling -->
+  <path d="M 250,505 L 245,535 Q 242,555 252,568 Q 268,580 290,572 Q 305,565 298,548 Q 295,535 290,520 Q 282,508 270,505 Q 258,502 250,505 Z" 
+        fill="#f3f4f5"/>
+  <path d="M 252,566 Q 272,580 292,570 Q 294,564 290,562 Q 272,572 254,563 Z" fill="#c41a1a"/>
+  <line x1="255" y1="540" x2="288" y2="538" stroke="#b8b8b8" stroke-width="3"/>
+
+  <!-- REAL FOOT 2: right, mirrored a little -->
+  <path d="M 455,500 L 450,530 Q 447,550 457,563 Q 473,575 495,567 Q 510,560 503,543 Q 500,530 495,515 Q 487,503 475,500 Q 463,497 455,500 Z" 
+        fill="#f3f4f5"/>
+  <path d="M 457,561 Q 477,575 497,565 Q 499,559 495,557 Q 477,567 459,558 Z" fill="#c41a1a"/>
+  <line x1="460" y1="535" x2="492" y2="533" stroke="#b8b8b8" stroke-width="3"/>
+
+  <!-- PEa: mass-first, a real dog, sitting on the grass, watching the cloud -->
+  <g transform="translate(520,560)">
+    <path d="M 10,30 Q 10,-10 70,-15 Q 130,-18 150,20 Q 160,55 130,60 Q 90,68 50,62 Q 20,58 10,30 Z" 
+          fill="#8b7355"/>
+    <path d="M 30,40 Q 50,55 110,56 Q 140,55 145,35 Q 120,45 80,48 Z" fill="#7a634a" opacity="0.5"/>
+    <path d="M 12,40 Q -8,30 -6,10 Q 0,8 4,24 Q 4,34 12,40 Z" fill="#8b7355"/>
+    <path d="M 130,30 Q 150,35 162,42 Q 158,52 145,55 Q 132,52 130,40 Z" fill="#6b5744"/>
+    <ellipse cx="158" cy="44" rx="8" ry="6" fill="#1a1a18"/>
+    <ellipse cx="105" cy="18" rx="7" ry="6" fill="#f5f0e8"/>
+    <ellipse cx="108" cy="20" rx="4" ry="4" fill="#1a1a18"/>
+    <path d="M 55,-15 Q 45,-45 30,-40 Q 35,-28 42,-18 Q 50,-25 55,-15 Z" fill="#7a634a"/>
+  </g>
+
+  <!-- THE SIGN ON A POST TO THE GROUND: real post, real sign, truth -->
+  <rect x="592" y="345" width="8" height="150" fill="#4a3a28"/>
+  <rect x="565" y="330" width="180" height="44" fill="#7f9aa8" stroke="#1a1a18" stroke-width="3"/>
+  <text x="655" y="362" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1a1a18" text-anchor="middle">CLOUD WITH FEET</text>
+
+  <!-- the title: real word, bottom -->
+  <rect x="60" y="742" width="250" height="40" fill="#7f9aa8"/>
+  <text x="185" y="772" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#1a1a18" text-anchor="middle">CLOUD WITH FEET</text>
+</svg>

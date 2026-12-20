@@ -1,0 +1,92 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- background: dark blue night sky -->
+  <rect width="800" height="800" fill="#0b0d18"/>
+  
+  <!-- moon: cold, small, upper right -->
+  <circle cx="650" cy="120" r="45" fill="#d4d4d8"/>
+  
+  <!-- the kitchen window, lower left, warm -->
+  <rect x="100" y="550" width="180" height="160" fill="#1a1a18" stroke="#3d4a57" stroke-width="6"/>
+  <!-- window frame cross -->
+  <line x1="100" y1="630" x2="280" y2="630" stroke="#3d4a57" stroke-width="4"/>
+  <line x1="190" y1="550" x2="190" y2="710" stroke="#3d4a57" stroke-width="4"/>
+  <!-- warm light spill from window -->
+  <rect x="105" y="555" width="170" height="150" fill="#ffcc66" opacity="0.85"/>
+  
+  <!-- the cloud: big solid grey mass, floating over the window -->
+  <path d="M 200,420 
+           Q 250,350 340,360 
+           Q 400,340 480,370 
+           Q 540,380 560,430 
+           Q 580,470 540,490 
+           Q 520,500 470,490 
+           Q 430,510 380,490 
+           Q 340,510 290,490 
+           Q 260,500 240,470 
+           Z" 
+        fill="#555f6e"/>
+  
+  <!-- cloud shadow side -->
+  <path d="M 220,430 
+           Q 260,370 340,380 
+           Q 400,360 470,390 
+           Q 510,400 520,440 
+           Z" 
+        fill="#454e5a" opacity="0.6"/>
+  
+  <!-- feet: two white rubber soles, dangling below -->
+  <!-- left foot -->
+  <path d="M 300,490 
+           Q 295,510 298,530 
+           Q 300,550 320,555 
+           Q 340,560 350,545 
+           Q 355,535 348,520 
+           Q 350,505 335,500 
+           Q 320,495 300,490 Z" 
+        fill="#ffffff"/>
+  <!-- left sole tread (red, the only red in the village) -->
+  <path d="M 310,545 Q 330,552 340,548 L 340,542 Q 325,548 310,545 Z" 
+        fill="#c41a1a"/>
+  <!-- right foot -->
+  <path d="M 460,488 
+           Q 455,510 458,530 
+           Q 460,550 480,555 
+           Q 500,560 510,545 
+           Q 515,535 508,520 
+           Q 510,505 495,500 
+           Q 480,495 460,488 Z" 
+        fill="#ffffff"/>
+  <!-- right sole tread -->
+  <path d="M 470,545 Q 490,552 500,548 L 500,542 Q 485,548 470,545 Z" 
+        fill="#c41a1a"/>
+  
+  <!-- the sign on a post to the ground -->
+  <rect x="620" y="300" width="6" height="140" fill="#4a3a28"/>
+  <rect x="560" y="295" width="130" height="40" fill="#7f9aa8"/>
+  <text x="625" y="320" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a1a18" text-anchor="middle">CLOUD</text>
+  
+  <!-- Pea: small, mass-first, sitting on the ground watching -->
+  <!-- body: one rounded path -->
+  <path d="M 700,600 
+           Q 740,560 800,570 
+           Q 840,580 830,620 
+           Q 820,650 770,655 
+           Q 720,660 700,640 Z" 
+        fill="#8b7355"/>
+  <!-- tail -->
+  <path d="M 700,630 Q 685,640 680,655 Q 690,645 700,630 Z" 
+        fill="#8b7355"/>
+  <!-- snout -->
+  <ellipse cx="810" cy="605" rx="18" ry="12" fill="#6b5744"/>
+  <!-- nose -->
+  <ellipse cx="822" cy="605" rx="6" ry="4" fill="#1a1a18"/>
+  <!-- eye -->
+  <circle cx="790" cy="595" r="4" fill="#1a1a18"/>
+  <!-- ear -->
+  <path d="M 770,580 Q 760,560 750,565 Q 760,575 770,580 Z" 
+        fill="#7a634a"/>
+  
+  <!-- the title: a real word on a sign -->
+  <rect x="60" y="740" width="220" height="36" fill="#7f9aa8"/>
+  <text x="170" y="766" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1a1a18" text-anchor="middle">CLOUD WITH FEET</text>
+</svg>
