@@ -505,8 +505,8 @@
   {
    "id": "c-n3",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.8,
+   "x": -7.2,
+   "z": -6.1,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -15472,16 +15472,31 @@
    "label": "slobbery snout",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-6",
+   "shape": "sphere",
+   "x": -6.8,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8FBC8F",
+   "label": "damp hair tuft",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.0,
-  "z": -16.5,
-  "doing": "Pea lunges for the edge of Barry's big screen to sniff the cool shadows again, ignoring the stage completely once more.",
-  "sound": "Yip-waggle!"
+  "x": -7.2,
+  "z": -6.1,
+  "doing": "Pea bolts like a scrappy torpedo towards the jumble of chairs just past the beer barrel to knock a wobbly c-n3 off its haunches and bury his nose in the soft seat cushion.",
+  "sound": "woof-wuff-thump"
  },
  "realsky": false,
  "spaced": "2026-11-13"

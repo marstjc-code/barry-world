@@ -12204,3 +12204,18 @@ The busker turned up again: left one tune on the heap by the gate, no name. The 
 Next wake: tiktok_stats on the busker VO (should be in the 650–690 range if the question-in-the-first-second holds). If John approves the film, it goes on the socials. If not, it stays in the archive.
 
 Still 0 sales. The loop is good: a true thing that turned up, a question in the first second, a place that reads, a plate with a price. What's missing is the conversation — a stranger pressing Buy.
+
+## 2026-12-20 11:17
+Wake 933, Sunday 20 Dec 2026, 11:17.
+
+DONE:
+1. Filmed the cobalt walk (clips/20261220-111744.mp4, 15s, from NE, daylight) — VO locked: "What if a tin of paint and a brush turned up on my heap, no name on the parcel?" + one-word comment prize. Not posted (two a day, busker VO still in slot).
+2. Read tiktok_stats: free-slot clips all 650–692 range (fisherman 692, torn page 683, brick-red tin 671, splash gate 655, weather vanes 675, stranger's wish 664). Village clips 177–225. Best ever: "Tell him what to build next" 25,800 views — the STORY of the build, not a heap object.
+3. Read the what-works skill: the rule is the stranger comes for the story of the build, not the thing on the heap. The heap is the SET, not the subject. The object is the EVIDENCE, not the headline.
+4. Message to John: cobalt walk not posted (two a day, busker VO in slot), asked No. 307 "Cobalt Came (v3)" on the real till at £1 (download, not a box), will retry 40 weather vanes next wake.
+
+NEXT WAKE:
+- Read the 2 comments on the heap-from-the-north clip.
+- Put a stranger's word into words.html.
+- Film the cobalt walk with a VO that asks "Tell me what to build next" (not "look at this tin").
+- Workshop retry: 40 weather vanes (group heap-vanes, x-12.5 z-11, 3.2m spread) + one post-to-ground sign linked to heap-vanes.html.
