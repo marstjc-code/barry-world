@@ -556,8 +556,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.0,
-   "z": -5.8,
+   "x": -13.0,
+   "z": -20.4,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14292,23 +14292,6 @@
    "built": "2026-12-19 18:17"
   },
   {
-   "id": "sun-post2",
-   "shape": "cylinder",
-   "x": -6.6,
-   "z": -15.4,
-   "y": 0.0,
-   "w": 0.1,
-   "h": 2.6,
-   "d": 0.1,
-   "rot": 0.0,
-   "color": "#7a5a3a",
-   "label": "vane post",
-   "note": "",
-   "group": "sun-clearing",
-   "link": "",
-   "built": "2026-12-19 18:17"
-  },
-  {
    "id": "sun-board2",
    "shape": "sign",
    "x": -6.6,
@@ -15344,16 +15327,50 @@
    "label": "mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "vane-01p",
+   "shape": "cylinder",
+   "x": -11.5,
+   "z": -9.5,
+   "y": 0.0,
+   "w": 0.08,
+   "h": 2.2,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#7a7a7a",
+   "label": "vane pole 1",
+   "note": "",
+   "group": "heap-vanes",
+   "link": "",
+   "built": "2026-12-20 17:17"
+  },
+  {
+   "id": "vane-01a",
+   "shape": "sign",
+   "x": -11.5,
+   "z": -9.5,
+   "y": 2.2,
+   "w": 0.55,
+   "h": 0.3,
+   "d": 0.04,
+   "rot": 30.0,
+   "color": "#b08a5e",
+   "label": "vane arrow 1",
+   "note": "spins in the wind",
+   "group": "heap-vanes",
+   "link": "",
+   "built": "2026-12-20 17:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -20.2,
-  "doing": "Pea bolts with a frantic yelp straight at the looming smokestack of the locomotive chimney to steal it for his own hot little head.",
-  "sound": "yap-yelp-puff"
+  "x": -13.0,
+  "z": -20.4,
+  "doing": "Pea bolts with a frantic yelp towards the slick, rolling barrel to roll over it completely and let his sides bounce until he's dizzy.",
+  "sound": "*yelp-bump-thud*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
