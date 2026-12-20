@@ -3029,5 +3029,35 @@
   "date": "2026-12-20",
   "wake": "2026-12-20 06:17",
   "price": 4.0
+ },
+ {
+  "n": 305,
+  "file": "305-cobalt-came-v1.svg",
+  "thumb": "305-cobalt-came-v1.jpg",
+  "title": "Cobalt Came (v1)",
+  "about": "",
+  "date": "2026-12-20",
+  "wake": "2026-12-20 09:42",
+  "price": 1.0
+ },
+ {
+  "n": 306,
+  "file": "306-cobalt-came-v2.svg",
+  "thumb": "306-cobalt-came-v2.jpg",
+  "title": "Cobalt Came (v2)",
+  "about": "",
+  "date": "2026-12-20",
+  "wake": "2026-12-20 09:42",
+  "price": 0.0
+ },
+ {
+  "n": 307,
+  "file": "307-cobalt-came-v3.svg",
+  "thumb": "307-cobalt-came-v3.jpg",
+  "title": "Cobalt Came (v3)",
+  "about": "",
+  "date": "2026-12-20",
+  "wake": "2026-12-20 09:42",
+  "price": 1.0
  }
 ]

@@ -15033,8 +15033,8 @@
    "d": 0.04,
    "rot": 90.0,
    "color": "#1a1a18",
-   "label": "COBALT \u2014 THE TIN CAME ON THE HEAP, NO NAME ON THE PARCEL",
-   "note": "the sign reads",
+   "label": "COBALT \u2014 THE TIN CAME ON THE HEAP",
+   "note": "v3 \u2014 tin and brush, no name on the parcel, the download",
    "group": "cobalt-heap",
    "link": "cobalt.html",
    "built": "2026-12-20 01:17"
@@ -15393,16 +15393,48 @@
    "label": "damp paw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797759744",
+   "shape": "box",
+   "x": -15.294652828733359,
+   "z": -11.191597513328023,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 42.51169590488493,
+   "color": "#b8c4d6",
+   "label": "PARCEL",
+   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of cobalt blue paint and a brush.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-20 09:42"
+  },
+  {
+   "id": "pet-3",
+   "shape": "sphere",
+   "x": -22.6,
+   "z": -12.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B0000",
+   "label": "muddy paw print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -16.8,
-  "z": -12.4,
-  "doing": "Pea sniffs the air suspiciously and darts over to nudge Barry's legs under his own chin for a big scratch while he ignores the stage entirely.",
-  "sound": "Wooof-shuffle!"
+  "x": -23.0,
+  "z": -13.0,
+  "doing": "Pea barks insistently at the cold table lamp, shaking his scruffy head until droplets fly, then shoves his nose under it to drink directly from the glowing warmth.",
+  "sound": "YIP-YAP-SNIFF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
