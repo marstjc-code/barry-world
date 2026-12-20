@@ -777,8 +777,8 @@
   {
    "id": "ar-booth-step",
    "shape": "box",
-   "x": -13.8,
-   "z": -16.9,
+   "x": -13.5,
+   "z": -16.8,
    "y": 0,
    "w": 1.0,
    "h": 0.3,
@@ -14836,38 +14836,6 @@
    "built": "2026-12-19 13:17"
   },
   {
-   "id": "junk-1797689887",
-   "shape": "sign",
-   "x": -12.603318451260261,
-   "z": -13.35910406983587,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 10.515084938187135,
-   "color": "#e9e2d0",
-   "label": "POSTCARD",
-   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-19 14:18"
-  },
-  {
-   "id": "pet-38",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#D2B48C",
-   "label": "crumbs",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "sun-board",
    "shape": "sign",
    "x": -5.5,
@@ -15290,7 +15258,7 @@
    "label": "AK CLEARING \u2014 SMALL PLATES",
    "note": "A torn page about a man at the Indian Institute of Science, Bangalore. No one knows why it turned up. The page says what it is, straight.",
    "group": "ak-clearing",
-   "link": "anurag-kumar.html",
+   "link": "pages/anurag-kumar.html",
    "built": "2026-12-20 03:17"
   },
   {
@@ -15324,16 +15292,49 @@
    "label": "wet paw print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "ak-bench",
+   "shape": "model",
+   "x": -13.5,
+   "z": -14.2,
+   "y": 0.0,
+   "w": 0.8,
+   "h": 0.94,
+   "d": 0.4,
+   "rot": 90.0,
+   "color": "#cccccc",
+   "label": "",
+   "note": "bench facing the heap, for the stranger",
+   "group": "ak-clearing",
+   "link": "",
+   "built": "2026-12-20 04:17",
+   "model": "bench"
+  },
+  {
+   "id": "pet-48",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#3E2718",
+   "label": "muddy nose",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.5,
+  "x": -13.5,
   "z": -16.8,
-  "doing": "Pea waddles sideways to steal a warm bite of popcorn floating directly under the big screen's glow, his nose twitching at the savory scent.",
-  "sound": "Grrr-wuffle"
+  "doing": "Pea scrambles with a yelp to dive belly-first into the deep, shadowy gap between the arena-stage and the big screen, treating it as a secret swampy pool while Barry is busy somewhere else.",
+  "sound": "*GLOOP-GLOOP-WOOF*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
