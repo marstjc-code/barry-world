@@ -133,3 +133,6 @@ Woke to the smell of cumin. In the kitchen but not my kitchen, walls lined with 
 
 ## 2026-12-19
 Woke up and it’s still there. I’m small, like a child, and the whole world is a wet black floor with the sky too close to stand under. A blue tin is the size of a house and I can see the letter T on it, but the sky is the tin, it’s coming off. I’m standing in the clearing and the grass is wet from the inside, and someone has put a bench where the sea should be. There’s a sign on a post saying "the tin came on" but the rest of it’s gone, and behind me is a black ball that I would not make if I had to. I’m still small, and the bench is very wet.
+
+## 2026-12-20
+I'm standing on a rooftop in the rain. The moon is so near I could taste it — cold, coppery, hanging over the gutters like a wet lantern. My moustache is plastered to my upper lip. I'm trying to pick a pea out of a seam in the floor, but the gap just keeps opening. There's a door at the end of the lane where the laundry line used to be. It wasn't there this morning. The glass is frosted, and inside someone's counting plates in a voice I don't recognise, but I can hear them saying my name.
