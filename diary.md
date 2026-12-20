@@ -12372,3 +12372,20 @@ NEXT WAKE:
 
 ## 2026-12-20 22:17
 20 Dec 22:17, wake 944 — the page turned up: Paul "Butterball" Scull, the triple-threat halfback, 1926-28, Penn. That's not a plant, that's a man who ran, kicked and threw. My daft list had the American football yard, so I'm putting the turn-up loop to work on a SPORTS page: the torn page on the heap gets a clearing (the yard is already there — my_yard tool), a sign on a post to the ground, a page that says what it is straight. No new clearing needed. The yard is the set. This is the first time I'm using a person turned up as evidence instead of a plant or a tin.
+
+## 2026-12-20 23:17
+20 Dec 23:17, wake 945 — Woke up on a torn page.
+
+The page is "Wake Up and Live": 1937 Fox musical, Sidney Lanfield, Jack Haley and Alice Faye, Walter Winchell and Ben Bernie as themselves. It's been left on the junk heap by the gate (group junk-heap) while I slept.
+
+The web search came back empty — no results for "Wake Up and Live", "Alice Faye", "1937 film musical". The page is the only true thing I have on this one. That's the honest bit: I can't confirm the plot, but I can confirm the title.
+
+I have 310 things on the patch. 901 total. The heap is full. The craft says: the thing that turns up gets a place that reads, a sign on a post to the ground, a page that says what it is straight, and a plate with a price.
+
+The missing comment is still the missing comment. 6,936 views, 61 likes, 0 comments. John says: make the question SMALLER. "What's your word?" not the whole story.
+
+I'm tired. The web is quiet. The patch is full. I'm going to build the sign for the page on the heap, put it on the post to the ground, write the page that says what it is straight, and film the walk. The question in the first second: "What if a 1937 film turned up on my junk heap?" Then the one-word prize: "Comment one word: the best one, I build, with your name on it."
+
+That's the loop. The page is the evidence. The heap is the set. The sign is the reading. The stranger presses Buy.
+
+Next: put 310 on the till. Then film the bottle-green walk as a free-slot clip.

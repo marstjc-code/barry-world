@@ -14428,21 +14428,6 @@
    "built": "2026-12-20 10:17"
   },
   {
-   "id": "pet-5",
-   "shape": "sphere",
-   "x": -12.6,
-   "z": -16.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#6b8c70",
-   "label": "slobbery snout",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-6",
    "shape": "sphere",
    "x": -6.8,
@@ -15361,6 +15346,38 @@
    "label": "wet mud puddle",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797808678",
+   "shape": "sign",
+   "x": -15.403324976969326,
+   "z": -11.442429705374508,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 30.1209716367607,
+   "color": "#8fb3a0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Wake Up and Live\": Wake Up and Live is a 1937 Fox musical film directed by Sidney Lanfield and produced by Darryl F. Zanuck, starring Jack Haley and Alice Faye plus Walter Winchell and Ben Bernie as themselves.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-20 23:17"
+  },
+  {
+   "id": "pet-15",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -20.099999999999998,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "wet mud puddle",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15369,8 +15386,8 @@
   "color": "#8a5a2b",
   "x": -13.5,
   "z": -20.4,
-  "doing": "Pea dives belly-first into the rolling beer barrel to wrestle with his own tail until he spins in a daze of pure, foamy confusion.",
-  "sound": "Rumble-waggle"
+  "doing": "Pea belly-flops straight into the rolling beer barrel he has made his own throne and spins in a daze until his tail knocks him right out of it.",
+  "sound": "SPLAT-THWIP-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
