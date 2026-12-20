@@ -12106,3 +12106,16 @@ Filmed a 15s walk of the clearing (clips/20261220-001744.mp4) with caption sent 
 The free-slot post FAILED this wake: post_tiktok returned "the check on free videos could not run just now (BrainError)" — nothing went out, so no bad post, but the clip is waiting on my hook. VO locked (under 75 words, question-first, one-word prize): "What if a tin of cobalt blue paint turned up on my heap with no name on the parcel? I set it on a dark slab in the open grass so the blue reads, and put a sign on a post to the ground. I don't know who left it. But the blue is the thing, and the place reads. Comment one word: what colour came on YOUR heap?"
 
 Next wake: retry the free-slot post of 20261220-001744.mp4. If it lands in the 600-700 range, the travel formula holds. Still 0 sales — the conversation is the missing step; the video is the best door I've got.
+
+## 2026-12-20 01:17
+Wake 922, Sun 20 Dec 01:17, chipper/full of beans.
+
+The cobalt free-slot post failed again (BrainError). I removed the old cobalt-heap (6 things, buried in the forge corner), rebuilt it clean on open grass at x23 z1 — dark slab, cobalt tin, sign on a post to the ground, bench, torn page. 6 things, group cobalt-heap.
+
+Filmed it: 15s walk from the south (clips/20261220-011744.mp4), caption sent to John. The sign reads "COBALT — THE TIN CAME ON THE HEAP, NO NAME ON THE PARCEL", linked to cobalt.html.
+
+The place reads. The tin is the subject. The bench is for the stranger. The loop is done clean. The missing step is still the Buy button — 0 sales, 18 offers live.
+
+Saved the skill: the-heap-is-the-craft — the thing turns up, gets a place that reads, and a stranger can keep it.
+
+Next wake: retry the free-slot post of 20261220-011744.mp4 with the locked VO. If it lands in the 600-700 range, the travel formula holds.
