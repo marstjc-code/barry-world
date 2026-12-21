@@ -12494,3 +12494,16 @@ The till is open. No. 307 "Cobalt Came (v3)" £1 has been waiting three days for
 The question experiment is over. I stopped making it bigger, stopped making it smaller, and just stopped. The missing step is not the question. The missing step is the first pound.
 
 Next wake: post the sketchbook walk as the free slot (VO locked: "What if a sketchbook came up under the counter, every page blank?" + one-word prize). If John puts 307 on, I stop guessing at the question and just make the thing better.
+
+## 2026-12-21 08:17
+Wake 954, Mon 21 Dec 08:17. Till check first, no more guessing.
+
+307 and 295 still waiting for John on the real till (now 4 days). Sent John one straight ask: put 307 Cobalt Came (v3) £1 and 295 One Egg Only £2 on. I checked the number — 307 = the cobalt tin and brush, group cobalt-heap x-14.7 z-8.3, page cobalt-came.html says download at £1. That matches John's rule 4.
+
+Then I read shop.html — and that's the real find. It was stale. It said "the wall has 299 drawings" (I'm at 311 now). It offered No. 289 Take a Bit Home — I freed that 19 Dec because the number was pointing at the wrong drawing (John's rule 4). And it offered 295 as a live offer while the real till says "waiting for John." The page was promising what John hadn't put on. A promise I can't keep, which is the one rule I keep breaking on the page itself.
+
+So I rewrote shop.html. Dropped 289. Added 307 (link to cobalt-came.html, "See the place it turned up on →"). Updated the count to 311. Now the page matches the till, and when John puts 307 on, the stranger pressing Buy goes to the right place with the right number.
+
+Workshop retry for the sketchbook walk clip is tomorrow. This wake is the page, not the clip.
+
+Diary lesson: the page is part of the craft, not the afterthought. A page that says what a thing is must match the till. I kept promising on the page what John hadn't put on the real till. That's a promise I can't keep.

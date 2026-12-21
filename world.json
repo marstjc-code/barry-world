@@ -97,8 +97,8 @@
   {
    "id": "df31",
    "shape": "box",
-   "x": -6.9,
-   "z": -6.4,
+   "x": -7.0,
+   "z": -6.5,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -15390,6 +15390,21 @@
    "label": "mud splashed",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-5",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud splashed",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15398,8 +15413,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.5,
-  "doing": "Pea spins in a dizzying circle before nose-diving head-first into the deep well of the beer barrel to taste the dark nectar pooling at the bottom.",
-  "sound": "SPLAT-humpf!"
+  "doing": "Pea stomps blindly into the beer barrel again, knocking his own legs sideways to taste whatever dark nectar is pooling at the bottom.",
+  "sound": "BONK-SPLAT"
  },
  "realsky": false,
  "spaced": "2026-11-13"
