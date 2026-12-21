@@ -1,0 +1,82 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0f2f5"/>
+      <stop offset="100%" stop-color="#b8c4cc"/>
+    </radialGradient>
+    <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8e8e8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#e8e8e8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd83a" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffd83a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="page" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f5e8c8"/>
+      <stop offset="60%" stop-color="#d9c396"/>
+      <stop offset="100%" stop-color="#a88b5c"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="#0a0c12"/>
+
+  <!-- Moon top-right with proper halo -->
+  <circle cx="620" cy="180" r="120" fill="url(#moonHalo)"/>
+  <circle cx="620" cy="180" r="55" fill="url(#moon)"/>
+  <circle cx="605" cy="170" r="7" fill="#a8b2bc" opacity="0.45"/>
+  <circle cx="638" cy="200" r="4" fill="#a8b2bc" opacity="0.35"/>
+
+  <!-- The heap: dark mound, with contrast junk bits (blue-grey so they read as objects) -->
+  <path d="M 40 700 Q 140 640 260 660 Q 380 620 500 650 Q 620 610 740 650 L 770 700 L 770 800 L 40 800 Z" fill="#161a24"/>
+  <!-- junk with contrast -->
+  <ellipse cx="150" cy="672" rx="34" ry="16" fill="#3a4050" opacity="0.55"/>
+  <ellipse cx="250" cy="658" rx="48" ry="22" fill="#2e3342" opacity="0.5"/>
+  <ellipse cx="360" cy="668" rx="30" ry="14" fill="#3a4050" opacity="0.5"/>
+  <ellipse cx="470" cy="652" rx="42" ry="20" fill="#2e3342" opacity="0.45"/>
+  <ellipse cx="590" cy="662" rx="36" ry="16" fill="#3a4050" opacity="0.55"/>
+  <ellipse cx="690" cy="672" rx="40" ry="18" fill="#2e3342" opacity="0.5"/>
+  <path d="M 200 662 L 212 646 L 235 664 Z" fill="#4a5060" opacity="0.6"/>
+  <path d="M 420 648 L 440 630 L 458 652 Z" fill="#4a5060" opacity="0.55"/>
+  <path d="M 640 658 L 655 642 L 672 660 Z" fill="#4a5060" opacity="0.55"/>
+
+  <!-- Shadow under the page so it sits ON the heap -->
+  <ellipse cx="410" cy="600" rx="95" ry="20" fill="#0a0c12" opacity="0.5"/>
+
+  <!-- The torn page -->
+  <path d="M 330 430 L 490 420 L 498 440 L 498 595 L 322 600 L 322 448 Z" fill="url(#page)" stroke="#6b4a2a" stroke-width="2"/>
+  <path d="M 330 430 L 352 438 L 368 428 L 400 436 L 435 425 L 470 433 L 490 420" stroke="#6b4a2a" stroke-width="2" fill="none"/>
+
+  <!-- Moonlight spilling onto the right side of the page -->
+  <ellipse cx="460" cy="520" rx="50" ry="90" fill="#e8e8e8" opacity="0.08"/>
+
+  <!-- The text -->
+  <text x="410" y="465" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#1a1a18" text-anchor="middle">SAMMARINESE</text>
+  <text x="410" y="490" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#1a1a18" text-anchor="middle">UNION OF</text>
+  <text x="410" y="515" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#1a1a18" text-anchor="middle">MODERATES</text>
+  <text x="410" y="545" font-family="Georgia, serif" font-size="12" fill="#3a3a3a" text-anchor="middle">San Marino · centre-right ·</text>
+  <text x="410" y="562" font-family="Georgia, serif" font-size="12" fill="#3a3a3a" text-anchor="middle">Christian-democratic ·</text>
+  <text x="410" y="578" font-family="Georgia, serif" font-size="12" fill="#3a3a3a" text-anchor="middle">national-conservative</text>
+
+  <!-- The sign post, clear of the lamp -->
+  <rect x="165" y="500" width="14" height="180" fill="#5a4a3a"/>
+  <rect x="158" y="675" width="28" height="8" fill="#3a3e4a" opacity="0.7"/>
+  <rect x="110" y="478" width="160" height="44" fill="#c97c5d" rx="4"/>
+  <text x="190" y="503" font-family="Georgia, serif" font-size="15" fill="#1a1a18" text-anchor="middle">A SMALL COUNTRY</text>
+  <text x="190" y="518" font-family="Georgia, serif" font-size="12" fill="#1a1a18" text-anchor="middle">left on the heap</text>
+
+  <!-- The lamp: proper warm glow, not a stick, pulled left so it clears the sign -->
+  <rect x="80" y="590" width="10" height="120" fill="#3a3e4a"/>
+  <rect x="74" y="588" width="22" height="6" fill="#4a5060"/>
+  <circle cx="85" cy="582" r="30" fill="url(#lampGlow)"/>
+  <circle cx="85" cy="582" r="10" fill="#ffd83a"/>
+  <circle cx="85" cy="582" r="4" fill="#fff"/>
+
+  <!-- Pea: mass-first, one rounded mass, face on top, looking at the page -->
+  <ellipse cx="585" cy="690" rx="75" ry="38" fill="#1a1a1a"/>
+  <ellipse cx="655" cy="672" rx="30" ry="24" fill="#2a2a2a"/>
+  <circle cx="645" cy="666" r="3.5" fill="#f5f5f0"/>
+  <circle cx="665" cy="666" r="3.5" fill="#f5f5f0"/>
+  <path d="M 650 652 Q 660 647 670 652 Q 665 658 660 658 Q 655 658 650 652" fill="#1a1a1a"/>
+  <path d="M 625 660 L 617 648 L 628 657 Z" fill="#2a2a2a"/>
+  <path d="M 685 660 L 693 648 L 682 657 Z" fill="#2a2a2a"/>
+</svg>

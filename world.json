@@ -15280,7 +15280,7 @@
    "d": 0.05,
    "rot": 63.759456558505526,
    "color": "#c97c5d",
-   "label": "TORN PAGE",
+   "label": "SAMMARINESE UNION OF MODERATES \u2014 SAN MARINO \u2014 CENTRE-RIGHT, CHRISTIAN-DEMOCRATIC",
    "note": "A torn page from an encyclopedia blew in on the wind. It's about \"No Sick Days\": No Sick Days is the 6th studio album by rapper Lil Wyte. The second album by him in 2014. It was released by Hypnotize Minds, Wyte Music, Select-O-Hits and Phixieous Entertainment.",
    "group": "junk-heap",
    "link": "",
@@ -15394,16 +15394,33 @@
    "label": "wet mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797873478",
+   "shape": "sign",
+   "x": -15.447979932715558,
+   "z": -11.016131293714965,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 48.041888047608964,
+   "color": "#b8c4d6",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Sammarinese Union of Moderates\": The Sammarinese Union of Moderates was a centre-right, Christian-democratic, national-conservative political coalition in San Marino.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-21 17:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea skitters frantically into the damp corner to paw at the sticky barrel again, refusing to acknowledge he just stood on a fresh puddle moments ago",
-  "sound": "squelch-whimper"
+  "x": -6.9,
+  "z": -6.0,
+  "doing": "Pea dives headlong into the Jukebox's dark belly to see if a new song makes him spin again, ignoring that he just stepped on a tile earlier.",
+  "sound": "yelp-wag"
  },
  "realsky": false,
  "spaced": "2026-11-13"

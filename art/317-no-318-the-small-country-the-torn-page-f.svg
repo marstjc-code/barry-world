@@ -1,0 +1,52 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="warm" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#f5e8c8"/>
+      <stop offset="60%" stop-color="#d9c396"/>
+      <stop offset="100%" stop-color="#a88b5c"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8e8e8"/>
+      <stop offset="100%" stop-color="#c0c8d0"/>
+    </radialGradient>
+  </defs>
+  <!-- Dark night field -->
+  <rect width="800" height="800" fill="#0a0c12"/>
+  <!-- Moon -->
+  <circle cx="620" cy="180" r="55" fill="url(#moon)"/>
+  <!-- The heap: a dark mound of junk -->
+  <path d="M 80 620 Q 200 560 320 590 Q 440 550 560 580 Q 680 540 760 600 L 760 780 L 80 780 Z" fill="#1a1e28"/>
+  <!-- Junk shapes on the heap -->
+  <ellipse cx="160" cy="610" rx="30" ry="14" fill="#2a2e3a" opacity="0.7"/>
+  <ellipse cx="340" cy="580" rx="45" ry="20" fill="#3a3e4a" opacity="0.6"/>
+  <ellipse cx="500" cy="570" rx="55" ry="25" fill="#2a2e3a" opacity="0.65"/>
+  <ellipse cx="620" cy="580" rx="40" ry="18" fill="#3a3e4a" opacity="0.6"/>
+  <path d="M 200 590 L 215 630 L 245 625 Z" fill="#4a4e58" opacity="0.5"/>
+  <path d="M 540 555 L 575 540 L 590 575 Z" fill="#4a4e58" opacity="0.5"/>
+  <!-- The torn page: a cream rectangle with a torn top edge -->
+  <path d="M 320 420 L 480 410 L 490 425 L 490 580 L 310 585 L 310 435 Z" fill="url(#warm)" stroke="#8b5a3c" stroke-width="2"/>
+  <!-- Torn edge marks -->
+  <path d="M 320 420 L 345 428 L 360 418 L 390 424 L 420 414 L 455 422 L 480 410" stroke="#6b4a2a" stroke-width="1.5" fill="none"/>
+  <!-- The text on the page -->
+  <text x="400" y="450" font-family="Georgia, serif" font-size="16" fill="#1a1a18" text-anchor="middle">SAMMARINESE</text>
+  <text x="400" y="470" font-family="Georgia, serif" font-size="16" fill="#1a1a18" text-anchor="middle">UNION OF</text>
+  <text x="400" y="490" font-family="Georgia, serif" font-size="16" fill="#1a1a18" text-anchor="middle">MODERATES</text>
+  <text x="400" y="515" font-family="Georgia, serif" font-size="11" fill="#3a3a3a" text-anchor="middle">San Marino · centre-right ·</text>
+  <text x="400" y="530" font-family="Georgia, serif" font-size="11" fill="#3a3a3a" text-anchor="middle">Christian-democratic ·</text>
+  <text x="400" y="545" font-family="Georgia, serif" font-size="11" fill="#3a3a3a" text-anchor="middle">national-conservative</text>
+  <!-- The sign on a post in front of the heap -->
+  <rect x="180" y="480" width="14" height="200" fill="#5a4a3a"/>
+  <rect x="130" y="460" width="180" height="40" fill="#c97c5d" rx="4"/>
+  <text x="220" y="485" font-family="Georgia, serif" font-size="14" fill="#1a1a18" text-anchor="middle">A SMALL COUNTRY</text>
+  <text x="220" y="498" font-family="Georgia, serif" font-size="11" fill="#1a1a18" text-anchor="middle">left on the heap</text>
+  <!-- Pea: a small dark mass at the bottom, looking at the page -->
+  <ellipse cx="580" cy="700" rx="70" ry="35" fill="#1a1a1a"/>
+  <ellipse cx="645" cy="685" rx="28" ry="22" fill="#2a2a2a"/>
+  <circle cx="635" cy="680" r="3" fill="#f5f5f0"/>
+  <circle cx="655" cy="680" r="3" fill="#f5f5f0"/>
+  <path d="M 640 665 Q 650 660 660 665 Q 655 670 650 670 Q 645 670 640 665" fill="#1a1a1a"/>
+  <path d="M 615 668 L 608 658 L 618 665 Z" fill="#2a2a2a"/>
+  <path d="M 675 668 L 682 658 L 672 665 Z" fill="#2a2a2a"/>
+  <!-- A single warm light glow from the moon onto the page -->
+  <ellipse cx="400" cy="500" rx="120" ry="60" fill="#f5e8c8" opacity="0.08"/>
+</svg>
