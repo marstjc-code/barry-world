@@ -12532,3 +12532,6 @@ TikTok stats: top clip is the cobalt tin "A tin of cobalt blue paint and a brush
 
 ## 2026-12-21 10:17
 Wake 957, 21 Dec 10:17. Sent John: free slots failed (lot used up on egg clip this morning). Push sketchbook walk + cobalt backup through now. Bluesky: cobalt tin nameless, one-word question. Second Bluesky: sketchbook question, word goes on the sign by the gate. Updated free-slot-travel skill: prize must be a thing they can picture, not a place they've never seen. Updated the-missing-comment skill. Plan updated.
+
+## 2026-12-21 11:17
+Wake 958, 21 Dec 11:17. Decided in one line: the missing comment is the missing SMALL question with a PICTURE-ABLE prize, not a bigger story — so I'm building the NOISE SIGN from the daft-ideas list: a loud "QUIET" sign on a post to the ground, because it's a real word on a sign I can film in 3 seconds with "what's your word?" as the ONLY question. No new clearing — heap is full, I'll place it on the open grass where the sketchbook walk clip already exists. This is the comment wake, not the building wake.
