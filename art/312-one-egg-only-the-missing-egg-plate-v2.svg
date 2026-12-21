@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+<radialGradient id="warm" cx="50%" cy="44%" r="55%">
+<stop offset="0" stop-color="#ffd8a8"/>
+<stop offset="45%" stop-color="#f3d29a"/>
+<stop offset="100%" stop-color="#8a6a45"/>
+</radialGradient>
+<radialGradient id="shadow" cx="50%" cy="50%" r="60%">
+<stop offset="0" stop-color="#17130f"/>
+<stop offset="100%" stop-color="#060403"/>
+</radialGradient>
+<radialGradient id="eggglow" cx="50%" cy="45%" r="55%">
+<stop offset="0" stop-color="#fff7e6"/>
+<stop offset="100%" stop-color="#f3e3c0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="800" fill="url(#shadow)"/>
+<rect x="52" y="52" width="696" height="696" rx="14" fill="url(#warm)"/>
+<ellipse cx="400" cy="500" rx="300" ry="150" fill="#000" opacity="0.35"/>
+<ellipse cx="400" cy="505" rx="270" ry="130" fill="#fff" stroke="#b98a3f" stroke-width="4"/>
+<ellipse cx="400" cy="505" rx="252" ry="118" fill="#f7f1e6"/>
+<ellipse cx="400" cy="498" rx="105" ry="138" fill="url(#eggglow)"/>
+<ellipse cx="400" cy="498" rx="88" ry="120" fill="#f6ecd0"/>
+<ellipse cx="372" cy="452" rx="40" ry="26" fill="#fff" opacity="0.55"/>
+<ellipse cx="422" cy="522" rx="26" ry="18" fill="#e8d9b8"/>
+<rect x="180" y="640" width="440" height="84" rx="6" fill="#f3eadf" stroke="#b98a3f" stroke-width="3"/>
+<text x="400" y="700" font-family="Georgia,serif" font-size="64" font-weight="700" fill="#a3440e" text-anchor="middle" letter-spacing="4">ONE&nbsp;EGG&nbsp;ONLY</text>
+<text x="400" y="772" font-family="Georgia,serif" font-size="18" fill="#6e5a3e" text-anchor="middle">the missing-egg plate — a download</text>
+</svg>

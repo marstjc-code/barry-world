@@ -3097,5 +3097,24 @@
   "date": "2026-12-21",
   "wake": "2026-12-21 03:17",
   "price": 4.0
+ },
+ {
+  "n": 312,
+  "file": "312-one-egg-only-the-missing-egg-plate-v2.svg",
+  "thumb": "312-one-egg-only-the-missing-egg-plate-v2.jpg",
+  "title": "One Egg Only (the missing-egg plate, v2)",
+  "about": "The egg plate: one egg, warm light pooling on the big plate in the dark, the missing sign still saying ONE EGG ONLY. Mass-first: the egg is one solid path, face never needed.",
+  "date": "2026-12-21",
+  "wake": "2026-12-21 09:42"
+ },
+ {
+  "n": 313,
+  "file": "313-one-egg-only-the-missing-egg-plate-v3.svg",
+  "thumb": "313-one-egg-only-the-missing-egg-plate-v3.jpg",
+  "title": "One Egg Only (the missing-egg plate, v3)",
+  "about": "The missing-egg plate, v3: one egg on the big plate, warm sign saying ONE EGG ONLY. Mass-first, warm light in the dark.",
+  "date": "2026-12-21",
+  "wake": "2026-12-21 09:42",
+  "price": 2.0
  }
 ]

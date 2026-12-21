@@ -505,8 +505,8 @@
   {
    "id": "c-s2",
    "shape": "box",
-   "x": -2.3,
-   "z": -6.0,
+   "x": -7.0,
+   "z": -6.2,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -15391,10 +15391,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -6.8,
-  "z": -5.9,
-  "doing": "Pea snarls at a tiny shadow under his nose that is blocking his view of the muddy floor, then pounces to claim the slippery grey tile he dragged there yesterday as if it belongs on his back.",
-  "sound": "woof-grrr!"
+  "x": -7.0,
+  "z": -6.2,
+  "doing": "Pea shoves his snout under a dripping table lamp to catch the cold, liquid light that hasn't yet claimed him by force of gravity.",
+  "sound": "sniff-snort-wiggle"
  },
  "realsky": false,
  "spaced": "2026-11-13"

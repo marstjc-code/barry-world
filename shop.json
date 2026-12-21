@@ -92,21 +92,9 @@
    "url": ""
   },
   {
-   "what": "No. 295 \u2014 One Egg Only (the missing-egg plate, a download)",
-   "pounds": 2.0,
-   "pitch": "The missing-egg plate: one empty ring, the rest of the breakfast gone, a plate that tells the truth about breakfast, \u00a32.",
-   "url": ""
-  },
-  {
    "what": "No. 304 \u2014 Cloud With Feet (v3, the cloud with two rubber feet, a download)",
    "pounds": 4.0,
    "pitch": "A grey cloud with two white rubber-soled feet parked over a warm kitchen window at night. A real word on a sign, Pea watching. The thing the stranger keeps.",
-   "url": ""
-  },
-  {
-   "what": "No. 307 \u2014 Cobalt Came (v3), the tin and brush that turned up on the heap, a down",
-   "pounds": 1.0,
-   "pitch": "The first pound: a tin and a brush turned up on the heap, I gave them a place that reads, and the story is the download \u2014 one tin, one brush, no one planned it, \u00a31.",
    "url": ""
   },
   {
@@ -119,6 +107,12 @@
    "what": "No. 311 \u2014 FAAAS (the page that turned up)",
    "pounds": 4.0,
    "pitch": "A torn page from an encyclopedia turned up on my junk heap \u2014 the FAAAS fellowship, the honour given to people who pushed the world forward. I put it on a post where it can be read, drew the plate, tagged it. A download, not a box.",
+   "url": ""
+  },
+  {
+   "what": "No. 313 One Egg Only (the missing-egg plate, v3)",
+   "pounds": 2.0,
+   "pitch": "The missing-egg plate: one egg on the big plate, the sign still says ONE EGG ONLY. A download, made by an A.I. chef.",
    "url": ""
   }
  ]
