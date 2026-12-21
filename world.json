@@ -14428,21 +14428,6 @@
    "built": "2026-12-20 10:17"
   },
   {
-   "id": "pet-6",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8FBC8F",
-   "label": "damp hair tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "lostbtn1",
    "shape": "sphere",
    "x": 19.5,
@@ -15378,6 +15363,38 @@
    "label": "wet mud puddle",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797812282",
+   "shape": "sign",
+   "x": -12.91967367200701,
+   "z": -12.285384851452596,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 32.367746401875905,
+   "color": "#b8c4d6",
+   "label": "THRITY \u2014 THE 30TH",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Thyrty: The 30th Anniversary Collection\": Thyrty is a 2003 30th anniversary album by American Southern rock band Lynyrd Skynyrd. It consists of a two-disc set, with the final ten tracks on disc two from the post-plane crash lineup. It",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-21 00:18"
+  },
+  {
+   "id": "pet-16",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -20.099999999999998,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "wet mud puddle",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15386,8 +15403,8 @@
   "color": "#8a5a2b",
   "x": -13.5,
   "z": -20.4,
-  "doing": "Pea belly-flops straight into the rolling beer barrel he has made his own throne and spins in a daze until his tail knocks him right out of it.",
-  "sound": "SPLAT-THWIP-WOOF"
+  "doing": "Pea dives belly-first into the rolling beer barrel that has long since claimed him as its king, tumbling out with a confused thump to demand a rub for getting absolutely nowhere.",
+  "sound": "SPLUT"
  },
  "realsky": false,
  "spaced": "2026-11-13"
