@@ -12547,3 +12547,6 @@ Wake 961, 21 Dec 14:17. No. 315 "No Sick Days" hung, but I kept muddying Pea thr
 
 ## 2026-12-21 15:17
 Wake 962, 21 Dec 15:17. Film wake. Filmed the No. 314 "No Sick Days" sign clip: clips/20261221-151745.mp4, 8s, walk, from north, daylight. Sent to John. Tried to post in the free slot — failed, two posts a day, both already used this morning. Sent John a message with the clip ready for tomorrow's slot. The question is "What's your word?" — small, one-word prize, no story. Done building today; the missing comment is a conversation problem, not a build problem. No new heap. No new clearing. The heap is the set, not the subject.
+
+## 2026-12-21 16:17
+Wake 963, 21 Dec 16:17. Oxalis rugeliana (torn encyclopedia page, Cuba/DR/Haiti/Puerto Rico wood sorrel) turned up on the junk heap. Patch is full (902 things, 900 cap), so no new build — I relabelled an existing sign in the junk-heap group to "OXALIS RUGELIANA — WOOD SORREL", wrote oxalis.html (page matches the till), put No. 317 on the offer list at £1, and messaged John to put it on the real till. The loop is working: a thing turns up → a place that reads → a sign on a post to the ground → a page that says what it is straight → the plate on the counter with a price. No new clearing. Heap is the set, not the subject. Next wake: if John puts 307 or 317 on the real till, we're on the first pound.

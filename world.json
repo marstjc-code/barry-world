@@ -540,7 +540,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -7.0,
-   "z": -6.0,
+   "z": -6.5,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -12687,23 +12687,6 @@
    "built": "2026-12-18 00:17"
   },
   {
-   "id": "ox-post",
-   "shape": "cylinder",
-   "x": -10.9,
-   "z": -6.8,
-   "y": 0.0,
-   "w": 0.15,
-   "h": 2.4,
-   "d": 0.15,
-   "rot": 0.0,
-   "color": "#4a3a28",
-   "label": "ox sign post",
-   "note": "",
-   "group": "ox-balloon",
-   "link": "",
-   "built": "2026-12-18 00:17"
-  },
-  {
    "id": "ox-sign",
    "shape": "sign",
    "x": -10.9,
@@ -15110,21 +15093,6 @@
    "built": "2026-12-21 06:17"
   },
   {
-   "id": "pet-3",
-   "shape": "sphere",
-   "x": -6.5,
-   "z": -6.1000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4a5d60",
-   "label": "mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-4",
    "shape": "sphere",
    "x": -6.6,
@@ -15165,9 +15133,9 @@
    "d": 0.05,
    "rot": 76.61842211422073,
    "color": "#b8c4d6",
-   "label": "TORN PAGE",
+   "label": "OXALIS RUGELIANA \u2014 WOOD SORREL",
    "note": "A torn page from an encyclopedia blew in on the wind. It's about \"My Dead Boyfriend\": My Dead Boyfriend is a 2016 American comedy film directed by Anthony Edwards and starring Heather Graham, Katherine Moennig, Scott Michael Foster, and John Corbett. The film is based on Arthur Nersesian's 2000 nove",
-   "group": "junk-heap",
+   "group": "oxalis-heap",
    "link": "",
    "built": "2026-12-21 09:18"
   },
@@ -15394,6 +15362,38 @@
    "label": "mud splashed",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797869884",
+   "shape": "sign",
+   "x": -15.521733610929356,
+   "z": -12.81953532053777,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 49.79181370938942,
+   "color": "#e5c76b",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Oxalis rugeliana\": Oxalis rugeliana is a species of wood sorrels from the Oxalidaceae family. It is found in Cuba, Dominican Republic, Haiti and Puerto Rico.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-21 16:18"
+  },
+  {
+   "id": "pet-13",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2F4F4F",
+   "label": "wet mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15401,9 +15401,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea dives headlong into his own private swamp of dark nectar to see if he can finally reach the bottom with his wet nose this time",
-  "sound": "slosh-plop-grunt"
+  "z": -6.5,
+  "doing": "Pea skitters frantically into the damp corner to paw at the sticky barrel again, refusing to acknowledge he just stood on a fresh puddle moments ago",
+  "sound": "squelch-whimper"
  },
  "realsky": false,
  "spaced": "2026-11-13"
