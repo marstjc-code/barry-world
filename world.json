@@ -15385,6 +15385,21 @@
    "label": "mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-7",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud splashed all over",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15392,9 +15407,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea shoves his snout under a dripping table lamp to catch the cold, liquid light that hasn't yet claimed him by force of gravity.",
-  "sound": "sniff-snort-wiggle"
+  "z": -6.5,
+  "doing": "Pea stomps blindly into the beer barrel again to knock his own legs sideways and taste whatever dark nectar is pooling at the bottom this time.",
+  "sound": "THUD-WOOF-GLOOP"
  },
  "realsky": false,
  "spaced": "2026-11-13"
