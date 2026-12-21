@@ -471,8 +471,8 @@
   {
    "id": "c-n1",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.5,
+   "x": -2.5,
+   "z": -3.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -15330,16 +15330,48 @@
    "label": "mud splashed",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797855481",
+   "shape": "sign",
+   "x": -13.214688042039649,
+   "z": -11.965825997717928,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 63.759456558505526,
+   "color": "#c97c5d",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"No Sick Days\": No Sick Days is the 6th studio album by rapper Lil Wyte. The second album by him in 2014. It was released by Hypnotize Minds, Wyte Music, Select-O-Hits and Phixieous Entertainment.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-21 12:18"
+  },
+  {
+   "id": "pet-9",
+   "shape": "sphere",
+   "x": -2.1,
+   "z": -2.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud splashed",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea dives headlong into his own private swamp of dark nectar to see if he can finally reach the bottom with his wet nose.",
-  "sound": "GLOOP! YIP!"
+  "x": -2.5,
+  "z": -3.0,
+  "doing": "Pea wags his tail so hard he trips over the threshold and batters Barry's knee with a frantic nose-bump.",
+  "sound": "WOOFF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
