@@ -523,7 +523,7 @@
    "id": "c-s3",
    "shape": "box",
    "x": -7.0,
-   "z": -6.0,
+   "z": -6.2,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -15093,21 +15093,6 @@
    "built": "2026-12-21 06:17"
   },
   {
-   "id": "pet-5",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "mud splashed",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797844683",
    "shape": "sign",
    "x": -13.422368505805345,
@@ -15428,16 +15413,48 @@
    "label": "slippery patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1797880681",
+   "shape": "sphere",
+   "x": -12.774281893406652,
+   "z": -11.504151057820925,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 87.1812748899779,
+   "color": "#d9b382",
+   "label": "",
+   "note": "A lorry got lost and dropped off forty bird boxes by mistake. They're yours now.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-21 19:18"
+  },
+  {
+   "id": "pet-15",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud splashed",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -6.4,
-  "doing": "Pea bolts sideways to slap his nose against the sticky barrel one more time, demanding a new puddle after ignoring the jukebox last time.",
-  "sound": "SPLAT-WOOF"
+  "x": -7.0,
+  "z": -6.2,
+  "doing": "Pea skitters frantically to the damp corner at c-s3 where he can finally paw at the sticky barrel one more time, refusing to acknowledge he just stood on a fresh puddle moments ago.",
+  "sound": "Squeak-bark!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
