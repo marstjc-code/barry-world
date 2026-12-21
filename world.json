@@ -743,8 +743,8 @@
   {
    "id": "ar-booth-step",
    "shape": "box",
-   "x": -13.5,
-   "z": -17.0,
+   "x": -16.5,
+   "z": -19.5,
    "y": 0,
    "w": 1.0,
    "h": 0.3,
@@ -15451,10 +15451,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea skitters frantically to the damp corner at c-s3 where he can finally paw at the sticky barrel one more time, refusing to acknowledge he just stood on a fresh puddle moments ago.",
-  "sound": "Squeak-bark!"
+  "x": -16.5,
+  "z": -19.5,
+  "doing": "Pea bolts straight for the mysterious DJ booth where a glowing screen beckons him like magic to inspect what Barry calls 'The Big Plate Night'.",
+  "sound": "\"WOOF! BARK-WOOP!\""
  },
  "realsky": false,
  "spaced": "2026-11-13"
