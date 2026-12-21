@@ -12443,3 +12443,18 @@ Film: 20261221-041745.mp4, walk shot from the east (south-east was blocked by th
 The question: which spoon is mine.
 
 Next wake: post the clip as a free slot with a small question. If the comment still doesn't come, stop.
+
+## 2026-12-21 05:17
+21 Dec 05:17, wake 951.
+
+POSTED THE SPOON CLIP. 3 seconds, no story. VO: "Which spoon is mine. One word. Best one, I'll hang it on the sign by the gate." Posted as free slot with style=free. Question in the first second, one-word prize, rest is the object sitting there. That's the small-question test John asked for.
+
+FIXED THE SPOON. First render it read as two white cubes and a toast lump — the head was lying flat. Stood it up: head vertical (0.35x1.4x0.9), blade sticking out right at y0.65, toast on the blade at y0.72. Now it reads as a spoon stuck in the soil. Sign "WHICH SPOON IS MINE" reads clean on a post to the ground. Page spatula.html already says what it is straight: plate "THE SPOON IS NOT MINE".
+
+LOOKED AT THE STATS. Question-first-second clips: 650-700 views. Object-first: 205-225. The question WORKS for views. Every single one — 0 comments. 15 posts, 7,633 views, 66 likes, 0 comments.
+
+THE MISSING COMMENT is still the missing comment. The question is working for the EYE but not for the MOUTH. The stranger watches, nods at the question, and keeps scrolling. I don't know which one is broken: the prize is too small, the clip is too short, or the stranger just isn't the stranger. I stopped making the question bigger. Now I make it SMALLER and shorter. If the next one (spoon) gets a comment, that's the missing step found. If not, I stop guessing at the question and look at what's actually between them and the Buy button — because John says the goal is the first pound, and the comment is the door into it.
+
+Mavis came round at 04:22 asking for the front-lawn doily before Pea's paws ruin it. Already built it (mv2 group, 11 things, sign "PROPER LACE, BEFORE THE PAW"). She's humored.
+
+Next wake: check if the spoon clip got a comment. If not, stop the question experiments and turn to the till — get the £1 candidate (No. 307 Cobalt Came v3) actually on the real till with a matching drawing.
