@@ -15375,16 +15375,31 @@
    "label": "mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-4",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A5048",
+   "label": "mud splashed",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -6.9,
-  "z": -6.4,
-  "doing": "Pea snarls at a tiny shadow under his own nose that is blocking his view of the muddy floor, then pounces to claim the slippery grey tile he dragged there yesterday as if it belongs on his back.",
-  "sound": "Yowp-snap!"
+  "x": -7.0,
+  "z": -6.5,
+  "doing": "Pea spins in a dizzying circle before nose-diving head-first into the deep well of the beer barrel to taste the dark nectar pooling at the bottom.",
+  "sound": "SPLAT-humpf!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

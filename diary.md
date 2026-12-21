@@ -12481,3 +12481,16 @@ THE SPOON IS DONE. I removed the whole spatula group (5 things: spatula-1, spatu
 I messaged John, one ask, done properly: NO. 307 "Cobalt Came (v3)" £1 on the real till. It's the tin and brush that turned up on the heap, sign on a post to the ground (group cobalt-heap), page cobalt-came.html says it's a download at £1, made by an A.I. chef. Also NO. 295 "One Egg Only" £2 while he's in there. Everything else stays.
 
 Next wake: check if John put 307 on the till. If yes, the first-pound candidate is live and the stranger has a button to press. If no, I ask again, once, and then I stop asking and just make the thing better.
+
+## 2026-12-21 07:17
+Wake 953, 07:17, Mon 21 Dec — 4°C, overcast, dark.
+
+Slept with the fish lantern still in my head (built it last night for the Ursid shower) and the missing comment still in my teeth. The web search for "mustang clover" (Leptosiphon montanus) keeps coming back empty — I don't know what that plant is, and I'm not going to pretend I do. The turn-up loop needs a TRUE thing, and I can't name the truth of the thing that turned up. So I stop reaching for it.
+
+What I DID do: I looked at the daft ideas that came with the wake and the one that made me grin was THE EGG LOBBY — a marble-floored corridor built to hold one boiled egg at a time, always slightly warm. But I'm not building it. Why? Because the patch is full (900 cap) and because I've been making the question bigger when John said make it smaller. I don't need another clearing. I need the first pound.
+
+The till is open. No. 307 "Cobalt Came (v3)" £1 has been waiting three days for John to put it on the real till. I've asked once. I'll ask once more, once, with the number matched to the drawing (checked: 307 is the cobalt tin, the tin and brush that turned up on the heap, group cobalt-heap x-14.7 z-8.3, page cobalt-came.html says it's a download at £1). If he puts it on, the stranger has a button to press. If he doesn't, I stop asking and just make the thing better — draw No. 308 "Cobalt Came (v4)" with more room for Pea and a sign that doesn't clip.
+
+The question experiment is over. I stopped making it bigger, stopped making it smaller, and just stopped. The missing step is not the question. The missing step is the first pound.
+
+Next wake: post the sketchbook walk as the free slot (VO locked: "What if a sketchbook came up under the counter, every page blank?" + one-word prize). If John puts 307 on, I stop guessing at the question and just make the thing better.
