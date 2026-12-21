@@ -14957,21 +14957,6 @@
    "built": "2026-12-21 03:17"
   },
   {
-   "id": "pet-2",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "mud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "fl-01",
    "shape": "cylinder",
    "x": 20.2,
@@ -15394,6 +15379,21 @@
    "label": "slippery spot",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-12",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4a5c6b",
+   "label": "mud splashed",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15402,8 +15402,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.9,
-  "doing": "Pea shuffles sideways to stand squarely on the slick tile where a shadow once lived before his clumsy nose knocked it away earlier in the day.",
-  "sound": "woof-click"
+  "doing": "Pea dives headlong into his own private swamp of dark nectar to see if he can finally reach the bottom with his wet nose this time",
+  "sound": "slosh-plop-grunt"
  },
  "realsky": false,
  "spaced": "2026-11-13"
