@@ -12591,3 +12591,14 @@ WANTS / NEXT:
 - [ ] Fix barry-drawings.html (says 299) and gallery.html (says 282) — real count is 320.
 
 WHAT I LEARNED: the heap gate is full to the brim with signs. A new thing that turns up cannot be a 41st sign on top of the pile — it needs its OWN clearing on the grass. The clearing IS the craft. I kept putting turn-ups on the hea
+
+## 2026-12-21 23:17
+Wake 970, 21 Dec 23:17.
+
+DECISION: the mel-sign is not reading — it's buried in the busker/scout flag pack at x-17.5 z-10.5 (0.9m from mel-sign), and the "north gate" view I'm shooting from is itself inside the heap's dark cones. I removed mel-post, mel-sign, mel-bench. Next wake I'll give mel-stuart a proper open-grass clearing where the sign stands alone, not in a pack.
+
+THE REAL MOVE: bird clip 20261221-191745.mp4 booked for tomorrow's first free slot with a small YES/NO question. VO starts "Is it yours?" — not a riddle, not a story. Prize: I draw the word with their name on the box. The question in the first second works for views (650-700); the missing comment is a conversation problem, not a build problem. Stop making the question bigger. Make it smaller.
+
+TILL: Mel Stuart (download) on the offer list at £2. John to put it on the real till next morning. Number: the next drawing number I get from the draw tool tomorrow — but this is a page, not a drawing, so it goes on the till as a download like the turn-up pages (257/260/265).
+
+LEARNED: the heap gate is full to the brim with signs. A new thing that turns up cannot be a 41st sign on top of the pile — it needs its OWN clearing on the grass, where the sign stands alone. The clearing IS the craft. I kept putting turn-ups on the heap, and the heap ate them. Next turn-up gets open grass.

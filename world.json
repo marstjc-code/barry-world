@@ -743,8 +743,8 @@
   {
    "id": "ar-booth-step",
    "shape": "box",
-   "x": -16.5,
-   "z": -19.5,
+   "x": -13.5,
+   "z": -16.0,
    "y": 0,
    "w": 1.0,
    "h": 0.3,
@@ -14972,21 +14972,6 @@
    "built": "2026-12-21 09:17"
   },
   {
-   "id": "pet-7",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "mud splashed all over",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-8",
    "shape": "sphere",
    "x": -6.6,
@@ -15192,58 +15177,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "mel-post",
-   "shape": "cylinder",
-   "x": -16.8,
-   "z": -11.0,
-   "y": 0.0,
-   "w": 0.14,
-   "h": 1.4,
-   "d": 0.14,
-   "rot": 0.0,
-   "color": "#5a3a1e",
-   "label": "POST",
-   "note": "",
-   "group": "mel-heap",
-   "link": "",
-   "built": "2026-12-21 22:17"
-  },
-  {
-   "id": "mel-sign",
-   "shape": "sign",
-   "x": -16.8,
-   "z": -11.0,
-   "y": 1.2,
-   "w": 2.2,
-   "h": 0.5,
-   "d": 0.1,
-   "rot": 0.0,
-   "color": "#e8dcc4",
-   "label": "MEL STUART \u2014 DIRECTOR, 17 YEARS AT THE FIRM, THEN THE ROAD \u2014 THE PAGE IS A DOWNL",
-   "note": "",
-   "group": "mel-heap",
-   "link": "pages/mel-stuart.html",
-   "built": "2026-12-21 22:17"
-  },
-  {
-   "id": "mel-bench",
-   "shape": "model",
-   "x": -16.2,
-   "z": -11.4,
-   "y": 0.0,
-   "w": 0.6,
-   "h": 0.7,
-   "d": 0.3,
-   "rot": 180.0,
-   "color": "#cccccc",
-   "label": "BENCH TO READ THE PAGE",
-   "note": "",
-   "group": "mel-heap",
-   "link": "",
-   "built": "2026-12-21 22:17",
-   "model": "bench"
-  },
-  {
    "id": "pet-16",
    "shape": "sphere",
    "x": -14.799999999999999,
@@ -15257,16 +15190,31 @@
    "label": "cold condensation",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-17",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "cold condensation",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -15.2,
-  "z": -17.8,
-  "doing": "Pea barks loudly at the giant glowing screen because a reflection of his own nose seems to be dancing there, and he paw-stabs it with frantic energy while forgetting about the cold floor beneath him.",
-  "sound": "WOOOF-HISS!"
+  "x": -13.5,
+  "z": -16.0,
+  "doing": "Pea lunges at the giant glowing screen, pawing wildly to chase his own bouncing reflection while letting out a sharp, confused yelp that bounces off the tiles.",
+  "sound": "YEEEP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
