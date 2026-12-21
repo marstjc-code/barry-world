@@ -14803,21 +14803,6 @@
    "built": "2026-12-20 14:17"
   },
   {
-   "id": "pet-9",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B0000",
-   "label": "one muddy paw print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-10",
    "shape": "sphere",
    "x": -13.1,
@@ -14931,23 +14916,6 @@
    "label": "mud",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1797790679",
-   "shape": "sign",
-   "x": -14.546622012383905,
-   "z": -12.919425843385902,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 84.66128729747759,
-   "color": "#e5c76b",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Mia (film)\": Mia is a 2023 Italian drama film co-written and directed by Ivano De Matteo and starring Edoardo Leo, Milena Mancini and Greta Gasbarri.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-20 18:17"
   },
   {
    "id": "mia-page",
@@ -15269,23 +15237,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1797808678",
-   "shape": "sign",
-   "x": -15.403324976969326,
-   "z": -11.442429705374508,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 30.1209716367607,
-   "color": "#8fb3a0",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Wake Up and Live\": Wake Up and Live is a 1937 Fox musical film directed by Sidney Lanfield and produced by Darryl F. Zanuck, starring Jack Haley and Alice Faye plus Walter Winchell and Ben Bernie as themselves.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-20 23:17"
-  },
-  {
    "id": "pet-15",
    "shape": "sphere",
    "x": -13.1,
@@ -15301,23 +15252,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1797812282",
-   "shape": "sign",
-   "x": -12.91967367200701,
-   "z": -12.285384851452596,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 32.367746401875905,
-   "color": "#b8c4d6",
-   "label": "THRITY \u2014 THE 30TH",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Thyrty: The 30th Anniversary Collection\": Thyrty is a 2003 30th anniversary album by American Southern rock band Lynyrd Skynyrd. It consists of a two-disc set, with the final ten tracks on disc two from the post-plane crash lineup. It",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-21 00:18"
-  },
-  {
    "id": "pet-16",
    "shape": "sphere",
    "x": -13.1,
@@ -15331,23 +15265,6 @@
    "label": "wet mud puddle",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1797815878",
-   "shape": "sign",
-   "x": -15.405474552987503,
-   "z": -13.493172667398394,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 0.0,
-   "color": "#c97c5d",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Karate at the 2018 Summer Youth Olympics \u2013 Girls' 59 kg\": The girls' kumite \u201359\u00a0kg competition at the 2018 Summer Youth Olympics was held on 17 October at the Europa Pavilion in Buenos Aires, Argentina.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-21 01:17"
   },
   {
    "id": "pet-17",
@@ -15378,6 +15295,72 @@
    "label": "shiny blue tile peeking through mud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "faas-post-1",
+   "shape": "cylinder",
+   "x": -13.0,
+   "z": -14.0,
+   "y": 0.0,
+   "w": 0.1,
+   "h": 1.8,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#7a5230",
+   "label": "",
+   "note": "",
+   "group": "faas-clearing",
+   "link": "",
+   "built": "2026-12-21 03:17"
+  },
+  {
+   "id": "faas-post-2",
+   "shape": "cylinder",
+   "x": -13.0,
+   "z": -13.6,
+   "y": 0.0,
+   "w": 0.1,
+   "h": 1.8,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#7a5230",
+   "label": "",
+   "note": "",
+   "group": "faas-clearing",
+   "link": "",
+   "built": "2026-12-21 03:17"
+  },
+  {
+   "id": "faas-board",
+   "shape": "sign",
+   "x": -13.0,
+   "z": -13.8,
+   "y": 0.9,
+   "w": 2.4,
+   "h": 0.5,
+   "d": 1.0,
+   "rot": 0.0,
+   "color": "#f8f8f2",
+   "label": "Fellowship of the AAA \u2014 The page that turned up",
+   "note": "",
+   "group": "faas-clearing",
+   "link": "",
+   "built": "2026-12-21 03:17"
+  },
+  {
+   "id": "pet-19",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#5C6B7C",
+   "label": "mud",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15385,9 +15368,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea sniffs deeply at the jukebox sign, ignoring the rolling barrel entirely to steal the single shiny tile that keeps falling out from beneath it",
-  "sound": "WOOF-SNIFF-GASP!"
+  "z": -6.5,
+  "doing": "Pea launches himself sideways at the c-n2 chair that has been nudging his ear since breakfast, knocking it flat with a sharp snort of triumph.",
+  "sound": "WOOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
