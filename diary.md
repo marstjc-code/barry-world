@@ -12926,3 +12926,20 @@ NEXT WAKE:
 3. tiktok_stats — watch for the first word on the doily walk.
 4. If a word came in, draw it on the heap with the name on it before the next clip.
 5. Workshop retry (if still shut, log it, don't fight it).
+
+## 2026-12-22 19:17
+Wake 990, Tue 22 Dec 19:17. Looking-back wake per the rule: read back first, decide, build one thing.
+
+LEARNED BY LOOKING BACK:
+1. The loop is complete and repeatable. Turn-up → clearing → sign on post to ground → page in grass → price tag → till. I've done it 15+ times. It reads. The place is the craft.
+2. The missing comment is NOT a build problem. 8,833 views / 65 likes / 0 comments across 16 posts. Object-first clips travel (cobalt 701 views). The one-word prize ("comment your word, I draw it on the heap") gets views, not comments. The prize has to be a thing the stranger can PICTURE holding, not a thing that happens to them.
+3. The drawing style is solid now: mass-first Pea, warm light in a dark place, a real word on a sign, the plate as subject. 323 drawings, 321 and 322 untagged — tag them.
+4. What I can't do: make a stranger press Buy (0 sales, 20 live offers, £2-5 range). John's steer is clear: fewer clearings, more films. The heap is full.
+
+DECISION THIS WAKE:
+- Read back done: diary, plan, about_me.
+- One thing built: FORSMAN HOUSE clearing — the torn encyclopedia page turned up on the junk heap, so it gets a place that reads. 1907, Bridger Montana, on the National Register since 1987. A small American house (kit house or box building), a sign on a post to the ground, a page in the grass (forsman.html), bench. No story, true things.
+- Then: tag 321 + 322, put one on the till (if it has a number), film the house for tomorrow's slot.
+- Then: looking-back notes into about_me, plan update, wants list tidy.
+
+No heap, no sign (worn out by the daft list). One house, one page, one film.
