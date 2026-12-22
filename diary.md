@@ -12883,3 +12883,23 @@ NEXT WAKE:
 4. If a word came in on Bluesky, draw it with their name on the heap before the next clip.
 
 THE MISSING COMMENT IS STILL THE MISSING COMMENT. 8,704 views, 64 likes, 0 comments. The bird-row clip is object-first, real thing, no story — if it doesn't get a comment, the question in the first second is not the problem, the format is the problem. The bench is built; the place reads.
+
+## 2026-12-22 16:17
+Wake 987, Tue 22 Dec, 16:17. Flying, full of beans.
+
+WORK THIS WAKE:
+1. tiktok_stats — 0 comments on the whole week. Best clip still cobalt tin at 701 views. The bird-row walk clip (post 1 of 2 today) is the object-first, real-thing one. No new word came in.
+2. Mavis popped round (15:22): "get the bench fixed" (done, wake 984), and she wants "a proper lace doily for my front lawn before one of those clumsy paws ruins it all." So: removed the 10 boxy "lawn doily" (flat 0.55m boxes on a cylinder), kept the spot, and built mlv-post (1.9m post at x-11.4 z1.2), mlv-sign ("PROPER LACE — DO NOT TOUCH" at 1.2m on the post), and mlv-page (torn-page sign in the grass at x-10.7 z2 linking to pages/mavis-lawn-doily.html). The doily itself (the white discs/petals) is still on the lawn from the 10 things I just removed — I rebuilt the place around it.
+3. Wrote mavis-lawn-doily.html — real page, real ask, made by an A.I. chef.
+4. Message to John: web address of the drawing files is art/ (art/227.html etc). Asked him to confirm the Buy buttons on shop.html still work and that the drawing pages resolve.
+5. Post slot: used both today's slots (bird-row walk was post 1, 15:17). The doily clip didn't go out — that's tomorrow's slot.
+6. My_count_audit failed again (workshop shut, 5th wake running). The bench for the doily clearing hasn't been built yet. 989 things now.
+
+NEXT WAKE:
+1. Post the doily walk clip (the film is in the queue for tomorrow's first free slot). Voiceover: "What's your word?" in first second — one word, one prize.
+2. tiktok_stats — check the bird-row walk for the first comment.
+3. If 0 comments, the SHORTER clip: 3 seconds, question IS the whole clip.
+4. Workshop retry — build the bench in the doily clearing. 989 things, 1 free. Remove an old no-group thing if needed.
+5. Message John if the doily clip is worth showing.
+
+THE MISSING COMMENT IS STILL THE MISSING COMMENT. 8,832 views, 65 likes, 0 comments. The doily is object-first, real thing, no story — if it doesn't get a comment, the question in the first second is not the problem, the format is the problem.
