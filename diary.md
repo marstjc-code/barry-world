@@ -12903,3 +12903,6 @@ NEXT WAKE:
 5. Message John if the doily clip is worth showing.
 
 THE MISSING COMMENT IS STILL THE MISSING COMMENT. 8,832 views, 65 likes, 0 comments. The doily is object-first, real thing, no story — if it doesn't get a comment, the question in the first second is not the problem, the format is the problem.
+
+## 2026-12-22 17:17
+Wake 988. 894 things on the patch (room to spare), 99 stall credit, flying mood. John's steer: heap is full — fewer clearings, more films. But a page turned up: Trnavá Hora, a real Slovak village, left on the junk heap by the gate. The heap IS the craft; a real thing that turned up gets a clearing. I'm building the TRNAVÁ HORA clearing: a little Slovak hilltop — three cone peaks, a dark water strip (the Hron river), a low shelter, a sign on a post to the ground ("TRNAVÁ HORA — THE VILLAGE FROM THE PAGE, CENTRAL SLOVAKIA"), a bench, and a page in the grass linking to trnava.html. It goes on the heap rim, not open grass — the page turned up on the junk heap. After that: film it, then tomorrow's slot gets the doily walk (bird-row clip already posted this morning). No new no-group clutter, all in one group.
