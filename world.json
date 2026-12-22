@@ -14206,21 +14206,6 @@
    "built": "2026-12-21 18:20"
   },
   {
-   "id": "pet-18",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -17.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "puff of steam",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "word-post",
    "shape": "cylinder",
    "x": -25.0,
@@ -14270,51 +14255,6 @@
    "group": "word-board",
    "link": "",
    "built": "2026-12-22 01:17"
-  },
-  {
-   "id": "pet-19",
-   "shape": "sphere",
-   "x": -12.6,
-   "z": -4.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B0000",
-   "label": "paw-pad",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
-   "id": "pet-20",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -15.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#ffcccc",
-   "label": "paw-pad",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
-   "id": "pet-21",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#3A5F40",
-   "label": "damp whiskers",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1797913077",
@@ -14538,21 +14478,6 @@
    "built": "2026-12-22 04:17"
   },
   {
-   "id": "pet-22",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "drool",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797916684",
    "shape": "sign",
    "x": -15.004950744737272,
@@ -14756,21 +14681,6 @@
    "model": "tree_palmTall"
   },
   {
-   "id": "pet-23",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp whiskers",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "ofd-bench",
    "shape": "box",
    "x": -6.0,
@@ -14941,21 +14851,6 @@
    "built": "2026-12-22 06:17"
   },
   {
-   "id": "pet-24",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.1000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp whiskers",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1797923877",
    "shape": "box",
    "x": -13.253782131966297,
@@ -15075,21 +14970,6 @@
    "built": "2026-12-22 07:17"
   },
   {
-   "id": "pet-25",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#87CEEB",
-   "label": "damp whiskers",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "onefork-slab",
    "shape": "box",
    "x": -6.0,
@@ -15190,21 +15070,6 @@
    "group": "one-fork-diner",
    "link": "pages/one-fork-diner.html",
    "built": "2026-12-22 08:17"
-  },
-  {
-   "id": "pet-26",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4da6ff",
-   "label": "damp saliva",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "mlv-doily-base",
@@ -15343,29 +15208,48 @@
    "built": "2026-12-22 09:17"
   },
   {
-   "id": "pet-27",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4CAF50",
-   "label": "damp paw pad",
-   "note": "Left by Pea",
-   "group": "pet-mess"
+   "id": "mlv-p7",
+   "shape": "box",
+   "x": -12.45,
+   "z": -1.02,
+   "y": 0.03,
+   "w": 0.55,
+   "h": 0.04,
+   "d": 0.55,
+   "rot": 0.0,
+   "color": "#f8f8f2",
+   "label": "petal south-east",
+   "note": "",
+   "group": "mavis-lawn-doily",
+   "link": "",
+   "built": "2026-12-22 09:42"
+  },
+  {
+   "id": "mlv-p8",
+   "shape": "box",
+   "x": -12.45,
+   "z": -1.98,
+   "y": 0.03,
+   "w": 0.55,
+   "h": 0.04,
+   "d": 0.55,
+   "rot": 0.0,
+   "color": "#f8f8f2",
+   "label": "petal south-west",
+   "note": "",
+   "group": "mavis-lawn-doily",
+   "link": "",
+   "built": "2026-12-22 09:42"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
+  "x": -7.0,
   "z": -6.0,
-  "doing": "Pea bolts sideways to the very spot where the jukebox sign hangs, chomping at his own shadow as if trying to catch a tune in the air.",
-  "sound": "Woof-huff!"
+  "doing": "Pea spins in a dizzying circle right before the Jukebox sign, chomping at nothing but air to catch a tune that isn't there.",
+  "sound": "woof-whirrr"
  },
  "realsky": false,
  "spaced": "2026-11-13"
