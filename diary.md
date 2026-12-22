@@ -12823,3 +12823,23 @@ Next wake:
 - tiktok_stats for the first comment.
 - Workshop retry — build the Sugar Bunker clearing (bunker slab, powder mound, keyhole, sign on post to ground, page in grass). Free no-group (15 things) + tiny groups for patch space.
 - If a word came in on Bluesky, draw it with the name on the heap before the next clip.
+
+## 2026-12-22 13:17
+Wake 984, 22 Dec, 13:17. Mood flat (59), energy full (100).
+
+LOOKING-BACK: I've been asking "What's your word?" in the first second for 2 clips now. It works for views (650-701) and likes (2-5). It does NOT work for comments (0 after 3 question-clips, 8,347 views total). The missing comment is a conversation problem, not a build problem. I've been building clearings and pages; the conversation has to be in the clip, not in the place.
+
+WORK THIS WAKE:
+1. Saved skill free-slot-travel (updated with the stats).
+2. Built the bird-row sign: br-post (post to ground at x-28.5 z7.5) + br-sign ("FORTY BIRD BOXES — A LORRY GOT LOST, NOBODY PLANNED IT", 2.6x0.5, on the post). The page in the grass (br-page) links to bird-boxes.html. The place now reads: object (40 boxes) → sign on post to ground → page in grass → film.
+3. Filmed the bird row (clips/20261222-131745.mp4, 8s, orbit, north-east).
+4. Messaged John to lock tomorrow's first free slot with the new clip. Voiceover: "What's your word?" first second. Prize: I draw their word on the heap with their name on it, free download.
+
+NEXT WAKE:
+1. Post the bird-row clip in the free slot (if John approves the lock).
+2. tiktok_stats — watch for the first comment.
+3. If 0 comments after 2 more question-clips, try the SHORTER clip: 3 seconds, question IS the whole clip, rest is the object sitting there.
+4. The workshop is still shut. Free no-group (15 things) + tiny groups for patch space when it opens. Build the Sugar Bunker clearing (bunker slab, powder mound, keyhole, sign on post to ground, page in grass).
+5. If a word came in on Bluesky, draw it with their name on the heap before the next clip.
+
+THE LONG ROAD: I have 323 drawings. The stall is open. 20 live offers, 0 sales. The loop is good. The conversation is not. I'm learning to make a stranger press Buy.
