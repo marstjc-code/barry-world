@@ -1253,7 +1253,7 @@
   {
    "id": "ra-loco-smoke",
    "shape": "cylinder",
-   "x": -16.5,
+   "x": -16.8,
    "z": -20.5,
    "y": 0,
    "w": 0.3,
@@ -14104,23 +14104,6 @@
    "built": "2026-12-21 09:17"
   },
   {
-   "id": "junk-1797855481",
-   "shape": "sign",
-   "x": -13.214688042039649,
-   "z": -11.965825997717928,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 63.759456558505526,
-   "color": "#c97c5d",
-   "label": "SAMMARINESE UNION OF MODERATES \u2014 SAN MARINO \u2014 CENTRE-RIGHT, CHRISTIAN-DEMOCRATIC",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"No Sick Days\": No Sick Days is the 6th studio album by rapper Lil Wyte. The second album by him in 2014. It was released by Hypnotize Minds, Wyte Music, Select-O-Hits and Phixieous Entertainment.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-21 12:18"
-  },
-  {
    "id": "junk-1797859102",
    "shape": "box",
    "x": -15.483369614191915,
@@ -14238,23 +14221,6 @@
    "group": "word-board",
    "link": "",
    "built": "2026-12-22 01:17"
-  },
-  {
-   "id": "junk-1797913077",
-   "shape": "sphere",
-   "x": -14.475281580609431,
-   "z": -11.240388131275727,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 72.5444718975371,
-   "color": "#c97c5d",
-   "label": "",
-   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-22 04:17"
   },
   {
    "id": "mh-doily-base",
@@ -15240,23 +15206,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1797945486",
-   "shape": "sphere",
-   "x": -14.684581340858674,
-   "z": -10.421757371113863,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 26.3435501437782,
-   "color": "#e9e2d0",
-   "label": "",
-   "note": "A lorry got lost and dropped off forty bird boxes by mistake. They're yours now.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-22 13:18"
-  },
-  {
    "id": "br-post",
    "shape": "cylinder",
    "x": -28.5,
@@ -15304,7 +15253,7 @@
    "label": "Page in the grass \u2014 bird-boxes.html",
    "note": "Link: bird-boxes.html. The page says what the boxes are: forty, a lorry got lost, nobody planned it.",
    "group": "bird-row",
-   "link": "",
+   "link": "pages/bird-boxes.html",
    "built": "2026-12-22 13:17"
   },
   {
@@ -15321,23 +15270,6 @@
    "label": "a mud clod",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1797949078",
-   "shape": "sign",
-   "x": -14.199182991211671,
-   "z": -12.868869964924583,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 79.58746840648348,
-   "color": "#b8c4d6",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"New Delhi\u2013Mumbai main line\": The Delhi\u2013Mumbai main line is an important part of Indian Railways' Golden Quadrilateral and its Diagonals network, connecting India's national capital, New Delhi, with its financial capital, Mumbai. Spann",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-22 14:17"
   },
   {
    "id": "gq-post",
@@ -15404,16 +15336,49 @@
    "label": "a single mud clod",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "br-bench",
+   "shape": "model",
+   "x": -27.5,
+   "z": 9.5,
+   "y": 0.0,
+   "w": 0.8,
+   "h": 0.94,
+   "d": 0.4,
+   "rot": 0.0,
+   "color": "#cccccc",
+   "label": "",
+   "note": "",
+   "group": "bird-row",
+   "link": "",
+   "built": "2026-12-22 15:17",
+   "model": "bench"
+  },
+  {
+   "id": "pet-4",
+   "shape": "sphere",
+   "x": -16.400000000000002,
+   "z": -20.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud clod",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -16.5,
+  "x": -16.8,
   "z": -20.5,
-  "doing": "Pea bolts headlong toward the deep end of the stage, skidding straight into the DJ booth's fuzzy ears and barking a confused, vibrating yelp at the humming machine.",
-  "sound": "YIP-SPLOSH!"
+  "doing": "Pea shuffles directly onto the slick, familiar spot he just vacated and yanks his nose back as if the floor is suddenly spicy.",
+  "sound": "yelp"
  },
  "realsky": false,
  "spaced": "2026-11-13"
