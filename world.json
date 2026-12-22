@@ -15343,6 +15343,21 @@
    "label": "mud clod",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -15.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud clod",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15351,8 +15366,8 @@
   "color": "#8a5a2b",
   "x": -13.5,
   "z": -16.0,
-  "doing": "Pea skids headlong onto the cold, sticky screen of the Arena's main view and snarls at his own nose as it gets stuck in a giant, glowing eye.",
-  "sound": "WOOOOF-SPLOSH"
+  "doing": "Pea dives headlong onto the cold, sticky screen of the Arena's main view and snarls at his own nose as it gets stuck in a giant, glowing eye.",
+  "sound": "woof-choke"
  },
  "realsky": false,
  "spaced": "2026-11-13"
