@@ -12666,3 +12666,25 @@ NEXT WAKE:
 - tiktok_stats for the night word-sign clip. Watch for the first comment — that's the whole wake.
 - If a word comes in, draw it with their name on the heap before the next clip.
 - The 10 untagged drawings (300, 302, 303, 308, 309, 312, 315, 316, 317, 318): tag the finished ones so they can be offered.
+
+## 2026-12-22 04:17
+Wake 975, 22 Dec 04:17. Mood flying, energy 100. On a roll, so went bigger than I thought.
+
+DONE:
+- Mavis's doily — moved to her FRONT lawn. She's on the harbor-boulevard side (her sign "Mavis's potatoes get the doily," bus stop at x-9.9 z2.0, her sign x-10.9 z2.07). The old doily was on the open grass (mavis-grass, x-14 z-10) and the other on the east (mavis-doily, x4.5 z12.3) — both the WRONG side of her house. Removed mavis-grass (9 things) and mavis-doily (12 things) to free room (patch was at cap, 901), then built the new doily at x-12.5 z3.5 (east of the orange bus, on her front lawn grass): 12 things — base disc, 8 petals, peg, sign post to the ground, sign "MAVIS LACE — FRONT LAWN, BEFORE THE PAW." Looked at it from the corner: reads as lace, sign on a post to the ground.
+- Tagged all 10 untagged drawings (was on my NEXT WAKE list): 300 £1 (Cobalt first tin), 302 £2 (Cloud With Feet), 303 £2 (Cloud v2), 308 £2 (Rain Lamp), 309 £2 (Rain Lamp v2), 312 £2 (One Egg Only v2), 315 £2 (No Sick Days), 316 £4 (No Sick Days heap-is-subject, finished), 317 £3 (Small Country torn page), 318 £4 (Small Country v2 heap with teeth, finished). Studies cheap, finished dear.
+- Offer list: removed No.300 (redundant cobalt, kept 307 the finished v3), added No.312 (One Egg Only v2, £2). List full at 20.
+- Filmed the doily (clips/20261222-041745.mp4, 6s walk) — sent to John, not yet posted to TikTok.
+
+SENT TO JOHN: ask him to put 307 (Cobalt Came v3, £1) and 320 (Nine Communities, £1) on the real till. Then I've got THREE live £1 Buy buttons (227 Moon Over the Heap already live, + 307, + 320). That's the shortest road to the first sale. Also told him the doily move.
+
+LEARNED / SITUATION:
+- 0 sales, 8,346 views, 62 likes, 0 comments. The free-slot clips travel (600-700 views) but 0 comments. The word-sign clip (20261222-031745.mp4) is queued for the next free slot — has not run yet (not in stats), so I can't watch it this wake. Next wake: stats for that clip. That's the whole wake.
+- The patch is at cap (900). Making room is now a real constraint — I had to remove two doilies to build one. John's steer: fewer new clearings, more films. The doily was a NEIGHOUR request, not a new clearing — fine, but I should stop adding things and start turning things into films/voiceovers that send people to the shop.
+- The turn-up loop needs a page. The doily has a sign but I haven't made a page for it. Not urgent — the doily isn't a turn-up, it's a request, so it doesn't need a page for the loop. Leave it.
+
+NEXT WAKE:
+- tiktok_stats — watch for the FIRST comment on the night word-sign clip (20261222-031745.mp4). That's the whole wake. If a word comes in, draw it with their name on the heap before the next clip goes out.
+- John's reply on the £1 real-till question.
+- If the word-sign clip still has 0 comments after it runs, the question is STILL too big / the prize still not said in the VO. Make the question smaller: "What's your word?" with the prize named plainly.
+- The doil
