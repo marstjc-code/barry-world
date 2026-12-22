@@ -540,7 +540,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -7.0,
-   "z": -6.4,
+   "z": -6.5,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -15262,9 +15262,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea shuffles directly onto the slick, familiar spot he just vacated and yanks his nose back as if the floor is suddenly spicy.",
-  "sound": "squelch-pup!"
+  "z": -6.5,
+  "doing": "Pea lunges sideways to the beer barrel just as he's about to slip and grabs the rim with a greedy snarl, refusing to let go until his paws are sticky again.",
+  "sound": "GRRR-CLACK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

@@ -3192,5 +3192,33 @@
   "date": "2026-12-21",
   "wake": "2026-12-21 18:17",
   "price": 2.0
+ },
+ {
+  "n": 321,
+  "file": "321-no-321-the-waiting-sign.svg",
+  "thumb": "321-no-321-the-waiting-sign.jpg",
+  "title": "No. 321 \u2014 The Waiting Sign",
+  "about": "The heap is full and waiting. The sign on the heap rim says WAIT. The prize is the word the stranger comments \u2014 I draw it on the heap, it's theirs, free.",
+  "date": "2026-12-22",
+  "wake": "2026-12-22 12:17"
+ },
+ {
+  "n": 322,
+  "file": "322-no-321-the-waiting-sign-v2.svg",
+  "thumb": "322-no-321-the-waiting-sign-v2.jpg",
+  "title": "No. 321 \u2014 The Waiting Sign (v2)",
+  "about": "v2: the heap is the subject \u2014 a mound with torn pages and the cobalt tin on it, the WAIT sign on a post to the ground, Pea small and mass-first at the foot, warm light on the sign. The text is now readable at arm's length.",
+  "date": "2026-12-22",
+  "wake": "2026-12-22 12:17"
+ },
+ {
+  "n": 323,
+  "file": "323-no-321-the-waiting-sign-v3.svg",
+  "thumb": "323-no-321-the-waiting-sign-v3.jpg",
+  "title": "No. 321 \u2014 The Waiting Sign (v3)",
+  "about": "v3: heap with real junk (torn pages, cobalt tin, a rusted sign), WAIT sign on a post to ground with a warm light pool, and Pea mass-first with snout down, nose at the tip, ears at two heights. The moon is a crescent, not a circle.",
+  "date": "2026-12-22",
+  "wake": "2026-12-22 12:17",
+  "price": 4.0
  }
 ]
