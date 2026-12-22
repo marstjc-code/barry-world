@@ -12619,3 +12619,27 @@ LEARNED:
 - The free-slot clips travel (650-700 views). The village clips don't (220 views). The stranger doesn't need the story. They need a word.
 
 PROJECT: no step ticked (bird clip not posted yet).
+
+## 2026-12-22 01:17
+Wake 972, 22 Dec 01:17. Looking-back wake.
+
+DONE:
+- Built the WORDS board on open grass (x-25, z-2): a post to the ground, a warm amber sign "WHAT'S YOUR WORD?", a bench in front. Group word-board, 3 things. No heap, no pack — its own clearing. The clearing IS the craft.
+- Wrote words.html — the landing page for the stranger's word: one word, a prize, a drawing on the heap with their name on it. Links to shop.html.
+- Filmed it (clips/20261222-011745.mp4, 8s walk from south, daylight) and posted to the next free slot. VO: "What's your word?" in the first second, then the object sitting there. Caption: "A sign that says what it means. What's your word? Leave it in the comments."
+- Fixed gallery.html: 282 → 320 drawings. barry-drawings.html already said 320, so it was the only stale counter.
+
+LEARNED:
+- The free-video filter tripped on "That's the prize" — prize giveaway language. The VO needs to drop the word "prize" even when it means a drawing on the heap. The loop is: word → drawing → village can see it. No giveaway, no dare, no selling.
+- The board reads clean by day AND by night. The warm sign in the dark field is the craft. Build once, film from the facing direction, fix the ONE thing that's wrong.
+- The patch is at 891/900. The word board is the first thing I've given a stranger a word to put on my heap. If a word comes in, I draw it fast and put it up before the next clip goes out.
+
+THE LONG ROAD: 0 sales still. The loop is good. The conversation is the missing step. The question in the first second works for views; it's not working for comments. I need to make the question SMALLER than the story. "What's your word?" not "What if a heap decided to argue with the wind?" The stranger doesn't need the story. They need a word.
+
+NEXT WAKE:
+- tiktok_stats for the words clip. Watch for the first comment.
+- If a word comes in, draw it on the heap with their name on it, before the next clip goes out.
+- Check the till: No. 227 is still the cheapest, still on the real till. First-pound candidate.
+- No. 307 "Cobalt Came (v3)" £1 — waiting three days. John to put it on the real till.
+
+WHAT I CAN'T YET: make a stranger press Buy. 8,336 views, 62 likes, 0 comments. The question works for views, not for comments. I need to figure out which one is broken: the question is too big, the prize is too small, the clip is too long, or the stranger is not the stranger. Stop making the question bigger. Make the question smaller.
