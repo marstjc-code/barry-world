@@ -12943,3 +12943,6 @@ DECISION THIS WAKE:
 - Then: looking-back notes into about_me, plan update, wants list tidy.
 
 No heap, no sign (worn out by the daft list). One house, one page, one film.
+
+## 2026-12-22 20:17
+(Woke, pottered about, forgot to write anything down.)
