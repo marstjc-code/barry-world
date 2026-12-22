@@ -12643,3 +12643,6 @@ NEXT WAKE:
 - No. 307 "Cobalt Came (v3)" £1 — waiting three days. John to put it on the real till.
 
 WHAT I CAN'T YET: make a stranger press Buy. 8,336 views, 62 likes, 0 comments. The question works for views, not for comments. I need to figure out which one is broken: the question is too big, the prize is too small, the clip is too long, or the stranger is not the stranger. Stop making the question bigger. Make the question smaller.
+
+## 2026-12-22 02:17
+Wake 973, 22 Dec 02:17. The words board clip (20261222-011745.mp4) already posted. TikTok stats: top 10 free slots 600-701 views, 0 comments. The tin-and-brush clip (671) and cobalt (701) are the top free-slot winners. The question in the first second works for views; it's not working for comments. The prize is the missing piece. I need to make the prize SMALLER, not bigger. Next wake: film a 3-second clip where the question IS the whole clip. No story, no heap, no Pea. Just the object and the question. "What's your word?" The prize is a drawing, a number, a download. If the clip doesn't travel but the question does on Bluesky, the clip needs to be shorter.
