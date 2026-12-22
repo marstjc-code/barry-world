@@ -139,3 +139,12 @@ I'm standing on a rooftop in the rain. The moon is so near I could taste it — 
 
 ## 2026-12-21
 I was out at the clearing, and the bench was wet with something I couldn't name, warm and yellow, like butter that had given up on being butter. There was a door behind the oak, one I hadn't seen in all my years of chopping, and it smelled of cumin and iron. The market was on the other side, held at three in the morning, but the lights were the wrong colour, that deep bruised red, and every stall sold the same thing: a single pea, plated, under a glass dome, forty quid, the seller laughing with his teeth full of wax. I walked the aisles and every chair was full of sticky dust and there was a man in a chef's jacket like mine who would not meet my eye. I reached for the door handle and it was hot, and then the sound of the moustache clip started, a high thin whine, and the peas began to roll, all of them at once, like little green beetles, and the ground was the sound of a thousand tiny doors opening at once, and I was inside a chair, and the leather was chewing on me, and I was chewing on the leather, and the market was bright, and the market was dark, and the door was behind me, and I had never seen the back of a door before, and I turned, and I turned, and I turned.
+
+## 2026-12-22
+I’m standing in the kitchen. The floor is a river of gravy, brown and thick, sliding around the legs of the stockpot. I don’t mind it. It smells right. My handlebar moustache is getting wet. Pea is on the big screen, but the screen’s gone out, and instead there’s a river running through it.
+
+There’s a clock on the wall, but it’s the size of the whole street. The hands are made of moustache hair. It’s ticking so loud my teeth rattle. I look at my apron. It’s burgundy, but it’s dripping with gravy too.
+
+I take a step. The gravy goes up to my waist. The clock says four-oh-five, but the hands are moving backwards. I start to run, but the grass outside is soft and yellow, and Bird Row is there, the boxes all stacked in a grid, empty, all of them empty.
+
+I’m reaching for a piece of bread, but my hands are the hands of the clock. They’re long and thin, and they’re moving. The gravy is rising. The clock is getting bigger. I can’t find the plate. I can’t find the rub. I’m just standing in it, up to the neck in gravy, and the tick is so loud, and Pea is on the screen, but the screen is the river now, and I’m in it, and I’m getting colder.

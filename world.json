@@ -15006,21 +15006,6 @@
    "built": "2026-12-21 13:18"
   },
   {
-   "id": "pet-11",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "slippery spot",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-12",
    "shape": "sphere",
    "x": -6.6,
@@ -15207,7 +15192,7 @@
    "label": "WHAT'S YOUR WORD?",
    "note": "one word, a prize, a drawing on the heap with your name on it",
    "group": "word-board",
-   "link": "pages/words.html",
+   "link": "pages/heap-north.html",
    "built": "2026-12-22 01:17"
   },
   {
@@ -15358,16 +15343,31 @@
    "label": "paw-pad",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-21",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#3A5F40",
+   "label": "damp whiskers",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -16.0,
-  "doing": "Pea skitters blindly towards the towering smokestack leaking gray vapors and paws at a floating puff of steam as if it were an invisible squirrel.",
-  "sound": "yip-yoo-wuff"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea sniffs the dusty jukebox that hums a lonely tune and buries his wet nose directly into its warm speaker grille to taste the static electricity.",
+  "sound": "huff-woof"
  },
  "realsky": false,
  "spaced": "2026-11-13"
