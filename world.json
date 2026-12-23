@@ -471,8 +471,8 @@
   {
    "id": "c-n1",
    "shape": "box",
-   "x": -2.5,
-   "z": -3.0,
+   "x": -7.0,
+   "z": -6.5,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -15397,16 +15397,33 @@
    "label": "greasy smear",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798018905",
+   "shape": "sign",
+   "x": -13.578383835248056,
+   "z": -11.50322235055623,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 84.73536189383587,
+   "color": "#b8c4d6",
+   "label": "TAKE A BIT OF THE VILLAGE HOME",
+   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-23 09:41"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": 0.0,
+  "x": -7.0,
   "z": -6.5,
-  "doing": "Pea drags his sticky paw over the shiny kitchen counter and belly-flops right through the air to snag the beer barrel dripping with condensation",
-  "sound": "gasp-thump-splash"
+  "doing": "Pea sniffs the air and launches himself sideways to snatch the slick tile right where it mocks his paws while he desperately ignores the garlic wafting from the kitchen.",
+  "sound": "Yip-bark! Skid-scuff!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
