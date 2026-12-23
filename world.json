@@ -522,7 +522,7 @@
   {
    "id": "c-s3",
    "shape": "box",
-   "x": -7.5,
+   "x": -7.0,
    "z": -6.2,
    "y": 0,
    "w": 0.6,
@@ -15360,16 +15360,31 @@
    "label": "tuft of fluff",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-5",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D2B48C",
+   "label": "sliver of fluff",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.5,
-  "z": -18.0,
-  "doing": "Pea bolts with sudden energy straight for the stage and launches himself at the DJ's spinning decks to wrestle a beat out of the air",
-  "sound": "woof-skid-snort"
+  "x": -7.0,
+  "z": -6.2,
+  "doing": "Pea launches himself at a loose chair's leg and tangles his paws in the fabric before skidding sideways to steal a nap in the cold draft.",
+  "sound": "A long, snorting woof of contentment tha"
  },
  "realsky": false,
  "spaced": "2026-11-13"
