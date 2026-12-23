@@ -166,7 +166,7 @@
    "id": "df41",
    "shape": "box",
    "x": -7.0,
-   "z": -6.5,
+   "z": -6.0,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -15414,6 +15414,21 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-23 09:41"
+  },
+  {
+   "id": "pet-2",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B9BB4",
+   "label": "damp shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15421,9 +15436,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea sniffs the air and launches himself sideways to snatch the slick tile right where it mocks his paws while he desperately ignores the garlic wafting from the kitchen.",
-  "sound": "Yip-bark! Skid-scuff!"
+  "z": -6.0,
+  "doing": "Pea skids sideways to snatch the cold, damp tile that has been mocking his paws all morning while he desperately ignores the garlic wafting from Barry's kitchen.",
+  "sound": "RUFF-THUMP"
  },
  "realsky": false,
  "spaced": "2026-11-13"
