@@ -522,8 +522,8 @@
   {
    "id": "c-s3",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.3,
+   "x": -13.8,
+   "z": -17.2,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -15408,16 +15408,31 @@
    "label": "squeaky squeak",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-5",
+   "shape": "sphere",
+   "x": -13.4,
+   "z": -16.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "squeaky squeak",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.2,
-  "z": -15.8,
-  "doing": "Pea lunges sideways to snatch the glowing big screen right where it mocks his nose, desperate for whatever scent is drifting from the arena's cooking madness while he ignores a chair at x-7.0 z-6.5 sitting just behind him.",
-  "sound": "YIP-WOOF"
+  "x": -13.8,
+  "z": -17.2,
+  "doing": "Pea skids into the arena to mouth the giant glowing screen that mocks his nose while he desperately ignores a smelly chair right behind him.",
+  "sound": "*YIP-WHOOF*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
