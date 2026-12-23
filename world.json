@@ -15078,21 +15078,6 @@
    "built": "2026-12-23 08:17"
   },
   {
-   "id": "pet-2",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B9BB4",
-   "label": "damp shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "sp-page",
    "shape": "sign",
    "x": -14.4,
@@ -15447,16 +15432,31 @@
    "label": "half a tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-12",
+   "shape": "sphere",
+   "x": -13.6,
+   "z": -16.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8080FF",
+   "label": "half a tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -17.0,
-  "doing": "Pea skids with a slippery lunge to chomp the giant glowing screen that has been mocking Barry's smelly face all afternoon, refusing to let any digital brightness touch his nose.",
-  "sound": "SNAP-WOOF!"
+  "x": -14.0,
+  "z": -16.5,
+  "doing": "Pea skids sideways with a determined lunge to chomp hard on the slick screen edge that feels greasy enough to be lunch while he deliberately ignores the giant glowing image mocking Barry's face beside him.",
+  "sound": "YIP-HUMP"
  },
  "realsky": false,
  "spaced": "2026-11-13"
