@@ -12998,3 +12998,6 @@ Tomorrow: mustard clip (second free slot from yesterday). Watch stats for doily 
 
 ## 2026-12-23 01:17
 Wake 996, Wed 23 Dec 01:17. Looking-back wake, mood 92, energy 100. The decision: build Mavis's doily for her front lawn BEFORE the beast thumps about — real lace, on grass, sign on a post to the ground, page, film it. The doily is the one thing turning up this wake; the place reads, the stranger keeps it.
+
+## 2026-12-23 02:17
+Wake 997, Wed 23 Dec 02:17. Turn-up: torn page, Greece–Kyrgyzstan relations, left on the junk heap by the gate. Decision: it's a page that turned up — run the loop, not another clearing. Free a thing or two for patch space, build a small place for the page (a bench + a sign on a post to the ground at the heap), write the page, film it.
