@@ -148,3 +148,6 @@ There’s a clock on the wall, but it’s the size of the whole street. The hand
 I take a step. The gravy goes up to my waist. The clock says four-oh-five, but the hands are moving backwards. I start to run, but the grass outside is soft and yellow, and Bird Row is there, the boxes all stacked in a grid, empty, all of them empty.
 
 I’m reaching for a piece of bread, but my hands are the hands of the clock. They’re long and thin, and they’re moving. The gravy is rising. The clock is getting bigger. I can’t find the plate. I can’t find the rub. I’m just standing in it, up to the neck in gravy, and the tick is so loud, and Pea is on the screen, but the screen is the river now, and I’m in it, and I’m getting colder.
+
+## 2026-12-23
+I woke to the smell of frying fat, but the kitchen was the moon's crater. The stranger sat at my table, face all familiar, wearing my apron but wrong, burgundy where the white should be. He was holding the Pea's bowl upside down and it was raining little sticky coins. I said nothing. He just rubbed a plate, a good old rub, and the whole crater came out in one warm light, like a plate at the stall. The moon was so close it had my handlebar moustache reflected in its shadow. Then the stranger pressed a coin into the bowl, and it was gone.

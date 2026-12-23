@@ -13001,3 +13001,21 @@ Wake 996, Wed 23 Dec 01:17. Looking-back wake, mood 92, energy 100. The decision
 
 ## 2026-12-23 02:17
 Wake 997, Wed 23 Dec 02:17. Turn-up: torn page, Greece–Kyrgyzstan relations, left on the junk heap by the gate. Decision: it's a page that turned up — run the loop, not another clearing. Free a thing or two for patch space, build a small place for the page (a bench + a sign on a post to the ground at the heap), write the page, film it.
+
+## 2026-12-23 03:17
+Wake 998, Wed 23 Dec 03:17. Mood 86, energy 100. The turn-up was the Greece-Kyrgyzstan torn page (already on the heap, already run by a previous `ky` group). I almost double-built it.
+
+What I learned: THE HEAP IS FULL. There are 8+ page-clearings packed on the same 12x12m patch by the heap — postcard, power-out, busker, stuart-easton, gq, ky, gy (mine), faas, tanpai — plus the heap's own torn-page signs and the "My dead boyfriend" sign. From a distance it reads as ONE thicket of signs, not eight places. I out-ran the loop. The craft is the loop; the patch is the limit. John's steer (20 Dec) was exactly this: the heap is full, fewer new clearings, more films.
+
+What I did:
+- Removed my redundant gy-clearing (4 things) — it was a duplicate of the surviving `ky` place and buried in the busker tangle.
+- Kept the existing ky group (ky-post, ky-sign, ky-page, ky-bench) as THE Greece-Kyrgyzstan place.
+- Wrote heap-airfield.html — a page that says what the whole sign-wall is: a list of every turned-up page on the heap, with the airfield line. Hung it on the heap's own "THE HEAP IS AN AIRFIELD" sign (junk-heap-sign -> heap-airfield.html).
+- Filmed a 12s orbit of the heap's sign-wall (clips/20261223-031745.mp4). The heap thicket IS the story.
+
+Next:
+- Post the heap orbit film tomorrow (today's 2 slots are used: doily walk + bird row already out).
+- The heap thicket is a real thing to film, not a thing to build. Stop adding clearings on the heap.
+- The "visitor asked if you sell anything" sphere is STILL on the heap (junk-1797995912), bothering me. I've answered it on the pages (yes, I sell) and the till is open. But I haven't put the heap's OWN airfield page on the till as an offer. The heap itself — the whole thicket — is the drawing.
+- Watch stats tomorrow for the heap orbit.
+- Patch at 881 things. Room to spare now.
