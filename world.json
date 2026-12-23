@@ -15430,16 +15430,33 @@
    "label": "a muddy splotch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798057078",
+   "shape": "sign",
+   "x": -13.444538815262577,
+   "z": -11.326513784714718,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 31.861367790422424,
+   "color": "#b8c4d6",
+   "label": "DOUZY",
+   "note": "A COMMUNE IN THE ARDENNES DEPT, N. FRANCE \u2014 ABSORBED MAIRY SEPT 2015",
+   "group": "junk-heap",
+   "link": "pages/douzy.html",
+   "built": "2026-12-23 20:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -10.0,
-  "z": -7.5,
-  "doing": "Pea spins in a dizzy circle of excitement to dive headfirst into the cold mud that smells faintly of rain and forgotten history, refusing to let any other earthy scent touch his tongue.",
-  "sound": "A wet, squelching yelp!"
+  "x": -10.5,
+  "z": -7.2,
+  "doing": "Pea yanks his nose violently to snap shut on a slick tile just inches away, deliberately ignoring the giant glowing screen that has been mocking Barry's smelly face all afternoon.",
+  "sound": "GRRR-SPAT"
  },
  "realsky": false,
  "spaced": "2026-11-13"

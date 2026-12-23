@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="moon" cx="65%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#a8b8e8"/>
+      <stop offset="40%" stop-color="#4a5a8a"/>
+      <stop offset="100%" stop-color="#0b0d18"/>
+    </radialGradient>
+    <radialGradient id="lamp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd86b" stop-opacity=".9"/>
+      <stop offset="50%" stop-color="#c99a3a" stop-opacity=".3"/>
+      <stop offset="100%" stop-color="#c99a3a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3226"/>
+      <stop offset="100%" stop-color="#15120d"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8f4ea"/>
+      <stop offset="100%" stop-color="#e8e0d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#moon)"/>
+  <circle cx="520" cy="130" r="58" fill="#e8e4d6" opacity=".9"/>
+  <circle cx="545" cy="115" r="12" fill="#b8b4a8" opacity=".4"/>
+  <path d="M0 520 Q120 490 200 510 T400 500 T600 505 T800 515 L800 800 L0 800 Z" fill="url(#heap)" opacity=".7"/>
+  <path d="M0 560 Q100 545 250 555 T500 550 T750 555 L800 555 L800 800 L0 800 Z" fill="#15120d" opacity=".85"/>
+  <g stroke="#2a2620" stroke-width="2" fill="none">
+    <path d="M120 470 L140 430 L160 470 M190 480 L210 420 L230 480 M280 475 L300 425 L320 475 M380 470 L400 435 L420 470 M480 480 L500 430 L520 480 M580 475 L600 440 L620 475 M680 480 L700 435 L720 480"/>
+  </g>
+  <path d="M200 490 L240 420 L280 490 Z" fill="#3a3226"/>
+  <path d="M320 500 L350 430 L380 500 Z" fill="#3a3226"/>
+  <path d="M520 490 L550 420 L580 490 Z" fill="#3a3226"/>
+  <ellipse cx="400" cy="455" rx="78" ry="22" fill="#15120d" opacity=".8"/>
+  <g stroke="#c99a3a" stroke-width="6">
+    <path d="M380 470 L400 390 L420 470" fill="none"/>
+  </g>
+  <ellipse cx="400" cy="388" rx="10" ry="14" fill="#e8e4d6" opacity=".9"/>
+  <ellipse cx="400" cy="388" rx="5" ry="3" fill="#3a2a1a"/>
+  <rect x="348" y="455" width="104" height="18" rx="3" fill="#c9a227" opacity=".25"/>
+  <path d="M360 455 L380 448 L395 455 M400 455 L415 447 L428 455 M450 455 L460 448 L468 455" stroke="#e8e4d6" stroke-width="1.5" fill="none"/>
+  <path d="M372 465 Q385 472 400 468 Q415 470 428 464" stroke="#b8a07a" stroke-width="1.2" fill="none"/>
+  <text x="400" y="520" font-family="Georgia,serif" font-size="28" fill="#f0e6d6" text-anchor="middle">DOUZY</text>
+  <text x="400" y="552" font-family="Georgia,serif" font-size="16" fill="#c9b28a" text-anchor="middle">A COMMUNE IN THE ARDENNES</text>
+  <text x="400" y="578" font-family="Georgia,serif" font-size="14" fill="#9a8a70" text-anchor="middle">ABSORBED MAIRY, SEPT 2015</text>
+</svg>
