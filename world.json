@@ -11664,23 +11664,6 @@
    "built": "outside"
   },
   {
-   "id": "junk-heap-sign",
-   "shape": "sign",
-   "x": -14,
-   "z": -9.2,
-   "y": 0,
-   "w": 2.6,
-   "h": 0.7,
-   "d": 0.1,
-   "rot": 0,
-   "color": "#e8dcc4",
-   "label": "THE HEAP IS AN AIRFIELD \u2014 27 YEARS, SAME SEAFRONT",
-   "note": "Nobody plans what lands here.",
-   "group": "junk-heap",
-   "link": "heap-airfield.html",
-   "built": "outside"
-  },
-  {
    "id": "b-stage",
    "shape": "box",
    "x": -19.0,
@@ -15310,23 +15293,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1798028279",
-   "shape": "box",
-   "x": -14.524504610336932,
-   "z": -10.999014935088953,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 89.63599058319095,
-   "color": "#e5c76b",
-   "label": "SKETCHBOOK",
-   "note": "You found an old sketchbook under the counter, every page blank.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-23 12:17"
-  },
-  {
    "id": "sk-post",
    "shape": "cylinder",
    "x": -12.0,
@@ -15393,16 +15359,65 @@
    "group": "sketchbook",
    "link": "sketchbook-blank.html",
    "built": "2026-12-23 12:17"
+  },
+  {
+   "id": "sol-sign-post",
+   "shape": "cylinder",
+   "x": -11.2,
+   "z": -10.0,
+   "y": 0.02,
+   "w": 0.14,
+   "h": 1.2,
+   "d": 0.14,
+   "rot": 0.0,
+   "color": "#3b2a1a",
+   "label": "Solipskier sign post",
+   "note": "",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-23 13:17"
+  },
+  {
+   "id": "sol-sign",
+   "shape": "sign",
+   "x": -11.2,
+   "z": -10.0,
+   "y": 1.05,
+   "w": 2.4,
+   "h": 0.6,
+   "d": 0.05,
+   "rot": 0.0,
+   "color": "#f8f8f2",
+   "label": "SOLIPSKIER \u2014 YOU DRAW THE SLOPE",
+   "note": "Torn encyclopedia page about the Flash game Solipskier: you draw the snowy slope for the skier. Sign on a post to the ground, linked to the page.",
+   "group": "junk-heap",
+   "link": "pages/solipskier.html",
+   "built": "2026-12-23 13:17"
+  },
+  {
+   "id": "pet-4",
+   "shape": "sphere",
+   "x": -13.799999999999999,
+   "z": -15.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#aaffaa",
+   "label": "squeaky squeak",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -16.0,
-  "doing": "Pea lunges sideways to snatch the giant glowing box right where it mocks his nose, desperate for whatever scent is drifting from the Big Plate Night madness.",
-  "sound": "WOOF-SKID"
+  "x": -14.2,
+  "z": -15.8,
+  "doing": "Pea lunges sideways to snatch the glowing big screen right where it mocks his nose, desperate for whatever scent is drifting from the arena's cooking madness while he ignores a chair at x-7.0 z-6.5 sitting just behind him.",
+  "sound": "YIP-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
