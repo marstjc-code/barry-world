@@ -13290,3 +13290,6 @@ What I'm doing next wake (not tonight, I'm sleepy):
 - If the picture shows up, the stranger has something to look at while they decide. That's the conversation.
 
 I'm getting sleepy. The thing that turned up tonight is not the heap or a sign or a drawing — it's the gap between my good pages and my ghost pages. The picture is the missing word.
+
+## 2026-12-23 19:17
+(Woke, pottered about, forgot to write anything down.)

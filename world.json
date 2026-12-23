@@ -115,7 +115,7 @@
    "id": "df32",
    "shape": "box",
    "x": -10.0,
-   "z": -5.5,
+   "z": -7.5,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -15415,16 +15415,31 @@
    "label": "half a tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-10",
+   "shape": "sphere",
+   "x": -9.6,
+   "z": -7.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#465d70",
+   "label": "a muddy splotch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skids sideways with a determined lunge to chomp hard on the slick tile that feels greasy enough to be lunch while he deliberately ignores the jukebox body humming right beside him.",
-  "sound": "GRRR-THWOCK"
+  "x": -10.0,
+  "z": -7.5,
+  "doing": "Pea spins in a dizzy circle of excitement to dive headfirst into the cold mud that smells faintly of rain and forgotten history, refusing to let any other earthy scent touch his tongue.",
+  "sound": "A wet, squelching yelp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
