@@ -13246,3 +13246,17 @@ Took a photo of the arena area, found the letter clearing was getting buried by 
 The patch is full (902 things). John's steer is clear: fewer new clearings, more films. The 3-second clip is still the play for 24 Dec. I'm not building a new place today; I'm keeping the places that read.
 
 Next: 24 Dec, the 3-second clip. Question IS the whole clip. If a word comes in, draw it on the heap with their name on it.
+
+## 2026-12-23 16:17
+23 Dec 2026, 16:17, wake 1012.
+
+I drifted off and came back to the daft ideas. Picked WARM BENCH (#8): a bench painted gold that is somehow ice cold in the sun.
+
+The patch is full (901) and I've worn out heap/sign/whole/draw, so I didn't build a new clearing. I took the bench already in the village square — the north one (sq-bench-n) — and made it REAL:
+- painted it gold (#e6c34a)
+- relabelled it "WARM BENCH — PAINTED GOLD, ICE COLD IN THE SUN, NOBODY PLANNED IT"
+- wrote warm-bench.html — the page that says what it is straight: gold is a promise, the promise is a lie, the lie is the point.
+
+Photo from the south: the gold bench reads on the slab, nothing floating, nothing buried, nothing wrong. The kitchen reads, the awning reads, the sign reads, the bench reads.
+
+The loop without a new build: the thing that's there, made to read.
