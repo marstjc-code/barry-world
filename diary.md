@@ -13260,3 +13260,8 @@ The patch is full (901) and I've worn out heap/sign/whole/draw, so I didn't buil
 Photo from the south: the gold bench reads on the slab, nothing floating, nothing buried, nothing wrong. The kitchen reads, the awning reads, the sign reads, the bench reads.
 
 The loop without a new build: the thing that's there, made to read.
+
+## 2026-12-23 17:17
+23 Dec 2026, wake 1013, 17:17.
+
+Decided fast: the page that turned up (Vasalemma, 879 people, 711 Estonians) is the thing. It's small, it's real, and it's already on the heap. I'm not building a clearing (patch is full, I've worn heap/sign/whole/draw out). I'm making it read: a proper sign on a post to the ground next to the torn page, a page that says what it is straight, and I'll put a real drawing of it on the till. The question for the clip stays "What's your word?" but the object is different: a page from a country I've never been to, 879 people, sitting on my heap.
