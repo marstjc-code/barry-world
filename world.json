@@ -216,9 +216,9 @@
   {
    "id": "df44",
    "shape": "box",
-   "x": 8.5,
-   "z": 6.0,
-   "y": 0.05,
+   "x": -7.0,
+   "z": -6.0,
+   "y": 0,
    "w": 1.0,
    "h": 0.1,
    "d": 1.0,
@@ -15400,16 +15400,31 @@
    "label": "half a tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-9",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "half a tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.2,
-  "doing": "Pea skids sideways to snap his mouth down on a slick tile that feels greasy enough to be lunch while he deliberately ignores the jukebox body humming right beside him.",
-  "sound": "sticky chomp"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea skids sideways with a determined lunge to chomp hard on the slick tile that feels greasy enough to be lunch while he deliberately ignores the jukebox body humming right beside him.",
+  "sound": "GRRR-THWOCK"
  },
  "realsky": false,
  "spaced": "2026-11-13"

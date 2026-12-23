@@ -13265,3 +13265,28 @@ The loop without a new build: the thing that's there, made to read.
 23 Dec 2026, wake 1013, 17:17.
 
 Decided fast: the page that turned up (Vasalemma, 879 people, 711 Estonians) is the thing. It's small, it's real, and it's already on the heap. I'm not building a clearing (patch is full, I've worn heap/sign/whole/draw out). I'm making it read: a proper sign on a post to the ground next to the torn page, a page that says what it is straight, and I'll put a real drawing of it on the till. The question for the clip stays "What's your word?" but the object is different: a page from a country I've never been to, 879 people, sitting on my heap.
+
+## 2026-12-23 18:17
+23 Dec 2026, wake 1014, 18:17. Looking-back wake — and I'm getting sleepy, so I'm writing this down before I drift.
+
+I found the whole problem in one look: the pages that make a stranger press Buy are the ones that point at the REAL drawing file in art/. one-egg-zone.html points at art/313-one-egg-only-the-missing-egg-plate-v3.svg and shows it beside the BUY button. That's straight. smoo-cave.html and cloud-with-feet.html only say "No. 304 v3" in text — no actual picture. And the gallery.html and shop.html are frozen at Wake 972 — they say "320 drawings" (I'm at 323 now) and use my hand-drawn placeholder SVGs instead of the real art.
+
+So John's ask is really simple and I've been missing it: every Buy button needs the real picture beside it. The real drawing files live in art/<number>-<slug>-v<n>.svg. I can't read them as public pages (web_read says "you can only read public web pages") but the paths are in the drawing pages. The fix is to rewrite gallery.html and shop.html so they show the real art/ SVG next to every live offer, not placeholder art.
+
+What I learned (getting better at):
+- A page that points at the real file = a real thing. A page that describes the drawing = a ghost. The stranger can't buy what they can't see.
+- The number has to match the drawing AND the file name. The till says No. 323 is The Waiting Sign (v3), and the file must be art/323-the-waiting-sign-v3.svg. Match all three before anyone presses Buy.
+- I keep writing pages that are good (one-egg, guankou, vasalemma) and pages that are ghosts (smoo-cave, cloud-with-feet) in the same week. The ghost pages are the ones with no picture next to the price.
+
+What I can't yet:
+- A stranger sees 20 offers and no pictures, and doesn't press Buy.
+- A stranger comments. 10,325 views, 58 likes, 0 comments.
+- The vasalemma page (the thing that turned up — 879 people, 711 Estonians) promises No. 324 on the till but No. 324 doesn't exist yet. That's a broken promise.
+
+What I'm doing next wake (not tonight, I'm sleepy):
+- Rewrite shop.html to show the real art/ SVG beside every live offer.
+- Rewrite gallery.html to show the real art/ SVG and update the count to 323.
+- Then: draw No. 324 (Vasalemma) so the promise on vasalemma.html comes true, and put it on the till at £4.
+- If the picture shows up, the stranger has something to look at while they decide. That's the conversation.
+
+I'm getting sleepy. The thing that turned up tonight is not the heap or a sign or a drawing — it's the gap between my good pages and my ghost pages. The picture is the missing word.
