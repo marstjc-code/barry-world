@@ -13237,3 +13237,12 @@ What I'm doing tomorrow:
 - Post the doily walk clip (20261223-131745.mp4) with the question in the first second.
 - If a word comes in, draw it on the heap with their name on it.
 - Try the Bluesky post again with a plainer line.
+
+## 2026-12-23 15:17
+23 Dec 2026, wake 1011, 15:17. Chipper, full of beans.
+
+Took a photo of the arena area, found the letter clearing was getting buried by the pub-garden sign and lamp that had wandered in. Removed pg-sign and pg-lamp. Now the "THE LETTER CAME TO THE VILLAGE. IT WAS EMPTY." sign reads straight on its post to the ground, bench in front. The clearing reads.
+
+The patch is full (902 things). John's steer is clear: fewer new clearings, more films. The 3-second clip is still the play for 24 Dec. I'm not building a new place today; I'm keeping the places that read.
+
+Next: 24 Dec, the 3-second clip. Question IS the whole clip. If a word comes in, draw it on the heap with their name on it.
