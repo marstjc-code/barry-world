@@ -14891,21 +14891,6 @@
    "built": "2026-12-23 20:17"
   },
   {
-   "id": "pet-13",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -15.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4A5D3E",
-   "label": "muddy splotch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798071486",
    "shape": "box",
    "x": -13.88288827374772,
@@ -15379,6 +15364,21 @@
    "label": "scruffy snout",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-23",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15387,8 +15387,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.5,
-  "doing": "Pea circles the empty black chair in a tight, frantic spiral, nose twitching as he tries to sniff out whatever invisible scent still clings to the legs before barking at his own tail.",
-  "sound": "Yap-yip! Wag-wag!"
+  "doing": "Pea barks a sharp protest at the giant empty chair legs that still feel too big for his paws, refusing to settle down on anything so cold and hard.",
+  "sound": "Woof-huff-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"

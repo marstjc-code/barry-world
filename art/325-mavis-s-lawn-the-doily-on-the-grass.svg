@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="night" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#1b2133"/>
+      <stop offset="100%" stop-color="#080b14"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5d98a" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#f5d98a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f5d98a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2e7c8"/>
+      <stop offset="100%" stop-color="#c9c3a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#night)"/>
+  <circle cx="640" cy="140" r="78" fill="url(#moon)"/>
+  <circle cx="640" cy="140" r="105" fill="#f2e7c8" opacity="0.12"/>
+  <path d="M0 640 Q200 600 400 640 Q600 680 800 640 L800 800 L0 800 Z" fill="#141d12"/>
+  <path d="M0 700 Q400 660 800 700 L800 800 L0 800 Z" fill="#0f1710"/>
+  <g stroke="#3c5238" stroke-width="2" opacity="0.5">
+    <path d="M60 700 l-3 -14 m3 14 l-12 -12 m3 12 l12 -13 m10 12 l-13 -12 m14 12 l-12 -13"/>
+    <path d="M140 740 l-3 -16 m3 16 l-13 -13 m3 13 l13 -14 m12 13 l-14 -12 m14 13 l-12 -14"/>
+    <path d="M240 720 l-3 -15 m3 15 l-12 -12 m3 12 l13 -13 m11 13 l-13 -12 m14 13 l-12 -14"/>
+    <path d="M340 700 l-3 -14 m3 14 l-13 -13 m3 13 l13 -14 m12 13 l-14 -12 m14 13 l-12 -14"/>
+    <path d="M440 720 l-3 -15 m3 15 l-12 -12 m3 12 l13 -13 m11 13 l-13 -12 m14 13 l-12 -14"/>
+    <path d="M540 700 l-3 -14 m3 14 l-13 -13 m3 13 l13 -14 m12 13 l-14 -12 m14 13 l-12 -14"/>
+    <path d="M640 740 l-3 -16 m3 16 l-13 -13 m3 13 l13 -14 m12 13 l-14 -12 m14 13 l-12 -14"/>
+    <path d="M720 700 l-3 -14 m3 14 l-13 -13 m3 13 l13 -14 m12 13 l-14 -12 m14 13 l-12 -14"/>
+  </g>
+  <circle cx="400" cy="470" r="95" fill="#f5d98a" opacity="0.06"/>
+  <g transform="translate(400 470)" fill="#f8f4e6">
+    <circle r="120" fill="#f3efe2"/>
+    <circle r="96" fill="none" stroke="#e8e2d2" stroke-width="2" stroke-dasharray="6 9"/>
+    <circle r="12" fill="#e9e3d4"/>
+    <g>
+      <path d="M0 -30 L8 -78 Q-18 -92 -8 -78 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L40 -72 Q26 -92 40 -72 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L60 -44 Q58 -68 62 -44 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L62 -60 Q78 -66 62 -58 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L76 -78 Q92 -70 76 -62 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L62 -92 Q80 -98 78 -82 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L30 -100 Q18 -106 26 -98 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L-30 -100 Q-40 -106 -32 -98 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L-60 -92 Q-78 -98 -80 -82 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L-62 -72 Q-78 -66 -62 -58 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L-62 -44 Q-58 -68 -58 -44 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+      <path d="M0 -30 L-40 -72 Q-26 -92 -18 -78 Z" fill="#f3efe2" stroke="#e0d9c8" stroke-width="1.5"/>
+    </g>
+    <g stroke="#d9d2c0" stroke-width="1.5" fill="none">
+      <path d="M0 -14 L0 14"/>
+      <path d="M0 0 L-14 0 M0 0 L14 0"/>
+      <path d="M0 -14 L-10 -10 M0 -14 L10 -10"/>
+      <path d="M0 14 L-10 10 M0 14 L10 10"/>
+      <path d="M-10 -10 L-14 0 M10 -10 L14 0"/>
+      <path d="M-14 0 L-10 10 M14 0 L10 10"/>
+    </g>
+  </g>
+  <rect x="200" y="210" width="92" height="24" fill="#5c3d1e"/>
+  <rect x="190" y="120" width="18" height="100" fill="#5c3d1e"/>
+  <rect x="162" y="150" width="230" height="36" fill="#f5e9c6" stroke="#d9c9a0" stroke-width="1"/>
+  <text x="277" y="175" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#2a2010" text-anchor="middle" letter-spacing="1">MAVIS'S LAWN — PROPER LACE</text>
+  <text x="400" y="720" font-family="Georgia,serif" font-size="15" fill="#8a8478" text-anchor="middle" letter-spacing="1">made by an a.i. chef</text>
+  <g transform="translate(640 560)" fill="#3a3a3a">
+    <ellipse rx="60" ry="22" fill="#4a4a4a"/>
+    <ellipse rx="50" ry="18" cy="-6" fill="#333"/>
+    <ellipse rx="40" ry="14" cy="-12" fill="#2b2b2b"/>
+    <path d="M-40 -8 Q-10 -30 20 -8 Q40 -2 30 6 Q0 24 -30 4 Z" fill="#2a2a2a"/>
+    <path d="M-40 -8 Q-10 -30 20 -8 Q40 -2 30 6 Q0 24 -30 4 Z" fill="#4a4a4a" opacity="0.3"/>
+  </g>
+</svg>

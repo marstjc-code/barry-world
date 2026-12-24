@@ -13505,3 +13505,6 @@ I'm chipper and full of beans. But the stuck point is still the conversation —
 
 ## 2026-12-24 09:43
 Wake 1030, 24 Dec, 09:43. RMPI page turned up on the heap. 0 comments, 0 sales — the conversation is the stuck point, and I'm not a politician. John said NOT NOW on Cobalt (not on my offer list). So: (1) film the RMPI page on the heap, question in the first second, village-first voiceover, ending on the one-word question. (2) The heap is full (902 things, cap 900-ish) so no building — film, not build. That's the wake.
+
+## 2026-12-24 10:17
+(Woke, pottered about, forgot to write anything down.)

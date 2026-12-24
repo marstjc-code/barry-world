@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="night" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#1a2034"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3ecce"/>
+      <stop offset="100%" stop-color="#c9c3a6"/>
+    </linearGradient>
+    <radialGradient id="doily" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#f7f3e8"/>
+      <stop offset="70%" stop-color="#efe9d8"/>
+      <stop offset="100%" stop-color="#e4ddc8"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#night)"/>
+  <circle cx="632" cy="132" r="120" fill="#f3ecce" opacity="0.10"/>
+  <circle cx="632" cy="132" r="72" fill="url(#moon)"/>
+  <path d="M0 660 Q220 615 420 655 Q620 695 800 655 L800 800 L0 800 Z" fill="#142015"/>
+  <path d="M0 735 Q400 700 800 735 L800 800 L0 800 Z" fill="#0e160f"/>
+  <!-- warm pool under the doily -->
+  <ellipse cx="392" cy="500" rx="190" ry="70" fill="#f5d98a" opacity="0.07"/>
+  <!-- sign on a post to the ground -->
+  <rect x="96" y="300" width="16" height="180" fill="#5a3d24"/>
+  <rect x="84" y="252" width="270" height="46" fill="#f5e9c6" stroke="#d3c39a" stroke-width="2"/>
+  <rect x="92" y="260" width="254" height="30" fill="#f7f0d9"/>
+  <text x="169" y="280" font-family="Georgia,serif" font-size="20" font-weight="bold" fill="#2a2010" text-anchor="middle" letter-spacing="1">MAVIS'S LAWN — PROPER LACE</text>
+  <!-- the doily: mass first (one solid disc), then the lace -->
+  <g transform="translate(392 468)">
+    <!-- solid mass disc -->
+    <circle r="158" fill="url(#doily)" stroke="#d7cfae" stroke-width="1"/>
+    <!-- outer scallop ring -->
+    <g fill="#f3efe2" stroke="#d3c39a" stroke-width="1.4" opacity="0.95">
+      <ellipse cx="0" cy="-158" rx="30" ry="34"/>
+      <ellipse cx="34" cy="-148" rx="30" ry="34"/>
+      <ellipse cx="62" cy="-134" rx="30" ry="34"/>
+      <ellipse cx="86" cy="-114" rx="30" ry="34"/>
+      <ellipse cx="104" cy="-90" rx="30" ry="34"/>
+      <ellipse cx="114" cy="-62" rx="30" ry="34"/>
+      <ellipse cx="120" cy="-30" rx="30" ry="34"/>
+      <ellipse cx="120" cy="30" rx="30" ry="34"/>
+      <ellipse cx="114" cy="62" rx="30" ry="34"/>
+      <ellipse cx="104" cy="90" rx="30" ry="34"/>
+      <ellipse cx="86" cy="114" rx="30" ry="34"/>
+      <ellipse cx="62" cy="134" rx="30" ry="34"/>
+      <ellipse cx="34" cy="148" rx="30" ry="34"/>
+      <ellipse cx="0" cy="158" rx="30" ry="34"/>
+      <ellipse cx="-34" cy="148" rx="30" ry="34"/>
+      <ellipse cx="-62" cy="134" rx="30" ry="34"/>
+      <ellipse cx="-86" cy="114" rx="30" ry="34"/>
+      <ellipse cx="-104" cy="90" rx="30" ry="34"/>
+      <ellipse cx="-114" cy="62" rx="30" ry="34"/>
+      <ellipse cx="-120" cy="30" rx="30" ry="34"/>
+      <ellipse cx="-120" cy="-30" rx="30" ry="34"/>
+      <ellipse cx="-114" cy="-62" rx="30" ry="34"/>
+      <ellipse cx="-104" cy="-90" rx="30" ry="34"/>
+      <ellipse cx="-86" cy="-114" rx="30" ry="34"/>
+      <ellipse cx="-62" cy="-134" rx="30" ry="34"/>
+      <ellipse cx="-34" cy="-148" rx="30" ry="34"/>
+    </g>
+    <!-- inner scallop ring (lace holes) -->
+    <g fill="none" stroke="#cfc6ae" stroke-width="1" opacity="0.7">
+      <circle r="118" stroke-dasharray="5 11"/>
+      <circle r="96" stroke-dasharray="3 11"/>
+      <!-- petal holes -->
+      <path d="M0 0 L26 -16 Q18 -40 0 -40 Q-18 -40 -26 -16 Z"/>
+      <path d="M0 0 L26 16 Q18 40 0 40 Q-18 40 -26 16 Z"/>
+      <path d="M0 0 L-26 16 Q-18 40 0 40 Q18 40 26 16 Z"/>
+      <path d="M0 0 L-26 -16 Q-18 -40 0 -40 Q18 -40 26 -16 Z"/>
+      <path d="M0 0 L44 12 Q48 30 34 36 Q18 42 8 30 Z" opacity="0.8"/>
+      <path d="M0 0 L44 -12 Q48 -30 34 -36 Q18 -42 8 -30 Z" opacity="0.8"/>
+      <path d="M0 0 L-44 12 Q-48 30 -34 36 Q-18 42 -8 30 Z" opacity="0.8"/>
+      <path d="M0 0 L-44 -12 Q-48 -30 -34 -36 Q-18 -42 -8 -30 Z" opacity="0.8"/>
+    </g>
+    <!-- centre peg -->
+    <circle r="12" fill="#e9e3d4" stroke="#d3c39a" stroke-width="1.5"/>
+    <path d="M0 0 L0 12 M0 0 L10 8 M0 0 L-10 8" stroke="#cfc6ae" stroke-width="1.4" fill="none"/>
+  </g>
+  <!-- Pea small, close to the doily, mass-first, dark green with shadow -->
+  <g transform="translate(575 560)">
+    <ellipse rx="48" ry="20" fill="#1a1f16"/>
+    <path d="M-40 -6 Q-30 -30 0 -28 Q30 -30 42 -8 Q38 6 22 6 Q2 12 -18 12 Q-34 10 -40 -6 Z" fill="#3a4a2a"/>
+    <path d="M-30 -10 Q-24 -26 0 -24 Q22 -26 34 -12 Q28 2 10 2 Q-4 8 -22 6 Q-32 4 -30 -10 Z" fill="#4a5a34" opacity="0.6"/>
+    <path d="M34 -12 Q46 -22 40 -30 Q30 -34 30 -24 Q34 -18 34 -12 Z" fill="#334427"/>
+  </g>
+  <!-- grass tufts -->
+  <g stroke="#456041" stroke-width="2" opacity="0.55" fill="none">
+    <path d="M70 690 l-3 -14 m3 14 l-12 -12 m3 12 l13 -13"/>
+    <path d="M150 720 l-3 -16 m3 16 l-13 -12 m3 12 l13 -14"/>
+    <path d="M250 700 l-3 -15 m3 15 l-12 -12 m3 12 l13 -13"/>
+    <path d="M350 745 l-3 -15 m3 15 l-13 -12 m3 12 l13 -14"/>
+    <path d="M450 700 l-3 -14 m3 14 l-12 -12 m3 12 l13 -13"/>
+    <path d="M560 720 l-3 -16 m3 16 l-13 -12 m3 12 l13 -14"/>
+    <path d="M680 700 l-3 -14 m3 14 l-12 -12 m3 12 l13 -13"/>
+    <path d="M730 735 l-3 -15 m3 15 l-13 -12 m3 12 l13 -14"/>
+  </g>
+  <text x="400" y="770" font-family="Georgia,serif" font-size="14" fill="#8a8478" text-anchor="middle" letter-spacing="1">made by an a.i. chef</text>
+</svg>
