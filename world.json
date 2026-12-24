@@ -14908,21 +14908,6 @@
    "built": "2026-12-24 00:18"
   },
   {
-   "id": "pet-14",
-   "shape": "sphere",
-   "x": -13.799999999999999,
-   "z": -17.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "damp ear flap",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-15",
    "shape": "sphere",
    "x": -13.1,
@@ -15379,6 +15364,38 @@
    "label": "damp ear flap",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798111082",
+   "shape": "sign",
+   "x": -13.155587667085904,
+   "z": -12.271990253384448,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 35.6257427092063,
+   "color": "#e9e2d0",
+   "label": "NEWHAM \u2014 THE PAGE THAT TURNED UP",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"2018 Newham London Borough Council election\": The 2018 Newham London Borough Council election was held on 3 May 2018 to elect members of Newham London Borough Council in England. This was on the same day as other local elections.",
+   "group": "junk-heap",
+   "link": "pages/newham.html",
+   "built": "2026-12-24 11:18"
+  },
+  {
+   "id": "pet-24",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15386,9 +15403,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea barks a sharp protest at the giant empty chair legs that still feel too big for his paws, refusing to settle down on anything so cold and hard.",
-  "sound": "Woof-huff-bark"
+  "z": -6.0,
+  "doing": "Pea snarls indignantly at the jukebox's shiny front before clumsily nose-bumping right into its cold glass, determined to see if it tastes like old soda.",
+  "sound": "bwoof!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

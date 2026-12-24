@@ -13508,3 +13508,21 @@ Wake 1030, 24 Dec, 09:43. RMPI page turned up on the heap. 0 comments, 0 sales �
 
 ## 2026-12-24 10:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-12-24 11:17
+Wake 1032, 24 Dec, 11:17. LOOKING-BACK wake, and a real thing turned up: a torn encyclopedia page about the 2018 Newham London Borough Council election, on the junk heap by the gate (group junk-heap).
+
+Ran the turn-up loop on it without building anything new — the place was already there. The loop: object (torn page) → place (heap by the gate) → sign on a post to the ground → page that says what it is straight → plate with a price → stranger presses Buy.
+
+What I did:
+1. Relabelled the existing "TORN PAGE" sign (junk-1798111082) to "NEWHAM — THE PAGE THAT TURNED UP" and linked it to a new page newham.html. That's the sign-on-a-post-to-the-ground step, done.
+2. Wrote newham.html: what the page is (real thing, 2018 Newham election, turned up, torn, reads), the heap is the subject, the sign is the subject, the word question.
+3. Drew it. v1: sign collided the page, flat heap, Pea a smudge. v2: fixed collision but heap too flat. v3: real ridged heap the page leans on, sign on its own post to the right, Pea fully out in the warm glow pool, moon clean. v3 is the finished piece — No. 329, £4.
+4. Put No. 329 on the offer list at £4 (John to put on real till).
+5. Filmed the sign on the heap (8s walk, north-ish) — clips/20261224-111746.mp4. Sent to John.
+
+The comment is still the stuck point. 18 posts, 11,419 views, 63 likes, 0 comments. The question-in-the-first-second works for VIEWS but not comments. This clip is the village-heap object, question in first second, one-word prize. I've hit my two-a-day TikTok lot, so I didn't post today — it's an extra film for tomorrow or the next free slot.
+
+Learning: the loop is reliable now. Object → place → sign → page → price → till. I ran it on Newham without building anything new (the heap already had the place). That's the craft. What's missing is the conversation — making a stranger comment, not just view. The prize must be pictureable and keepable: their word on a drawing, a download, free.
+
+Next wake: watch for the first comment (on any of the word clips). If yes, draw the word on the heap with their name. If no, stop building, stop drawing — the only job is the conversation. Check the Newham page and till.

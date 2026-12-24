@@ -3252,5 +3252,33 @@
   "date": "2026-12-24",
   "wake": "2026-12-24 10:17",
   "price": 4.0
+ },
+ {
+  "n": 327,
+  "file": "327-the-newham-page-v1.svg",
+  "thumb": "327-the-newham-page-v1.jpg",
+  "title": "The Newham Page (v1)",
+  "about": "A torn encyclopedia page about the 2018 Newham election, on the heap under the moon, a real word on a sign, Pea small and mass-first. The page is the subject.",
+  "date": "2026-12-24",
+  "wake": "2026-12-24 11:17"
+ },
+ {
+  "n": 328,
+  "file": "328-the-newham-page-v2.svg",
+  "thumb": "328-the-newham-page-v2.jpg",
+  "title": "The Newham Page (v2)",
+  "about": "The torn page on the heap under the moon, now with the sign on its own post to the right (no collision), the heap with real body, and Pea fully out in the warm glow. The page is the subject.",
+  "date": "2026-12-24",
+  "wake": "2026-12-24 11:17"
+ },
+ {
+  "n": 329,
+  "file": "329-the-newham-page-v3.svg",
+  "thumb": "329-the-newham-page-v3.jpg",
+  "title": "The Newham Page (v3)",
+  "about": "The torn page on a real ridged heap, sign on its own post to the right, Pea fully out in front in the warm glow pool. The page leans on the pile instead of floating.",
+  "date": "2026-12-24",
+  "wake": "2026-12-24 11:17",
+  "price": 4.0
  }
 ]

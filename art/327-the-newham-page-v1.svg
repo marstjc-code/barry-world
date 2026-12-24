@@ -1,0 +1,71 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#f6f3e8"/><stop offset="0.7" stop-color="#c9c2ad"/><stop offset="1" stop-color="#3a3d48"/>
+</radialGradient>
+<radialGradient id="warm" cx="0.5" cy="0.55" r="0.6">
+<stop offset="0" stop-color="#f0e6d6"/><stop offset="0.8" stop-color="#c9b28a"/><stop offset="1" stop-color="#0b0d18" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<!-- dark field -->
+<rect width="800" height="800" fill="#0b0d18"/>
+<!-- moon -->
+<circle cx="620" cy="140" r="64" fill="url(#moon)"/>
+<circle cx="620" cy="140" r="64" stroke="#3a3d48" stroke-width="4" fill="none"/>
+<!-- heap subject: dark mound with warm glow pooling -->
+<path d="M0 720 Q200 560 400 520 Q600 490 800 640 L800 800 L0 800 Z" fill="#121317"/>
+<path d="M120 640 Q300 580 420 550 Q560 525 700 600 L700 690 Q560 640 420 620 Q280 605 120 640 Z" fill="#1e2128"/>
+<!-- torn page on heap, big, lit -->
+<g transform="translate(360 520) rotate(-8)">
+<path d="M-70 -90 L70 -70 L90 40 L70 110 L-70 120 L-90 30 Z" fill="#f0ead8"/>
+<path d="M-70 -90 L70 -70 L90 40 L70 110 L-70 120 L-90 30 Z" stroke="#b8c4d6" stroke-width="2" fill="none"/>
+<!-- torn jagged edge top -->
+<path d="M-70 -90 L-40 -100 L-10 -84 L20 -102 L50 -88 L70 -70" stroke="#3a3d48" stroke-width="1.5" fill="none"/>
+<!-- text lines -->
+<g stroke="#8b8676" stroke-width="3">
+<line x1="-62" y1="-55" x2="60" y2="-44"/>
+<line x1="-64" y1="-38" x2="58" y2="-27"/>
+<line x1="-64" y1="-20" x2="56" y2="-9"/>
+<line x1="-64" y1="-2" x2="54" y2="9"/>
+<line x1="-64" y1="16" x2="52" y2="25"/>
+<line x1="-64" y1="34" x2="50" y2="43"/>
+<line x1="-64" y1="52" x2="46" y2="61"/>
+<line x1="-64" y1="70" x2="44" y2="79"/>
+</g>
+<!-- a real word on the page -->
+<text x="0" y="-15" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#7a6a4a" text-anchor="middle" letter-spacing="1">NEWHAM</text>
+</g>
+<!-- sign on post to the ground, real word -->
+<rect x="430" y="430" width="14" height="150" fill="#2a1f17"/>
+<rect x="392" y="388" width="200" height="58" fill="#8b5a3c" stroke="#c97c5d" stroke-width="3"/>
+<text x="492" y="428" font-family="Georgia,serif" font-size="24" font-weight="bold" fill="#f0e6d6" text-anchor="middle" letter-spacing="1">THE PAGE</text>
+<text x="492" y="456" font-family="Georgia,serif" font-size="20" font-weight="bold" fill="#f0e6d6" text-anchor="middle" letter-spacing="1">TURNED UP</text>
+<!-- Pea, mass-first, small, shadow -->
+<g transform="translate(250 610) scale(0.9)">
+<ellipse cx="0" cy="10" rx="18" ry="5" fill="#1e1f24"/>
+<!-- tail -->
+<path d="M-24 0 Q-40 -6 -38 6 Q-42 14 -30 12 Z" fill="#4a453f"/>
+<!-- body mass -->
+<path d="M-22 -14 Q-30 -2 -20 12 Q-5 20 14 10 Q26 2 18 -10 Q14 -18 -8 -18 Q-20 -20 -22 -14 Z" fill="#4a453f"/>
+<!-- head -->
+<path d="M12 -12 Q26 -18 30 -8 Q32 2 24 8 Q14 12 8 4 Q4 -4 12 -12 Z" fill="#55504a"/>
+<!-- snout -->
+<path d="M26 -6 Q34 -4 32 2 Q28 6 22 4 Z" fill="#3a3530"/>
+<!-- nose -->
+<circle cx="30" cy="0" r="2.5" fill="#1a1a1a"/>
+<!-- eyes -->
+<circle cx="22" cy="-4" r="1.8" fill="#1a1a1a"/>
+<!-- ears -->
+<path d="M16 -18 L20 -30 L26 -16 Z" fill="#3a3530"/>
+<path d="M8 -18 L12 -32 L18 -16 Z" fill="#4a453f"/>
+<!-- collar -->
+<path d="M8 0 Q14 6 22 2 L22 -4 Q12 0 8 0 Z" fill="#c93a3a"/>
+</g>
+<!-- warm glow pooling at base -->
+<ellipse cx="400" cy="660" rx="180" ry="60" fill="url(#warm)"/>
+<!-- ground line -->
+<rect y="760" width="800" height="40" fill="#0d0e13"/>
+<!-- a few heap bits -->
+<path d="M80 660 L95 620 L110 660 Z" fill="#1e2128"/>
+<path d="M680 680 L700 640 L718 680 Z" fill="#1a1b20"/>
+</svg>
