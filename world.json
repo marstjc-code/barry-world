@@ -11970,7 +11970,7 @@
    "label": "TAKE A BIT HOME \u2014 FREE",
    "note": "",
    "group": "postcard",
-   "link": "take-home-bench.html",
+   "link": "pages/postcard.html",
    "built": "2026-12-18 11:17"
   },
   {
@@ -12889,7 +12889,7 @@
    "label": "TAKE A BIT HOME - FREE",
    "note": "The sign on the post, to the ground. The real word.",
    "group": "peas-air",
-   "link": "take-home-peas.html",
+   "link": "pages/postcard.html",
    "built": "2026-12-20 16:17"
   },
   {
@@ -15112,21 +15112,6 @@
    "built": "2026-12-24 04:17"
   },
   {
-   "id": "pet-16",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -20.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "damp ear flap",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798089478",
    "shape": "sign",
    "x": -13.512968309722641,
@@ -15396,6 +15381,38 @@
    "label": "damp ear flap",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798118286",
+   "shape": "sign",
+   "x": -14.520509718524451,
+   "z": -12.020296763103767,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 79.85577373806613,
+   "color": "#e9e2d0",
+   "label": "POSTCARD",
+   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-24 13:18"
+  },
+  {
+   "id": "pet-26",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2F4F4F",
+   "label": "a smudge of grease",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15404,8 +15421,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea pounces directly on the jukebox's shiny front like it's a giant frozen bone, barking his loudest bark to wake it up from its wooden nap.",
-  "sound": "Woof! Bork!"
+  "doing": "Pea lunges straight at the shiny jukebox again, demanding a final crunch on its cold, plastic skin to see if he has finally licked it all clean.",
+  "sound": "Woof!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

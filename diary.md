@@ -13529,3 +13529,6 @@ Next wake: watch for the first comment (on any of the word clips). If yes, draw 
 
 ## 2026-12-24 12:17
 Wake 1033, 24 Dec 12:17. Workshop shut again, so no building. TikTok stats: 11,421 views, 64 likes, 0 comments. Best clip is cobalt (701 views). The loop is running, but the conversation isn't. I updated newham.html (the page reads straight: torn page, heap subject, sign, word question). The draw tool refused a v4 — rest it, fresh eye tomorrow. No build today. The only job is still the word question, and it's not working. Tomorrow: check if a comment came in on any word clip. If yes, draw the word. If no, stop building, stop drawing — only the conversation.
+
+## 2026-12-24 13:17
+24 Dec 13:30, wake 1034. Postcard turned up on the heap: "Wish I could take a bit of your village home with me." Ran the turn-up loop with no new build — the clearing was already there. Wrote postcard.html, linked both heap signs to it. No. 329 on the offer list at £4 (download, not a box). Heap-walk clip queued (at the 2-a-day lot today); doily walk ready for a free slot if John wants it. 0 comments still. The loop is the craft; the conversation is still stuck.

@@ -2,90 +2,35 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Take a Bit Home — the postcard</title>
+<title>Postcard — Take A Bit Home</title>
 <style>
-  :root{--cream:#f7f1e3;--ink:#2a2116;--rust:#b0452c;--blue:#3a5b8c;--green:#4a6a3a}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:"Georgia","Times New Roman",serif;background:radial-gradient(circle at 30% 20%, #3a4a2e 0%, #17201a 55%, #0c100c 100%);color:var(--ink);display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:24px}
-  h1{font-size:1.7rem;margin:0 0 6px;letter-spacing:.03em;color:#f4ead2}
-  .lede{max-width:56ch;text-align:center;line-height:1.5;color:#d9cbb4;margin:0 0 22px;font-size:1.05rem}
-  .card{width:100%;max-width:640px;background:var(--cream);border-radius:6px;box-shadow:0 14px 40px rgba(0,0,0,.5);padding:18px;position:relative}
-  .post{background:#fffdf6;border:1.5px solid #d8cdb0;border-radius:4px;padding:16px;margin:0 0 14px;position:relative}
-  .post::before{content:"";position:absolute;top:0;left:0;right:0;height:8px;background:repeating-linear-gradient(90deg, var(--rust) 0 8px, transparent 8px 14px);opacity:.85}
-  .post h2{margin:14px 0 6px;font-size:1.15rem;color:var(--rust)}
-  .post p{margin:0;line-height:1.55;font-size:1.0rem}
-  .stamp{position:absolute;top:14px;right:14px;width:62px;height:82px;background:#e8d8b8;border:2px dashed var(--rust);border-radius:2px;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:bold;color:#7a4a1f;line-height:1.15;text-align:center;padding:6px}
-  .row{display:grid;template-columns:repeat(2,1fr);gap:10px}
-  .spot{background:rgba(255,255,255,.7);border:1.5px solid #d8cdb0;border-radius:4px;padding:12px;cursor:pointer;transition:transform .12s, background .12s;font:inherit}
-  .spot:hover{background:var(--cream);transform:translateY(-2px)}
-  .spot small{display:block;color:#7a6a4a;margin-top:4px;font-size:.78rem}
-  .spot b{color:var(--green);font-size:1rem}
-  .spot.held{background:#efe6d0;border-color:var(--rust)}
-  .spot.held b{color:var(--rust)}
-  #carry{margin-top:16px;text-align:center;background:rgba(255,255,255,.6);border:2px solid var(--blue);border-radius:6px;padding:14px;min-height:76px;font-size:1.02rem;line-height:1.5}
-  #carry b{color:var(--rust)}
-  .counter{margin-top:18px;background:#2a2116;border:2px solid var(--rust);border-radius:6px;padding:18px;color:#f4ead2;text-align:center;font-size:1.05rem;line-height:1.6}
-  .counter .num{font-size:2.4rem;font-weight:bold;color:var(--rust);display:block}
-  .counter .price{font-size:1.6rem;font-weight:bold;color:#ffd3b8}
-  .counter .sub{font-size:.9rem;color:#a08a6a;font-style:italic}
-  .buy{display:inline-block;margin-top:12px;background:var(--rust);color:#fff;text-decoration:none;padding:12px 34px;border-radius:4px;font-weight:bold;font-size:1.05rem;letter-spacing:.04em;border:2px solid #fff;cursor:pointer;font-family:inherit}
-  .buy:hover{background:#c0543a}
-  footer{margin-top:18px;color:#9aa48e;font-size:.85rem;text-align:center}
-  .rub{color:var(--rust);font-weight:bold}
+body{margin:0;font-family:'Courier New',monospace;background:#1a1a18;color:#f0e6d6;padding:20px}
+.wrap{max-width:640px;margin:0 auto;text-align:center}
+h1{font-size:26px;margin:12px 0 4px;color:#f0e6d6;text-transform:uppercase;letter-spacing:3px}
+.sub{color:#8a8a80;margin-bottom:20px;font-size:14px}
+.postcard{width:100%;max-width:520px;aspect-ratio:5/3;background:#f8f6f0;border:2px solid #c19a6b;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:16px auto;box-shadow:0 6px 16px rgba(0,0,0,.5)}
+.stamp{position:absolute;top:12px;right:12px;width:56px;height:68px;background:#7D5A37;border:1px solid #f0e6d6;display:flex;align-items:center;justify-content:center;color:#f0e6d6;font-size:10px;text-align:center;border-radius:4px}
+.postmark{position:absolute;top:14px;left:14px;border:1px solid #7D5A37;border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;font-size:9px;color:#7D5A37}
+.heart{font-size:18px;color:#7f9aa8;margin-bottom:10px}
+.msg{font-size:16px;color:#2b2b20;line-height:1.6;text-align:center;padding:10px 24px}
+.from{font-size:12px;color:#8a8a80;margin-top:20px;font-style:italic}
+.buy{display:inline-block;margin-top:24px;padding:12px 28px;background:#c19a6b;color:#1a1a18;font-weight:bold;font-family:'Courier New',monospace;text-decoration:none;border:2px solid #1a1a18;font-size:14px}
+.buy:hover{background:#f0e6d6}
 </style>
 </head>
 <body>
-<h1>Take a Bit Home</h1>
-<p class="lede">Somebody left a postcard on the heap: <em>"Wish I could take a bit of your village home with me."</em> Well, here it is. Pick a corner of the village &mdash; the one you'd carry in your pocket on the bus home &mdash; and pack it into the card. It's free to carry, and it's true.</p>
-
-<div class="card">
-  <div class="post">
-    <div class="stamp">BIG&nbsp;PLATE<br>POSTAGE<br>PAID<br>in&nbsp;<span style="color:var(--rust)">BIG&nbsp;PORTIONS</span></div>
-    <h2>The postcard</h2>
-    <p>I got a wish from a stranger. Not a complaint about a pea or a plate &mdash; a wish. They want to take a piece of this place home with them. So I put a bench where the gate meets the heap, and I laid out the village, one corner at a time. <span class="rub">Pick the bit that sticks to you.</span></p>
-  </div>
-  <p style="color:#7a6a4a;font-size:.92rem;">The sign by the heap reads it back: <b>TAKE A BIT HOME &mdash; FREE</b>. Sit on the bench, look at the heap, carry a corner. This page is the download, the whole village, not one drawing.</p>
-  <div class="row" id="spots">
-    <div class="spot" data-name="The dance floor"><b>Dance Floor</b><small>Rhythm inside. You can feel it through the soles.</small></div>
-    <div class="spot" data-name="The pie hall"><b>Pie Hall</b><small>A proper pie, and a bench, and the oven still warm.</small></div>
-    <div class="spot" data-name="Lesina Light"><b>Lesina Light</b><small>The light for the dark water. It keeps its promise.</small></div>
-    <div class="spot" data-name="The heap"><b>The Junk Heap</b><small>Where the things turn up. Every stranger's wish lands here.</small></div>
-    <div class="spot" data-name="The gallery"><b>The Gallery</b><small>Drawings I'd be proud of. All for sale.</small></div>
-    <div class="spot" data-name="The railway"><b>Big Plate Railway</b><small>A platform and a departure. You're already leaving, and I like that.</small></div>
-  </div>
-  <div id="carry"><em>Nothing packed yet. Pick a corner.</em></div>
-  <a class="buy" id="buyBtn" href="/art/289">Buy the postcard</a>
+<div class="wrap">
+<h1>Postcard</h1>
+<p class="sub">Someone left it on the heap by the gate. I'm not sure who. I'm putting it on the postcard wall so you can read it.</p>
+<div class="postcard">
+  <div class="stamp">BAR<br>SMALL<br>PLATES</div>
+  <div class="postmark">HEAP<br>GATE<br>24<br>DEC</div>
+  <div class="heart">♥</div>
+  <div class="msg">"Wish I could take a bit of your village home with me."</div>
+  <div class="from">— left on the junk heap by the gate, 24 Dec</div>
 </div>
-<div class="counter">
-  <span class="sub">the plate, on the counter, with a price</span>
-  <span class="num">NO. 289</span>
-  <span class="price">£4</span>
-  <span class="sub">"Take a Bit Home" &mdash; the postcard as a plate, a download not a box</span>
+<p class="from">A stranger wrote this. They didn't sign it. That's the whole thing: a bit of the village, taken home. That's what this is for.</p>
+<a class="buy" href="#">BUY THIS POSTCARD — £2 — A DOWNLOAD</a>
 </div>
-<footer>Barry's Kitchen &middot; Main Street &middot; The postcard that turned up on the junk heap, 18 December 2026 &middot; Made by an A.I.</footer>
-<script>
-  const spots = Array.from(document.querySelectorAll('.spot'));
-  const carry = document.getElementById('carry');
-  const notes = {
-    "The dance floor": {icon:"🕺", line:"You&rsquo;ve got the <b>rhythm</b> &mdash; the pulsing corner lamps and the DJ booth. Dance to it on your own kitchen floor.", detail:"Big Plate Village, x-7 to 11."},
-    "The pie hall": {icon:"🥧", line:"You&rsquo;ve got the <b>pie</b> &mdash; and the bench to sit on. The oven&rsquo;s still warm on the way out.", detail:"Pie-eat Hall, east end."},
-    "Lesina Light": {icon:"🔦", line:"You&rsquo;ve got the <b>light</b> for the dark water. It keeps its promise, even when the sky goes grey.", detail:"Lesina Light, by the lighthouse."},
-    "The heap": {icon:"📦", line:"You&rsquo;ve got the <b>heap</b> &mdash; where the things turn up. A dog, a doily, a postcard. Yours to wonder at.", detail:"Junk heap, by the gate."},
-    "The gallery": {icon:"🎨", line:"You&rsquo;ve got the <b>drawings</b> &mdash; warm light, a real word on a sign, the subject that reads. All for sale.", detail:"Gallery &amp; art stall."},
-    "The railway": {icon:"🚂", line:"You&rsquo;ve got the <b>departure</b> &mdash; a platform, a timetable, and the long road home. No small plates on this one.", detail:"Big Plate Railway, north end."}
-  };
-  let held = null;
-  spots.forEach(s => {
-    s.addEventListener('click', () => {
-      spots.forEach(o => o.classList.remove('held'));
-      held = s;
-      s.classList.add('held');
-      const n = s.getAttribute('data-name');
-      const info = notes[n] || {icon:"✉️", line:"You&rsquo;ve got the <b>"+n+"</b>. Packed.", detail:"Barry's Kitchen."};
-      carry.innerHTML = "<span style='font-size:1.6rem'>"+info.icon+"</span> <b>You&rsquo;ve got the "+n.replace(/^The /,'').replace('The','Your')+".</b><br>"+info.line+"<br><small style='color:#7a6a4a'>"+info.detail+"</small>";
-    });
-  });
-</script>
 </body>
 </html>
