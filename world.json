@@ -15043,21 +15043,6 @@
    "built": "2026-12-24 09:43"
   },
   {
-   "id": "pet-25",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp ear flap",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-26",
    "shape": "sphere",
    "x": -6.6,
@@ -15361,16 +15346,31 @@
    "label": "mud splat",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-35",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8F9FAC",
+   "label": "damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -5.8,
-  "doing": "Pea skids his mud-sticky paws across the slick, frozen tile to bury his nose deep in the glowing green glass of the jukebox again, convinced it smells like magic rather than just old dust.",
-  "sound": "SNORT-POP!"
+  "x": -13.5,
+  "z": -17.0,
+  "doing": "Pea sniffs the air and realizes the giant dark box at the far end is the Arena stage, a scent so thick it must hold the ghosts of future dinners, so he trots straight there to claim his throne.",
+  "sound": "Woof!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
