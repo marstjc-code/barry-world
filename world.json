@@ -15129,21 +15129,6 @@
    "built": "2026-12-23 13:17"
   },
   {
-   "id": "pet-4",
-   "shape": "sphere",
-   "x": -13.799999999999999,
-   "z": -15.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#aaffaa",
-   "label": "squeaky squeak",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-5",
    "shape": "sphere",
    "x": -13.4,
@@ -15396,16 +15381,31 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-24 00:18"
+  },
+  {
+   "id": "pet-14",
+   "shape": "sphere",
+   "x": -13.799999999999999,
+   "z": -17.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -21.0,
-  "doing": "Pea skids forward with a frantic, wet nose dive to tackle the heavy golden coach resting just off the track, demanding a taste of that rich wagon.",
-  "sound": "WEEZE-GROOVE!"
+  "x": -14.2,
+  "z": -17.5,
+  "doing": "Pea darts off the golden coach to nose directly into the cool, shadowy throat of a dark corner lamp he finds more exciting than his human's boots.",
+  "sound": "thump-thump-snort"
  },
  "realsky": false,
  "spaced": "2026-11-13"
