@@ -522,8 +522,8 @@
   {
    "id": "c-s3",
    "shape": "box",
-   "x": -13.5,
-   "z": -6.0,
+   "x": -7.0,
+   "z": -6.5,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14891,21 +14891,6 @@
    "built": "2026-12-23 20:17"
   },
   {
-   "id": "pet-11",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "half a tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-12",
    "shape": "sphere",
    "x": -13.6,
@@ -15379,16 +15364,48 @@
    "label": "damp ear flap",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798103878",
+   "shape": "sign",
+   "x": -15.237747731418544,
+   "z": -12.206736865584336,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 70.92414125884652,
+   "color": "#d9b382",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Sunken Cemetery\": The Sunken Cemetery is a submerged cemetery in Catarman, Camiguin, Philippines.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-24 09:17"
+  },
+  {
+   "id": "pet-21",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -6.0,
-  "doing": "Pea snatches the giant c-s3 chair right off the cold floor and tumbles onto it with a clumsy thump, trying to hoard the entire seat for himself while letting out a possessive huff.",
-  "sound": "WOOF! HUFF!"
+  "x": -7.0,
+  "z": -6.5,
+  "doing": "Pea scrambles off the throne he just abandoned and sniffs aggressively at a lone black chair's empty legs, trying to decide if it still smells like him or needs reclaiming.",
+  "sound": "woof-huff-snort"
  },
  "realsky": false,
  "spaced": "2026-11-13"
