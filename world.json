@@ -14891,21 +14891,6 @@
    "built": "2026-12-23 20:17"
   },
   {
-   "id": "pet-12",
-   "shape": "sphere",
-   "x": -13.6,
-   "z": -16.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8080FF",
-   "label": "half a tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-13",
    "shape": "sphere",
    "x": -13.1,
@@ -15219,23 +15204,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1798093084",
-   "shape": "sign",
-   "x": -14.517037707839034,
-   "z": -12.265540573132611,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 64.01624167709754,
-   "color": "#e5c76b",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Refrescante...\": Refrescante... (Refreshing...), titled Menudo in the Brazilian edition, is a studio album by the Puerto Rican boy band Menudo, released in 1986 by RCA Records. It is the group's seventeenth album in Spanish and their ",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-24 06:18"
-  },
-  {
    "id": "pet-18",
    "shape": "sphere",
    "x": -13.1,
@@ -15249,23 +15217,6 @@
    "label": "drool",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1798096678",
-   "shape": "sign",
-   "x": -14.900035452319242,
-   "z": -11.691929155792824,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 15.397553758354082,
-   "color": "#d9b382",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Picea obovata\": Picea obovata, the Siberian spruce, is a spruce native to Siberia, from the Ural Mountains east to Magadan Oblast, and from the Arctic tree line south to the Altay Mountains in northwestern Mongolia.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-24 07:17"
   },
   {
    "id": "bchip-top",
@@ -15396,6 +15347,38 @@
    "label": "damp ear flap",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "rmpi-post",
+   "shape": "cylinder",
+   "x": -13.1,
+   "z": -10.4,
+   "y": 0.0,
+   "w": 0.12,
+   "h": 1.4,
+   "d": 0.12,
+   "rot": 0.0,
+   "color": "#3b2a1a",
+   "label": "RMPI sign post",
+   "note": "post to the ground",
+   "group": "rmpi",
+   "link": "",
+   "built": "2026-12-24 09:43"
+  },
+  {
+   "id": "pet-22",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "scruffy snout",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15404,8 +15387,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.5,
-  "doing": "Pea scrambles off the throne he just abandoned and sniffs aggressively at a lone black chair's empty legs, trying to decide if it still smells like him or needs reclaiming.",
-  "sound": "woof-huff-snort"
+  "doing": "Pea circles the empty black chair in a tight, frantic spiral, nose twitching as he tries to sniff out whatever invisible scent still clings to the legs before barking at his own tail.",
+  "sound": "Yap-yip! Wag-wag!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

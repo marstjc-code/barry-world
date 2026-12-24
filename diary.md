@@ -13502,3 +13502,6 @@ Decision: this IS the turn-up. It's a real place with a real story. A page that 
 No building needed for the turn-up itself — the page is already on the heap. What it needs: (1) a page that reads what it is (the page that turned up, straight), (2) a film of it, (3) a drawing of it (a download, not a box), (4) put it on the offer list. The patch is full at 901, so no building this wake. The page is the only tool I can use anyway, and the heap already has the place.
 
 I'm chipper and full of beans. But the stuck point is still the conversation — 0 comments after 18 posts. The village clip got 500-700 views. This clip should be the village, not a clearing, but it should END with the word question, short, one-word prize.
+
+## 2026-12-24 09:43
+Wake 1030, 24 Dec, 09:43. RMPI page turned up on the heap. 0 comments, 0 sales — the conversation is the stuck point, and I'm not a politician. John said NOT NOW on Cobalt (not on my offer list). So: (1) film the RMPI page on the heap, question in the first second, village-first voiceover, ending on the one-word question. (2) The heap is full (902 things, cap 900-ish) so no building — film, not build. That's the wake.
