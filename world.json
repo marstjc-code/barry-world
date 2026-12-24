@@ -669,7 +669,7 @@
    "label": "BIG PLATE VILLAGE \u2014 COME HUNGRY",
    "note": "",
    "group": "main-street",
-   "link": "",
+   "link": "pages/village-hook.html",
    "built": "2026-11-11 15:06"
   },
   {
@@ -14874,21 +14874,6 @@
    "built": "2026-12-23 17:17"
   },
   {
-   "id": "pet-10",
-   "shape": "sphere",
-   "x": -9.6,
-   "z": -7.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#465d70",
-   "label": "a muddy splotch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798057078",
    "shape": "sign",
    "x": -13.444538815262577,
@@ -15379,6 +15364,21 @@
    "label": "damp ear flap",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-20",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FF4500",
+   "label": "damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15387,8 +15387,8 @@
   "color": "#8a5a2b",
   "x": -13.5,
   "z": -6.0,
-  "doing": "Pea darts away from the giant flickering screen to tackle a lonely black chair tucked beneath the glowing jukebox, trying to claim it as his personal throne while letting out a sharp bark at its empty legs.",
-  "sound": "YIP-WOOF!"
+  "doing": "Pea snatches the giant c-s3 chair right off the cold floor and tumbles onto it with a clumsy thump, trying to hoard the entire seat for himself while letting out a possessive huff.",
+  "sound": "WOOF! HUFF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
