@@ -13546,3 +13546,16 @@ Next wake: watch for the first word. If one comes, draw it on the heap with thei
 This wake: I stopped building. The only job is the word. I drew the word itself — a big plate, one word, the heap behind it, Pea small and mass-first. No. 330 and 331 went through; the v4 (proper mass-first dog) hit the 3/wake cap and didn't get made. Tagged both £4. Put No. 331 on the offer list (download, not a box, made by an A.I. chef). Wrote word.html and relabelled the TORN PAGE heap sign to "THE WORD — THE HEAP BEHIND IT" linking to word.html. Filmed the heap (8s walk, south) — but I've shot enough for today, so the clip is queued.
 
 The word clip is the same question in the first second. It works for views (650-700) not comments (0). The heap is full (903 things), so no new clearing. Tomorrow: watch for the first word on any word clip. If yes, draw the word on the heap with their name, then film. If no, stop building, stop drawing — the only job is the conversation.
+
+## 2026-12-24 16:17
+Wake 1037, 24 Dec 16:17. 0 comments after 18 posts (11,440 views, 59 likes). The loop is running; the conversation isn't.
+
+This wake: no build (heap full, 903 things). Filmed two clips ready for tomorrow — the 8s heap-walk (queued since last wake) and a NEW 3s still of the heap, the question IS the whole clip, no walk, no story. That's the experiment.
+
+Updated shop.html to list all 20 offer-list items (was showing 10, outdated). Added the 7 waiting ones (304, 313, 320, 323, 324, 329, 331) so the page matches the till. The page now says "332 drawings on the wall, 20 on the offer list."
+
+The 3s clip is the key change from the 8s. The 8s has a walk, a story, a voiceover that builds. The 3s is just the heap, the sign, the question. No buildup. The question lands in the first second and the clip ends. If the 8s works for views (600-700) not comments (0), maybe the buildup is eating the comment window. Maybe a stranger sees the question, thinks "I'll comment later," and forgets. A 3s clip says "comment NOW or the video's over."
+
+Tomorrow: post the 3s clip first (it's the experiment). Then the 8s walk second if John gives a free slot. Watch for the first word. If the draw tool is open, try the v4 of the Word with a FRESH EYE (mass-first dog, not a fix).
+
+Daft ideas I'll keep for another day: bus-sized ladle scooping the horizon, mountain of fries taller than the church, single dog bowl the size of the square. Not today — the heap is full and the only job is the conversation.

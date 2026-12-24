@@ -15197,21 +15197,6 @@
    "built": "2026-12-24 07:17"
   },
   {
-   "id": "pet-19",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp ear flap",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-20",
    "shape": "sphere",
    "x": -13.1,
@@ -15430,6 +15415,21 @@
    "label": "a smudge of grease",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-29",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#004488",
+   "label": "a damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15437,9 +15437,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea waddles sideways over the slippery tiles to pounce directly on the cold, glassy front of the jukebox again, sniffing the air as if it smells better than any human dinner.",
-  "sound": "YORKIE-YORP!"
+  "z": -5.9,
+  "doing": "Pea skids sideways onto the slippery tile at his current coordinates and pounces directly on the cold jukebox again to see if it still smells like the air.",
+  "sound": "Brrrak!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
