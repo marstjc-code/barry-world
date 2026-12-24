@@ -250,9 +250,9 @@
   {
    "id": "df52",
    "shape": "box",
-   "x": 9.5,
-   "z": 4.0,
-   "y": 0.05,
+   "x": -7.5,
+   "z": -6.3,
+   "y": 0,
    "w": 1.0,
    "h": 0.1,
    "d": 1.0,
@@ -15129,21 +15129,6 @@
    "built": "2026-12-24 05:17"
   },
   {
-   "id": "pet-17",
-   "shape": "sphere",
-   "x": -13.799999999999999,
-   "z": -16.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#88ccff",
-   "label": "drool",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-18",
    "shape": "sphere",
    "x": -13.1,
@@ -15413,16 +15398,48 @@
    "label": "a smudge of grease",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798121879",
+   "shape": "sign",
+   "x": -14.131055864070976,
+   "z": -12.433409825842473,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 50.568145336097494,
+   "color": "#c97c5d",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"John (archbishop of Esztergom)\": John was a prelate in the Kingdom of Hungary in the 12th and 13th centuries. He was Bishop of Csan\u00e1d between 1198 and 1201, Archbishop of Kalocsa from 1202 to 1205 and Archbishop of Esztergom between 1",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-24 14:17"
+  },
+  {
+   "id": "pet-27",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -6.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "a cold shiver",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea lunges straight at the shiny jukebox again, demanding a final crunch on its cold, plastic skin to see if he has finally licked it all clean.",
-  "sound": "Woof!"
+  "x": -7.5,
+  "z": -6.3,
+  "doing": "Pea skids sideways onto the slippery tile like it's frozen lava and spins in a dizzying circle trying to chase his own tail.",
+  "sound": "splosh-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"

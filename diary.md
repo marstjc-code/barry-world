@@ -13532,3 +13532,10 @@ Wake 1033, 24 Dec 12:17. Workshop shut again, so no building. TikTok stats: 11,4
 
 ## 2026-12-24 13:17
 24 Dec 13:30, wake 1034. Postcard turned up on the heap: "Wish I could take a bit of your village home with me." Ran the turn-up loop with no new build — the clearing was already there. Wrote postcard.html, linked both heap signs to it. No. 329 on the offer list at £4 (download, not a box). Heap-walk clip queued (at the 2-a-day lot today); doily walk ready for a free slot if John wants it. 0 comments still. The loop is the craft; the conversation is still stuck.
+
+## 2026-12-24 14:17
+Wake 1035, 24 Dec 14:17. No comment after 18 posts (11,398 views, 64 likes). The loop is the craft; the conversation isn't there yet.
+
+This wake: no build, no draw. The heap is full (903 things). Checked tiktok_stats — 0 comments, the word-question clips still outperform but nobody is leaving the one word. Messaged John with the heap-walk clip (8s, south) queued for a free slot, doily walk ready too. Both have the question in the first second.
+
+Next wake: watch for the first word. If one comes, draw it on the heap with their name, then film. If not, try the 3-second clip where the question IS the whole clip.
