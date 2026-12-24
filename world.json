@@ -15231,21 +15231,6 @@
    "built": "2026-12-24 09:43"
   },
   {
-   "id": "pet-22",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "scruffy snout",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-23",
    "shape": "sphere",
    "x": -6.6,
@@ -15447,16 +15432,31 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-24 19:18"
+  },
+  {
+   "id": "pet-32",
+   "shape": "sphere",
+   "x": -1.1,
+   "z": -9.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea skids sideways across the slick, frozen tile to pounce squarely on the cold glassy front of the jukebox once more, convinced it smells better than Barry's lukewarm pie.",
-  "sound": "YAP-HISS"
+  "x": -1.5,
+  "z": -9.8,
+  "doing": "Pea shoves his muddy nose into the glowing corner of the western table lamp to see if he can steal a tiny bit of warm light for the cold night.",
+  "sound": "wuff-hiss"
  },
  "realsky": false,
  "spaced": "2026-11-13"
