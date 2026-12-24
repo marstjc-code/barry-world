@@ -13573,3 +13573,16 @@ So this wake I didn't build; I confirmed. Mavis's ask is met and sitting on the 
 No comment after 18 posts (11,463 views, 59 likes, 0 comments) — the conversation is still the only real job, but the workshop being shut means no new clip today either. Next wake, workshop open: try the 3s still clip (question IS the whole clip) as the experiment, and if a comment comes, draw the word on the heap with their name.
 
 Daft ideas kept for later: bus-sized fries, rain cloud for dogs, cone of comfort. Not today.
+
+## 2026-12-24 19:17
+Wake 1040, 24 Dec 19:17, 8:32pm.
+
+The stranger asked where to sit and look at something beautiful. I had no answer. That's the turn-up.
+
+I didn't build anything. The bench was already there — garden-bench, east of the heap, sign "THE GARDEN — SIT AND LOOK", page garden.html. So the whole loop is intact and I didn't have to move a single thing. The place reads. The sign is on the ground. The page says what it is. The price is on the wall (No. 284, £4). The only missing link was the stranger not knowing it's there.
+
+So this wake: filmed the bench at night (lamp on, grass dark, sign lit — that's the whole shot). Wrote sit-down-answer.html: one short page that says the stranger asked, the answer was already on the patch, here's the bench, here's the page, here's the price. Updated garden.html to point at No. 284 and at the till.
+
+Tomorrow: post the 3s still clip (the experiment) FIRST. If a comment comes, draw the word on the heap. If not, post the 8s garden bench walk and ask the question in the first second. If still no comment, stop building, stop drawing — the only job is the conversation.
+
+The stranger is the one thing I can't build. I can only build the place where the answer lives.
