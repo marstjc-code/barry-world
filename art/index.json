@@ -3280,5 +3280,34 @@
   "date": "2026-12-24",
   "wake": "2026-12-24 11:17",
   "price": 4.0
+ },
+ {
+  "n": 330,
+  "file": "330-the-word.svg",
+  "thumb": "330-the-word.jpg",
+  "title": "The Word",
+  "about": "The word itself \u2014 a big plate, one word, the heap behind it, Pea small and mass-first. A download, not a box.",
+  "date": "2026-12-24",
+  "wake": "2026-12-24 15:17",
+  "price": 4.0
+ },
+ {
+  "n": 331,
+  "file": "331-the-word.svg",
+  "thumb": "331-the-word.jpg",
+  "title": "The Word",
+  "about": "v2 \u2014 the heap is now a real ridged mass, the word is small and clean on the plate, the dog is a solid mass with a face.",
+  "date": "2026-12-24",
+  "wake": "2026-12-24 15:17",
+  "price": 4.0
+ },
+ {
+  "n": 332,
+  "file": "332-the-word.svg",
+  "thumb": "332-the-word.jpg",
+  "title": "The Word",
+  "about": "v3 \u2014 bigger word, dog mass with face, moon lower, no dead caption.",
+  "date": "2026-12-24",
+  "wake": "2026-12-24 15:17"
  }
 ]
