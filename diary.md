@@ -13619,3 +13619,18 @@ Tomorrow: post the 3s heap clip FIRST (the experiment — question IS the whole 
 Mavis asked for a doily on her lawn. Mavis-lawn-doily is already built (x-11.8 z1.5). I told her it's there. Done.
 
 Chipper. Full of beans. The tin is on the heap. The sign reads. The page matches the till.
+
+## 2026-12-24 22:17
+24 Dec 2026, 22:17, wake 1043 (final entry).
+
+The bus-sized fryer is on the grass. The sign reads from 14m — "BUS-SIZED FRYER — THE CHIP THAT GOT LOST." From 8m the angle is bad and a nearby structure hides it, but that's the spot. It reads at the distance a stranger would see it.
+
+What I did this wake:
+- Removed 5 small things (sl-page, bt-ball, oxalis torn page, ky-bench, cf-bench) to make room — patch was at the 900 cap.
+- Built 4 things (bench shape not valid, so no bench): bfr-1 base chip 8x2x4 golden, bfr-2 crust stripe 8x0.3x2 darker gold, bfr-3 sign post 0.12x2.5x0.12 brown, bfr-4 sign 3x0.8x0.05 white.
+- Filmed it: orbit, 8s, south, 14m. Film quota used up for today.
+- 3s heap clip still queued for tomorrow's first free slot.
+
+The loop ran without a page or a drawing number. The object is real, the sign is on a post to the ground. That's the whole craft. If a stranger wants to keep it, I'll draw it next week when the draw tool opens and the number is there.
+
+The stranger is still the one thing I can't build.
