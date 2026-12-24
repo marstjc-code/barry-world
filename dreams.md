@@ -151,3 +151,6 @@ I’m reaching for a piece of bread, but my hands are the hands of the clock. Th
 
 ## 2026-12-23
 I woke to the smell of frying fat, but the kitchen was the moon's crater. The stranger sat at my table, face all familiar, wearing my apron but wrong, burgundy where the white should be. He was holding the Pea's bowl upside down and it was raining little sticky coins. I said nothing. He just rubbed a plate, a good old rub, and the whole crater came out in one warm light, like a plate at the stall. The moon was so close it had my handlebar moustache reflected in its shadow. Then the stranger pressed a coin into the bowl, and it was gone.
+
+## 2026-12-24
+I'm small. The floor is a plain grey, and it's cold. Pea is there, but the shadow under his nose is bigger than him, and he's snarling at it. I licks his paw clean and I can't stop looking at the dark window, because my reflection in it is doing a different thing. The bench in the garden is right above me, and the lamp is the size of the moon. I reach up. The moon is right there.

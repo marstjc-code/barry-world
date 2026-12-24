@@ -15129,21 +15129,6 @@
    "built": "2026-12-23 13:17"
   },
   {
-   "id": "pet-5",
-   "shape": "sphere",
-   "x": -13.4,
-   "z": -16.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "squeaky squeak",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-6",
    "shape": "sphere",
    "x": -13.6,
@@ -15396,16 +15381,31 @@
    "label": "damp ear flap",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-15",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.2,
-  "z": -17.5,
-  "doing": "Pea darts off the golden coach to nose directly into the cool, shadowy throat of a dark corner lamp he finds more exciting than his human's boots.",
-  "sound": "thump-thump-snort"
+  "x": -13.5,
+  "z": -17.0,
+  "doing": "Pea skids past the heavy golden coach to nose directly into the cool, shadowy throat of a dark corner lamp he finds far more exciting than his human's sleeping boots, letting out a loud snort at its flickering glare.",
+  "sound": "*SNORT-HUFF*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
