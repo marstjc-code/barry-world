@@ -15379,6 +15379,23 @@
    "label": "muddy splotch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798071486",
+   "shape": "box",
+   "x": -13.88288827374772,
+   "z": -12.265696167752806,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 89.67895630042736,
+   "color": "#8fb3a0",
+   "label": "LETTER",
+   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-24 00:18"
   }
  ],
  "pet": {
@@ -15387,8 +15404,8 @@
   "color": "#8a5a2b",
   "x": -13.5,
   "z": -16.0,
-  "doing": "Pea darts straight for the big arena screen that still glows like a giant staring eye, determined to snout directly into the cool, electric air without a care in the world.",
-  "sound": "YIP!"
+  "doing": "Pea lunges at the arena-screen again with a hungry determination to snap his teeth through the cool, electric air and steal a piece of digital light.",
+  "sound": "SNIFF-CHOMP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
