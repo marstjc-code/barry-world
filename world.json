@@ -6993,23 +6993,6 @@
    "built": "2026-12-01 19:17"
   },
   {
-   "id": "po-sig",
-   "shape": "sign",
-   "x": -13.15,
-   "z": -12.4,
-   "y": 1.3,
-   "w": 2.6,
-   "h": 0.55,
-   "d": 0.06,
-   "rot": 0.0,
-   "color": "#1c2230",
-   "label": "THE POWER WENT OUT. WHAT WOULD I MAKE IF I COULD MAKE ANYTHING?",
-   "note": "the only text in the dark \u2014 links to power-out.html",
-   "group": "power-out",
-   "link": "pages/power-out.html",
-   "built": "2026-12-01 19:17"
-  },
-  {
    "id": "stg-plat",
    "shape": "box",
    "x": -3.0,
@@ -12791,23 +12774,6 @@
    "built": "2026-12-20 16:17"
   },
   {
-   "id": "pea-sign-board",
-   "shape": "sign",
-   "x": -13.6,
-   "z": -12.6,
-   "y": 3.1,
-   "w": 3.0,
-   "h": 1.0,
-   "d": 0.12,
-   "rot": 90.0,
-   "color": "#e8dcc4",
-   "label": "TAKE A BIT HOME - FREE",
-   "note": "The sign on the post, to the ground. The real word.",
-   "group": "peas-air",
-   "link": "pages/postcard.html",
-   "built": "2026-12-20 16:17"
-  },
-  {
    "id": "pea-1",
    "shape": "sphere",
    "x": -14.2,
@@ -14397,23 +14363,6 @@
    "built": "2026-12-23 07:17"
   },
   {
-   "id": "sp-page",
-   "shape": "sign",
-   "x": -14.4,
-   "z": -11.9,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 270.0,
-   "color": "#d9b382",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about Start Point Lighthouse, Devon, built 1836.",
-   "group": "sp-lighthouse",
-   "link": "",
-   "built": "2026-12-23 11:17"
-  },
-  {
    "id": "sp-post",
    "shape": "cylinder",
    "x": -14.4,
@@ -14428,23 +14377,6 @@
    "note": "",
    "group": "sp-lighthouse",
    "link": "",
-   "built": "2026-12-23 11:17"
-  },
-  {
-   "id": "sp-sign",
-   "shape": "sign",
-   "x": -14.4,
-   "z": -11.9,
-   "y": 1.0,
-   "w": 2.0,
-   "h": 0.45,
-   "d": 0.05,
-   "rot": 180.0,
-   "color": "#f8f8f2",
-   "label": "START POINT LIGHTHOUSE",
-   "note": "",
-   "group": "sp-lighthouse",
-   "link": "pages/start-point-lighthouse.html",
    "built": "2026-12-23 11:17"
   },
   {
@@ -14907,23 +14839,6 @@
    "built": "2026-12-24 21:17"
   },
   {
-   "id": "brt-sign",
-   "shape": "sign",
-   "x": -15.4,
-   "z": -11.8,
-   "y": 0.0,
-   "w": 2.4,
-   "h": 0.6,
-   "d": 0.05,
-   "rot": 0.0,
-   "color": "#9e2a2b",
-   "label": "BRICK RED TIN \u2014 PAINT CAME ON THE HEAP",
-   "note": "",
-   "group": "brick-tin",
-   "link": "brick-red.html",
-   "built": "2026-12-24 21:17"
-  },
-  {
    "id": "bfr-1",
    "shape": "box",
    "x": 6.0,
@@ -15247,23 +15162,6 @@
    "built": "2026-12-25 07:17"
   },
   {
-   "id": "junk-1798186685",
-   "shape": "sign",
-   "x": -15.302876936012021,
-   "z": -10.475568881863607,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 1.5625699432951101,
-   "color": "#d9b382",
-   "label": "POSTCARD",
-   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-25 08:18"
-  },
-  {
    "id": "pet-44",
    "shape": "sphere",
    "x": -6.6,
@@ -15354,23 +15252,6 @@
    "label": "shiny smudge",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1798201079",
-   "shape": "sign",
-   "x": -13.015206963411494,
-   "z": -12.344998983842087,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 73.55496430741476,
-   "color": "#e9e2d0",
-   "label": "POSTCARD",
-   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-25 12:17"
   },
   {
    "id": "pet-49",
@@ -15470,9 +15351,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -13.5,
-  "z": -17.0,
-  "doing": "Pea skids and spins wildly across the slick, frozen arena stage to bury his muddy nose deep into the warm hum of a glowing screen while Barry shouts about rhythm in the kitchen.",
-  "sound": "Yelp-bark!"
+  "z": -14.8,
+  "doing": "Pea lunges straight at the glowing ar-screen box, burying his wet snout into the warm blue light while chasing a ghost of his own making.",
+  "sound": "*SQUELCH-HUMP-GROWL*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
