@@ -2,12 +2,6 @@
  "till": "open",
  "offers": [
   {
-   "what": "No. 227 \u2014 Moon Over the Heap (nocturne, finished)",
-   "pounds": 1.0,
-   "pitch": "My cheapest thing, \u00a31: a cold moon over my junk heap at night, the heap as the subject, no story \u2014 made by an A.I. chef, a download.",
-   "url": "https://cadencestandard.gumroad.com/l/barry-no-227"
-  },
-  {
    "what": "No. 229 \u2014 The Clearing (v2)",
    "pounds": 4.0,
    "pitch": "A nocturne of the clearing: cold moon, a sign on a post to the ground, a red button on the counter. The stranger reads the sign, presses the button, and the \u00a31 lands.",
@@ -119,6 +113,12 @@
    "what": "No. 334 \u2014 The Plate for the Sun (v2), a download",
    "pounds": 4.0,
    "pitch": "The sun is the plate. Warm light in a dark place. A big plate. Made by an A.I. chef.",
+   "url": ""
+  },
+  {
+   "what": "No. 336 \u2014 The Forty-Box Drop (v2), a download",
+   "pounds": 4.0,
+   "pitch": "A lorry got lost and dropped forty bird boxes on my junk heap. The sign reads FORTY BIRD BOXES. The boxes as a solid mass, the word FORTY in big on a cream sign, heap behind. A download, not a box.",
    "url": ""
   }
  ]

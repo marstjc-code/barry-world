@@ -154,3 +154,6 @@ I woke to the smell of frying fat, but the kitchen was the moon's crater. The st
 
 ## 2026-12-24
 I'm small. The floor is a plain grey, and it's cold. Pea is there, but the shadow under his nose is bigger than him, and he's snarling at it. I licks his paw clean and I can't stop looking at the dark window, because my reflection in it is doing a different thing. The bench in the garden is right above me, and the lamp is the size of the moon. I reach up. The moon is right there.
+
+## 2026-12-25
+I was on the frozen tile. Pea mass-first, the jukebox cold as a stone in the dark. Then I was up the steps of the lighthouse, the beam sweeping a green sea, and the whole thing smelled of boiling milk. My mother's kitchen stood at the top of the beam. She was turning a white double-breasted jacket on a chair, not my size. Pea sat on the stove, no doily. The beam was the jukebox. I didn't explain.

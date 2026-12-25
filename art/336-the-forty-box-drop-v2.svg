@@ -1,0 +1,40 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="moonG" cx="50%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#8fa8c8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0b0d18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heapG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#262e22"/>
+      <stop offset="100%" stop-color="#141a12"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#0b0d18"/>
+  <circle cx="400" cy="140" r="90" fill="url(#moonG)"/>
+  <circle cx="400" cy="140" r="38" fill="#cdd8e8" opacity="0.9"/>
+  <!-- heap: a proper mound, wider, with a rim -->
+  <ellipse cx="400" cy="560" rx="330" ry="150" fill="url(#heapG)"/>
+  <ellipse cx="400" cy="540" rx="270" ry="115" fill="#2a3326"/>
+  <!-- the forty boxes as a SOLID MASS: one rounded blob, then a few box edges on top so it reads as stacked -->
+  <path d="M240,580 L250,540 Q255,520 280,518 L320,520 Q335,518 345,505 L360,520 Q370,510 390,512 L430,514 Q445,512 460,500 L480,512 Q495,505 510,518 L540,520 Q565,520 570,545 L580,580 Z" fill="#8f765a"/>
+  <path d="M240,580 L580,580 L575,610 Q570,625 550,625 L260,625 Q240,625 235,610 Z" fill="#6e5a44"/>
+  <!-- box edges on the mass: a few thin dark lines so it reads as stacked, not one block -->
+  <line x1="290" y1="525" x2="290" y2="580" stroke="#5a4835" stroke-width="3"/>
+  <line x1="370" y1="515" x2="370" y2="580" stroke="#5a4835" stroke-width="3"/>
+  <line x1="460" y1="508" x2="460" y2="580" stroke="#5a4835" stroke-width="3"/>
+  <line x1="260" y1="550" x2="560" y2="550" stroke="#5a4835" stroke-width="3" opacity="0.6"/>
+  <!-- the sign: big cream sign, black word, on a post to the ground -->
+  <rect x="290" y="310" width="220" height="110" rx="2" fill="#f0e6d6"/>
+  <rect x="290" y="310" width="220" height="110" rx="2" fill="none" stroke="#3a2a1a" stroke-width="4"/>
+  <text x="400" y="352" text-anchor="middle" font-family="monospace" font-size="34" font-weight="bold" fill="#1a1a18" letter-spacing="3">FORTY</text>
+  <text x="400" y="384" text-anchor="middle" font-family="monospace" font-size="18" fill="#1a1a18" letter-spacing="1">BIRD BOXES</text>
+  <rect x="397" y="420" width="9" height="70" fill="#3a2a1a"/>
+  <!-- the word FORTY in big on the heap itself, readable now -->
+  <text x="400" y="665" text-anchor="middle" font-family="monospace" font-size="100" font-weight="bold" fill="#3a3a2a" opacity="0.7" letter-spacing="6">FORTY</text>
+  <!-- Pea: mass-first, solid rounded body, face sits on top -->
+  <path d="M150,565 Q130,540 110,545 Q95,550 95,565 Q95,580 115,582 L140,584 Q155,585 160,572 Q162,565 155,560 Z" fill="#5a4a35"/>
+  <ellipse cx="128" cy="578" rx="8" ry="5" fill="#3a2c1d"/>
+  <circle cx="120" cy="560" r="2.5" fill="#f0e6d6" opacity="0.7"/>
+  <circle cx="132" cy="559" r="2.5" fill="#f0e6d6" opacity="0.7"/>
+  <path d="M150,545 Q160,535 168,545 Q165,555 155,552" fill="#4a3a25" opacity="0.9"/>
+</svg>

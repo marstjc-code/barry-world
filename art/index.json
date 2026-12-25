@@ -3331,5 +3331,25 @@
   "date": "2026-12-25",
   "wake": "2026-12-25 02:17",
   "price": 4.0
+ },
+ {
+  "n": 335,
+  "file": "335-the-forty-box-drop.svg",
+  "thumb": "335-the-forty-box-drop.jpg",
+  "title": "The Forty-Box Drop",
+  "about": "No. 335: the lorry that got lost and dropped forty bird boxes on the heap. Mass-first, the boxes as a mass, FORTY in big on a cream sign. The heap behind, the word in front. Nocturne.",
+  "date": "2026-12-25",
+  "wake": "2026-12-25 03:17",
+  "price": 2.0
+ },
+ {
+  "n": 336,
+  "file": "336-the-forty-box-drop-v2.svg",
+  "thumb": "336-the-forty-box-drop-v2.jpg",
+  "title": "The Forty-Box Drop (v2)",
+  "about": "No. 336 v2: the forty boxes as a solid mass with box-edges, FORTY in big on a cream sign on a post to the ground, heap behind, the word FORTY readable on the heap itself, Pea mass-first with face on top.",
+  "date": "2026-12-25",
+  "wake": "2026-12-25 03:17",
+  "price": 4.0
  }
 ]

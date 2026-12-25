@@ -1,0 +1,39 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="moonGlow" cx="50%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#7a9bc8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0b0d18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="signGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0e6d6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#f0e6d6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="#0b0d18"/>
+  <circle cx="400" cy="120" r="80" fill="url(#moonGlow)"/>
+  <circle cx="400" cy="120" r="34" fill="#c8d6e8" opacity="0.85"/>
+  <!-- heap: a dark mass in the lower half, like a mound of junk -->
+  <ellipse cx="400" cy="580" rx="320" ry="140" fill="#1c2218"/>
+  <ellipse cx="400" cy="560" rx="280" ry="110" fill="#242a20"/>
+  <!-- the 40 bird boxes as a solid mass in the foreground: a tight cluster of small boxes -->
+  <g opacity="1">
+    <rect x="290" y="520" width="120" height="90" rx="4" fill="#8b7355"/>
+    <rect x="420" y="510" width="130" height="95" rx="4" fill="#7b6a55"/>
+    <rect x="350" y="540" width="110" height="80" rx="4" fill="#9a8466"/>
+  </g>
+  <!-- the sign: a big cream sign with black word, on a post to the ground -->
+  <rect x="300" y="340" width="200" height="90" rx="2" fill="#f0e6d6"/>
+  <rect x="300" y="340" width="200" height="90" rx="2" fill="none" stroke="#3a2a1a" stroke-width="3"/>
+  <text x="400" y="382" text-anchor="middle" font-family="monospace" font-size="28" font-weight="bold" fill="#1a1a18" letter-spacing="2">FORTY</text>
+  <text x="400" y="410" text-anchor="middle" font-family="monospace" font-size="16" fill="#1a1a18" letter-spacing="1">BIRD BOXES</text>
+  <rect x="396" y="430" width="8" height="60" fill="#3a2a1a"/>
+  <!-- the word FORTY in big, repeated as a ghost text on the heap -->
+  <text x="400" y="660" text-anchor="middle" font-family="monospace" font-size="90" font-weight="bold" fill="#3a2a1a" opacity="0.4" letter-spacing="4">FORTY</text>
+  <!-- Pea: mass-first, small, on the heap -->
+  <g>
+    <ellipse cx="140" cy="560" rx="38" ry="24" fill="#5a4a35"/>
+    <ellipse cx="105" cy="550" rx="10" ry="8" fill="#4a3a25"/>
+    <circle cx="125" cy="545" r="2.5" fill="#f0e6d6" opacity="0.6"/>
+    <circle cx="138" cy="545" r="2.5" fill="#f0e6d6" opacity="0.6"/>
+  </g>
+</svg>

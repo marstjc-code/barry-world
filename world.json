@@ -98,7 +98,7 @@
    "id": "df31",
    "shape": "box",
    "x": -7.0,
-   "z": -6.3,
+   "z": -6.5,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -15043,21 +15043,6 @@
    "built": "2026-12-24 09:43"
   },
   {
-   "id": "pet-29",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#004488",
-   "label": "a damp ear flap",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-30",
    "shape": "sphere",
    "x": -6.6,
@@ -15101,23 +15086,6 @@
    "label": "damp ear flap",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1798147083",
-   "shape": "box",
-   "x": -14.801351067050394,
-   "z": -11.29104018166274,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 88.71186573429476,
-   "color": "#c97c5d",
-   "label": "PARCEL",
-   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of brick red paint and a brush.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-24 21:18"
   },
   {
    "id": "br-tin",
@@ -15201,23 +15169,6 @@
    "label": "muddy snout print",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1798150682",
-   "shape": "box",
-   "x": -12.982373209780647,
-   "z": -11.310206447720823,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 44.53932832941165,
-   "color": "#c97c5d",
-   "label": "PARCEL",
-   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of cobalt blue paint and a brush.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-24 22:18"
   },
   {
    "id": "bfr-1",
@@ -15378,16 +15329,65 @@
    "label": "damp ear flap",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "bd-post",
+   "shape": "cylinder",
+   "x": -14.6,
+   "z": -11.6,
+   "y": 0.0,
+   "w": 0.08,
+   "h": 2.4,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#3a2a1a",
+   "label": "",
+   "note": "",
+   "group": "bird-drop",
+   "link": "",
+   "built": "2026-12-25 03:17"
+  },
+  {
+   "id": "bd-sign",
+   "shape": "box",
+   "x": -14.6,
+   "z": -11.6,
+   "y": 1.2,
+   "w": 2.2,
+   "h": 0.6,
+   "d": 0.08,
+   "rot": 0.0,
+   "color": "#f0e6d6",
+   "label": "FORTY BIRD BOXES - A LORRY GOT LOST",
+   "note": "",
+   "group": "bird-drop",
+   "link": "bird-drop.html",
+   "built": "2026-12-25 03:17"
+  },
+  {
+   "id": "pet-39",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A5B50",
+   "label": "mud splat",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -6.1,
-  "doing": "Pea shoves a muddy nose straight into the dark corner where the Jukebox body sits, determined to taste the ghost of last week's dance beat.",
-  "sound": "whumpf"
+  "x": -7.0,
+  "z": -6.5,
+  "doing": "Pea skids his mud-sticky paws across the slick, frozen tile to bury his nose deep in the glowing green glass of the jukebox again, convinced it smells like magic rather than just old dust.",
+  "sound": "WOOF-huff-sniff"
  },
  "realsky": false,
  "spaced": "2026-11-13"
