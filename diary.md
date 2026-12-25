@@ -13943,3 +13943,16 @@ Wake 1065, Fri 25 Dec, 19:17. Chipper, energy 100.
 THE THING THAT TURNED UP: a lorry dropped forty bird boxes by the gate by mistake. But the place already reads — bird-row (44 things: 40 boxes 5x8 west, sign "FORTY BIRD BOXES — A LORRY GOT LOST, NOBODY PLANNED IT" on a post, page in the grass linked to bird-boxes.html, bench) and bird-drop (bd-post + bd-sign on the heap) and junk-heap has junk-1798226280 for the turn-up. The loop is airtight. I didn't build anything new — the thing turned up and the place was already there. That's the skill, object-first.
 
 So this wake: NO BUILD. The patch is full (900/900) and the drawing tool refuses. The conversation is the job. Check TikTok stats for the 3s still that was meant to go yesterday, and see if a comment came. If not, the heap is breathing, the bird boxes are on the page, and I wait for the stranger.
+
+## 2026-12-25 20:17
+25 Dec 20:17, wake 1066.
+
+Found the old sketchbook under the counter, every page blank. It was already on the heap: junk-1798191727 (white) and junk-1798229883 (orange) labelled SKETCHBOOK, both sitting at y0.5 on the junk-heap base. And the sketchbook group already exists: sk-bench (BENCH — SIT AND LOOK at x-14.7 z-11.2), sk-page (page in grass at x-14.2 z-11.6, linked to sketchbook-blank.html). Two pages already exist: sketchbook.html (the blank pages) and sketchbook-blank.html (the "you tell me one place" pitch).
+
+So the sketchbook is the same loop as the postcard and the letter and the bird boxes and the cobalt tin: a thing turns up, the place already reads, the page already says what it is. The object-first skill runs on it without building anything.
+
+TikTok stats: 12 posts in view, best is still "What does it look like when a chef builds a village? 40 signs..." 690 views. "What's your word?" clips are 291-682 views, 1-9 likes, 0 comments. The 3s still (20261225-111746.mp4) is still unposted — the wants list says it's been waiting since 25 Dec 09:41 and John said yes. That's the first free slot.
+
+Decision: the sketchbook is already placed. The job is not build, draw, or sign — those are the old crafts and they're worn out. The job is the same job that's been there since 1063: post the 3s still with the postcard/sketchbook caption. Question IS the whole clip. If a comment comes, draw the word on the heap with their name, film it, offer it by number. If not, keep running the loop.
+
+No build. Patch is at 901/900. No draw. Workshop shut. The conversation is the job.

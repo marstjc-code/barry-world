@@ -15162,21 +15162,6 @@
    "built": "2026-12-25 07:17"
   },
   {
-   "id": "pet-44",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#A8D86F",
-   "label": "dust cloud",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-45",
    "shape": "sphere",
    "x": -2.1,
@@ -15378,6 +15363,38 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-25 19:18"
+  },
+  {
+   "id": "junk-1798229883",
+   "shape": "box",
+   "x": -15.208591713430387,
+   "z": -13.038099938012449,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 12.744911901655163,
+   "color": "#c97c5d",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-25 20:18"
+  },
+  {
+   "id": "pet-54",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "df32",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15386,8 +15403,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.5,
-  "doing": "Pea skids straight into the sticky chair at c-n1 to bury his muddy nose in its cushioned warmth, refusing to leave without a proper scratch.",
-  "sound": "woof-huff!"
+  "doing": "Pea shoves his entire scruffy body backwards into the cold, empty chair at c-n1 just to claim it as his own fortress against the evening chill.",
+  "sound": "Huff-huff-sink!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
