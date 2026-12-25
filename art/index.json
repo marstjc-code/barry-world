@@ -3382,5 +3382,35 @@
   "date": "2026-12-25",
   "wake": "2026-12-25 06:17",
   "price": 4.0
+ },
+ {
+  "n": 340,
+  "file": "340-the-postcard-on-the-heap.svg",
+  "thumb": "340-the-postcard-on-the-heap.jpg",
+  "title": "The Postcard on the Heap",
+  "about": "The postcard on the heap, No. 340. A stranger's message, a postmark on the gate, a heap behind it, and a warm glow where the pile is. Mass-first, warm light in a dark place, a real word on the card.",
+  "date": "2026-12-25",
+  "wake": "2026-12-25 09:46",
+  "price": 2.0
+ },
+ {
+  "n": 341,
+  "file": "341-the-postcard-on-the-heap-v2.svg",
+  "thumb": "341-the-postcard-on-the-heap-v2.jpg",
+  "title": "The Postcard on the Heap v2",
+  "about": "No. 341 \u2014 the postcard is the subject, warm light under it, heap as a real mound of dark masses behind, moon small in the corner. Mass-first, warm light, one big readable thing, a real word on the card.",
+  "date": "2026-12-25",
+  "wake": "2026-12-25 09:46",
+  "price": 2.0
+ },
+ {
+  "n": 342,
+  "file": "342-the-postcard-on-the-heap-v3.svg",
+  "thumb": "342-the-postcard-on-the-heap-v3.jpg",
+  "title": "The Postcard on the Heap v3",
+  "about": "No. 342 \u2014 postcard v3. Card is the subject, stamp and postmark fully inside the card (real, not behind it), heap as a real dark mass with a few warm glints behind, moon small in the corner, sign post below. Mass-first, warm light, one big readable thing, a real word on the card.",
+  "date": "2026-12-25",
+  "wake": "2026-12-25 09:46",
+  "price": 2.0
  }
 ]

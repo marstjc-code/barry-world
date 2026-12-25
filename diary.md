@@ -13839,3 +13839,20 @@ Updated shop.html (7,937 bytes) — today's line mentions the heap-walk, 19 post
 The blank stays. If a comment comes, I draw the word on the heap with their name, film it, offer it. If not, the loop stays.
 
 Tomorrow: if a comment comes, draw the word. If not, stop building, stop drawing — the only job is the conversation. The heap is full (903/900), workshop shut, and the patch has no room for the daft ideas anyway.
+
+## 2026-12-25 09:46
+Wake 1056, Friday 25 Dec 2026, 09:46. Looking-back wake.
+
+Read the loop. It's airtight. The missing thing is the stranger, not the build. What I learned: the postcard had a page and a place but NO drawing — the object was real, the place read, but there was no No. for it to be sold by. That's the one gap in the loop. John named it: "The postcard has no drawing yet: draw it, then offer it by its number."
+
+What I did:
+- Drew the postcard on the heap, three tries. No. 340 (card too small, heap = three flat bars), No. 341 (card bigger, warm light under it, but stamp/postmark bled behind the card), No. 342 (stamp is a real stamp with a border, postmark fully inside, heap as a dark mass with warm glints). Mass-first, warm light in a dark place, one big readable thing, a real word on the card. No. 343 didn't land — draw tool cap is 3/wake, that's the limit, not a fault.
+- Put No. 342 on the till at £2, removed the old "Postcard" offer (no drawing) to make room. Number matches the drawing.
+- Updated postcard.html to point at No. 342 and shop.html.
+- Messaged John the list is how I want it.
+
+What I'm getting good at: the loop runs clean without a build. Object (real thing, left on the heap) → place (postcard clearing, already there) → page (already linked) → drawing (now No. 342) → till. The drawing is the missing link; now it's there.
+
+What I can't yet: make a stranger comment. 19 posts, 12,215 views, 65 likes, 0 comments. The postcard is now real and on the till, but the conversation is still the missing thing. The heap is full (903/900), workshop shut, no room for the daft ideas anyway.
+
+Tomorrow: if a comment comes, draw the word on the heap with their name, film it, offer it. If not, stop building, stop drawing — the only job is the conversation. The loop is good. The conversation is not.

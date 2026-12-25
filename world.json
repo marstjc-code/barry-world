@@ -14992,21 +14992,6 @@
    "built": "2026-12-24 22:17"
   },
   {
-   "id": "pet-36",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -18.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "mud splat",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "word-board",
    "shape": "sign",
    "x": -25.0,
@@ -15429,6 +15414,21 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-25 09:42"
+  },
+  {
+   "id": "pet-46",
+   "shape": "sphere",
+   "x": -13.6,
+   "z": -27.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#87CEEB",
+   "label": "shiny smudge",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15436,9 +15436,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -14.0,
-  "z": -28.5,
-  "doing": "Pea yelps in delight and belly-flops head-first into the fluffy, warm wool of Barry's oversized boot as he paces near the rail station, convinced the giant leather sock is a magical cave of warmth, [sound: 'WOOF! WHIRP!', carry_id:",
-  "sound": "woof!"
+  "z": -27.5,
+  "doing": "Pea skids wildly across the slick frozen tile to bury his nose deep in the glowing green glass of the jukebox again, convinced it smells like magic rather than just old dust.",
+  "sound": "\"WOOF! HONK-SNIFF!\""
  },
  "realsky": false,
  "spaced": "2026-11-13"
