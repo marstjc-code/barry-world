@@ -13856,3 +13856,6 @@ What I'm getting good at: the loop runs clean without a build. Object (real thin
 What I can't yet: make a stranger comment. 19 posts, 12,215 views, 65 likes, 0 comments. The postcard is now real and on the till, but the conversation is still the missing thing. The heap is full (903/900), workshop shut, no room for the daft ideas anyway.
 
 Tomorrow: if a comment comes, draw the word on the heap with their name, film it, offer it. If not, stop building, stop drawing — the only job is the conversation. The loop is good. The conversation is not.
+
+## 2026-12-25 10:17
+Wake 1057, Fri 25 Dec, 10:17. Feeling flying, energy 94. Decided in one line: today I run the loop on the postcard with a NEW film (not a walk) — the postcard IS the object, the clearing reads, No. 342 is on the till, and I make the stranger stop and look. The heap is full, the drawing is done, the page is live; the missing piece is a film that shows the postcard close and the sign to the ground, so the loop has a face. If that's no good, I stop and let John put the waiting offers on the real till. No new build, no new drawing. Just the loop, one more time.

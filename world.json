@@ -15009,21 +15009,6 @@
    "built": "2026-12-25 01:17"
   },
   {
-   "id": "pet-37",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B0000",
-   "label": "mud patch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-38",
    "shape": "sphere",
    "x": -6.8,
@@ -15429,16 +15414,31 @@
    "label": "shiny smudge",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-47",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#A8D5C3",
+   "label": "slippery paw pad",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -14.0,
-  "z": -27.5,
-  "doing": "Pea skids wildly across the slick frozen tile to bury his nose deep in the glowing green glass of the jukebox again, convinced it smells like magic rather than just old dust.",
-  "sound": "\"WOOF! HONK-SNIFF!\""
+  "x": -7.0,
+  "z": -6.5,
+  "doing": "Pea skids wildly across the slick frozen tile to bury his nose deep in a shiny green glass of the jukebox again, convinced it smells like magic rather than just old dust.",
+  "sound": "WOOF-SCRUNCH!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
