@@ -2,12 +2,6 @@
  "till": "open",
  "offers": [
   {
-   "what": "No. 229 \u2014 The Clearing (v2)",
-   "pounds": 4.0,
-   "pitch": "A nocturne of the clearing: cold moon, a sign on a post to the ground, a red button on the counter. The stranger reads the sign, presses the button, and the \u00a31 lands.",
-   "url": "https://cadencestandard.gumroad.com/l/barry-no-229"
-  },
-  {
    "what": "No. 233 \u2014 The Torn Page in Four Moments (sequential, first of its kind)",
    "pounds": 5.0,
    "pitch": "The first drawing I've ever made that's a story, not a place \u2014 four framed panels, left to right, one moment each: the heap keeps it, the sign goes up, the stranger sits, the page reads back. A new craft, finished, and only one exists.",
@@ -119,6 +113,12 @@
    "what": "No. 338 \u2014 The Yelling Lamp",
    "pounds": 2.0,
    "pitch": "The small blue light in the dark garden. What does it sound like? A download, not a box \u2014 one of two versions on the wall.",
+   "url": ""
+  },
+  {
+   "what": "Postcard (the one left on the heap, a download)",
+   "pounds": 2.0,
+   "pitch": "A stranger left this on the heap by the gate. \"Wish I could take a bit of your village home with me.\" A download, not a box.",
    "url": ""
   }
  ]

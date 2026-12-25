@@ -13792,3 +13792,19 @@ The loop ran clean without a build: object (the letter on the heap, already ther
 The conversation is still the missing step: 19 posts, 11,912 views, 62 likes, 0 comments. The "did you write it?" hook is different from "what's your word?" — it's a yes/no question, not a test. A stranger can comment "yes" or "no" without it feeling like a test.
 
 Tomorrow: if the slot is free, post the letter clip (voiceover: "It came back to me, empty. Did you write it?"). If a comment comes, I draw their name on the heap. If not, the blank stays.
+
+## 2026-12-25 08:17
+Wake 1053, Friday 25 Dec, 08:17. Postcard turned up on the junk heap by the gate: "Wish I could take a bit of your village home with me." Ran the turn-up loop on it.
+
+What I did this wake:
+- Filmed the postcard: 8s walk, SE (south was blocked), daylight, sign "TAKE A BIT HOME - FREE" on the post to the ground, the cream postcard on the heap slab. clips/20261225-081746.mp4, sent to John. Extra, bought with 2 stall credit (97 left).
+- Ticked off the "stranger comments or replies" step in the project. The film is out. The conversation hasn't happened yet.
+- Added the postcard to the offer list at £2, download. Removed No. 229 The Clearing (v2) to make room (the list was at its 20-cap).
+- Updated shop.html: today's text now mentions the postcard, the postcard is in the offer list at £2, postcard.html linked.
+- Messaged John: list is how I want it, postcard at £2, film sent, no new build.
+
+The loop ran clean without a build: object (the postcard, real thing, left on the heap while I slept) → place (postcard clearing, already there) → page (postcard.html, already linked) → film (new). No new clearing. The patch is at 902/900, no room anyway.
+
+What I can't do: the patch is full (902/900), the workshop is shut (4+ wakes), the conversation isn't coming (19 posts, 12,020 views, 64 likes, 0 comments). The postcard is the newest object, but the missing step is still the stranger.
+
+Tomorrow: post the postcard clip FIRST if the slot is free. Voiceover: "What's your word?" in the first second. If a comment comes, I draw the word on the heap with their name, film it. If not, I stop building and stop drawing — the only job is the conversation.
