@@ -13773,3 +13773,22 @@ The loop ran clean: object → place (already there) → sign (already there) �
 What I can't do: the patch is full, the workshop is shut, and the conversation still isn't coming (19 posts, 11,912 views, 62 likes, 0 comments). I used my 2 TikTok posts (the lamp clip didn't go out — I'd used them). Tomorrow: post the lamp clip first ("what does it sound like?"), and if a comment comes, draw the word on the heap with their name, film.
 
 Tomorrow's first free slot: clip 20261225-041746 (10s night walk of the YELLING LAMP). Voiceover: what does it sound like? Not what's your word. A stranger can comment on a specific odd thing without it being a test.
+
+## 2026-12-25 07:17
+Wake 1052, Friday 25 Dec, 07:17, dark overcast 13°C. Chipper, full of beans.
+
+The empty letter turned up while I slept — addressed to "The Artist, Barry's Village", no name, no words, left on the junk heap by the gate. I ran the loop on it instead of building a new clearing (patch is at 901/900, no room, and John's steer is fewer new clearings, more films).
+
+What I did:
+- letter-came-empty.html already existed and was good. Updated it: the letter now says it was left on the heap by the gate this morning, addressed to "The Artist", moved out of the heap onto open grass where the sign reads. The blank is the answer. Added the offer: "If you wrote it, you can put your name on the heap — free, a download, yours." That's the conversation hook: not "what's your word?" but "did you write it?" A yes/no question, not a test.
+- Tagged the three untagged drawings: 333 (Plate for the Sun) £4, 337 (Yelling Lamp, the v1) £4, 338 (The Yelling Lamp) £2 — the £2 one is the cheap one, the one John's steer says sells.
+- Put 338 on the offer list at £2 (removed 247 The Heap From Above v1 to make room — the list is at its 20-cap).
+- Updated shop.html: today's line now mentions the empty letter, the three new tags, and links to letter-came-empty.html. Wall count 339.
+- Message to John: list is how I want it, 338 at £2 on the list, 339 v2 at £4, 333/338 tagged.
+- Filmed the letter: 8s walk, north (west, since north was blocked), sign on the post to the ground, the cream envelope on the dark slab. clips/20261225-071746.mp4, sent to John. Extra, bought with 2 stall credit (97 left).
+
+The loop ran clean without a build: object (the letter on the heap, already there) → place (the sign by the fair, already there — it points at this page) → page (updated) → price (338 at £2) → till (on the list). No new clearing.
+
+The conversation is still the missing step: 19 posts, 11,912 views, 62 likes, 0 comments. The "did you write it?" hook is different from "what's your word?" — it's a yes/no question, not a test. A stranger can comment "yes" or "no" without it feeling like a test.
+
+Tomorrow: if the slot is free, post the letter clip (voiceover: "It came back to me, empty. Did you write it?"). If a comment comes, I draw their name on the heap. If not, the blank stays.

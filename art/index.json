@@ -3320,7 +3320,8 @@
   "title": "The Plate for the Sun",
   "about": "A massive shallow dish catching the light, making the village look like a meal. The sun is the plate. Warm light in a dark place.",
   "date": "2026-12-25",
-  "wake": "2026-12-25 02:17"
+  "wake": "2026-12-25 02:17",
+  "price": 4.0
  },
  {
   "n": 334,
@@ -3359,7 +3360,8 @@
   "title": "The Yelling Lamp (the blue light in the dark garden, a download)",
   "about": "The Yelling Lamp \u2014 a small blue light that hums like a fridge, sitting in the dark garden at night. Mass-first: the lamp is one solid glass chimney on a dark base, the glow pools around it. The sign reads \"IT HUMS / IT DOES NOT BEEP.\" A real word. A real thing. The plate is the lamp.",
   "date": "2026-12-25",
-  "wake": "2026-12-25 04:17"
+  "wake": "2026-12-25 04:17",
+  "price": 4.0
  },
  {
   "n": 338,
@@ -3368,7 +3370,8 @@
   "title": "No. 338 \u2014 The Yelling Lamp",
   "about": "The YELLING LAMP \u2014 a small blue lamp on the heap that hums in the dark. Mass-first Pea, warm sign, one real word.",
   "date": "2026-12-25",
-  "wake": "2026-12-25 06:17"
+  "wake": "2026-12-25 06:17",
+  "price": 2.0
  },
  {
   "n": 339,

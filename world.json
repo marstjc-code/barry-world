@@ -539,8 +539,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": 0.0,
-   "z": -6.5,
+   "x": -7.2,
+   "z": -13.5,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14924,21 +14924,6 @@
    "built": "2026-12-24 21:17"
   },
   {
-   "id": "pet-33",
-   "shape": "sphere",
-   "x": -1.4,
-   "z": -9.299999999999999,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#4A3B28",
-   "label": "muddy snout print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "bfr-1",
    "shape": "box",
    "x": 6.0,
@@ -15378,16 +15363,48 @@
    "label": "mud patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798183078",
+   "shape": "box",
+   "x": -14.455998877266577,
+   "z": -13.371812133770527,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 61.67348324983696,
+   "color": "#8fb3a0",
+   "label": "LETTER",
+   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-25 07:17"
+  },
+  {
+   "id": "pet-43",
+   "shape": "sphere",
+   "x": -6.8,
+   "z": -13.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2e7b53",
+   "label": "foam ring",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea shoves his damp nose deep into the slick frozen tile at c-s1 to see if the chair itself is made of magic cheese, utterly oblivious that he's standing on top of it.",
-  "sound": "thump-wag-thwack"
+  "x": -7.2,
+  "z": -13.5,
+  "doing": "Pea sniffs the air wildly and belly-flops directly onto the cool, dark surface of the beer barrel at the edge of the path, convinced it is a giant, sleeping shadow that smells suspiciously like wet hops.",
+  "sound": "SPLAT-WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
