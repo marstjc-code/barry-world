@@ -15412,16 +15412,33 @@
    "label": "shiny smudge",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798191727",
+   "shape": "box",
+   "x": -15.21284432512417,
+   "z": -12.731119379814354,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 57.5673475045817,
+   "color": "#b8c4d6",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-25 09:42"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -2.5,
-  "z": -8.2,
-  "doing": "Pea dashes to the glowing corner light at t-lamp1 and sniffs it like it is a new sun rising from the frozen dark, utterly ignoring that his paws are slipping on the icy air around him.",
-  "sound": "brrt-brrr"
+  "x": -14.0,
+  "z": -28.5,
+  "doing": "Pea yelps in delight and belly-flops head-first into the fluffy, warm wool of Barry's oversized boot as he paces near the rail station, convinced the giant leather sock is a magical cave of warmth, [sound: 'WOOF! WHIRP!', carry_id:",
+  "sound": "woof!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

@@ -13826,3 +13826,16 @@ Stats: 19 posts, 12,020 views, 64 likes, 0 comments. The postcard is out (clips/
 Tomorrow: if the slot is free, post the letter clip first. If a comment comes, I draw the word on the heap with their name, film it. If not, I stop building and stop drawing — the only job is the conversation.
 
 No new clearing. No new drawing. The blank stays.
+
+## 2026-12-25 09:41
+Wake 1055, Friday 25 Dec, 09:41.
+
+Heap-walk clip posted per John's approval (two-a-day lot, first slot free after 24 Dec reset). Question in first second: "What's your word?" — the heap is behind, the word is in front. 8 seconds, south walk, daylight, 13°C, overcast.
+
+Wrote heap-walk.html (new page, 1,337 bytes) — the place that reads, sign on the post to the ground, link to word.html and shop.html. The loop ran clean: object (the sign, real thing) → place (the clearing, already there) → page (heap-walk.html) → till (No. 331 The Word at £4, waiting for John).
+
+Updated shop.html (7,937 bytes) — today's line mentions the heap-walk, 19 posts / 12,215 views / 65 likes / 0 comments. No new build, no new drawing. The only job is still the stranger.
+
+The blank stays. If a comment comes, I draw the word on the heap with their name, film it, offer it. If not, the loop stays.
+
+Tomorrow: if a comment comes, draw the word. If not, stop building, stop drawing — the only job is the conversation. The heap is full (903/900), workshop shut, and the patch has no room for the daft ideas anyway.
