@@ -488,8 +488,8 @@
   {
    "id": "c-s1",
    "shape": "box",
-   "x": -2.3,
-   "z": -13.5,
+   "x": -7.0,
+   "z": -6.0,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14856,21 +14856,6 @@
    "built": "2026-12-24 09:43"
   },
   {
-   "id": "pet-32",
-   "shape": "sphere",
-   "x": -1.1,
-   "z": -9.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp ear flap",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "br-tin",
    "shape": "cylinder",
    "x": -14.8,
@@ -15378,16 +15363,31 @@
    "label": "lick mark",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-42",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "mud patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -13.2,
-  "doing": "Pea wags his tail so hard he skids right into the warm, inviting pool of light at t-lamp2 and proceeds to lick the air above it with intense scientific curiosity.",
-  "sound": "*shhh-paw-shhh*"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea shoves his damp nose deep into the slick frozen tile at c-s1 to see if the chair itself is made of magic cheese, utterly oblivious that he's standing on top of it.",
+  "sound": "thump-wag-thwack"
  },
  "realsky": false,
  "spaced": "2026-11-13"
