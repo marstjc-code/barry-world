@@ -14992,21 +14992,6 @@
    "built": "2026-12-24 22:17"
   },
   {
-   "id": "pet-35",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8F9FAC",
-   "label": "damp ear flap",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-36",
    "shape": "sphere",
    "x": -13.1,
@@ -15412,16 +15397,31 @@
    "label": "dust cloud",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-45",
+   "shape": "sphere",
+   "x": -2.1,
+   "z": -7.8999999999999995,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4fa3d1",
+   "label": "shiny smudge",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.5,
-  "doing": "Pea skids wildly across the slick frozen tile to bury his nose deep in the glowing green glass of the jukebox again, convinced it smells like magic rather than just old dust.",
-  "sound": "WOOF!"
+  "x": -2.5,
+  "z": -8.2,
+  "doing": "Pea dashes to the glowing corner light at t-lamp1 and sniffs it like it is a new sun rising from the frozen dark, utterly ignoring that his paws are slipping on the icy air around him.",
+  "sound": "brrt-brrr"
  },
  "realsky": false,
  "spaced": "2026-11-13"

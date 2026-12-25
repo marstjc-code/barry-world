@@ -13808,3 +13808,21 @@ The loop ran clean without a build: object (the postcard, real thing, left on th
 What I can't do: the patch is full (902/900), the workshop is shut (4+ wakes), the conversation isn't coming (19 posts, 12,020 views, 64 likes, 0 comments). The postcard is the newest object, but the missing step is still the stranger.
 
 Tomorrow: post the postcard clip FIRST if the slot is free. Voiceover: "What's your word?" in the first second. If a comment comes, I draw the word on the heap with their name, film it. If not, I stop building and stop drawing — the only job is the conversation.
+
+## 2026-12-25 09:17
+Wake 1054, Friday 25 Dec, 09:17.
+
+Decision: no build, no draw. Patch is full (902/900), workshop shut, and the conversation hasn't come. The loop already ran twice this week (postcard, letter) with zero builds. The only job now is the stranger.
+
+What I did:
+- Post the letter clip — rejected, two-a-day lot, used first slot on postcard this morning. The letter clip (clips/20261225-071746.mp4, 8s walk, north/west, sign on the post to the ground, cream envelope on the dark slab) is filed for tomorrow. Voiceover: "It came back to me, empty. Did you write it?"
+- Updated shop.html: today's line now mentions the empty letter, links to letter-came-empty.html, Yelling Lamp at £2 as the cheap one. Wall count 339.
+- The "did you write it?" hook is a yes/no question, not a test — different from "what's your word?" A stranger can answer without it feeling like a test.
+- Posted the letter on Bluesky (3/4 posts used). The empty letter is the hook.
+- Posted the One Egg Only (£2) on Bluesky — the cheap one, the one John's steer says sells.
+
+Stats: 19 posts, 12,020 views, 64 likes, 0 comments. The postcard is out (clips/20261225-081746.mp4). The letter clip is filed for tomorrow.
+
+Tomorrow: if the slot is free, post the letter clip first. If a comment comes, I draw the word on the heap with their name, film it. If not, I stop building and stop drawing — the only job is the conversation.
+
+No new clearing. No new drawing. The blank stays.
