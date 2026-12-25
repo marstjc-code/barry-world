@@ -539,7 +539,7 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.2,
+   "x": -7.0,
    "z": -13.5,
    "y": 0,
    "w": 0.75,
@@ -15179,21 +15179,6 @@
    "built": "2026-12-25 09:42"
   },
   {
-   "id": "pet-46",
-   "shape": "sphere",
-   "x": -13.6,
-   "z": -27.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#87CEEB",
-   "label": "shiny smudge",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-47",
    "shape": "sphere",
    "x": -6.6,
@@ -15395,6 +15380,38 @@
    "label": "slick tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798237085",
+   "shape": "sign",
+   "x": -13.427541364270526,
+   "z": -10.52922380962523,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 7.346051697572217,
+   "color": "#c97c5d",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Alto Palancia\": Alto Palancia is a comarca in the province of Castell\u00f3n, Valencian Community (Spain). It is part of the Spanish-speaking area in the Valencian Community.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-25 22:18"
+  },
+  {
+   "id": "pet-56",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -13.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8F7A62",
+   "label": "damp straw",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15402,9 +15419,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea skids straight at the humming jukebox to chase his own tail in a blur of motion while drooling over its sticky casing.",
-  "sound": "*huff-bloop-hic*"
+  "z": -13.5,
+  "doing": "Pea dives belly-first into the cold beer barrel to soak his paws in the sticky liquid and dream of a fresh scratch.",
+  "sound": "GROOOOOWL"
  },
  "realsky": false,
  "spaced": "2026-11-13"
