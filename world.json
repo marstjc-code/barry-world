@@ -15361,16 +15361,33 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-25 18:18"
+  },
+  {
+   "id": "junk-1798226280",
+   "shape": "sphere",
+   "x": -13.643715507317928,
+   "z": -13.0939805960993,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 74.55908704246184,
+   "color": "#e9e2d0",
+   "label": "",
+   "note": "A lorry got lost and dropped off forty bird boxes by mistake. They're yours now.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-25 19:18"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -9.4,
-  "doing": "Pea trots straight for the warm glow of the table lamp to lick its glass clean, sniffing out any dust motes that dare dance in his path.",
-  "sound": "a wet huff-sniff"
+  "x": -7.0,
+  "z": -6.5,
+  "doing": "Pea skids straight into the sticky chair at c-n1 to bury his muddy nose in its cushioned warmth, refusing to leave without a proper scratch.",
+  "sound": "woof-huff!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
