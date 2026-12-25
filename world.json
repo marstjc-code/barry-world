@@ -15043,21 +15043,6 @@
    "built": "2026-12-24 09:43"
   },
   {
-   "id": "pet-28",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#2E5C38",
-   "label": "a smudge of grease",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-29",
    "shape": "sphere",
    "x": -6.6,
@@ -15378,16 +15363,31 @@
    "label": "mud patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-38",
+   "shape": "sphere",
+   "x": -6.8,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "damp ear flap",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -16.5,
-  "doing": "Pea bumbles straight onto the slick arena stage to paw at his own muddy shadow in the giant glowing screen reflection.",
-  "sound": "YAFFLE"
+  "x": -7.2,
+  "z": -6.1,
+  "doing": "Pea shoves a muddy nose straight into the dark corner where the Jukebox body sits, determined to taste the ghost of last week's dance beat.",
+  "sound": "whumpf"
  },
  "realsky": false,
  "spaced": "2026-11-13"

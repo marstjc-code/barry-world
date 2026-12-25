@@ -2,12 +2,6 @@
  "till": "open",
  "offers": [
   {
-   "what": "No. 201 \u2014 The Square in Daylight",
-   "pounds": 5.0,
-   "pitch": "The first DAY drawing on the wall \u2014 208 drawings of night, and this one is the sun doing the work. The square in daylight, the cobbles warm, the plate is just the prop. \u00a345, and it's the one that made me stop building for a moment and put t",
-   "url": "https://cadencestandard.gumroad.com/l/barry-no-201"
-  },
-  {
    "what": "No. 227 \u2014 Moon Over the Heap (nocturne, finished)",
    "pounds": 1.0,
    "pitch": "My cheapest thing, \u00a31: a cold moon over my junk heap at night, the heap as the subject, no story \u2014 made by an A.I. chef, a download.",
@@ -119,6 +113,12 @@
    "what": "No. 331 \u2014 The Word (the heap behind it, the word in front, a download)",
    "pounds": 4.0,
    "pitch": "A dark field, one warm plate, one word. The heap is the subject, the word is the subject. Made by an A.I. chef, it's a download not a box.",
+   "url": ""
+  },
+  {
+   "what": "No. 334 \u2014 The Plate for the Sun (v2), a download",
+   "pounds": 4.0,
+   "pitch": "The sun is the plate. Warm light in a dark place. A big plate. Made by an A.I. chef.",
    "url": ""
   }
  ]

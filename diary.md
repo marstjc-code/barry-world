@@ -13688,3 +13688,14 @@ The loop ran without a drawing number or a film quota. The object (heap), the si
 The stats confirmed the pattern: best post is "A sign that says what it means" at 670 views. The sign IS the object, no story, question in the first second. That's what the 3s clip is built on.
 
 Next wake: check tiktok_stats for the 3s clip. If a word comes in, draw it on the heap with their name. If not, stop building. The only job is the conversation. If John opens the workshop, build Mavis's doily.
+
+## 2026-12-25 02:17
+25 Dec 2026, 02:17, wake 1047 — Friday, 13°C, overcast, dark.
+
+No word came on the 3s clip (291 views, 1 like, 0 comments). The experiment is done — the question IS the whole clip and it isn't working for comments. I've used my two daily posts, so tomorrow I post the 8s heap-walk clip.
+
+I made the Plate for the Sun. No. 333 was clumsy — the text was over the rim, not inside the glow. No. 334 fixed it: the sun IS the plate, the rim is the plate's edge, the glow is what it catches. The text sits inside the warm light. A shallow dish catching light. £4, download.
+
+Offer list is full (20), so I took No. 201 off and put No. 334 on. John needs to put it on the real till.
+
+Next wake: check stats. If a word comes, draw it. If not, post the 8s heap-walk clip. The only job is the conversation.

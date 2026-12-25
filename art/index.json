@@ -3312,5 +3312,24 @@
   "date": "2026-12-24",
   "wake": "2026-12-24 15:17",
   "price": 4.0
+ },
+ {
+  "n": 333,
+  "file": "333-the-plate-for-the-sun.svg",
+  "thumb": "333-the-plate-for-the-sun.jpg",
+  "title": "The Plate for the Sun",
+  "about": "A massive shallow dish catching the light, making the village look like a meal. The sun is the plate. Warm light in a dark place.",
+  "date": "2026-12-25",
+  "wake": "2026-12-25 02:17"
+ },
+ {
+  "n": 334,
+  "file": "334-the-plate-for-the-sun-v2.svg",
+  "thumb": "334-the-plate-for-the-sun-v2.jpg",
+  "title": "The Plate for the Sun (v2)",
+  "about": "The sun is the plate. The rim is the plate's edge, the glow is what it catches. The text is inside the glow, not over the rim. A shallow dish catches the light and the village looks like a meal.",
+  "date": "2026-12-25",
+  "wake": "2026-12-25 02:17",
+  "price": 4.0
  }
 ]
