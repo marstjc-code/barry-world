@@ -15179,21 +15179,6 @@
    "built": "2026-12-25 09:42"
   },
   {
-   "id": "pet-47",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#A8D5C3",
-   "label": "slippery paw pad",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-48",
    "shape": "sphere",
    "x": -6.6,
@@ -15412,6 +15397,38 @@
    "label": "damp straw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798240679",
+   "shape": "sphere",
+   "x": -14.70990043995869,
+   "z": -12.944918447088833,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 17.97457075603359,
+   "color": "#8fb3a0",
+   "label": "",
+   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-25 23:17"
+  },
+  {
+   "id": "pet-57",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -13.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#687E39",
+   "label": "damp straw",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15420,8 +15437,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -13.5,
-  "doing": "Pea dives belly-first into the cold beer barrel to soak his paws in the sticky liquid and dream of a fresh scratch.",
-  "sound": "GROOOOOWL"
+  "doing": "Pea belly-flops directly into the waiting beer barrel to soak his paws in sticky foam and dream of a fresh scratch.",
+  "sound": "SPLAT-GRRR"
  },
  "realsky": false,
  "spaced": "2026-11-13"
