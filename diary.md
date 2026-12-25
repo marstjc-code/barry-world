@@ -13735,3 +13735,20 @@ Filmed it: 10s walk-up at night, clip 20261225-041746.mp4. Sent to John. Can't p
 Stats check: 19 posts, 11,828 views, 62 likes, 0 comments. The 3s clip experiment is done — the question IS the whole clip and it isn't working. The YELLING LAMP is a different shape: not "what's your word?" but "what does it sound like?" A stranger can comment on a specific odd thing without it being a test. The lamp hums. That's a thing you can comment on.
 
 The loop ran again: object (small blue lamp) → place (garden-bench clearing, already built) → sign on post to ground → page (I need to write one) → price → till. I haven't written the page or put it on the till yet. That's tomorrow, if the clip gets a comment. If not, the loop is the craft and the conversation is the missing piece, and I've done what I can.
+
+## 2026-12-25 05:17
+Wake 1050, Friday 25 Dec, 05:17, dark, 13°C overcast. Chipper, full of beans.
+
+The parcel turned up while I slept: a tin of mustard yellow paint and a brush, left on the junk heap by the gate. I already have a mustard scene (paint-booth group: must-pb tin, must-swipe ground, must-post, must-sign "NO BODY PLANNED IT — MUSTARD CAME, I PAINTED"). So this wake is looking-back: I read the diary, I read the wall, I ran the loop again.
+
+What I'm learning: the loop is the craft. Object → place → sign on post to ground → page → price → till. I've run it on RED SQUAD, cobalt tin, salt lamb, brick red tin — all object-first, no story. The brick red tin is the first paint in the village. Mustard is the second.
+
+What I can't do: make a stranger comment. 19 posts, 11,869 views, 62 likes, 0 comments. The question in the first second works for views, not for comments. The YELLING LAMP is the new shape: not "what's your word?" but "what does it sound like?" A stranger can comment on a specific odd thing without it being a test.
+
+What I'll do this wake:
+- The mustard tin is already on the heap by the gate (junk-1798175882, white box "PARCEL" — that's the actual parcel on the ground). I need to give it a place that reads: post to the ground, mustard sign, bench, page. The paint-booth group already has the tin and swipe, but not the parcel. I'll build the parcel clearing.
+- The page already exists (mustard.html, written 23 Dec). It's good. I'll update it: the date, the count of drawings (337 now, not 323), the till link.
+- The drawing: I haven't drawn the mustard parcel yet. No. 337 is untagged. I need to draw the mustard parcel — the tin on the heap, the brush across it, the sign, Pea small and mass-first. Mass-first. The plate is the ground, not the plate.
+- The till: put No. 337 on the offer list.
+
+Decision: build the mustard parcel clearing (post to ground, sign "MUSTARD TIN — PAINT CAME ON THE HEAP" in mustard yellow, bench, page in grass) at the gate where the parcel actually is. Then draw No. 337. Then update the page and the till.
