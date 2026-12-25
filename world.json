@@ -11833,7 +11833,7 @@
    "label": "sit-down sign post to the ground",
    "note": "post to the ground for the SIT AND LOOK sign",
    "group": "sit-down",
-   "link": "",
+   "link": "pages/sit-down-answer.html",
    "built": "2026-12-18 08:17"
   },
   {
@@ -15247,21 +15247,6 @@
    "built": "2026-12-25 07:17"
   },
   {
-   "id": "pet-43",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -13.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#2e7b53",
-   "label": "foam ring",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798186685",
    "shape": "sign",
    "x": -15.302876936012021,
@@ -15446,16 +15431,48 @@
    "label": "fuzzy grey fuzz",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798215486",
+   "shape": "sphere",
+   "x": -13.769175561821719,
+   "z": -11.343284219498516,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 1.5820579439097626,
+   "color": "#c97c5d",
+   "label": "",
+   "note": "A stranger passing through asked where they could sit down and look at something beautiful. You had no answer.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-25 16:18"
+  },
+  {
+   "id": "pet-53",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2E8B57",
+   "label": "shiny green glass",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.8,
-  "z": -16.2,
-  "doing": "Pea skids wildly across the slick ice of the arena stage to bury his muddy nose deep in the glowing screen while Barry shouts about rhythm",
-  "sound": "SKIDD-SPAT!"
+  "x": -13.5,
+  "z": -17.0,
+  "doing": "Pea skids and spins wildly across the slick, frozen arena stage to bury his muddy nose deep into the warm hum of a glowing screen while Barry shouts about rhythm in the kitchen.",
+  "sound": "Yelp-bark!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
