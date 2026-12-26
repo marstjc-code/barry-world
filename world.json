@@ -14445,23 +14445,6 @@
    "built": "2026-12-25 05:17"
   },
   {
-   "id": "junk-1798240679",
-   "shape": "sphere",
-   "x": -14.70990043995869,
-   "z": -12.944918447088833,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 17.97457075603359,
-   "color": "#8fb3a0",
-   "label": "",
-   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-25 23:17"
-  },
-  {
    "id": "junk-1798244280",
    "shape": "sphere",
    "x": -13.630685897961365,
@@ -14477,40 +14460,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-26 00:18"
-  },
-  {
-   "id": "junk-1798258679",
-   "shape": "sphere",
-   "x": -14.01333735758733,
-   "z": -12.032843926098476,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 88.15384695853407,
-   "color": "#d9b382",
-   "label": "",
-   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-26 04:17"
-  },
-  {
-   "id": "junk-1798262286",
-   "shape": "sign",
-   "x": -14.875273877294902,
-   "z": -11.532504625831391,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 25.355882494259298,
-   "color": "#c97c5d",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Bloomfield High School (Ohio)\": Bloomfield High School is a public high school located in North Bloomfield, Ohio. It is the only high school in the Bloomfield-Mespo Schools District. Athletic teams are known as the Cardinals and compe",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-26 05:18"
   },
   {
    "id": "bf-signpost",
@@ -14564,23 +14513,6 @@
    "built": "2026-12-26 07:18"
   },
   {
-   "id": "junk-1798273087",
-   "shape": "sign",
-   "x": -12.594126925472974,
-   "z": -11.779484388682592,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 65.26705325501992,
-   "color": "#c97c5d",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Anthem of the Peaceful Army\": Anthem of the Peaceful Army is the debut studio album by American rock band Greta Van Fleet. The album was released on October 19, 2018, and follows the band's two EP releases, Black Smoke Rising and From",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-26 08:18"
-  },
-  {
    "id": "sd-post",
    "shape": "cylinder",
    "x": -13.2,
@@ -14630,21 +14562,6 @@
    "group": "sit-down",
    "link": "",
    "built": "2026-12-26 09:17"
-  },
-  {
-   "id": "pet-63",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#D4AF37",
-   "label": "shiny tile fragment",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "c-cup",
@@ -14883,23 +14800,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1798287479",
-   "shape": "box",
-   "x": -14.710182430334001,
-   "z": -12.339528241913449,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 66.8762104441271,
-   "color": "#e5c76b",
-   "label": "LETTER",
-   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-26 12:17"
-  },
-  {
    "id": "pw-1",
    "shape": "cylinder",
    "x": -13.3,
@@ -14984,23 +14884,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1798291092",
-   "shape": "sign",
-   "x": -12.601268517312324,
-   "z": -13.587806115288789,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 45.35571991583404,
-   "color": "#d9b382",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Newman H. Clark\": Newman Hall (Zeke) Clark was an American politician in the state of Washington. He served in the Washington House of Representatives from 1950 to 1959 and again from 1965 to 1971.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-26 13:18"
-  },
-  {
    "id": "pet-67",
    "shape": "sphere",
    "x": 7.4,
@@ -15014,23 +14897,6 @@
    "label": "one fuzzy tail tuft",
    "note": "Left by Pea",
    "group": "pet-mess"
-  },
-  {
-   "id": "junk-1798294679",
-   "shape": "sign",
-   "x": -14.437318210261056,
-   "z": -11.532108133118127,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 76.52673292538596,
-   "color": "#e5c76b",
-   "label": "DRAWING",
-   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-26 14:17"
   },
   {
    "id": "mlv-base",
@@ -15248,23 +15114,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1798305479",
-   "shape": "box",
-   "x": -14.35810574908034,
-   "z": -13.462121676392416,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 85.30099980678077,
-   "color": "#8fb3a0",
-   "label": "PARCEL",
-   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of brick red paint and a brush.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-26 17:17"
-  },
-  {
    "id": "brt-post",
    "shape": "cylinder",
    "x": -15.3,
@@ -15314,23 +15163,6 @@
    "group": "pet-mess"
   },
   {
-   "id": "junk-1798309087",
-   "shape": "sphere",
-   "x": -13.071227794973304,
-   "z": -12.67195210761624,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 51.34274451255404,
-   "color": "#c97c5d",
-   "label": "",
-   "note": "A stranger passing through asked where they could sit down and look at something beautiful. You had no answer.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-26 18:18"
-  },
-  {
    "id": "mlv-post2",
    "shape": "cylinder",
    "x": 15.2,
@@ -15378,16 +15210,65 @@
    "label": "one wet nose print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "sk-post",
+   "shape": "cylinder",
+   "x": -13.25,
+   "z": -11.75,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 2.4,
+   "d": 1.0,
+   "rot": 0.0,
+   "color": "#3a2a1a",
+   "label": "sketchbook sign post",
+   "note": "",
+   "group": "sketchbook-clearing",
+   "link": "",
+   "built": "2026-12-26 19:17"
+  },
+  {
+   "id": "sk-sign",
+   "shape": "sign",
+   "x": -13.25,
+   "z": -11.75,
+   "y": 2.9,
+   "w": 3.2,
+   "h": 0.55,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#f0e6d6",
+   "label": "SKETCHBOOK \u2014 EVERY PAGE BLANK \u2014 YOURS TO FILL",
+   "note": "",
+   "group": "sketchbook-clearing",
+   "link": "",
+   "built": "2026-12-26 19:17"
+  },
+  {
+   "id": "pet-73",
+   "shape": "sphere",
+   "x": -6.699999999999999,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one fuzzy tail tuft",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
+  "x": -7.1,
   "z": -6.0,
-  "doing": "Pea lunges sideways onto the cool surface of the jukebox to bury his face in its warm metal while chasing a phantom drumbeat that only he can hear.",
-  "sound": "THUMP-yip-thump"
+  "doing": "Pea pounces straight onto the slick jukebox lid to chase a phantom bass line he is certain he just heard, ignoring the pile of slippery tiles beneath him.",
+  "sound": "BARK-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
