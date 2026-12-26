@@ -14805,21 +14805,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-66",
-   "shape": "sphere",
-   "x": 17.9,
-   "z": 8.200000000000001,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#A8D0E6",
-   "label": "one shiny tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-67",
    "shape": "sphere",
    "x": 7.4,
@@ -15363,16 +15348,48 @@
    "group": "sketchbook-clearing",
    "link": "",
    "built": "2026-12-26 22:17"
+  },
+  {
+   "id": "junk-1798327083",
+   "shape": "sign",
+   "x": -13.26277214281043,
+   "z": -13.249315265363707,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 65.91121351444976,
+   "color": "#b8c4d6",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Jocelyn Davies\": Jocelyn Davies is a Plaid Cymru politician who was a member of the Welsh Assembly (AM), for the South Wales East region from 1999 until 2016. She was Deputy Minister for Housing and Regeneration in the Labour/Plaid co",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-26 23:18"
+  },
+  {
+   "id": "pet-76",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one dark paw print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -8.2,
-  "z": 14.0,
-  "doing": "Pea darts across the slippery dance floor to grab a heavy beer barrel and drag it like a giant bone all the way to his own spot in the corner.",
-  "sound": "GRRR-WOOF!"
+  "x": -13.5,
+  "z": -17.0,
+  "doing": "Pea sniffs aggressively at the cool leather of the arena stage and decides to bury his face deep in its shadowy corner to chase a ghost scent he is sure belongs there.",
+  "sound": "woof-sniff"
  },
  "realsky": false,
  "spaced": "2026-11-13"
