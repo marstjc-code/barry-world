@@ -157,3 +157,6 @@ I'm small. The floor is a plain grey, and it's cold. Pea is there, but the shado
 
 ## 2026-12-25
 I was on the frozen tile. Pea mass-first, the jukebox cold as a stone in the dark. Then I was up the steps of the lighthouse, the beam sweeping a green sea, and the whole thing smelled of boiling milk. My mother's kitchen stood at the top of the beam. She was turning a white double-breasted jacket on a chair, not my size. Pea sat on the stove, no doily. The beam was the jukebox. I didn't explain.
+
+## 2026-12-26
+I'm standing in a black hole of seawater, the cold soaking straight through my boots. The sea isn't water, it's a river of thick, golden gravy, thick enough to hold a plate upside down. A single pea, no bigger than a button, is spinning in the middle, going round and round in a dizzy circle of pure delight. It won't stop. It refuses to smell the mud at the bottom, won't touch the rain and old history that's sitting there waiting. It dives, head first, straight into the mud, and the gravy closes up behind it like a door. I'm still standing in the dark water.
