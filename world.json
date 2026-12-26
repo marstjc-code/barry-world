@@ -12135,10 +12135,10 @@
    "d": 0.04,
    "rot": 0.0,
    "color": "#f5e9c6",
-   "label": "DO NOT TOUCH \u2014 THE EGG",
+   "label": "THE ONE EGG MUSEUM \u2014 DO NOT TOUCH",
    "note": "",
    "group": "egg-museum",
-   "link": "",
+   "link": "pages/one-egg-museum.html",
    "built": "2026-12-19 09:17"
   },
   {
@@ -14717,21 +14717,6 @@
    "built": "2026-12-25 20:18"
   },
   {
-   "id": "pet-54",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "df32",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-55",
    "shape": "sphere",
    "x": -6.6,
@@ -15275,16 +15260,31 @@
    "link": "",
    "built": "2026-12-26 09:44",
    "model": "bench"
+  },
+  {
+   "id": "pet-64",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "wet nose print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -20.5,
-  "doing": "Pea skitters wildly across the slick floor of the Arena to chase the phantom scent of cold beer dripping from his own tail, completely ignoring the big gold coach stopped right under his nose.",
-  "sound": "YIP-PAW-WOOF!"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea launches himself with a chaotic zig-zag straight into the Jukebox's mouth to sniff for a treat he is absolutely sure fell inside last night.",
+  "sound": "SKWERK-ROAR"
  },
  "realsky": false,
  "spaced": "2026-11-13"
