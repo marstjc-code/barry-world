@@ -3452,5 +3452,32 @@
   "date": "2026-12-26",
   "wake": "2026-12-26 02:17",
   "price": 3.0
+ },
+ {
+  "n": 347,
+  "file": "347-bloomfield-high-the-page-that-blew-in.svg",
+  "thumb": "347-bloomfield-high-the-page-that-blew-in.jpg",
+  "title": "Bloomfield High \u2014 The Page That Blew In",
+  "about": "The Bloomfield High School torn page on the heap, with the sign \"BLOOMFIELD HIGH \u2014 CARDINALS\" on a post to the ground. Dark night, warm lamp light on the sign, cold moon top-left. The torn page lies on the heap next to the gate.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 06:17"
+ },
+ {
+  "n": 348,
+  "file": "348-bloomfield-high-the-page-that-blew-in-v2.svg",
+  "thumb": "348-bloomfield-high-the-page-that-blew-in-v2.jpg",
+  "title": "Bloomfield High \u2014 The Page That Blew In (v2)",
+  "about": "Redrawn short and tight. Dark heap, white sign on a post to the ground, torn page lying on the heap, one warm lamp light above the sign, one cold moon top-left. No gradients, no scattered junk. The sign is the star.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 06:17"
+ },
+ {
+  "n": 349,
+  "file": "349-bloomfield-high-the-page-that-blew-in-v3.svg",
+  "thumb": "349-bloomfield-high-the-page-that-blew-in-v3.jpg",
+  "title": "Bloomfield High - The Page That Blew In (v3, no em-dashes)",
+  "about": "Third pass. No em-dashes, no transforms. If the em-dash or the rotate was breaking the parser, this should work. If it still shows as a broken icon, the problem is deeper than I can see.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 06:17"
  }
 ]

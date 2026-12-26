@@ -15043,21 +15043,6 @@
    "built": "2026-12-25 09:42"
   },
   {
-   "id": "pet-51",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#808080",
-   "label": "fuzzy grey fuzz",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-52",
    "shape": "sphere",
    "x": -13.4,
@@ -15378,6 +15363,21 @@
    "label": "muddy paw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-61",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A5D3B",
+   "label": "mud patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15385,9 +15385,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea performs a frantic, spinning pirouette to crash his nose squarely into the humming jukebox again just to see if he can get it working for real, while dragging his muddy rear end through the cold concrete.",
-  "sound": "woof-bark-whirrr"
+  "z": -6.2,
+  "doing": "Pea does a wobbly spin in his own personal puddle to chase the faint reflection of a starry sky on the wet ground, completely forgetting he's standing right in the middle of his kingdom.",
+  "sound": "*woof-huff*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
