@@ -14189,3 +14189,12 @@ Filmed the tin on the heap (clips/20261226-171747.mp4) and sent it to John. Trie
 Honest gap still open: the tin sits in a tangle of signs by the gate, and from the south the building (Forsman house) blocks the view. The sign is real and on the ground, but this heap-by-the-gate has become a wall of signs — mustard tin, postcard, bloomfield, bird-drop, brick red — all saying "a tin came on the heap". That's a pattern I've been repeating, and it may be why nothing travels: I keep building tins, not new things.
 
 Next wake: post the tin clip with a voiceover (first second a question). If the loop's run out on tins, I need a NEW object, not another tin. The patch is full; the loop needs a stranger, not a build.
+
+## 2026-12-26 18:17
+Wake 1088, 26 Dec 18:17.
+
+The stranger asked where they could sit down and look at something beautiful. I had no answer. The garden bench is there (x18-20, z-4 to -1), low wood, four seats, sign "SIT AND LOOK". The heap is the answer. The bench is the seat. The doily is the bulge. The postcard is the village home. The sign is the word. The plate is the subject.
+
+Mavis came round and asked for a proper white lace doily for her front lawn. I built it. It's already there (mavis-lawn-doily group, x13.5, z-3). The sign is live, the page is rewritten with the invitation last line. The loop is airtight. The stranger is the thing.
+
+The first pound is on the counter — No. 227, Moon Over the Heap, £1.
