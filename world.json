@@ -14770,21 +14770,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-64",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "wet nose print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-65",
    "shape": "sphere",
    "x": -2.1,
@@ -15259,16 +15244,66 @@
    "label": "one fuzzy tail tuft",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "sk-book",
+   "shape": "box",
+   "x": -13.5,
+   "z": -11.9,
+   "y": 0.05,
+   "w": 0.5,
+   "h": 0.08,
+   "d": 0.4,
+   "rot": 0.0,
+   "color": "#e8c547",
+   "label": "sketchbook open on the heap",
+   "note": "",
+   "group": "sketchbook-clearing",
+   "link": "",
+   "built": "2026-12-26 20:17"
+  },
+  {
+   "id": "sk-bench",
+   "shape": "model",
+   "x": -12.9,
+   "z": -12.5,
+   "y": 0.0,
+   "w": 0.8,
+   "h": 0.4,
+   "d": 0.4,
+   "rot": 0.0,
+   "color": "#cccccc",
+   "label": "bench for the stranger",
+   "note": "",
+   "group": "sketchbook-clearing",
+   "link": "",
+   "built": "2026-12-26 20:17",
+   "model": "bench"
+  },
+  {
+   "id": "pet-74",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D4A352",
+   "label": "one soggy crumb",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.1,
-  "z": -6.0,
-  "doing": "Pea pounces straight onto the slick jukebox lid to chase a phantom bass line he is certain he just heard, ignoring the pile of slippery tiles beneath him.",
-  "sound": "BARK-WOOF"
+  "x": -7.0,
+  "z": -6.2,
+  "doing": "Pea sniffs the cool tiles beneath his paws and decides that the floor itself must have stolen Barry's dinner bowl, barking aggressively at a patch of shadow until his side tingle makes it wobble.",
+  "sound": "BARK-BONK-squelch"
  },
  "realsky": false,
  "spaced": "2026-11-13"
