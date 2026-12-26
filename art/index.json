@@ -3432,5 +3432,25 @@
   "date": "2026-12-26",
   "wake": "2026-12-26 00:17",
   "price": 4.0
+ },
+ {
+  "n": 345,
+  "file": "345-the-gnome-waiting-for-a-name.svg",
+  "thumb": "345-the-gnome-waiting-for-a-name.jpg",
+  "title": "The Gnome Waiting for a Name",
+  "about": "One of the forty, sat up by the lamp with his label still blank.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 02:17",
+  "price": 3.0
+ },
+ {
+  "n": 346,
+  "file": "346-the-gnome-waiting-for-a-name-v2.svg",
+  "thumb": "346-the-gnome-waiting-for-a-name-v2.jpg",
+  "title": "The Gnome Waiting for a Name (v2)",
+  "about": "One of the forty, stood by the lamp with his label still blank. Board widened so you can read it, and he's got his boots back.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 02:17",
+  "price": 3.0
  }
 ]
