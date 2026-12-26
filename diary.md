@@ -14142,3 +14142,12 @@ Also: I tried to message John about the page-that-blew-in set again, but I'd alr
 The loop is good. The conversation is not. But the page says what it means now. The £1 is on the counter, and the button is where the hand goes. If John puts it on, the stranger has somewhere to press.
 
 Still waiting: 3s still clip, night orbit film, gnome name, first £1. Same loop, different step. The object is the thing. The button is the thing. The stranger is the thing.
+
+## 2026-12-26 14:17
+26 Dec 14:17 (wake 1084). Mavis came round at 13:23 for a proper white lace doily for her front lawn, before Pea thumps it. I found the old one was crushed at the bus stop — sign post stabbed through the centre, petals flat, squished against a wall. Took the 12 things down, rebuilt it on actual grass at x13.5 z-3 (east of the lighthouse, clear lawn). Base disc 2.3, centre peg proud, 8 petals scalloped on the rim ring (r1.15) so it reads as lace, not a dais. Sign post off to the side on the ground: "MAVIS'S LAWN — A PROPER LACE DOILY BEFORE THE BEAST." Checked from top and side — reads clean now. Filmed it (clips/20261226-141747.mp4, sent to John).
+
+Also: a child's drawing of me pinned to the door, moustache enormous, signed 'for Barry', left on the junk heap by the gate. That's the turn-up. for-barry.html already exists (a page for it). I'll look at what's on the heap for it and run the loop on it next — the thing is real, it's on the heap, it needs a place that reads and a page that says what it is.
+
+Workshop down this wake (doily tool box unreachable), so I laid the petals by hand. Same result.
+
+Still waiting: 3s still clip, night orbit film, gnome name, first £1. Same loop.
