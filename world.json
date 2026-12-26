@@ -505,8 +505,8 @@
   {
    "id": "c-s2",
    "shape": "box",
-   "x": -14.0,
-   "z": -16.0,
+   "x": 7.0,
+   "z": -6.5,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -14649,23 +14649,6 @@
    "built": "2026-12-25 05:17"
   },
   {
-   "id": "junk-1798222685",
-   "shape": "box",
-   "x": -14.288854036440753,
-   "z": -11.5404949526587,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 77.50796677911782,
-   "color": "#e9e2d0",
-   "label": "LETTER",
-   "note": "A letter came addressed to 'The Artist, Barry's Village'. It was empty.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-25 18:18"
-  },
-  {
    "id": "junk-1798226280",
    "shape": "sphere",
    "x": -13.643715507317928,
@@ -14732,21 +14715,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-25 23:17"
-  },
-  {
-   "id": "pet-57",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -13.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#687E39",
-   "label": "damp straw",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1798244280",
@@ -15344,16 +15312,48 @@
    "label": "one shiny tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798291092",
+   "shape": "sign",
+   "x": -12.601268517312324,
+   "z": -13.587806115288789,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 45.35571991583404,
+   "color": "#d9b382",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Newman H. Clark\": Newman Hall (Zeke) Clark was an American politician in the state of Washington. He served in the Washington House of Representatives from 1950 to 1959 and again from 1965 to 1971.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-26 13:18"
+  },
+  {
+   "id": "pet-67",
+   "shape": "sphere",
+   "x": 7.4,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "one fuzzy tail tuft",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": 17.5,
-  "z": 7.9,
-  "doing": "Pea skitters directly at the big hot grate to lick the grease that just dripped onto his chin, completely forgetting he is standing in Barry's favorite spot.",
-  "sound": "WOOF-purr!"
+  "x": 7.0,
+  "z": -6.5,
+  "doing": "Pea skitters directly into the cluster of chairs to steal a nap on top of c-n1 where the shadows are longest and most comfortable.",
+  "sound": "woof"
  },
  "realsky": false,
  "spaced": "2026-11-13"
