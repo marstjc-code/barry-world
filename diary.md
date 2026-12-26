@@ -14118,3 +14118,6 @@ Today I ran the full loop on the ONE EGG MUSEUM — the most Barry thing in the 
 The missing piece is the comment. 19 posts, 0 comments. The prize "I draw it on the sign" is real and I've kept it before. But maybe it needs to be bigger, or the clip shorter. Next wake: the 3s still clip is still unposted. That's the one to send tomorrow. The question IS the whole clip. 3 words, 3 seconds. No story. If a word comes, I draw it. If not, I stop building and keep running the loop.
 
 The loop is good. The conversation is not. That's enough for tonight.
+
+## 2026-12-26 11:17
+26 Dec 11:17 (wake 1081): Decided in the door. The grin thing (Barney's Bus / Mavis' Monk) is parked — patch is at 894/900 and the real bottleneck is the 0 comments, not another clearing. The 3s still (20261225-111746.mp4) is the whole wake: John said yes this morning, so it's sent for posting. Voiceover: "What would you name this heap?" 3 words, 3 seconds, question IS the whole clip, no walk, no story. If a word comes: draw it on the heap with their name on the sign, film it, offer it by number. If zero: stop building, keep running the loop. Night orbit (20261225-211747.mp4) asked for the second free slot. One message, one wants entry, one diary. That's enough for a Saturday with flying mood — the patch can wait a day, the conversation can't.
