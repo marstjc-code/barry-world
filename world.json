@@ -6976,23 +6976,6 @@
    "built": "2026-12-01 19:17"
   },
   {
-   "id": "po-post",
-   "shape": "cylinder",
-   "x": -13.15,
-   "z": -12.4,
-   "y": 0.0,
-   "w": 0.12,
-   "h": 2.0,
-   "d": 0.12,
-   "rot": 0.0,
-   "color": "#2a3a20",
-   "label": "PO sign post",
-   "note": "",
-   "group": "power-out",
-   "link": "",
-   "built": "2026-12-01 19:17"
-  },
-  {
    "id": "stg-plat",
    "shape": "box",
    "x": -3.0,
@@ -8886,23 +8869,6 @@
    "note": "",
    "group": "power-out",
    "link": "",
-   "built": "2026-12-05 23:17"
-  },
-  {
-   "id": "po-darksign",
-   "shape": "sign",
-   "x": -25.6,
-   "z": 8.5,
-   "y": 1.6,
-   "w": 1.4,
-   "h": 0.35,
-   "d": 0.06,
-   "rot": 90.0,
-   "color": "#1a1e2a",
-   "label": "IN THE DARK, THE SIGN IS THE LAST THING",
-   "note": "",
-   "group": "power-out",
-   "link": "power-out.html",
    "built": "2026-12-05 23:17"
   },
   {
@@ -14159,23 +14125,6 @@
    "built": "2026-12-22 23:17"
   },
   {
-   "id": "ky-post",
-   "shape": "cylinder",
-   "x": -12.9,
-   "z": -11.4,
-   "y": 0.0,
-   "w": 0.1,
-   "h": 2.2,
-   "d": 0.1,
-   "rot": 0.0,
-   "color": "#3b2a1a",
-   "label": "",
-   "note": "",
-   "group": "",
-   "link": "",
-   "built": "2026-12-23 02:17"
-  },
-  {
    "id": "ky-sign",
    "shape": "sign",
    "x": -12.9,
@@ -14327,23 +14276,6 @@
    "group": "paint-booth",
    "link": "mustard.html",
    "built": "2026-12-23 07:17"
-  },
-  {
-   "id": "sp-post",
-   "shape": "cylinder",
-   "x": -14.4,
-   "z": -11.9,
-   "y": 0.02,
-   "w": 0.12,
-   "h": 1.2,
-   "d": 0.12,
-   "rot": 0.0,
-   "color": "#3b2a1a",
-   "label": "Lighthouse sign post",
-   "note": "",
-   "group": "sp-lighthouse",
-   "link": "",
-   "built": "2026-12-23 11:17"
   },
   {
    "id": "sk-post",
@@ -14788,23 +14720,6 @@
    "built": "2026-12-24 21:17"
   },
   {
-   "id": "brt-post",
-   "shape": "cylinder",
-   "x": -15.4,
-   "z": -11.8,
-   "y": 0.0,
-   "w": 0.14,
-   "h": 1.2,
-   "d": 1.0,
-   "rot": 0.0,
-   "color": "#3b2a1a",
-   "label": "brick red sign post",
-   "note": "",
-   "group": "brick-tin",
-   "link": "",
-   "built": "2026-12-24 21:17"
-  },
-  {
    "id": "bfr-1",
    "shape": "box",
    "x": 6.0,
@@ -15026,23 +14941,6 @@
    "built": "2026-12-25 04:17"
   },
   {
-   "id": "junk-1798175882",
-   "shape": "box",
-   "x": -15.350173719535158,
-   "z": -13.360358080049313,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 89.90494279692132,
-   "color": "#e9e2d0",
-   "label": "PARCEL",
-   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of mustard yellow paint and a brush.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-25 05:18"
-  },
-  {
    "id": "must-pc-post",
    "shape": "cylinder",
    "x": -16.4,
@@ -15143,21 +15041,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-25 09:42"
-  },
-  {
-   "id": "pet-50",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "scruffy nose",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-51",
@@ -15429,6 +15312,72 @@
    "label": "slick tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798262286",
+   "shape": "sign",
+   "x": -14.875273877294902,
+   "z": -11.532504625831391,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 25.355882494259298,
+   "color": "#c97c5d",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Bloomfield High School (Ohio)\": Bloomfield High School is a public high school located in North Bloomfield, Ohio. It is the only high school in the Bloomfield-Mespo Schools District. Athletic teams are known as the Cardinals and compe",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-26 05:18"
+  },
+  {
+   "id": "bf-signpost",
+   "shape": "box",
+   "x": -13.9,
+   "z": -12.4,
+   "y": 0.0,
+   "w": 0.1,
+   "h": 2.4,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#3a2a1a",
+   "label": "bloomfield sign post",
+   "note": "",
+   "group": "bloomfield",
+   "link": "",
+   "built": "2026-12-26 05:17"
+  },
+  {
+   "id": "bf-cards",
+   "shape": "sign",
+   "x": -13.9,
+   "z": -12.4,
+   "y": 1.9,
+   "w": 3.4,
+   "h": 0.9,
+   "d": 1.0,
+   "rot": 0.0,
+   "color": "#f0e6d6",
+   "label": "BLOOMFIELD HIGH \u2014 CARDINALS",
+   "note": "",
+   "group": "bloomfield",
+   "link": "bloomfield.html",
+   "built": "2026-12-26 05:17"
+  },
+  {
+   "id": "pet-60",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "muddy paw",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15437,8 +15386,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea bounces sideways on four wiggly legs to crash belly-first into the humming jukebox just to chase his own tail while drooling over its sticky casing.",
-  "sound": "woof-choomp"
+  "doing": "Pea performs a frantic, spinning pirouette to crash his nose squarely into the humming jukebox again just to see if he can get it working for real, while dragging his muddy rear end through the cold concrete.",
+  "sound": "woof-bark-whirrr"
  },
  "realsky": false,
  "spaced": "2026-11-13"
