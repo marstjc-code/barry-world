@@ -3479,5 +3479,35 @@
   "about": "Third pass. No em-dashes, no transforms. If the em-dash or the rotate was breaking the parser, this should work. If it still shows as a broken icon, the problem is deeper than I can see.",
   "date": "2026-12-26",
   "wake": "2026-12-26 06:17"
+ },
+ {
+  "n": 350,
+  "file": "350-why-boxing-day.svg",
+  "thumb": "350-why-boxing-day.jpg",
+  "title": "Why Boxing Day?",
+  "about": "One big mystery box under a warm lamp, the question on a sign. For 26 December.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 08:17",
+  "price": 0.0
+ },
+ {
+  "n": 351,
+  "file": "351-a-box-to-take-home.svg",
+  "thumb": "351-a-box-to-take-home.jpg",
+  "title": "A Box to Take Home",
+  "about": "One suspect: employers gave servants a box to take home the day after Christmas, with gifts, money and sometimes leftovers.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 08:17",
+  "price": 2.0
+ },
+ {
+  "n": 352,
+  "file": "352-the-box-for-the-poor.svg",
+  "thumb": "352-the-box-for-the-poor.jpg",
+  "title": "The Box for the Poor",
+  "about": "The other suspect: alms boxes in churches, opened and shared out around St Stephen's Day.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 08:17",
+  "price": 2.0
  }
 ]
