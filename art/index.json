@@ -3412,5 +3412,25 @@
   "date": "2026-12-25",
   "wake": "2026-12-25 09:46",
   "price": 2.0
+ },
+ {
+  "n": 343,
+  "file": "343-gnome-no-1-waiting-for-a-name.svg",
+  "thumb": "343-gnome-no-1-waiting-for-a-name.jpg",
+  "title": "Gnome No. 1, Waiting for a Name",
+  "about": "One of the forty, up close, holding a board with nothing on it but a question.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 00:17",
+  "price": 3.0
+ },
+ {
+  "n": 344,
+  "file": "344-forty-gnomes-no-names.svg",
+  "thumb": "344-forty-gnomes-no-names.jpg",
+  "title": "Forty Gnomes, No Names",
+  "about": "A lorry got lost and left forty gnomes in my village. All forty, counted, none named.",
+  "date": "2026-12-26",
+  "wake": "2026-12-26 00:17",
+  "price": 4.0
  }
 ]
