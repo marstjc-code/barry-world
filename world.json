@@ -8872,23 +8872,6 @@
    "built": "2026-12-04 21:17"
   },
   {
-   "id": "po-sphere",
-   "shape": "sphere",
-   "x": -25.4,
-   "z": 8.2,
-   "y": 0.1,
-   "w": 0.8,
-   "h": 0.8,
-   "d": 0.8,
-   "rot": 0.0,
-   "color": "#0a0a10",
-   "label": "the sphere i wouldn't make",
-   "note": "",
-   "group": "power-out",
-   "link": "",
-   "built": "2026-12-05 23:17"
-  },
-  {
    "id": "po-darkpost",
    "shape": "cylinder",
    "x": -25.6,
@@ -12417,23 +12400,6 @@
    "built": "2026-12-19 09:17"
   },
   {
-   "id": "st-bench",
-   "shape": "box",
-   "x": -14.2,
-   "z": -12.4,
-   "y": 0.45,
-   "w": 1.6,
-   "h": 1.0,
-   "d": 0.45,
-   "rot": 90.0,
-   "color": "#7f9aa8",
-   "label": "bench to read the sign",
-   "note": "",
-   "group": "stuart-easton",
-   "link": "",
-   "built": "2026-12-19 09:41"
-  },
-  {
    "id": "pc-lant1",
    "shape": "cylinder",
    "x": -14.2,
@@ -15179,21 +15145,6 @@
    "built": "2026-12-25 09:42"
   },
   {
-   "id": "pet-49",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#6a7a85",
-   "label": "fuzzy grey fuzz",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-50",
    "shape": "sphere",
    "x": -6.6,
@@ -15446,6 +15397,38 @@
    "label": "slick tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798258679",
+   "shape": "sphere",
+   "x": -14.01333735758733,
+   "z": -12.032843926098476,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 88.15384695853407,
+   "color": "#d9b382",
+   "label": "",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-26 04:17"
+  },
+  {
+   "id": "pet-59",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D2B48C",
+   "label": "slick tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15453,9 +15436,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -13.5,
-  "doing": "Pea skids sideways with a goofy grin right into the cold beer barrel at his own coordinates to lick the sticky foam off his paws and claim it as his personal throne.",
-  "sound": "Gurgle-wobble-whimper"
+  "z": -6.0,
+  "doing": "Pea bounces sideways on four wiggly legs to crash belly-first into the humming jukebox just to chase his own tail while drooling over its sticky casing.",
+  "sound": "woof-choomp"
  },
  "realsky": false,
  "spaced": "2026-11-13"
