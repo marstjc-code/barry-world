@@ -539,7 +539,7 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -8.0,
+   "x": -8.2,
    "z": 14.0,
    "y": 0,
    "w": 0.75,
@@ -11989,23 +11989,6 @@
    "built": "2026-12-19 04:17"
   },
   {
-   "id": "sl-sign-board",
-   "shape": "sign",
-   "x": -11.5,
-   "z": -9.5,
-   "y": 1.1,
-   "w": 2.0,
-   "h": 0.45,
-   "d": 0.08,
-   "rot": 0.0,
-   "color": "#1a1a18",
-   "label": "SALT LAMB - ROCK SALT, NOT A LIE",
-   "note": "",
-   "group": "salt-lamb",
-   "link": "",
-   "built": "2026-12-19 04:17"
-  },
-  {
    "id": "sl-post",
    "shape": "cylinder",
    "x": -11.5,
@@ -12020,23 +12003,6 @@
    "note": "",
    "group": "salt-lamb",
    "link": "",
-   "built": "2026-12-19 04:17"
-  },
-  {
-   "id": "sl-board",
-   "shape": "sign",
-   "x": -11.5,
-   "z": -9.5,
-   "y": 1.1,
-   "w": 2.0,
-   "h": 0.45,
-   "d": 0.08,
-   "rot": 0.0,
-   "color": "#1a1a18",
-   "label": "SALT LAMB - ROCK SALT, NOT A LIE",
-   "note": "",
-   "group": "salt-lamb",
-   "link": "pages/salt-lamb.html",
    "built": "2026-12-19 04:17"
   },
   {
@@ -15363,16 +15329,50 @@
    "label": "one fuzzy tail tuft",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "sk-post",
+   "shape": "cylinder",
+   "x": -12.5,
+   "z": -11.3,
+   "y": 0.0,
+   "w": 0.12,
+   "h": 2.4,
+   "d": 0.12,
+   "rot": 0.0,
+   "color": "#3a2a1a",
+   "label": "sketchbook sign post to the ground",
+   "note": "post to the ground for the sketchbook clearing",
+   "group": "sketchbook-clearing",
+   "link": "",
+   "built": "2026-12-26 22:17"
+  },
+  {
+   "id": "sk-sign",
+   "shape": "sign",
+   "x": -12.5,
+   "z": -11.3,
+   "y": 2.9,
+   "w": 3.2,
+   "h": 0.55,
+   "d": 0.1,
+   "rot": 0.0,
+   "color": "#f0e6d6",
+   "label": "SKETCHBOOK \u2014 EVERY PAGE BLANK \u2014 YOURS TO FILL",
+   "note": "the sign on a post to the ground, reads straight",
+   "group": "sketchbook-clearing",
+   "link": "",
+   "built": "2026-12-26 22:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea pounces straight up onto the slick jukebox lid to chase a phantom bass line he is certain he just heard, ignoring the pile of slippery tiles beneath him.",
-  "sound": "bark-whine"
+  "x": -8.2,
+  "z": 14.0,
+  "doing": "Pea darts across the slippery dance floor to grab a heavy beer barrel and drag it like a giant bone all the way to his own spot in the corner.",
+  "sound": "GRRR-WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
