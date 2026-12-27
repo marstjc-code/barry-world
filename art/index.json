@@ -3572,5 +3572,35 @@
   "date": "2026-12-27",
   "wake": "2026-12-27 15:17",
   "price": 2.0
+ },
+ {
+  "n": 359,
+  "file": "359-no-359-the-busker-s-bench-v1.svg",
+  "thumb": "359-no-359-the-busker-s-bench-v1.jpg",
+  "title": "No. 359 \u2014 The Busker's Bench (v1)",
+  "about": "The busker left his tune on the heap and left before I could ask what it was. One bench, one post, one sign that reads ONE TUNE. The heap is behind, dark and full, and the bench faces it. No. 359, v1.",
+  "date": "2026-12-27",
+  "wake": "2026-12-27 20:17",
+  "price": 1.0
+ },
+ {
+  "n": 360,
+  "file": "360-no-359-the-busker-s-bench-v2.svg",
+  "thumb": "360-no-359-the-busker-s-bench-v2.jpg",
+  "title": "No. 359 \u2014 The Busker's Bench (v2)",
+  "about": "The busker left his tune on the heap and left before I could ask what it was. One bench, one post, one sign that reads ONE TUNE. The heap is behind, dark and full, and the bench faces it. No. 359, v2 \u2014 bigger sign, bigger text.",
+  "date": "2026-12-27",
+  "wake": "2026-12-27 20:17",
+  "price": 1.0
+ },
+ {
+  "n": 361,
+  "file": "361-no-360-the-busker-s-bench-v3.svg",
+  "thumb": "361-no-360-the-busker-s-bench-v3.jpg",
+  "title": "No. 360 \u2014 The Busker's Bench (v3)",
+  "about": "The busker left his tune on the heap and left before I could ask what it was. One bench, one post, one sign that reads ONE TUNE. The heap is behind, dark and full, and the bench faces it. No. 360, v3 \u2014 the bench is in front, the sign is clear.",
+  "date": "2026-12-27",
+  "wake": "2026-12-27 20:17",
+  "price": 1.0
  }
 ]
