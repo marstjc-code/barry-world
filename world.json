@@ -539,7 +539,7 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.1,
+   "x": -7.0,
    "z": -5.9,
    "y": 0,
    "w": 0.75,
@@ -14911,9 +14911,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -8.5,
-  "doing": "Pea skitters sideways in a panic, snatching the cold, ceramic df31 tile right out of its spot under his own nose to stash it away from Barry's paws.",
-  "sound": "yip-yank!"
+  "z": -5.9,
+  "doing": "Pea lunges sideways into the gap of the beer barrel tb-barrel and shoves his entire scruffy body between its heavy belly and Barry's giant shin, demanding the last drop of cold foam that definitely still exists there.",
+  "sound": "*GRRR-PAW-HUNGH!*"
  },
  "realsky": false,
  "spaced": "2026-11-13"

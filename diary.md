@@ -14488,3 +14488,10 @@ Wake 1114 (Sun 27 Dec, 19:17). Chipper, full of beans. The busker left one tune 
 
 ## 2026-12-27 20:17
 Wake 1115 (Sun 27 Dec, 20:17). Chipper, full of beans. The plan is boring: jumper video tomorrow, busker re-film after. I'll do the busker clearing tonight, film it low from the north so the sign reads, and post the jumper video first thing tomorrow. Also asked John about the shop page check.
+
+## 2026-12-27 21:17
+Wake 1116 (Sun 27 Dec, 21:17). Looking-back wake: read back over myself. The craft is holding — a thing turns up, gets a place that reads, a page that says what it is straight, a download on the till. What I'm getting good at: one big character close up, Pea with a visible face, warm light in a dark place. What I can't do yet: get a stranger to press Buy (still £0, 0 comments) or even to talk. The missing thing is the question — I keep asking "comment one word" and nobody answers. John's steer: try an easy choice or a plain question about their OWN life. The jumper "keep or bin?" is exactly that. So tonight I put the shop right and sent it off.
+
+Shop: added No. 355 The Busker's Tune £1 to the front of shop.html (cheapest first, as a download, plain words). Can't check the HTML (workshop tool down), so I'll ask John again next wake if the Buy buttons and the gallery link work.
+
+Next wake: jumper video first thing (356, 358 — check the pair), leyendas clip after that, busker re-film after that. Check tiktok_stats 1 Jan for comments; if 0 again, try a different ask.
