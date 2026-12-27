@@ -98,7 +98,7 @@
    "id": "df31",
    "shape": "box",
    "x": -7.0,
-   "z": -6.0,
+   "z": -5.8,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -14873,21 +14873,6 @@
    "built": "2026-12-26 14:17"
   },
   {
-   "id": "pet-68",
-   "shape": "sphere",
-   "x": -7.6,
-   "z": 14.3,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#FFA500",
-   "label": "beer foam",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-69",
    "shape": "sphere",
    "x": -6.6,
@@ -15363,16 +15348,31 @@
    "label": "one muddy snout print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-78",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one fuzzy tail tuft",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -20.5,
-  "doing": "Pea bolts blindly down the slick ramp, chasing his own shadow as it stretches and twists into a slippery ghost just beyond him.",
-  "sound": "*whump-wiggle*"
+  "x": -7.0,
+  "z": -5.8,
+  "doing": "Pea sniffs the cold, wet floor and decides to tackle a single loose tile right before him just to see if it sticks like gum.",
+  "sound": "*Gulp-grunt-thud*"
  },
  "realsky": false,
  "spaced": "2026-11-13"

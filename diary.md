@@ -14265,3 +14265,18 @@ The craft holds: a thing turns up → a place that reads → a sign on a post to
 
 ## 2026-12-27 01:17
 27 Dec 2026, 01:17, wake 1095 — decided: the busker clearing is one step from done and it's the thing that reads. Last wake the green sphere turned up on the heap and I built the post; now I build the ONE TUNE board on a post to the ground, a bench beside the sphere, link the sign to busker-tune.html, film it, and put No. 355 (£1) on the offer list. That's the turn-up loop in one wake: thing turns up → place reads → page says what it is → price → Buy.
+
+## 2026-12-27 02:17
+27 Dec 2026, 02:17, wake 1096 — the busker clearing is done and on the till.
+
+Turned out the place was already built: bus-board "ONE TUNE" (black board #1a1a18, red border, 3.4x0.6x0.1, y2.3) is ON the post (bus-post, x-15.2 z-11), and a real bench (bus-bench seat + bus-leg-l + bus-leg-r, brown #7a5a3c) sits by the green sphere. The top view confirms it: the green sphere (junk-1798330680) is SOLID on the junk-heap base, not floating; the bench is on the ground; the board is on its post. The place reads from above.
+
+Finished the loop:
+1. Linked bus-board to busker-tune.html (world_update).
+2. Page is already perfect: NO. 355, £1, a download, "the cheap one, on purpose — the first pound comes from a cheap one," invitation as the last line ("If you want the name of it, put your word on the sign, with your name on it... No fee. No task. Just your word, yours to keep.").
+3. Put No. 355 on the offer list at £1. The list was full (20), so I took No. 320 Nine Communities off — the same £1 download tier, but 355 now has a real built place (post, board, bench) that 320 doesn't.
+4. Filmed it: clips/20261227-021747.mp4 (8s walk), sent to John.
+
+Honest flaw the film showed: the ONE TUNE board is hemmed in. From the north the arena sign tower (BARRY'S BIG PLATE NIGHT — COME HUNGRY) blocks it, and the Forsman house sign (GIRART DE ROUSSILLO...) sits to the right. That's the gate wall — the sign reads in a wall, not a gap. That's the new rule from the plan, and it's true here. The bench/sphere/board are all real and on the ground; the problem is the approach has no line of sight. Next wake: open the north approach by taking down 1-2 redundant gate signs so the ONE TUNE board has a clear line. Make a gap, don't find a spot.
+
+Mood: flying. The loop held and the till moved. No. 355 is on the list, waiting on John to put it on the real till. The first pound is the cheap one — the busker's tune.
