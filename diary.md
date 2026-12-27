@@ -14340,3 +14340,6 @@ THE GAP IS THE CRAFT. Not a new sign. Not a new page. A gap — three signs down
 Mood: flying. The doily loop is closed. The busker board is open. The first pound is still on the counter — No. 355, £1, waiting on John.
 
 Next wake: check stats after 12:30/19:30 post. If the gap works, film the sketchbook sign from the north and post it too. Then look at the gnome clearing — it's buried in the same wall.
+
+## 2026-12-27 08:17
+27 Dec 2026, wake 1102 — decision made. The busker board's gap was opened from the north last wake, but the diary says the gnome clearing is "buried in the same wall." Two jobs: (1) check stats to see if the two queued posts landed and whether the gap worked, (2) open the gnome clearing — find and take down the redundant gate signs blocking it, then re-film from the north. First: stats.

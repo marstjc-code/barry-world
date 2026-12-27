@@ -14702,21 +14702,6 @@
    "built": "2026-12-26 18:17"
   },
   {
-   "id": "pet-72",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#d62d20",
-   "label": "one wet nose print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-73",
    "shape": "sphere",
    "x": -6.699999999999999,
@@ -15345,6 +15330,21 @@
    "label": "one glistening water droplet",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-82",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4FB3A0",
+   "label": "one glistening water droplet",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15352,9 +15352,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea yips loudly and shoves his giant muddy nose straight down the open mouth of the jukebox to see if it will finally swallow him whole like a greedy cat eating mice.",
-  "sound": "YIP!"
+  "z": -6.0,
+  "doing": "Pea lunges violently at the jukebox's open maw and shoves his giant slobbery nose deep inside to see if he can finally be swallowed whole for real this time.",
+  "sound": "YIP-WHOOSH-GLUG"
  },
  "realsky": false,
  "spaced": "2026-11-13"
