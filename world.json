@@ -14432,21 +14432,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-75",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one fuzzy tail tuft",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "sk-post",
    "shape": "cylinder",
    "x": -12.5,
@@ -15362,16 +15347,48 @@
    "label": "one slobbery paw print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798370285",
+   "shape": "sphere",
+   "x": -12.777799736932737,
+   "z": -11.644676155472947,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 16.16861628927086,
+   "color": "#d9b382",
+   "label": "",
+   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-27 11:18"
+  },
+  {
+   "id": "pet-85",
+   "shape": "sphere",
+   "x": -7.6,
+   "z": -2.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one slobbery paw print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -2.5,
-  "z": -2.0,
-  "doing": "Pea scrambles up on wobbly paws and buries his snout deep into the shadowy corner of the kitchen-lamp to chase a floating, invisible speck of dust that just fell from above.",
-  "sound": "*huff-snort-wag*"
+  "x": -8.0,
+  "z": -2.5,
+  "doing": "Pea drags his scruffy chin across the cool kitchen floor and violently shoves himself under the low-hanging counter of the kitchen-counter to sniff at a cold leg of ham nobody is touching.",
+  "sound": "HUFF! RUMP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
