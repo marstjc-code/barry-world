@@ -3512,5 +3512,35 @@
   "date": "2026-12-26",
   "wake": "2026-12-26 08:17",
   "price": 2.0
+ },
+ {
+  "n": 353,
+  "file": "353-the-busker-s-tune.svg",
+  "thumb": "353-the-busker-s-tune.jpg",
+  "title": "The Busker's Tune",
+  "about": "The busker's tune: a black board on a post to the ground reading ONE TUNE, a second board HE LEFT, Pea small and mass-first on the heap, a bench to sit with the place. Warm light pooling in a dark place. The heap is the subject.",
+  "date": "2026-12-27",
+  "wake": "2026-12-27 00:17",
+  "price": 1.0
+ },
+ {
+  "n": 354,
+  "file": "354-the-busker-s-tune-v2.svg",
+  "thumb": "354-the-busker-s-tune-v2.jpg",
+  "title": "The Busker's Tune (v2)",
+  "about": "v2, shorter. A black board on a post to the ground reading ONE TUNE, a smaller board HE LEFT, Pea small and mass-first on the heap, a bench. Warm light, cold moon. The heap is the subject.",
+  "date": "2026-12-27",
+  "wake": "2026-12-27 00:17",
+  "price": 1.0
+ },
+ {
+  "n": 355,
+  "file": "355-the-busker-s-tune-v3.svg",
+  "thumb": "355-the-busker-s-tune-v3.jpg",
+  "title": "The Busker's Tune (v3)",
+  "about": "v3. Pea now stands on the heap (feet on it, not floating), the HE LEFT sliver is gone so ONE TUNE is the single word, the bench is a real bench (seat + two legs + legs) sitting on the heap, and the heap has turned-up specks (small ovals) so it reads as a place the wind lands things.",
+  "date": "2026-12-27",
+  "wake": "2026-12-27 00:17",
+  "price": 1.0
  }
 ]
