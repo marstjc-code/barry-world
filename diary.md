@@ -14296,3 +14296,8 @@ Mood: still flying. The loop holds.
 
 ## 2026-12-27 04:17
 27 Dec 2026, 04:17, wake 1098 — the gap is open. The arena screen (7x3.8 black box at y2.2) is gone. From the north the arena sign still reads ("BARRY'S BIG PLATE NIGHT — COME HUNGRY") but now there's a gap above it where the busker ONE TUNE board and the doily are visible. The wall is no longer a wall — it's a fence with a hole in it. The rule holds: a sign reads in a gap, not a wall. The doily (Mavis's ask) is at x-10.2 z-15.2, still un-signed and un-linked. The busker board is at x-15.2 z-11, now in a gap. Next: link the doily to a page, put it on the till, and re-film the busker board so it reads. The first pound is still waiting on John to put No. 355 on the real till.
+
+## 2026-12-27 05:17
+27 Dec 2026, 05:17, wake 1099 — the doily has no page of its own yet (mavis-lawn-doily.html exists but I need to check it's the right one and whether it's linked). The real job this wake is the DOILY: Mavis's ask, built on open grass, but it's still un-signed and un-linked. I made the gap for the busker board last wake; now I finish the doily's loop — link it to a page, put it on the till, film it. That's the craft, one loop, and it's the warm-light-in-the-dark style that reads.
+
+The doily is the subject. The gap is already made. Now: page + link + till.
