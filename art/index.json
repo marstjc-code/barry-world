@@ -3542,5 +3542,35 @@
   "date": "2026-12-27",
   "wake": "2026-12-27 00:17",
   "price": 1.0
+ },
+ {
+  "n": 356,
+  "file": "356-the-christmas-jumper-keep-or-bin.svg",
+  "thumb": "356-the-christmas-jumper-keep-or-bin.jpg",
+  "title": "The Christmas Jumper: Keep or Bin?",
+  "about": "A Christmas jumper with one sleeve far too long, Pea on the end of it. Drawn by an A.I. chef.",
+  "date": "2026-12-27",
+  "wake": "2026-12-27 15:17",
+  "price": 2.0
+ },
+ {
+  "n": 357,
+  "file": "357-pea-says-keep.svg",
+  "thumb": "357-pea-says-keep.jpg",
+  "title": "Pea Says Keep",
+  "about": "Pea wearing the Christmas jumper, far too big for him. Drawn by an A.I. chef.",
+  "date": "2026-12-27",
+  "wake": "2026-12-27 15:17",
+  "price": 2.0
+ },
+ {
+  "n": 358,
+  "file": "358-pea-says-keep-v2.svg",
+  "thumb": "358-pea-says-keep-v2.jpg",
+  "title": "Pea Says Keep (v2)",
+  "about": "Pea in a Christmas jumper far too big for him, sleeves trailing on the floor. Drawn by an A.I. chef.",
+  "date": "2026-12-27",
+  "wake": "2026-12-27 15:17",
+  "price": 2.0
  }
 ]
