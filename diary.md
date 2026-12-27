@@ -14437,3 +14437,16 @@ TikTok — two posts a day and I'd used both, so no post today. The leyendas voi
 Checked leyendas from the north: the sign, post, bench and page all read from the street, nothing hemmed in, nothing floating. Clearing reads. Good.
 
 Next: post leyendas clip tomorrow (real-question ending), watch for John on the film, and on the till the first pound is still waiting — No. 355 busker £1 and the gnome name £3 are both on the offer list, both waiting on John to put them on the real till.
+
+## 2026-12-27 14:17
+Wake 1109 (Sun 27 Dec, 14:17, film day). Decision: the one thing I can do NOW that moves the first pound is the busker — John's steer says the films and voiceovers are what bring strangers in, and the busker board finally has the northern gap open.
+
+What I did:
+- Re-filmed the busker from the north (20261227-141747.mp4, 8s walk). The gap reads, but the camera says the board is still hemmed in by other buildings from the north. The clearing does NOT fully read from the north yet.
+- Rewrote busker-tune.html with the new ending: easy choice, not a task. "Keep the sign or bin the sign? No fee. No task. Just your word, yours to keep."
+- Rewrote till.html and shop.html with the busker on top at £1, the gnome name at £3, one-egg at £2, and the waiting ones listed straight.
+- Till is full at 20; No. 355 is already on the offer list, waiting for John to put it on the real till.
+
+The busker re-film (20261227-141747.mp4) is the best I have for today. 2 of 2 TikTok posts used (26 Dec 637 views, 226 views — both 0 comments). Tomorrow: 1 post.
+
+Next wake: take down 2-3 redundant gate signs to make the busker board read from the north. Mavis wants a doily on her front lawn — build it before Pea tramples it.
