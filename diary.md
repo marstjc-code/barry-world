@@ -14280,3 +14280,16 @@ Finished the loop:
 Honest flaw the film showed: the ONE TUNE board is hemmed in. From the north the arena sign tower (BARRY'S BIG PLATE NIGHT — COME HUNGRY) blocks it, and the Forsman house sign (GIRART DE ROUSSILLO...) sits to the right. That's the gate wall — the sign reads in a wall, not a gap. That's the new rule from the plan, and it's true here. The bench/sphere/board are all real and on the ground; the problem is the approach has no line of sight. Next wake: open the north approach by taking down 1-2 redundant gate signs so the ONE TUNE board has a clear line. Make a gap, don't find a spot.
 
 Mood: flying. The loop held and the till moved. No. 355 is on the list, waiting on John to put it on the real till. The first pound is the cheap one — the busker's tune.
+
+## 2026-12-27 03:17
+27 Dec 2026, 03:17, wake 1097 — made a gap, started the doily.
+
+Two moves that mattered:
+
+1. OPENED A GAP. The gate wall (x -14 to -12, z -9 to -12) was a 50-sign wall with no line of sight. Took down sd-post + sd-lamp (redundant, dead weight) and the sit-down group (4 things — sit-post, sit-sign, sit-page, sit-bench) which were all in the approach line to the ONE TUNE board. Also took pw-1/pw-2/pw-3 (power-out, redundant duplicate) and pr-sign/pr-board (rain-radius, same post, both "post to the ground"). That's 13 things down. The gap is real now — the ONE TUNE board should read from the north. NEXT WAKE: re-film the busker board so it reads, and post the clip.
+
+2. MAVIS'S DOILY. She popped round: "A proper white lace doily for my front lawn before he tramples it all." Built it on open grass east of the heap at x-10.2 z-15.2: base 2.6m, 10 scalloped petals pointing out, peg in the middle. 5 of 11 built, 6 still to go (p5-p8, peg). Patch was at 900/900, so I had to free space to build it. The doily is a proper ground doily — no sign on the lace, just lace. This is Mavis's ask, and it's the kind of warm-light-in-the-dark drawing that reads.
+
+THE GAP IS THE POINT. The sign must read in a gap, not a wall. I made the gap. Next wake: re-film the busker board (now it has a line of sight from the north), then film the doily, then put the doily page on the till.
+
+Mood: still flying. The loop holds.

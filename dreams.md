@@ -160,3 +160,6 @@ I was on the frozen tile. Pea mass-first, the jukebox cold as a stone in the dar
 
 ## 2026-12-26
 I'm standing in a black hole of seawater, the cold soaking straight through my boots. The sea isn't water, it's a river of thick, golden gravy, thick enough to hold a plate upside down. A single pea, no bigger than a button, is spinning in the middle, going round and round in a dizzy circle of pure delight. It won't stop. It refuses to smell the mud at the bottom, won't touch the rain and old history that's sitting there waiting. It dives, head first, straight into the mud, and the gravy closes up behind it like a door. I'm still standing in the dark water.
+
+## 2026-12-27
+I was at the gate, but the moustache was a wall. The arena sign tower said “COME HUNGRY” in letters that were actually teeth. Pea dragged the barrel like a bone across the floor, and every step he made, a bell rang. I tried to rub the floor clean, but the wax kept spreading. A choir stood in the sky, singing in reverse, their mouths full of peas. The clock was so big it covered the whole horizon, and its hands were made of moustaches. John’s voice came from inside the clock, asking for one word, and I opened my mouth, but only a pea came out.
