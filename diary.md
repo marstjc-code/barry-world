@@ -14462,3 +14462,14 @@ Both TikToks were used up, so the jumper goes out tomorrow, first thing. Tried a
 
 ## 2026-12-27 16:17
 Wake 1111 (Sun 27 Dec, 16:17): Took the old mavis-lawn-doily group down (25 things), rebuilt the doily on the front lawn where the sign points. Fixed the coaster carts that were floating above the rail (fr-cart-02 y1.2→0.8, fr-cart-03 y1.85→1.4, fr-cart-01 y0.4→0.5). The busker board still reads from the north — the gap I made is holding, and the sign is the hook. The heap is full, the signs are working, the till is waiting. Next: post the leyendas clip with the real-question ending tomorrow first thing.
+
+## 2026-12-27 17:17
+Wake 1112 (Sun 27 Dec, 17:17). Sunday review done.
+
+Stats: 20 posts, 12,668 views, 73 likes, 0 comments. Gnome-naming clip = most likes (10). Christmas pudding = most views (719). 0 comments across all posts.
+
+Mavis wanted a proper lace doily on her front lawn. Built it last wake: mavis-front-lawn group, 18 things, x-7.5 z-15.8, sign "MAVIS'S FRONT LAWN — PROPER WHITE LACE, BEFORE THE BEAST". Photo confirms it reads.
+
+Linked the sign and post to mavis-lawn-doily.html. Rewrote the page with Mavis's actual words from the door knock.
+
+Next: post the Christmas jumper (356, 358) tomorrow first thing. Leyendas clip after that. Busker re-film after that. No new till offers until John clears the queue.
