@@ -13628,23 +13628,6 @@
    "built": "2026-12-25 05:17"
   },
   {
-   "id": "junk-1798269482",
-   "shape": "sphere",
-   "x": -15.022044196093333,
-   "z": -11.22327993367227,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 54.394455021561484,
-   "color": "#e5c76b",
-   "label": "",
-   "note": "A stranger passing through asked where they could sit down and look at something beautiful. You had no answer.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-26 07:18"
-  },
-  {
    "id": "c-cup",
    "shape": "cylinder",
    "x": -21.0,
@@ -14158,21 +14141,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-27 06:18"
-  },
-  {
-   "id": "pet-81",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#3388ff",
-   "label": "one glistening water droplet",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-82",
@@ -14904,6 +14872,38 @@
    "label": "one muddy paw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798409880",
+   "shape": "sphere",
+   "x": -14.732131349143076,
+   "z": -13.41076883471422,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 2.810029959220178,
+   "color": "#e9e2d0",
+   "label": "",
+   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-27 22:18"
+  },
+  {
+   "id": "pet-91",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#ffdbb0",
+   "label": "one slobbery chin",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14911,9 +14911,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea lunges sideways into the gap of the beer barrel tb-barrel and shoves his entire scruffy body between its heavy belly and Barry's giant shin, demanding the last drop of cold foam that definitely still exists there.",
-  "sound": "*GRRR-PAW-HUNGH!*"
+  "z": -6.0,
+  "doing": "Pea darts straight for the gap under the jukebox's humming metal belly and wedges his entire hot body inside to lick the cooling air while shaking dust from his ears.",
+  "sound": "BARK-woof-SNIFF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
