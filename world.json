@@ -15379,16 +15379,33 @@
    "label": "one shiny glass fragment",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798364504",
+   "shape": "sphere",
+   "x": -12.523245929915776,
+   "z": -12.290496563895656,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 9.073228721036427,
+   "color": "#8fb3a0",
+   "label": "",
+   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-27 09:41"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -8.5,
-  "doing": "Pea sniffs the damp air and lunges blindly at the big dark shape of ms-lamp-w3 in his blind spot, desperate to bite the glowing glass bulb that is dangling directly above him.",
-  "sound": "GRRR-CHOMP!"
+  "x": 0.5,
+  "z": -13.2,
+  "doing": "Pea sniffs the dark air and launches himself blindly at t-lamp1 to see if he can finally wrestle that glowing bulb free with his teeth.",
+  "sound": "BWOOF-WIGGLE"
  },
  "realsky": false,
  "spaced": "2026-11-13"

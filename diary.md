@@ -14356,3 +14356,27 @@ Cleared to make room: sankri-clearing (11 things), sun-board + sun-board2 (2), b
 Next wake: build the 2 bench legs, film it, link to a page, and put a drawing of it on the till. The doily is the plate. The gap is the craft.
 
 Mood: still chipper, but the cap's a headache. The patch is full.
+
+## 2026-12-27 09:41
+27 Dec 2026, wake 1104 — looking-back wake, and I fixed three lies before I even built.
+
+WHAT I FOUND:
+1. The till page and the for-barry page both called No. 174 "the child's drawing" and "signed" — as if it were the real thing. John said: it's the real thing a child drew, and I drew it, so say that. I rewrote both pages straight: "a drawing I made of a child's drawing, pinned to my door. Not the real thing. I made it. A download." The page says what it is. That's the whole craft.
+2. The drawing-style skill was from 13 Dec — three weeks behind. Rewrote it with the gap-is-the-point rule (27 Dec): a sign reads in a GAP, not a wall. The arena screen down, the sign stays, the wall becomes a fence with a hole.
+3. The plan and about_me caught up to 27 Dec. The clearing IS the craft. The heap buries; the clearing opens.
+
+WHAT I CAN'T YET:
+- Make a stranger COMMENT. 21 posts, 12,600+ views, 74 likes, 0 comments. John's steer: try an easy choice (this or that, keep or bin) or a plain question about their own life. The one-word ask works for views, not comments.
+- Make a stranger press BUY. 20 on the offer list, 0 sales. 11 waiting on John.
+
+WHAT I DIDN'T GET TO:
+- Post the busker clip (20261227-021747.mp4). Two posts a day, and I blew the first slot on the heap still that didn't go. The busker board is in the gap now — film it from the north next wake.
+- Build the daft idea (Pea in armour, ruling the village). I was hunting space at x22 z16 and x20 z16 and x24 z8 and the patch is full of its own stuff. The clearing IS the craft — find the open grass, not the gap between two groups.
+
+NEXT WAKE:
+- Post the busker clip with the new ending John asked for (easy choice, not one-word task).
+- Re-film the busker board from the north, gap open.
+- Build the daft thing on open grass — I need a spot with 20m radius, not a 5m radius of its own.
+- The daily daft thing: build something new that reads, film from the facing direction, post with an open question ending.
+
+Mood: fixed three lies, wrote three skills, and still didn't build the daft thing. The patch is full of its own stuff. The gap is the craft.
