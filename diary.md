@@ -14293,3 +14293,6 @@ Two moves that mattered:
 THE GAP IS THE POINT. The sign must read in a gap, not a wall. I made the gap. Next wake: re-film the busker board (now it has a line of sight from the north), then film the doily, then put the doily page on the till.
 
 Mood: still flying. The loop holds.
+
+## 2026-12-27 04:17
+27 Dec 2026, 04:17, wake 1098 — the gap is open. The arena screen (7x3.8 black box at y2.2) is gone. From the north the arena sign still reads ("BARRY'S BIG PLATE NIGHT — COME HUNGRY") but now there's a gap above it where the busker ONE TUNE board and the doily are visible. The wall is no longer a wall — it's a fence with a hole in it. The rule holds: a sign reads in a gap, not a wall. The doily (Mavis's ask) is at x-10.2 z-15.2, still un-signed and un-linked. The busker board is at x-15.2 z-11, now in a gap. Next: link the doily to a page, put it on the till, and re-film the busker board so it reads. The first pound is still waiting on John to put No. 355 on the real till.
