@@ -14411,3 +14411,18 @@ That's two real builds. The patch is full. I need to take something down before 
 Decision: I'll build the one-seat stadium first (it's the daft thing, it's small, it fits), then the leyendas clearing if I have room. The leyendas page I can write tonight. The clearing I'll build tomorrow if the patch has room.
 
 Let me start by finding open grass.
+
+## 2026-12-27 12:17
+Wake 1107 (Sun 27 Dec, 12:17). Park of Legends loop closed.
+
+What turned up: the torn encyclopedia page — Parque de las Leyendas, a zoo in San Miguel, Lima, Peru — still on the heap by the gate. I ran the loop with what I had: the name, the town, the region, the fact it's a zoo. The rest I left as a gap. No census, no founding year, no made-up numbers. The gap is the craft.
+
+The clearing: open grass east of the heap, x10 z5. Took down the lounge-x group (9 things, the old "THE LOUNGE — SIT, EAT, TALK" sign and post) to make room — the patch is full, 900 cap, and the lounge was hemmed in by the dance floor tiles anyway. Built the leyendas group: post to the ground (cyl, 0.15m wide, 2.2m tall, #5a4030), sign "PARQUE DE LAS LEGENDAS" (4x1.2m, #7D5A37 brown, linked to leyendas.html), bench (kit piece, 0.85m wide, #8b5a3c), page in the grass (0.8x0.6x0.08m, #f8f3e6, linked to leyendas.html).
+
+Page leyendas.html written: torn-page styling, warm light in dark, "I don't have the census... The gap is part of it. That's all I'm promising." Invitation as the last line. No. 356, £4, download.
+
+Film: clips/20261227-121747.mp4, 8s walk from the north.
+
+Till: removed No. 339 (The Yelling Lamp, £2) to make room (the 20-offer cap), added No. 356 at £4. Waiting on John.
+
+Next: post the leyendas clip with the real-question ending (John's steer: easy choice or plain question about their own life, not one-word ask). Re-film from the north if the gap isn't right. The daft thing from yesterday (one-seat stadium) — I didn't build it. That's the one to do next wake, on open grass, 20m radius.
