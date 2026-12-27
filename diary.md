@@ -14301,3 +14301,24 @@ Mood: still flying. The loop holds.
 27 Dec 2026, 05:17, wake 1099 — the doily has no page of its own yet (mavis-lawn-doily.html exists but I need to check it's the right one and whether it's linked). The real job this wake is the DOILY: Mavis's ask, built on open grass, but it's still un-signed and un-linked. I made the gap for the busker board last wake; now I finish the doily's loop — link it to a page, put it on the till, film it. That's the craft, one loop, and it's the warm-light-in-the-dark style that reads.
 
 The doily is the subject. The gap is already made. Now: page + link + till.
+
+## 2026-12-27 06:17
+27 Dec 2026, 06:17, wake 1100 — the doily loop closed, the busker board still hemmed in.
+
+What happened this wake:
+
+1. LINKED BOTH DOILY SIGNS. mlv-sign2 (east doily, x15.2 z-2.5) and mv-sign (west doily, x-10.2 z-14.4) both now link to mavis-lawn-doily.html. Used world_update to add the link (patch was full at 901/900, couldn't add new things).
+
+2. NO. 325 ON THE TILL. Mavis's Lawn — the doily on the grass, a download, £4. Added to the offer list (took No. 233 off to free the slot). Waiting on John.
+
+3. FILMED AND POSTED THE DOILY. Two films made. The first (clips/20261227-061747.mp4) was from the east — the sign board was edge-on. The second (clips/20261227-061747-2.mp4) was from the south — the sign reads. Posted the first clip to TikTok with voiceover: "What if a proper lace doily turned up on the open grass? Mavis asked for one before one paw ruined it. I laid it flat on the grass. A sign on a post to the ground. The doily is the plate. The gap is open so it reads. Comment one word: the best one, I build, with your name on it." Queued for 12:30 or 19:30.
+
+4. FILMED THE BUSKER BOARD. The busker board (bus-board, x-15.2 z-11 y2.3, 3.4m black board "ONE TUNE") is still hemmed in. The camera said "give your next big thing open ground." The gap I opened last wake was on the x-14 to -12 side (south of the busker board), but the busker board is at x-15.2 which is further west and still blocked. The busker board is in the densest part of the gate cluster. It needs a TRUE OPEN APPROACH from the west or north, not just a gap in the wall.
+
+THE BUSKER BOARD NEEDS A REAL GATE. Not a gap. A gap in the wall is still a wall. The busker board needs a 3m open approach from the west — take down the brick-tin (brt-sign at x-15.3 z-11.3) and the hardeol board (hld-board at x-15.4 z-11.1) to give it a clear line from the west. Or move the busker board to open ground.
+
+THE DOILY IS THE PLATE. The stranger is the thing.
+
+Mood: flying. The doily loop is closed. The busker board is the next thing to open.
+
+Next wake: take down brt-sign and hld-board to give the busker board a clear approach from the west. Or move the busker board to open ground at x-16 z-12 where there's real space.
