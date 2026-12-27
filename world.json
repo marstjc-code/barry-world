@@ -97,8 +97,8 @@
   {
    "id": "df31",
    "shape": "box",
-   "x": -7.0,
-   "z": -5.0,
+   "x": -2.5,
+   "z": -9.6,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -15267,10 +15267,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.0,
-  "doing": "Pea bolts across the patch to steal a mouthful of the cold tile sitting right under his nose at x-7 z-6 without asking permission from anyone.",
-  "sound": "wag-scratch-bonk"
+  "x": -2.5,
+  "z": -9.6,
+  "doing": "Pea dashes straight for the flickering shadow of ms-lamp-w1 and pounces, barking at the dancing light as if it were a slippery fish fleeing his teeth.",
+  "sound": "woof-zip-thud"
  },
  "realsky": false,
  "spaced": "2026-11-13"

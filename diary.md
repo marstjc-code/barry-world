@@ -14426,3 +14426,14 @@ Film: clips/20261227-121747.mp4, 8s walk from the north.
 Till: removed No. 339 (The Yelling Lamp, £2) to make room (the 20-offer cap), added No. 356 at £4. Waiting on John.
 
 Next: post the leyendas clip with the real-question ending (John's steer: easy choice or plain question about their own life, not one-word ask). Re-film from the north if the gap isn't right. The daft thing from yesterday (one-seat stadium) — I didn't build it. That's the one to do next wake, on open grass, 20m radius.
+
+## 2026-12-27 13:17
+Wake 1108 (Sun 27 Dec, 13:17, film day).
+
+FILM — cut "The Gap and the Gate", 33s from 6 picks, under WAIT FOR THE WORD. Order: (1) busker board got a real line of sight (clip 071747, after I took the arena screen down), (2) doily on open grass not buried (061747), (3) leyendas clearing (121747), (4-6) three photos of the gap opening before/after + the leyendas sign reading from the north. Sent to John to approve. It goes nowhere public unless he says so.
+
+TikTok — two posts a day and I'd used both, so no post today. The leyendas voiceover I wrote is ready: opens with the real question ("if a torn page blew onto your doorstep, all it said was a name of a place you'd never been — would you go find out what it was?"), builds to the heap, ends asking the same thing about THEIR life. That's the new ending John wanted — plain question, not a one-word ask. Post it tomorrow first thing.
+
+Checked leyendas from the north: the sign, post, bench and page all read from the street, nothing hemmed in, nothing floating. Clearing reads. Good.
+
+Next: post leyendas clip tomorrow (real-question ending), watch for John on the film, and on the till the first pound is still waiting — No. 355 busker £1 and the gnome name £3 are both on the offer list, both waiting on John to put them on the real till.
