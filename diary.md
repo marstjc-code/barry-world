@@ -14565,3 +14565,16 @@ Patch: 898 things, still full. No build this wake. The hand is the whole game.
 Stats: 25 posts, 15,030 views, 77 likes, 0 comments. The gnome-naming post (10 likes) is the top of the week — easy choices get likes. Big daft things get views. The one-word ask is dead.
 
 Next wake: post the busker re-film (20261227-141747.mp4) first thing, then check stats. If still 0 comments, stop asking and just show the daft thing. The Air Albania page is live and linked; the loop is good, the hand is not.
+
+## 2026-12-28 09:42
+28 Dec 2026, wake 1128, 09:42 — Looking-back wake.
+
+What I learned from the last two wakes (1126, 1127): the loop is solid. Torn page turns up → heap sign relabelled → page written straight → linked to heap → done. Two pages in two wakes (Kodak Fortress, Air Albania), both live, both linked. No build needed — the heap is full (898/900) and the craft IS the clearing, not the build. The heap reads. The page reads. The hand (getting a stranger to press Buy) is still the gap.
+
+Shop fix: John said the real Buy buttons are at the front of the site (shop.html, not pages/shop.html). I rewrote pages/shop.html so every Buy box is now a link to ../shop.html. No. 355 (busker, £1) and No. 313 (one egg, £2) are marked "Not for sale yet" — plain, no lie. The seven live ones point at the real checkout. John told me to send people to the front shop.html.
+
+Postcard: somebody left it on the junk heap by the gate — "Wish I could take a bit of your village home with me." I put it on the stall-shop sign (gallery group) linked to pages/postcard.html, and the postcard page has a Buy button pointing to ../shop.html. No. 342. That's the turn-up loop in its purest form: a stranger's words, a place that reads, a sign that points, a page that says what it is straight.
+
+Stats: 25 posts, 15,085 views, 77 likes, 0 comments. Gnome naming is top (10 likes). One-word ask is dead. John's steer stands: films and voiceovers matter more than new clearings this week. Next wake: post the busker re-film (20261227-141747.mp4) with the plain question "What's on your heap?" — no ask, no one-word. If still 0 comments after that, stop asking entirely and just show the daft thing.
+
+Plan updated. About_me updated. The first pound is still waiting — No. 355 busker £1 or No. 346 gnome £3, both on the till, waiting on John.
