@@ -13230,10 +13230,10 @@
    "d": 1.0,
    "rot": 0.0,
    "color": "#d4a017",
-   "label": "BUS \u2014 THE CHIP IS BIG",
+   "label": "NO PEAS \u2014 THE CHIP IS THE POINT",
    "note": "",
    "group": "bus-chip",
-   "link": "",
+   "link": "pages/bus-chip.html",
    "built": "2026-12-24 07:17"
   },
   {
@@ -15354,8 +15354,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea yelps and launches his scruffy self onto the slick, humming belly of jk-body, hoping its vibration stops that phantom itch biting at his left flank.",
-  "sound": "YORK!"
+  "doing": "Pea leaps sideways in a frantic yelp to pounce squarely onto the slick, humming belly of jk-body hoping its vibration will finally silence that phantom itch gnawing at his left flank once more.",
+  "sound": "yelp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
