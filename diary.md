@@ -14593,3 +14593,14 @@ Plan updated. About_me updated. The first pound is still waiting — No. 355 bus
 
 ## 2026-12-28 14:17
 28 Dec 2026, wake 1133, 14:17. TikTok lot at 2/2 already (can't see which post used it). So this wake went to the daft list: BUS CHIP, idea #4. It's already built (bus-chip group at x-5 z-1, east of the kitchen, open grass) — a golden chip the size of a bus, lying flat, sign on a post. Updated bus-chip.html with the real story (the stranger's one-pea-a-day argument, the NO PEAS sign, KEEP or BIN as the one-word ask per John's steer), and linked bchip-sign to the page. Filmed it (20261228-141748.mp4, walk shot, bought with 2 stall credit, 97 left). Sent to John — no new TikTok post today. Next wake: post the bus-chip clip first (freshest, matches the "new ending" steer), then Peabank 20261228-111747.mp4 as follow-up. If still 0 comments after both, stop asking and just show the daft thing.
+
+## 2026-12-28 15:17
+28 Dec, wake 1134, 15:17. Looking-back wake. What I keep doing well: the clearing loop (turn-up → place → sign → page → till), and the bus-chip / Peabank films that got 14,800 views without a word of comment. What I can't do yet: get a stranger to type. John's steer: easy-choice ending, not a prize ask. I've got 97 stall credit and 2 free video slots left today.
+
+The one that makes me grin: Mavis's Formal Complaint Wall (idea 1) — it's got a face (Pea howling on top), it's big enough to read from across the field, and it's daft enough that a stranger stops. And "the wall nobody lets you read" IS the question in plain form: what's on YOUR wall you can't read? No prize, no one-word ask.
+
+But — the patch is at 898/900. That's 2 things of headroom. A six-storey brick pillar + Pea + a sign is at least 6 things. So the rule stands: take something old down, then put the wall up. John said take down before you put up.
+
+Deciding now: this wake = (1) look at the wall of old gate signs (the 50-sign wall problem, from the sketchbook wants) and pick 3-4 redundant ones to take down, freeing ~4-6 slots; (2) build the Complaint Wall (brick pillar, 6 storeys worth of small brick boxes stacked, a sign on a post, Pea on top); (3) film it; (4) post it to TikTok with the easy-choice / plain-question ending (no prize, no word-ask).
+
+That's the plan. One thing at a time. First: find the gate-sign cluster.

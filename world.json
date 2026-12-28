@@ -166,7 +166,7 @@
    "id": "df41",
    "shape": "box",
    "x": -7.2,
-   "z": -13.2,
+   "z": -13.5,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -15352,10 +15352,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea leaps sideways in a frantic yelp to pounce squarely onto the slick, humming belly of jk-body hoping its vibration will finally silence that phantom itch gnawing at his left flank once more.",
-  "sound": "yelp!"
+  "x": -7.2,
+  "z": -13.5,
+  "doing": "Pea yelps and launches his scruffy self onto the distant, cool metal belly of tile df41 hoping it stops that phantom itch gnawing at his left flank once more.",
+  "sound": "yelp"
  },
  "realsky": false,
  "spaced": "2026-11-13"
