@@ -14620,21 +14620,6 @@
    "built": "2026-12-27 12:17"
   },
   {
-   "id": "pet-87",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "one muddy flank",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-88",
    "shape": "sphere",
    "x": -6.6,
@@ -15346,6 +15331,21 @@
    "label": "one dusty ear-tip",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-97",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one slobber-streak",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15353,9 +15353,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.1,
-  "doing": "Pea launches himself belly-first directly into the cold steel of the jukebox-body to chase away the itch on his left flank.",
-  "sound": "Whump!"
+  "z": -6.0,
+  "doing": "Pea sniffs the cold steel of the jukebox-body one last time and then launches himself belly-first again to chase down that phantom itch right on his left flank.",
+  "sound": "yip-growl-sigh"
  },
  "realsky": false,
  "spaced": "2026-11-13"
