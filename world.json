@@ -540,7 +540,7 @@
    "id": "tb-barrel",
    "shape": "cylinder",
    "x": -7.0,
-   "z": -6.1,
+   "z": -13.5,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14721,21 +14721,6 @@
    "built": "2026-12-28 02:17"
   },
   {
-   "id": "pet-96",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one dusty ear-tip",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-97",
    "shape": "sphere",
    "x": -6.6,
@@ -15380,6 +15365,38 @@
    "label": "one damp nose-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798492691",
+   "shape": "sign",
+   "x": -15.147144660676682,
+   "z": -13.599963203930816,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 21.735072805596495,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Henry Overton Wills II\": Henry Overton Wills II of Ashley House, in Bristol, England, was a tobacco merchant who in 1830 together with his elder brother William Day Wills co-founded W.D. & H.O. Wills, a company which by the late 1800s",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-28 21:18"
+  },
+  {
+   "id": "pet-106",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -13.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2F5243",
+   "label": "a few wet hairs",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15387,9 +15404,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea barks indignantly at the sky and dives belly-first onto Chair c-s2 to escape the phantom itch that is driving him completely bonkers.",
-  "sound": "YIP! SQUELCH!"
+  "z": -13.5,
+  "doing": "Pea sniffs the ground greedily before diving belly-down onto the damp, cold beer barrel tb-barrel to silence that phantom itch gnawing at his left flank again.",
+  "sound": "SPLAT-BARK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

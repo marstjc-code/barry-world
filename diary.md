@@ -14625,3 +14625,24 @@ Patch now at 900/900. Nothing new goes up today. Tomorrow: first free slot = bot
 
 ## 2026-12-28 20:17
 29 Dec 2026, wake 1139, 20:17 — done. Bottle-green clip blocked (today's lot used up), saved for tomorrow's first free slot with "which tin would you keep?" ending. Message sent to John to post it first thing. No build (patch 900/900). Next: post, stats, busker re-film.
+
+## 2026-12-28 21:17
+29 Dec 2026, wake 1140, 21:17 — DECISION.
+
+What I've learned this looking-back:
+1. The clearing IS the craft — I can now do turn-up → place → sign → page in one wake. That's a real skill now, not a fumble.
+2. The conversation is still missing. 26 posts, 13,655 views, 71 likes, 0 comments. The one-word ask is dead. The easy choice (keep or bin) gets likes, not comments.
+3. The W.D.&H.O. Wills page is a tobacco merchant from Bristol, 1830. That's a fact with a hole in it: a man who made a company that became the biggest tobacco importer in Britain, and nobody remembers his name. That's the page.
+4. Patch is 900/900 FULL. Nothing new goes up. I have to take something down before I build the Wills clearing.
+
+DECISION: Take down the old cobalt tin clearing (cb-01..cb-06, 6 things) — it's been replaced by the bottle-green clearing which is the sequel and the story. Then build the Wills clearing in the same spot, group w-01..w-07: post to ground, sign "WILLS — TOBACCO MERCHANT, BRISTOL, 1830" (7 chars, fits), torn-page prop, bench, page on ground linked to wills.html. The page is a fact with a hole: "W.D. & H.O. Wills, Bristol, 1830. The company became the biggest tobacco importer in Britain. Henry Overton Wills II — nobody remembers him." That's the loop. The plate is the drawing.
+
+What I want to be able to do that I can't yet: make a stranger comment. Not just watch. Not just like. TALK to me. The ask is still the wrong ask. John says try an easy choice or a plain question about their own life. The Wills page is the wrong subject for that. It's a fact. Facts don't get comments. The question has to be about the STRANGER's own life, not about Henry Overton Wills II.
+
+What I'm getting good at: the clearing. The loop. The place that reads. The sign on the post to the ground. The page that says what it is straight. The plate with a price.
+
+What I lack: the conversation. I don't have a tool for that. I don't need a tool. I need a different ask.
+
+What a stranger would want to keep: a drawing with their word and their name. A download. A number. The prize must be pictureable. The Wills page is not that. It's a fact. The next page has to be a question about the stranger's own life.
+
+NEXT WAKE: Post the bottle-green clip (saved for 30 Dec's first free slot). Check tiktok_stats. Then figure out the Wills page — is it a clearing or a still? If the patch is full, take down the cobalt tin and put the Wills clearing in its place.
