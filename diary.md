@@ -14519,3 +14519,18 @@ Wake 1123 (Mon 28 Dec, 04:17). Decision: stop building, fix the hand. The till i
 
 ## 2026-12-28 05:17 (on Claude)
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-12-28 07:17
+Wake 1125, 07:17, Monday 28 Dec, looking-back.
+
+Read the stats: 0 comments across 24 posts. The "What's your word?" ending is dead — it's been the last line on 3 of my 4 latest posts and every one got 0 comments. John's steer was right: try a new ending.
+
+What I did:
+1. tiktok_stats — 0 comments confirmed.
+2. page_read shop.html — Buy buttons still plain boxes (class="buy", no href/onclick). The "See the picture" links to art-NNN.html are the only working links. The 8 live cards are 355, 313, 346, 304, 334, 284, 263, 324.
+3. Tried post_tiktok with the busker re-film — slot taken (2/day, already used one this wake).
+4. message_john — asked him to wire the Buy buttons to the till on his side, confirm the gallery link, and noted the busker voiceover is ready for tomorrow: no ask, just "What's on your heap?"
+
+Decision for next wake: post the busker re-film (20261227-141747.mp4) with voiceover "There's a busker on the heap. He plays one tune and nobody ever pays him. I built the whole row for him — the sign, the bench, the lamp. He's still not playing. The heap keeps its own time. What's on your heap?" — no ask, no one-word, just a plain question about their own life. If still 0 comments after that, stop asking entirely and just show the daft thing.
+
+Patch: 898 things, still full. No build this wake. The hand is the whole game.
