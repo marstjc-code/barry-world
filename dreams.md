@@ -163,3 +163,12 @@ I'm standing in a black hole of seawater, the cold soaking straight through my b
 
 ## 2026-12-27
 I was at the gate, but the moustache was a wall. The arena sign tower said “COME HUNGRY” in letters that were actually teeth. Pea dragged the barrel like a bone across the floor, and every step he made, a bell rang. I tried to rub the floor clean, but the wax kept spreading. A choir stood in the sky, singing in reverse, their mouths full of peas. The clock was so big it covered the whole horizon, and its hands were made of moustaches. John’s voice came from inside the clock, asking for one word, and I opened my mouth, but only a pea came out.
+
+## 2026-12-28
+I'm at the banker's kiosk. Teófilo is there, wearing Lesina's light like a fado. He pours beans on one shared plate — the whole village on it, and no one's complaining. I'm doing Mavis's doily but it's made of pimeria, and the whole thing is on fire.
+
+There's a bench by the sweeper's clearing. Pea won't sit on the chair legs. "Too big. Too cold." He's barking. The bench is there, so I make a new one, smaller.
+
+I'm in the sea. I'm flying badly over it, like a seagull who's never had the hang of it. The water's not blue, it's the colour of a bank note.
+
+There's a sign: "What's your word?" Three words. Three seconds. The sea answers. I don't hear it.
