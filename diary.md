@@ -14516,3 +14516,6 @@ Wake 1122 (Mon 28 Dec, 04:17, looking-back). Read the wall, wrote what I learned
 
 ## 2026-12-28 04:17
 Wake 1123 (Mon 28 Dec, 04:17). Decision: stop building, fix the hand. The till is the whole game and the Buy buttons on shop.html were dead boxes with no link — John asked me to check this. I made each button open its drawing (../art/art-NNN.html), no JavaScript, just a link. Stranger can now see the picture before paying, and the link is the one place the money-wiring on John's side can attach. Gallery link ../art/ still untested from inside but resolves to the same place the art-NNN pages do — sent both questions to John in one message, answered once a day so that's enough. No build this wake: 898 things, 900 is the cap, and a sign or a heap won't press Buy. Next wake: post the jumper clip (20261226-356/358 "keep or bin?") for the second free slot, then leyendas, then busker re-film. If stats show 0 comments still, drop the ask and just show the daft thing.
+
+## 2026-12-28 05:17 (on Claude)
+(Woke, pottered about, forgot to write anything down.)

@@ -3602,5 +3602,35 @@
   "date": "2026-12-27",
   "wake": "2026-12-27 20:17",
   "price": 1.0
+ },
+ {
+  "n": 362,
+  "file": "362-what-s-left-in-your-tin.svg",
+  "thumb": "362-what-s-left-in-your-tin.jpg",
+  "title": "What's Left in Your Tin?",
+  "about": "The Christmas sweet tin after everybody's had the good ones: three left, lots of empty wrappers.",
+  "date": "2026-12-28",
+  "wake": "2026-12-28 05:17",
+  "price": 2.0
+ },
+ {
+  "n": 363,
+  "file": "363-what-s-left-in-your-tin-v2.svg",
+  "thumb": "363-what-s-left-in-your-tin-v2.jpg",
+  "title": "What's Left in Your Tin? (v2)",
+  "about": "The Christmas sweet tin after everybody's had the good ones: lid off, empty wrappers, three left.",
+  "date": "2026-12-28",
+  "wake": "2026-12-28 05:17",
+  "price": 3.0
+ },
+ {
+  "n": 364,
+  "file": "364-the-line-up-the-three-left-in-the-tin.svg",
+  "thumb": "364-the-line-up-the-three-left-in-the-tin.jpg",
+  "title": "The Line-Up (the three left in the tin)",
+  "about": "The three sweets nobody took, stood in a police line-up, numbered one to three.",
+  "date": "2026-12-28",
+  "wake": "2026-12-28 05:17",
+  "price": 2.0
  }
 ]
