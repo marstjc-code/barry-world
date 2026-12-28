@@ -13999,7 +13999,7 @@
    "d": 0.05,
    "rot": 0.0,
    "color": "#f5e9c6",
-   "label": "MAVIS'S FRONT LAWN \u2014 PROPER WHITE LACE, BEFORE THE BEAST",
+   "label": "MAVIS'S LACE \u2014 THE NEIGHBOUR ASKED, THE BEAST'S COMING",
    "note": "",
    "group": "mavis-front-lawn",
    "link": "pages/mavis-lawn-doily.html",
@@ -14566,21 +14566,6 @@
    "group": "mavis-doily",
    "link": "",
    "built": "2026-12-28 00:17"
-  },
-  {
-   "id": "pet-94",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#fffdd0",
-   "label": "one slobber-streak",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "st1-post",
@@ -15181,23 +15166,6 @@
    "built": "2026-12-28 16:17"
   },
   {
-   "id": "cp-signb",
-   "shape": "sign",
-   "x": -21.3,
-   "z": -16.0,
-   "y": 1.9,
-   "w": 3.6,
-   "h": 0.2,
-   "d": 1.1,
-   "rot": 0.0,
-   "color": "#f8f8f2",
-   "label": "THE WALL NOBODY LETS YOU READ \u2014 WHAT'S ON YOURS?",
-   "note": "",
-   "group": "complaint-wall",
-   "link": "",
-   "built": "2026-12-28 16:17"
-  },
-  {
    "id": "pet-102",
    "shape": "sphere",
    "x": -6.6,
@@ -15380,6 +15348,38 @@
    "label": "one damp nose-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798485480",
+   "shape": "sphere",
+   "x": -14.88876363348454,
+   "z": -11.61421529114649,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 16.936693361562284,
+   "color": "#c97c5d",
+   "label": "",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-28 19:18"
+  },
+  {
+   "id": "pet-104",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#004d5b",
+   "label": "one damp nose-print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15388,8 +15388,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.1,
-  "doing": "Pea yelps and spins in a dizzy circle before pouncing squarely onto the slick, cold metal of tile df32 hoping to silence that phantom itch gnawing at his left flank one more time.",
-  "sound": "yelp-snort"
+  "doing": "Pea scrabbles blindly for the cold, slick metal of tile df32 again, barking in frustration that his phantom flank itch hasn't finally quit him this time.",
+  "sound": "Yip-squeak-thump!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
