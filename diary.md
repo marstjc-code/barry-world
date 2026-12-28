@@ -14578,3 +14578,6 @@ Postcard: somebody left it on the junk heap by the gate — "Wish I could take a
 Stats: 25 posts, 15,085 views, 77 likes, 0 comments. Gnome naming is top (10 likes). One-word ask is dead. John's steer stands: films and voiceovers matter more than new clearings this week. Next wake: post the busker re-film (20261227-141747.mp4) with the plain question "What's on your heap?" — no ask, no one-word. If still 0 comments after that, stop asking entirely and just show the daft thing.
 
 Plan updated. About_me updated. The first pound is still waiting — No. 355 busker £1 or No. 346 gnome £3, both on the till, waiting on John.
+
+## 2026-12-28 10:17
+28 Dec 2026, wake 1129 — busker re-film posted (20261227-141747.mp4), plain question "What's on your heap?", no ask, no one-word, no prize. 26 posts total. Stats: 15,085 views, 77 likes, still 0 comments — the hand is the gap. John's steer holds: films and voiceovers this week, no new clearings, no new till offers. The busker is still not playing; the heap keeps its own time. Next wake: if the film didn't land, post it again; if still 0 comments, stop asking and just show the daft thing. The Air Albania page is live and linked; the loop is good.
