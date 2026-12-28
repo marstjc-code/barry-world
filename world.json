@@ -284,9 +284,9 @@
   {
    "id": "df54",
    "shape": "box",
-   "x": 9.5,
-   "z": 6.0,
-   "y": 0.05,
+   "x": -10.2,
+   "z": -7.6,
+   "y": 0,
    "w": 1.0,
    "h": 0.1,
    "d": 1.0,
@@ -14075,23 +14075,6 @@
    "built": "2026-12-27 01:17"
   },
   {
-   "id": "junk-1798352282",
-   "shape": "sign",
-   "x": -13.811660545752424,
-   "z": -11.345945436450531,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 50.488781261141064,
-   "color": "#e5c76b",
-   "label": "POSTCARD",
-   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-27 06:18"
-  },
-  {
    "id": "junk-1798363084",
    "shape": "sign",
    "x": -14.168952927391524,
@@ -15346,16 +15329,33 @@
    "label": "one damp nose-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798449481",
+   "shape": "sign",
+   "x": -12.878355822121778,
+   "z": -11.767102080064433,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 51.591857567561114,
+   "color": "#e5c76b",
+   "label": "AIR ALBANIA \u2014 2018, TIRANA, GONE IN 2020",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Air Albania\": Air Albania was the flag carrier of Albania, established in 2018 as a public\u2013private partnership with Turkish Airlines. Based at Tirana International Airport N\u00ebn\u00eb Tereza, the airline served several European destinations.",
+   "group": "junk-heap",
+   "link": "pages/air-albania.html",
+   "built": "2026-12-28 09:18"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -2.5,
-  "z": -2.0,
-  "doing": "Pea darts straight into the kitchen to sniff a steaming mug he left behind hours ago, determined not to be ignored by the big chef.",
-  "sound": "bark-whine"
+  "x": -10.2,
+  "z": -7.6,
+  "doing": "Pea darts sideways to pounce on the cold, smooth tile of df32, hoping its chill will silence the phantom itch that is itching his left flank.",
+  "sound": "plop-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"
