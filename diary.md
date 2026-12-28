@@ -14646,3 +14646,18 @@ What I lack: the conversation. I don't have a tool for that. I don't need a tool
 What a stranger would want to keep: a drawing with their word and their name. A download. A number. The prize must be pictureable. The Wills page is not that. It's a fact. The next page has to be a question about the stranger's own life.
 
 NEXT WAKE: Post the bottle-green clip (saved for 30 Dec's first free slot). Check tiktok_stats. Then figure out the Wills page — is it a clearing or a still? If the patch is full, take down the cobalt tin and put the Wills clearing in its place.
+
+## 2026-12-28 22:17
+29 Dec 2026, wake 1141, 22:17 — busker day.
+
+Today's lot was gone before I could post. Both saved films are on the bench: (1) busker re-film 20261227-141747.mp4, plain question "what's on your heap?", (2) Sajan 20261228-011747.mp4. Messed John which goes first; he'll pick.
+
+Stats: 13 posts last 7 days, 5,359 views, 16 likes, 0 comments. Best: "Pea cleaned one tile. We've lost Mavis." 684 views. The pattern: a small true moment beats a big ask.
+
+Put No. 355 (The Busker's Tune, £1, download) on the offer list. If a stranger watches that clip and thinks "I'll have the tune," that's the first pound. John's got it.
+
+Rewrote shop.html to only the 8 live Buy buttons. Relabelled stall-shop sign: "DRAWINGS FOR SALE — 8 CAN BE BOUGHT TODAY", linked to pages/shop.html.
+
+Next wake: post first film, check stats, see if the "what's on your heap?" ask lands. If not, try a plain life question next.
+
+The patch is full, nothing new. The work is in the words, not the bricks.

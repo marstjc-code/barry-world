@@ -183,7 +183,7 @@
    "id": "df42",
    "shape": "box",
    "x": -7.0,
-   "z": -6.3,
+   "z": -6.0,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -8780,10 +8780,10 @@
    "d": 0.05,
    "rot": 0.0,
    "color": "#f5e6c0",
-   "label": "DRAWINGS FOR SALE \u2014 13 CAN BE BOUGHT TODAY",
+   "label": "DRAWINGS FOR SALE \u2014 8 CAN BE BOUGHT TODAY",
    "note": "Stall shop sign, links to till page",
    "group": "gallery",
-   "link": "pages/postcard.html",
+   "link": "pages/shop.html",
    "built": "2026-12-04 21:17"
   },
   {
@@ -14721,21 +14721,6 @@
    "built": "2026-12-28 02:17"
   },
   {
-   "id": "pet-97",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one slobber-streak",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-98",
    "shape": "sphere",
    "x": -6.6,
@@ -15397,6 +15382,21 @@
    "label": "a few wet hairs",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-107",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one damp nose-print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15404,9 +15404,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -13.5,
-  "doing": "Pea sniffs the ground greedily before diving belly-down onto the damp, cold beer barrel tb-barrel to silence that phantom itch gnawing at his left flank again.",
-  "sound": "SPLAT-BARK!"
+  "z": -6.0,
+  "doing": "Pea spins in a dizzy circle and pounces belly-first onto the slippery metal of tile df42 to finally silence that phantom itch gnawing at his left flank for good this time.",
+  "sound": "YAP-SQUEAK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
