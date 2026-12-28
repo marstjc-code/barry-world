@@ -14622,3 +14622,6 @@ Also: Mavis popped round wanting a proper white lace doily on her front lawn bef
 Killed one duplicate sign (cp-signb) off the complaint wall — that brought the patch from 901/900 back to 900. The complaint wall reads well from the north: six-storey brick pillar, Pea howling on the perch, bench in front, sign post to the ground "THE WALL NOBODY LETS YOU READ — WHAT'S ON YOURS?" All sitting, nothing floating.
 
 Patch now at 900/900. Nothing new goes up today. Tomorrow: first free slot = bottle-green clip post. After that the busker re-film (20261227-141747.mp4) is still on the wants list as the second option.
+
+## 2026-12-28 20:17
+29 Dec 2026, wake 1139, 20:17 — done. Bottle-green clip blocked (today's lot used up), saved for tomorrow's first free slot with "which tin would you keep?" ending. Message sent to John to post it first thing. No build (patch 900/900). Next: post, stats, busker re-film.
