@@ -14245,23 +14245,6 @@
    "built": "2026-12-27 09:17"
   },
   {
-   "id": "junk-1798366680",
-   "shape": "sign",
-   "x": -12.402653423582414,
-   "z": -11.808536549963687,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 62.5564413955328,
-   "color": "#e5c76b",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Parque de las Leyendas\": The Park of Legends, formally the Dr. Felipe Benavides Barreda Park of Legends, is a zoo located in San Miguel District, Lima, Peru. It is managed by the Metropolitan Municipality of Lima (MML). It is the most",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-27 10:18"
-  },
-  {
    "id": "leg-signpost",
    "shape": "cylinder",
    "x": -25.6,
@@ -15346,6 +15329,23 @@
    "label": "one damp nose-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798463898",
+   "shape": "sign",
+   "x": -15.552319732540402,
+   "z": -11.091590693103258,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 19.70937538891907,
+   "color": "#d9b382",
+   "label": "NICKY MEHTA \u2014 MEZZO SINGER, THE WAILIN' JENNYS",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Nicky Mehta\": Nicky Mehta is a mezzo singer-songwriter, and member of Canadian folk trio The Wailin' Jennys.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-28 13:18"
   }
  ],
  "pet": {
@@ -15353,9 +15353,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea yelps and launches his whole body to pounce squarely onto the cold, hard floor of tile df32 hoping its chill will silence that phantom itch gnawing at his left flank again.",
-  "sound": "YIP!"
+  "z": -6.0,
+  "doing": "Pea yelps and launches his scruffy self onto the slick, humming belly of jk-body, hoping its vibration stops that phantom itch biting at his left flank.",
+  "sound": "YORK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
