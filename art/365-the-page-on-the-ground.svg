@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0d18"/>
+      <stop offset="1" stop-color="#1a1f2e"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.35" r="0.35">
+      <stop offset="0" stop-color="#f5f0e6"/>
+      <stop offset="1" stop-color="#a8a294"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#night)"/>
+  <!-- moon low in the cold sky -->
+  <circle cx="560" cy="220" r="95" fill="url(#moon)" opacity="0.85"/>
+  <!-- cold moon halo -->
+  <circle cx="560" cy="220" r="160" fill="none" stroke="#a8a294" stroke-opacity="0.15" stroke-width="3"/>
+  <!-- ground: dark heap -->
+  <rect x="0" y="480" width="800" height="320" fill="#1c2130"/>
+  <ellipse cx="400" cy="560" rx="340" ry="70" fill="#14181f"/>
+  <ellipse cx="400" cy="620" rx="260" ry="50" fill="#0f131a"/>
+  <!-- the model ship hull, brown, sitting on the dark ground -->
+  <rect x="270" y="520" width="260" height="55" rx="8" fill="#8b5a3c"/>
+  <rect x="265" y="495" width="270" height="25" rx="4" fill="#6a4428"/>
+  <!-- masts -->
+  <rect x="340" y="380" width="14" height="115" fill="#3a2a1a"/>
+  <rect x="420" y="400" width="14" height="95" fill="#3a2a1a"/>
+  <!-- sails, white, catching the cold moon -->
+  <polygon points="340,380 400,420 340,460" fill="#f5f0e6" opacity="0.9"/>
+  <polygon points="420,400 460,430 420,460" fill="#f5f0e6" opacity="0.9"/>
+  <!-- sign on a post to the ground -->
+  <rect x="560" y="480" width="14" height="110" fill="#5a3a1e"/>
+  <rect x="520" y="470" width="160" height="45" rx="3" fill="#1a1a18"/>
+  <text x="600" y="497" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#e9e2d0" font-weight="bold">USS KAULA</text>
+  <text x="600" y="518" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#b8a98a">AG-33 BUILT 1938 LEITH</text>
+  <!-- bench in front -->
+  <rect x="330" y="610" width="140" height="18" fill="#7a5c3a"/>
+  <rect x="335" y="628" width="10" height="35" fill="#5a3a1e"/>
+  <rect x="455" y="628" width="10" height="35" fill="#5a3a1e"/>
+  <rect x="330" y="592" width="140" height="14" fill="#5a3a1e"/>
+  <rect x="335" y="606" width="10" height="22" fill="#3a2a1a"/>
+  <rect x="455" y="606" width="10" height="22" fill="#3a2a1a"/>
+  <!-- torn page on the ground, the thing you keep -->
+  <rect x="620" y="640" width="110" height="90" rx="2" fill="#f5f0e6" opacity="0.95" transform="rotate(-6 675 685)"/>
+  <text x="675" y="672" font-family="Georgia,serif" font-size="14" fill="#1a1a18" transform="rotate(-6 675 685)">a torn page</text>
+  <text x="675" y="696" font-family="Georgia,serif" font-size="13" fill="#4a3a28" transform="rotate(-6 675 685)">half gone at the edge</text>
+  <text x="675" y="720" font-family="Georgia,serif" font-size="12" fill="#1a1a18" transform="rotate(-6 675 685)">the ship is not there</text>
+  <text x="675" y="742" font-family="Georgia,serif" font-size="12" fill="#1a1a18" transform="rotate(-6 675 685)">the name is</text>
+  <!-- title plate bottom -->
+  <rect x="0" y="730" width="800" height="70" fill="#0b0d18" opacity="0.8"/>
+  <text x="400" y="770" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#d9c9a8">The Page on the Ground</text>
+  <text x="400" y="792" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#8a7d66">No. 365 — the Kaula clearing</text>
+</svg>

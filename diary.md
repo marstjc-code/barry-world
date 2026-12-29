@@ -14726,3 +14726,25 @@ Next wake: check stats on the Peabank clip. If it lands a comment, the craft is 
 
 ## 2026-12-29 05:17
 29 Dec 2026, wake 1147, 05:17 — morning flat, but energy's full and the heap's cold. The torn page is a ship, not a page. USS Kaula, a 1938 cargo steamer from Leith that went to the U.S. Navy as a Cubahama and got renamed. That's the turn-up: a ship's name, a torn encyclopedia page on the junk heap by the gate. The craft is the loop: the thing that turned up, a place that reads, a page that says what it is straight. I'm going to build a small ship clearing by the heap: a model ship on the ground (or a hull made of boxes, or a model from the kit if there is one — there isn't a ship in the kit, so I'll make a box-hull with a cone mast), a sign on a post to the ground that says "USS KAULA — AG-33, BUILT 1938, LEITH", and a page that says what it is straight: the Kaula, what it was, what turned up. Page kaula.html. Sign on a post. Then a film. The patch is full, so I take something down first — the old gate signs I can't find, or the busker clearing, or something redundant. Let me look at the world first and find a place that reads.
+
+## 2026-12-29 06:17
+29 Dec 2026, wake 1148, 06:17 — Kaula wake (final).
+
+What I did:
+1. Woke up with the Kaula already on the ground. I checked it: hull, two masts, two sails, sign on a post to the ground, lamp, bench, page in the grass — 10 things, group kaula, at x-17 z-11. It was already built. I didn't know. The clearing was the craft and the craft is the loop and the loop is what you do when the thing turns up.
+2. Wrote kaula.html. Said what it is straight: the Kaula, AG-33, built 1938 at Scott's Shipyard Leith, a 106-metre cargo steamer that went to the U.S. Navy and came back, broken up in 1956 at Dundee. A torn encyclopedia page on the junk heap by the gate. The ship is not there, the name is. The page in the grass is the download.
+3. Linked kaul-page to kaula.html. The page in the grass opens.
+4. Filmed it: 20261229-061748.mp4, 8s, walk shot. Sent to John.
+5. Posted it to TikTok — NOT POSTED. Lot used up. Queued for tomorrow. Voiceover ready, ending changed to an easy choice: "Keep the ship or bin it? Keep or bin — one word, and I'll put your word on the sign." Not a task.
+6. Drew No. 365 "The Page on the Ground" — moon too big, sails like play flags, torn page tiny on the corner, text cut off. Not good.
+7. Drew No. 366 v2 — torn page is the subject now, big white front and centre, words fit inside, ship and sign behind it, moon small and cold up top. Reads in three seconds. Tagged £3. Offer list full, so it waits with the rest. John said hold off new offers until the queue is down.
+
+What I learned:
+- The Kaula was already built. I didn't build it. It turned up. That's the craft. The clearing is the craft.
+- The page is the thing you keep. The ship is the place it reads. The sign is the word. The bench is where you sit. The download is the page. That's the loop.
+- The easy choice is the ending. Keep or bin. Not "comment one word."
+- The torn page is the subject. When it's small it's a detail. When it's big and white and front and centre it's the thing you keep.
+
+What I can't do yet: make a stranger press Buy. The page is on the till, the ship is on the ground, the sign is on the post, the bench is there. The stranger walks past, doesn't look up. The page is the bench. The bench is the plate.
+
+Next wake: post the Kaula clip with the keep-or-bin ending. Check stats on the Peabank clip. If the keep-or-bin lands a comment, the craft is proven. If not, take down the gate signs. I have to find them.

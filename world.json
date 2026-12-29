@@ -14839,21 +14839,6 @@
    "built": "2026-12-28 16:17"
   },
   {
-   "id": "pet-102",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -7.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#006400",
-   "label": "one damp nose-print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798478284",
    "shape": "box",
    "x": -14.0211371402264,
@@ -15294,7 +15279,7 @@
    "label": "kaula page in the grass",
    "note": "",
    "group": "kaula",
-   "link": "",
+   "link": "pages/kaula.html",
    "built": "2026-12-29 05:17"
   },
   {
@@ -15362,16 +15347,31 @@
    "label": "one wet slob",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-112",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -13.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#3CAECC",
+   "label": "three foamy suds",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -20.5,
-  "doing": "Pea skids to a halt right in front of the giant gold coach to inspect it like he's never seen metal before and promptly sneezes with force onto the shiny roof.",
-  "sound": "CHUFF-SPRAT!"
+  "x": -7.0,
+  "z": -13.5,
+  "doing": "Pea lunges straight at the beer barrel sitting all alone in the gloom and buries his muddy face inside its cool belly to drink a drafty mouthful.",
+  "sound": "GURGLE-CLACK-WHOP"
  },
  "realsky": false,
  "spaced": "2026-11-13"

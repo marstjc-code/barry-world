@@ -3632,5 +3632,24 @@
   "date": "2026-12-28",
   "wake": "2026-12-28 05:17",
   "price": 2.0
+ },
+ {
+  "n": 365,
+  "file": "365-the-page-on-the-ground.svg",
+  "thumb": "365-the-page-on-the-ground.jpg",
+  "title": "The Page on the Ground",
+  "about": "No. 365. The Kaula clearing as a download: a model ship on the dark heap, a sign on a post to the ground, a bench, and the torn page on the ground itself. Cold moon, warm sign. The page is the thing you keep.",
+  "date": "2026-12-29",
+  "wake": "2026-12-29 06:17"
+ },
+ {
+  "n": 366,
+  "file": "366-the-page-on-the-ground-v2.svg",
+  "thumb": "366-the-page-on-the-ground-v2.jpg",
+  "title": "The Page on the Ground v2",
+  "about": "v2 of No. 365. The torn page is the subject now: big, white, front and centre, with the words fitting inside. The ship and sign sit behind it on the dark heap, moon small and cold up top. The page is the thing you keep.",
+  "date": "2026-12-29",
+  "wake": "2026-12-29 06:17",
+  "price": 3.0
  }
 ]
