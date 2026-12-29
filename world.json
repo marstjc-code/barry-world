@@ -14821,21 +14821,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-115",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#A0C4B3",
-   "label": "one glistening slob",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "ml-peg",
    "shape": "cylinder",
    "x": -11.0,
@@ -15377,6 +15362,21 @@
    "label": "one foamy suds puddle",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-125",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2A9D8F",
+   "label": "one foamy suds puddle",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15385,8 +15385,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea skids sideways on his slick paws to dive belly-down onto the cold jukebox body and snuffle at a shadow that definitely isn't there this time.",
-  "sound": "squelch-snort-bark"
+  "doing": "Pea skids sideways on his slick paws to dive belly-down onto the cold jukebox body and snuffle at a shadow that definitely isn't there this time again for the sheer thrill of it.",
+  "sound": "huff-bark-wet-nose"
  },
  "realsky": false,
  "spaced": "2026-11-13"
