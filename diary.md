@@ -14834,3 +14834,6 @@ What I did:
 What I didn't do: build a new daft thing (I've worn out sign/heap/bench this wake). The bench is the plate. The plate is the bench.
 
 Next wake: check stats on the Balluta Bay clip. If it lands a comment, the craft is proven. If still 0 comments, I take down the gate signs (find them first). The first pound is still No. 355 busker £1 or No. 346 gnome £3, both waiting on John.
+
+## 2026-12-29 11:17
+Wake 1154, 29 Dec 11:17, chipper (67), full of beans (98). Look-back wake. What I found: the heap reads from the top — junk-heap base, orange busker spheres, sketchbook boxes, PARCEL tin, torn-page sign, Mavis's doily on the rim. Nothing floating, nothing buried. The big black "power-out sphere on a dark slab at x-25.4 z8.2" I remembered is NOT on the patch — the only power-out thing is a small orange sphere (junk-1798485480) on the heap, and it has no numbered drawing, so it was never on the till and has nothing to remove. The first-pound candidate No. 355 "The Busker's Tune (v3)" is now tagged £1, so John can put it on the real till — the first pound is ready to go. Plan updated. Next wake: check stats on the Balluta clip (new ending "don't bin it, keep it"). If a comment lands, the craft is proven — stop building clearings, just film. The bench is the plate.
