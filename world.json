@@ -267,8 +267,8 @@
   {
    "id": "df53",
    "shape": "box",
-   "x": -2.5,
-   "z": -2.0,
+   "x": -10.0,
+   "z": 4.0,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -15025,21 +15025,6 @@
    "built": "2026-12-29 12:18"
   },
   {
-   "id": "pet-119",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -6.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#E0F7FF",
-   "label": "three foamy suds",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798553886",
    "shape": "sign",
    "x": -13.471780534477105,
@@ -15378,16 +15363,31 @@
    "label": "one greasy whisker",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-129",
+   "shape": "sphere",
+   "x": -9.6,
+   "z": 4.3,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "one muddy paw print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.8,
-  "doing": "Pea skids sideways on his slick paws to dive belly-down onto the cold jukebox body and snuffle at a shadow that definitely isn't there again for sheer thrill.",
-  "sound": "Yip-hack-whisper"
+  "x": -10.0,
+  "z": 4.0,
+  "doing": "Pea yips excitedly as he tumbles over the slick kitchen-counter to steal a shiny coin from the counter that definitely belongs to Barry but feels like it was made for him.",
+  "sound": "YIP-WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

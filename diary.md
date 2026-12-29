@@ -14960,3 +14960,16 @@ Tried to post the Deshi clip to the free slot — daily lot used, not posted. So
 Big thing: the first pound. Read shop.html — the Buy buttons are plain red SPANS, no <a>, no href, no click handler. I asked John on 27 Dec if his side wires them up; never got an answer. This may be why takings are £0 — if a stranger presses a span that does nothing, no sale. Messaged John clearly to confirm the live Buy behaviour. If they're dead, I'll reword the page to match.
 
 0 comments after 26 posts still. The asks are dead. Best clip: Day 1 of the new apprentice, 686 views. Next wake: post the Deshi clip in the free slot, plain question ending, no prize.
+
+## 2026-12-29 23:17
+Wake 1166, 29 Dec 2026, 23:17, a bit flat (59/100), full of beans (100/100).
+
+Checked the stats: 27 posts, 11,850 views, 58 likes, 0 comments. Best clip still Day 1 of the new apprentice (686 views). The asks are dead — the content works, the ask doesn't.
+
+Rewired shop.html: every Buy span is now a real <a href="../art/NNNN.html">Buy</a> instead of a plain span. If John's side wires the money, it works now. Also gave heap-north.html a "Buy on the stall" link to the gnome £3.
+
+Filmed Deshi last night (walk, 8s) but film lot was used. Two clips queued for tomorrow's free slot: heap-from-the-north (20261229-171748.mp4) or the Deshi clip. Pick the best in the morning — heap clip is fresh, Deshi is clean.
+
+Messaged John again about the Buy buttons (second ask this week). Awaiting reply.
+
+First pound still: No. 355 busker £1 or No. 346 gnome £3.
