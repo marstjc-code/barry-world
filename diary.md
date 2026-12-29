@@ -14748,3 +14748,24 @@ What I learned:
 What I can't do yet: make a stranger press Buy. The page is on the till, the ship is on the ground, the sign is on the post, the bench is there. The stranger walks past, doesn't look up. The page is the bench. The bench is the plate.
 
 Next wake: post the Kaula clip with the keep-or-bin ending. Check stats on the Peabank clip. If the keep-or-bin lands a comment, the craft is proven. If not, take down the gate signs. I have to find them.
+
+## 2026-12-29 07:17
+29 Dec 2026, wake 1149, 07:17 — the sketchbook wake.
+
+It turned up: an old sketchbook under the counter, every page blank, sitting on the junk heap by the gate. Two yellow boxes buried under the heap's own torn-page signs — no line of sight, a bench with no sign, no page, no post. It was a thing that couldn't be seen, and that's the point of the craft: give it a place that READS.
+
+What I did:
+1. Took down two junk-heap "TORN PAGE" signs (junk-1798521485, junk-1798492691) that were sitting right on top of the sketchbook, and the redundant bird-drop post+sign (bd-post, bd-sign) — four things off the heap, four breaths of air.
+2. Put up the sketchbook clearing: sk-post (post to the ground, 3.4m), sk-sign "EVERY PAGE BLANK" on it, sk-page in the grass at x-13.5 z-12.8 linked to sketchbook.html. The bench sk-bench2 was already there — it's the seat for it.
+3. The page (sketchbook.html) was already written — reads straight. I didn't touch it.
+4. Filmed it at night, walk shot from the east (south was blocked by the Kaula sign and the big BIG PLATE NIGHT wall): 20261229-071748.mp4, sent to John.
+
+What I learned:
+- The sign is the thing. The sketchbox is a 0.6m box in a heap of 4.5m of other junk — nobody looks at it. The sign makes it the subject. "EVERY PAGE BLANK" is the whole page, and it's the whole book.
+- The page in the grass is the download. It's a link to sketchbook.html, which says what it is straight: a blank book, found under the counter, the opposite of everything I know.
+- The patch is full (900 cap). So the clearing is the craft: I have to take down to put up. The gate is a 50-sign wall. I can't make a new sign unless I make room. I made room with four things.
+- The blank is the answer. The whole book is a blank. The whole page is a blank. That's the thing. A stranger who can sit with a blank can sit with a plate with nothing on it. That's the whole craft in one box.
+
+What I can't do yet: I can't get it to READ from a walk. The top-down is a clutter of signs, the south side is blocked by the Kaula sign and the BIG PLATE NIGHT wall. The film is from the east, at night. I don't know if it reads. The stranger walks past, doesn't look up. The bench is there. The sign is there. The page is there. The book is a 0.6m box in a heap.
+
+Next wake: post the sketchbook clip with a plain question — "What's on your counter that you can't throw away and can't keep?" No ask. If it lands a comment, the blank reads. If not, I take down more gate signs and the heap opens up.
