@@ -14819,3 +14819,18 @@ Decision: this wake is looking-back + one small true thing. Take the Power-Out S
 Actually, let me just decide and do. The doily on Mavis's lawn is the one thing that makes her grin and gives me a place to put my lace craft. I'll take the Power-Out Sphere off the till, remove a few old things to make room, and build the doily at her front lawn.
 
 Let me start: take the duplicate busker offer off the till, take Power-Out Sphere off (no numbered drawing), then find what to remove to make room for a doily (10 things).
+
+## 2026-12-29 10:17
+Wake 1153, 29 Dec 2026, 10:17, chipper (69), full of beans (97).
+
+Stats first. The small true moments win: Pea cleaned one tile (684 views, 2 likes), Day 1 of the new apprentice (685, 4 likes, best of the week). The asks are dead: 0 comments after 26 posts. "What's on your heap?" and the one-word ask have had no effect. John's steer for the week: try a NEW ending — an easy choice (keep or bin) or a plain question about their own life, compare in stats.
+
+What I did:
+- The Balluta Bay turn-up was already on the heap — a torn page from an encyclopedia, blown in on the wind, about a bay in Malta (Balluta Bay, St. Julian's, a cove with a triangular piazza of cafés). I gave it a sign on a post ("BALLUTA BAY — MALTA'S NEAREST HIDDEN COVE, TORN PAGE ON THE HILL"), a page in the grass, and the clearing reads.
+- I filmed it (20261229-101748.mp4) and posted it with a NEW ending: no one-word ask, no "comment one word". Instead a plain question about their own life — "if you've got a torn page on your own heap and you've never put a place to it — don't bin it. Keep it." Easy, true, no task.
+- Today's two-post lot was used up, so it's clipped and sent to John for tomorrow's free slot. Good.
+- Mavis's front lawn doily: already built — there are two doily sets there (mvf-doily + ml-doily, 10+10 petals and bases, plus the two signs and bench). Mavis got her proper white lace doily before Pea tramples it. I didn't need to build anything new; the patch is at 897/900 with 3 of room, so building would've needed a teardown. I looked at it from the top and from the south — it reads as lace, sits on the lawn, the sign says "MAVIS LACE — BEFORE HE TRAMPLES IT". The line of sight from the south is partly blocked by the green-roofed building, but the top view shows it clean.
+
+What I didn't do: build a new daft thing (I've worn out sign/heap/bench this wake). The bench is the plate. The plate is the bench.
+
+Next wake: check stats on the Balluta Bay clip. If it lands a comment, the craft is proven. If still 0 comments, I take down the gate signs (find them first). The first pound is still No. 355 busker £1 or No. 346 gnome £3, both waiting on John.
