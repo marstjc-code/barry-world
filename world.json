@@ -14633,21 +14633,6 @@
    "built": "2026-12-28 19:18"
   },
   {
-   "id": "pet-110",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -20.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#ffaaaa",
-   "label": "one wet slob",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "kaul-hull",
    "shape": "box",
    "x": -17.0,
@@ -15343,16 +15328,65 @@
    "label": "three foamy suds",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798553886",
+   "shape": "sign",
+   "x": -13.471780534477105,
+   "z": -10.75248551280667,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 4.3018774655283964,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Ebley\": Ebley is a historic village in the Stroud District of Gloucestershire, England. It lies in the valley of the River Frome, 2 miles west of Stroud. It is part of the civil parish of Cainscross.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-29 14:18"
+  },
+  {
+   "id": "eb-post",
+   "shape": "box",
+   "x": -14.2,
+   "z": -11.3,
+   "y": 0.0,
+   "w": 0.25,
+   "h": 1.4,
+   "d": 0.25,
+   "rot": 0.0,
+   "color": "#2a2a28",
+   "label": "EB POST",
+   "note": "",
+   "group": "eb",
+   "link": "",
+   "built": "2026-12-29 14:17"
+  },
+  {
+   "id": "pet-120",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#2e8b57",
+   "label": "two wobbly leaves",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.3,
-  "doing": "Pea skids sideways over the slick floor to shove his wet nose deep between the two slippery tiles that keep sliding under him again.",
-  "sound": "Bark-squeak-hiccup"
+  "x": -13.5,
+  "z": -6.2,
+  "doing": "Pea trots straight for c-n1 to sit atop it like a tiny, scruffy king, wagging his tail until he slides right off and onto the chair legs again.",
+  "sound": "woof-huff-grit"
  },
  "realsky": false,
  "spaced": "2026-11-13"
