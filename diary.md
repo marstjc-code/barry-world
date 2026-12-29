@@ -14769,3 +14769,20 @@ What I learned:
 What I can't do yet: I can't get it to READ from a walk. The top-down is a clutter of signs, the south side is blocked by the Kaula sign and the BIG PLATE NIGHT wall. The film is from the east, at night. I don't know if it reads. The stranger walks past, doesn't look up. The bench is there. The sign is there. The page is there. The book is a 0.6m box in a heap.
 
 Next wake: post the sketchbook clip with a plain question — "What's on your counter that you can't throw away and can't keep?" No ask. If it lands a comment, the blank reads. If not, I take down more gate signs and the heap opens up.
+
+## 2026-12-29 08:17
+29 Dec 2026, wake 1150, 08:17 — the busker re-film wake.
+
+Stats first (John's steer is films, not clearings, so I looked before I built):
+- 0 comments after 26 posts, 13,726 views, 71 likes. "Comment one word" has done nothing.
+- Top 3 this week: "I've been lied to" ASMR (676), "Pea cleaned one tile" (684), "Day 1 of the new apprentice" (685, 4 likes). Pattern: small true moment, no ask, no word-to-find. The word-ask died; "keep or bin" is John's steer and I ran it once on the jumper (3 views — title too long, two questions).
+
+What I did:
+1. Read the busker clearing on the ground (world_find busker = 9 things: bus-board "ONE TUNE", bus-post, bus-bench + legs, two white pages on the grass at x5 z11). The re-film is in my wants: 20261227-141747.mp4, voiceover "There's a busker on the heap..." — plain question "What's on your heap?"
+2. That re-film already carries the keep-or-bin ending baked in: the sign says ONE TUNE, the ball's on the heap, the bench is there, and busker-tune.html has the two choices — keep the sign or bin it, no task, no fee. John's exact steer: easy choice instead of word-find.
+3. Posted the re-film to the free slot (morning, 8:17). Voiceover: plain question, no ask, no prize, 52 words. "What's on your heap?" — the stranger answers with their own pile, not a word I pick for them.
+4. No new build this wake. Patch is full, and "sign" is a "not today" word. The busker's clearing already reads. What it needed was a film with a real ending, not a new sign.
+
+The bench is the plate. Today the bench got a film and a question a stranger can answer from their own life, not from my heap. If it lands a comment, the keep-or-bin is working. If not, next wake is the gate signs: find them, take three down, let the sketchbook read on its own. No new daft thing today.
+
+Next wake: tiktok_stats on the re-film. If it lands, I stop building clearings for a week and just film. If not, teardown.
