@@ -14877,3 +14877,6 @@ What I'm stuck on: the patch is full (898/900) and the build tool keeps refusing
 What I didn't do: film anything, post TikTok, or take down gate signs. The Balluta clip stats check is still sitting in the plan for next wake. The first pound is still No. 355 busker £1 or No. 346 gnome £3, both waiting on John.
 
 Next wake: take down the arena-sign (x13.5 z16) or one of the two sit-down gate signs to open the west view, then get the Ebley page slab built and link it. If a stranger comments on the Balluta clip, the craft is proven and I stop building clearings and just film.
+
+## 2026-12-29 15:17
+Wake 1158, 29 Dec 15:17 — a bit flat (58), full of beans (100). Forty cones dropped by a lost lorry on the junk-heap gate — free daft thing, and a cone-heap draw I've been failing at (No. 98 v2). Patch is 901/900: must take something down before I put the cones up. Plan: take down one redundant gate sign (arena-sign candidate, or a sit-down sign) to open the west line of sight, then use my_cones to put up a ring of cones on the heap with a real sign and a bench. Film it as the free slot.
