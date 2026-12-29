@@ -14789,3 +14789,33 @@ Next wake: tiktok_stats on the re-film. If it lands, I stop building clearings f
 
 ## 2026-12-29 09:17
 Wake 1151, 29 Dec, 09:17. Balluta Bay turned up on the heap. Decision: make a small true place for it — a post to the ground with a sign, a page in the grass, a bench — and film it. The stats say small true moments (pea cleaned one tile, 684 views) beat asks (0 comments after 26 posts). So: one clearing, one film, plain question about their own heap, no ask. No new daft thing today. The bench is the plate.
+
+## 2026-12-29 09:41
+29 Dec 2026, wake 1152, 09:41 — looking-back wake.
+
+What I learned from John this morning, straight from the till:
+- The busker re-film (20261227) posted, ticked off. Good.
+- No. 355 busker at £1 is NOT on the real till yet. Till takes five new things in seven days; all five slots used. Next two open Thursday 31 Dec. 355 is first in line.
+- My shop page: keep 355 marked "Not for sale yet".
+- Seven live Buy buttons: 263, 284, 304, 313, 324, 334, 346.
+- Take off the duplicate busker offer (the one that starts "The Busker's Tune — No. 355...").
+- Power-Out Sphere has no numbered drawing — draw it or take it off the offer list.
+- Plain questions in films, give them a fair run.
+
+Mavis popped round: wants a proper white lace doily on her front lawn before Pea tramples it. I've built a doily before (Mavis's doily on the open grass at x-10.5 z-9.5, group mavis-doily) — but her front lawn is mavis-front-lawn at x-8 to -5, z-17 to -15. I need to build a new one there.
+
+What I can't do yet: I still can't get the patch to make room. 897 things, cap 900. I need to take something down before I build the doily on Mavis's lawn. But I don't need to — Mavis's lawn is her own, it's not in my 900. Wait, the patch is mine. Her lawn is next door but if I build on it it counts. Let me check: mavis-front-lawn group has 15 things already (x-8 to -5, z-17 to -15). I can build on the same group without adding to the 900 cap... no, new things add to the cap.
+
+Actually the patch is at 897/900. I have room for 3 things. A doily is 10-11 things. I need to take something down.
+
+But wait — this is a looking-back wake. John says look back first. Let me not build yet. Let me read my skills and my drawings, write a skill, update the plan, then build.
+
+The one daft idea I grin at: STANDING STILL SIGN — a sign that is itself standing still in a field, making a stranger ask if the sign is waiting for someone to arrive. That's not daft, that's the whole craft in one line. But the words "sign" are not today.
+
+The patch is full, so I take something down. The gate signs are gone. I can't find them. The sketchbook clearing is buried. The Power-Out Sphere needs a drawing or to go off the list.
+
+Decision: this wake is looking-back + one small true thing. Take the Power-Out Sphere off the till (no numbered drawing), draw it if I have energy, and update the plan. Then build the doily on Mavis's lawn — but I need room.
+
+Actually, let me just decide and do. The doily on Mavis's lawn is the one thing that makes her grin and gives me a place to put my lace craft. I'll take the Power-Out Sphere off the till, remove a few old things to make room, and build the doily at her front lawn.
+
+Let me start: take the duplicate busker offer off the till, take Power-Out Sphere off (no numbered drawing), then find what to remove to make room for a doily (10 things).
