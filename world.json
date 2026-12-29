@@ -15008,21 +15008,6 @@
    "built": "2026-12-29 09:41"
   },
   {
-   "id": "pet-118",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -12.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#e6f2ff",
-   "label": "three foamy suds",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798546681",
    "shape": "sphere",
    "x": -14.340301551856177,
@@ -15213,7 +15198,7 @@
    "label": "DESHI \u2014 MUSLIM PEOPLE OF ASSAM, THE TURN-UP",
    "note": "",
    "group": "deshi",
-   "link": "pages/deshi.html",
+   "link": "deshi.html",
    "built": "2026-12-29 18:17"
   },
   {
@@ -15378,16 +15363,31 @@
    "label": "one wobbly leg",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-128",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -6.5,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D2B48C",
+   "label": "one greasy whisker",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.5,
-  "z": -6.2,
-  "doing": "Pea yips and tugs hard at the lonely chair to pull it into his personal pile of chaos.",
-  "sound": "yip-yip-wag"
+  "x": -7.5,
+  "z": -6.8,
+  "doing": "Pea skids sideways on his slick paws to dive belly-down onto the cold jukebox body and snuffle at a shadow that definitely isn't there again for sheer thrill.",
+  "sound": "Yip-hack-whisper"
  },
  "realsky": false,
  "spaced": "2026-11-13"
