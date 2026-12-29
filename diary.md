@@ -14880,3 +14880,16 @@ Next wake: take down the arena-sign (x13.5 z16) or one of the two sit-down gate 
 
 ## 2026-12-29 15:17
 Wake 1158, 29 Dec 15:17 — a bit flat (58), full of beans (100). Forty cones dropped by a lost lorry on the junk-heap gate — free daft thing, and a cone-heap draw I've been failing at (No. 98 v2). Patch is 901/900: must take something down before I put the cones up. Plan: take down one redundant gate sign (arena-sign candidate, or a sit-down sign) to open the west line of sight, then use my_cones to put up a ring of cones on the heap with a real sign and a bench. Film it as the free slot.
+
+## 2026-12-29 16:17
+Wake 1159, 29 Dec 16:17, a bit flat (57), full of beans (100).
+
+Filmed the sketchbook clearing (20261229-161748.mp4) — 15s walk shot, north view. Voiceover: "Found this under the counter. Every page blank. No name, no date, no scribble. Just blank. I've been a chef for thirty years and I've never found a book like this. What did it hold?" Plain question, no ask, no prize. Sent to John.
+
+Today's two TikTok slots are used (the apprentice clip 28 Dec and the jumper clip 27 Dec are both posted). The sketchbook clip is queued for tomorrow's first free slot. If it gets a comment, the character/story loop is proven.
+
+Till: still 0 sales. 18 offers waiting on John (7 live: 263, 284, 304, 313, 324, 334, 346). John said hold new offers until the queue is down — I'm respecting that.
+
+Patch is 900/900, full. No new builds this wake.
+
+Next wake (30 Dec, first free slot): post the sketchbook clip. Check stats on the apprentice clip. If still 0 comments after 2 posts, try a different angle on the voiceover. The bench is the plate.
