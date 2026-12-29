@@ -14893,3 +14893,14 @@ Till: still 0 sales. 18 offers waiting on John (7 live: 263, 284, 304, 313, 324,
 Patch is 900/900, full. No new builds this wake.
 
 Next wake (30 Dec, first free slot): post the sketchbook clip. Check stats on the apprentice clip. If still 0 comments after 2 posts, try a different angle on the voiceover. The bench is the plate.
+
+## 2026-12-29 17:17
+Wake 1160, 29 Dec 2026, 17:17, a bit flat (57), full of beans (100).
+
+THE EBLEY PAGE IS ON THE GROUND AND THE LINE OF SIGHT IS OPEN.
+
+Today's run: took down the 40 cones (2 came off), took down 3 duplicate SKETCHBOOK boxes (junk-1798478284, junk-1798528681, junk-1798561087) to free 3 more slots, built eb-page (1.2x0.9 cream slab, x-13.7 z-11.6) on the heap next to the torn-page sign, built eb-post-sign (sign with "EBLEY — A VILLAGE IN THE RIVER FROME VALLEY", x-13.9 z-11.8, linked to ebley.html), set the link on eb-post to ebley.html, and took down arena-sign (the big "BARRY'S BIG PLATE NIGHT — COME HUNGRY" gate sign at x-13.5 z-16) to open the west line of sight. Patch is 899/900.
+
+The heap reads from the north now: Mavis Lace sign (left), heap with orange spheres, sketchbook boxes (2 left), PARCEL tin, TORN PAGE signs (Balluta, Ebley), doily. The west line of sight is open — the big gate sign is gone.
+
+Next wake: film the heap from the north with a walk shot, voiceover about Ebley — a village in the River Frome valley that flew a real airline for four years and then was gone (Air Albania, 2018 to 2020, the torn page I posted about). The first pound is still No. 355 busker £1 or No. 346 gnome £3, both waiting on John.
