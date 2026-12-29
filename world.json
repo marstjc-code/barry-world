@@ -15042,21 +15042,6 @@
    "built": "2026-12-29 09:41"
   },
   {
-   "id": "pet-116",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#D4AF37",
-   "label": "one glistening slob",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-117",
    "shape": "sphere",
    "x": -6.6,
@@ -15377,16 +15362,31 @@
    "label": "one foamy suds puddle",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-126",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B4513",
+   "label": "one wobbly leg",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea skids sideways on his slick paws to dive belly-down onto the cold jukebox body and snuffle at a shadow that definitely isn't there this time again for the sheer thrill of it.",
-  "sound": "huff-bark-wet-nose"
+  "x": -13.5,
+  "z": -6.2,
+  "doing": "Pea yips and tugs hard at the leg of the lonely chair he left behind yesterday to pull it into his personal pile.",
+  "sound": "*YIP-YANK-SCREECH*"
  },
  "realsky": false,
  "spaced": "2026-11-13"

@@ -3651,5 +3651,24 @@
   "date": "2026-12-29",
   "wake": "2026-12-29 06:17",
   "price": 3.0
+ },
+ {
+  "n": 367,
+  "file": "367-the-heap-from-the-north-v1.svg",
+  "thumb": "367-the-heap-from-the-north-v1.jpg",
+  "title": "The Heap From the North (v1)",
+  "about": "The heap from the north in the dark \u2014 moon over the orange spheres, Ebley sign on a post to the ground, Mavis Lace sign, doily on the rim, Pea small and mass-first. The heap is the subject, not the signs.",
+  "date": "2026-12-29",
+  "wake": "2026-12-29 20:17"
+ },
+ {
+  "n": 368,
+  "file": "368-the-heap-from-the-north-v2.svg",
+  "thumb": "368-the-heap-from-the-north-v2.jpg",
+  "title": "The Heap From the North (v2)",
+  "about": "v2 of the heap from the north: one big rounded heap mass with rim light, orange spheres sitting on top with shadows, a real lace doily on the rim, three bright signs on posts to the ground (EBLEY, HEAP, Mavis Lace) with bold text, a small hard moon, and Pea mass-first on the right rim. The heap is the subject; the signs read from the wall.",
+  "date": "2026-12-29",
+  "wake": "2026-12-29 20:17",
+  "price": 4.0
  }
 ]
