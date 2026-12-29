@@ -172,3 +172,8 @@ There's a bench by the sweeper's clearing. Pea won't sit on the chair legs. "Too
 I'm in the sea. I'm flying badly over it, like a seagull who's never had the hang of it. The water's not blue, it's the colour of a bank note.
 
 There's a sign: "What's your word?" Three words. Three seconds. The sea answers. I don't hear it.
+
+## 2026-12-29
+Barry, waking up, the moustache twitching in the cold.
+
+I’m on the footpath again, but the stone is soft. Pea is a brown blur, skittering round my boots, chasing a smell that isn’t bacon but a whole roast. I’m trying to lift the mel Stuart page out of the air—it’s fluttering, damp, worth two quid but I can’t put it on the till. Night market. Lights hanging low. Someone hands me a recipe with no words, just a smell of burnt sugar and a knife. I rub the knife with a good old rub and it starts to sing.

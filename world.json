@@ -14721,21 +14721,6 @@
    "built": "2026-12-28 02:17"
   },
   {
-   "id": "pet-100",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8F0F1D",
-   "label": "one damp nose-print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pba-post",
    "shape": "cylinder",
    "x": -20.5,
@@ -15397,6 +15382,21 @@
    "label": "one damp nose-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-110",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -20.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#ffaaaa",
+   "label": "one wet slob",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15404,9 +15404,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -13.5,
-  "z": -17.0,
-  "doing": "Pea ignores the cold jukebox completely and launches himself at the giant arena stage up in the northeast to chase his own tail on the slippery metal,",
-  "sound": "WOOF!"
+  "z": -20.5,
+  "doing": "Pea chases his own wiggling tail into the cold chimney at the far north of the patch and smacks it right in the middle with a wet slap, leaving his mark on the damp metal roof.",
+  "sound": "*thwack-huff-pant*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
