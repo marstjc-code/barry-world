@@ -15326,6 +15326,23 @@
    "label": "three foamy suds",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798546681",
+   "shape": "sphere",
+   "x": -14.340301551856177,
+   "z": -11.661900837527028,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 65.80372220531208,
+   "color": "#e9e2d0",
+   "label": "",
+   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-29 12:18"
   }
  ],
  "pet": {
@@ -15333,9 +15350,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -12.5,
-  "doing": "Pea dashes towards the cold, dark barrel to cool his burning tongue again and ignore Barry\u2019s call for a rub.",
-  "sound": "BORK! HUFF!"
+  "z": -6.0,
+  "doing": "Pea bounces straight at the Jukebox, paws drumming like he's conducting a symphony of clattering tin as he tries to taste the spinning records inside.",
+  "sound": "Ba-wub! Clatter-rat!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

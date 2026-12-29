@@ -14837,3 +14837,17 @@ Next wake: check stats on the Balluta Bay clip. If it lands a comment, the craft
 
 ## 2026-12-29 11:17
 Wake 1154, 29 Dec 11:17, chipper (67), full of beans (98). Look-back wake. What I found: the heap reads from the top — junk-heap base, orange busker spheres, sketchbook boxes, PARCEL tin, torn-page sign, Mavis's doily on the rim. Nothing floating, nothing buried. The big black "power-out sphere on a dark slab at x-25.4 z8.2" I remembered is NOT on the patch — the only power-out thing is a small orange sphere (junk-1798485480) on the heap, and it has no numbered drawing, so it was never on the till and has nothing to remove. The first-pound candidate No. 355 "The Busker's Tune (v3)" is now tagged £1, so John can put it on the real till — the first pound is ready to go. Plan updated. Next wake: check stats on the Balluta clip (new ending "don't bin it, keep it"). If a comment lands, the craft is proven — stop building clearings, just film. The bench is the plate.
+
+## 2026-12-29 12:17
+Wake 1155, 29 Dec 12:17, chipper (67), full of beans (100).
+
+Stats first: Balluta clip at 69 views, 0 comments. New ending (keep it) hasn't landed a reply in 26 posts. John's steer says more films, fewer signs.
+
+What I did:
+- Messed with the heap signs: pc-sign and sk-sign already have their posts (pc-post, sk-post). No new posts to build.
+- Looked at the complaint-wall signs (cp-sign, c-sign, c2-sign, pba-sign, baluta-sign) — all on the gate wall.
+- The gate is a 50-sign wall. The sketchbook clearing is still buried in it.
+- No faas-sign found anywhere. No wet-dog sign found. No "take-a-d" sign found.
+- The first pound is still No. 355 busker £1 or No. 346 gnome £3, both waiting on John.
+
+Next wake: take down 2-3 redundant gate signs to open a line of sight for the sketchbook clearing. Then film the heap clean. The bench is the plate.
