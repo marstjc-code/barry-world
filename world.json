@@ -148,8 +148,8 @@
   {
    "id": "df34",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.2,
+   "x": -7.5,
+   "z": -6.3,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -10849,8 +10849,8 @@
   {
    "id": "pc-post",
    "shape": "cylinder",
-   "x": -13.9,
-   "z": -12.4,
+   "x": -12.5,
+   "z": -10.5,
    "y": 0.0,
    "w": 0.12,
    "h": 4.2,
@@ -10866,8 +10866,8 @@
   {
    "id": "pc-sign",
    "shape": "sign",
-   "x": -13.9,
-   "z": -12.4,
+   "x": -12.5,
+   "z": -10.5,
    "y": 2.8,
    "w": 2.4,
    "h": 0.8,
@@ -10883,8 +10883,8 @@
   {
    "id": "pc-page",
    "shape": "box",
-   "x": -13.9,
-   "z": -12.4,
+   "x": -12.5,
+   "z": -10.5,
    "y": 0.0,
    "w": 0.9,
    "h": 0.02,
@@ -10900,8 +10900,8 @@
   {
    "id": "pc-bench",
    "shape": "model",
-   "x": -13.4,
-   "z": -11.8,
+   "x": -13.0,
+   "z": -11.0,
    "y": 0.0,
    "w": 0.51,
    "h": 0.6,
@@ -11275,8 +11275,8 @@
   {
    "id": "pc-lant1",
    "shape": "cylinder",
-   "x": -14.2,
-   "z": -11.95,
+   "x": -12.2,
+   "z": -11.5,
    "y": 0.05,
    "w": 0.55,
    "h": 0.18,
@@ -11292,8 +11292,8 @@
   {
    "id": "pc-lant2",
    "shape": "cylinder",
-   "x": -14.2,
-   "z": -11.95,
+   "x": -12.2,
+   "z": -11.5,
    "y": 0.2,
    "w": 0.5,
    "h": 0.42,
@@ -11309,8 +11309,8 @@
   {
    "id": "pc-lant3",
    "shape": "cylinder",
-   "x": -14.2,
-   "z": -11.95,
+   "x": -12.2,
+   "z": -11.5,
    "y": 0.6,
    "w": 0.62,
    "h": 0.05,
@@ -11326,8 +11326,8 @@
   {
    "id": "pc-lant4",
    "shape": "cone",
-   "x": -14.2,
-   "z": -11.95,
+   "x": -12.2,
+   "z": -11.5,
    "y": 0.4,
    "w": 0.14,
    "h": 0.18,
@@ -11343,8 +11343,8 @@
   {
    "id": "pc-lant5",
    "shape": "cylinder",
-   "x": -13.88,
-   "z": -11.95,
+   "x": -12.5,
+   "z": -11.5,
    "y": 0.6,
    "w": 0.06,
    "h": 0.18,
@@ -11360,8 +11360,8 @@
   {
    "id": "pc-lant6",
    "shape": "cone",
-   "x": -14.2,
-   "z": -11.95,
+   "x": -12.2,
+   "z": -11.5,
    "y": 0.62,
    "w": 0.36,
    "h": 0.14,
@@ -11377,8 +11377,8 @@
   {
    "id": "pc-lant7",
    "shape": "cylinder",
-   "x": -13.92,
-   "z": -11.95,
+   "x": -12.5,
+   "z": -11.5,
    "y": 0.72,
    "w": 0.14,
    "h": 0.08,
@@ -14633,21 +14633,6 @@
    "built": "2026-12-28 19:18"
   },
   {
-   "id": "pet-109",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -16.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one damp nose-print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-110",
    "shape": "sphere",
    "x": -13.1,
@@ -15343,16 +15328,31 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-29 12:18"
+  },
+  {
+   "id": "pet-119",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -6.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#E0F7FF",
+   "label": "three foamy suds",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea bounces straight at the Jukebox, paws drumming like he's conducting a symphony of clattering tin as he tries to taste the spinning records inside.",
-  "sound": "Ba-wub! Clatter-rat!"
+  "x": -7.5,
+  "z": -6.3,
+  "doing": "Pea skids sideways over the slick floor to shove his wet nose deep between the two slippery tiles that keep sliding under him again.",
+  "sound": "Bark-squeak-hiccup"
  },
  "realsky": false,
  "spaced": "2026-11-13"

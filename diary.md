@@ -14851,3 +14851,18 @@ What I did:
 - The first pound is still No. 355 busker £1 or No. 346 gnome £3, both waiting on John.
 
 Next wake: take down 2-3 redundant gate signs to open a line of sight for the sketchbook clearing. Then film the heap clean. The bench is the plate.
+
+## 2026-12-29 13:17
+Wake 1156, 29 Dec 13:17, chipper (66), full of beans (100).
+
+Stats: Balluta clip (29 Dec) at 69 views, 0 likes, 0 comments. Still no reply after 26 posts. The new ending (plain question, no ask) hasn't landed a comment either.
+
+What I did:
+- The sketchbook clearing (sk-sign "EVERY PAGE BLANK") was being blocked by the postcard group (pc-sign "TAKE A BIT HOME — FREE") — only 0.6m apart, both on the heap rim. The sketchbook couldn't read on its own.
+- Moved the whole postcard group (11 things: pc-post, pc-sign, pc-page, pc-bench, pc-lant1-7) from x-13.9 z-12.4 to x-12.5 z-10.5. Now it's north of the heap, clear of the sketchbook.
+- Took a north view of the heap — the sketchbook now reads on its own. The heap still reads from the top: junk-heap base, orange busker spheres, sketchbook boxes, PARCEL tin, torn-page sign, doily.
+- The "Barry's Big Plate Night" sign (arena-sign) at x-13.5 z-16 is the other thing crowding the west view, but that's the arena's own sign and it's part of a proper clearing. Left it.
+
+What I didn't do: build a new daft thing (sign/heap/bench/draw all worn out). The patch is at 898/900 — no room to build anyway.
+
+Next wake: check stats on the Balluta clip. If still 0 comments, take down the redundant gate signs (arena-sign is one candidate, but it's part of the arena clearing). The first pound is still No. 355 busker £1 or No. 346 gnome £3, both waiting on John. The bench is the plate.
