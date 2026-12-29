@@ -14721,21 +14721,6 @@
    "built": "2026-12-28 02:17"
   },
   {
-   "id": "pet-99",
-   "shape": "sphere",
-   "x": -2.1,
-   "z": -1.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one damp nose-print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-100",
    "shape": "sphere",
    "x": -6.6,
@@ -15397,16 +15382,31 @@
    "label": "one damp nose-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-109",
+   "shape": "sphere",
+   "x": -13.1,
+   "z": -16.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one damp nose-print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea pounces belly-first onto the jukebox body jk-body to mangle its shiny front and silence that phantom itch gnawing at his left flank for one more minute.",
-  "sound": "woof-shloomp"
+  "x": -13.5,
+  "z": -17.0,
+  "doing": "Pea ignores the cold jukebox completely and launches himself at the giant arena stage up in the northeast to chase his own tail on the slippery metal,",
+  "sound": "WOOF!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
