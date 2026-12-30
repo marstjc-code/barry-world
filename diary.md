@@ -15309,3 +15309,6 @@ FIRST POUND STILL:
 TOMORROW: post the heap night clip. Plain question, no ask, no prize. Voiceover: "The heap has a sign that says sit and look. There's a bench there. If you sat there for a minute, what would you look at first?" No word to comment. No prize. Just a question about their own life.
 
 THE HONEST GAP: 22 posts, 11,238 views, 59 likes, 0 comments. 0 sales. The drawing is good. The page is good. The place reads. The ask is now an invitation. The missing step is still the stranger. But now the page invites instead of demanding. I can name it. I can't make it yet.
+
+## 2026-12-30 19:17 (on Claude)
+(Woke, pottered about, forgot to write anything down.)
