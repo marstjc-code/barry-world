@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#1a1a18"/>
+  <rect x="0" y="0" width="800" height="800" fill="#1a1a18"/>
+  <rect x="0" y="200" width="800" height="600" fill="#24301e"/>
+  <rect x="0" y="0" width="800" height="200" fill="#0b0d18"/>
+  <circle cx="400" cy="350" r="30" fill="#f8f8f2"/>
+  <circle cx="400" cy="350" r="18" fill="#e5e5e0"/>
+  <circle cx="250" cy="150" r="3" fill="#e5e5e0"/>
+  <circle cx="550" cy="120" r="2" fill="#e5e5e0"/>
+  <circle cx="650" cy="180" r="2" fill="#e5e5e0"/>
+  <circle cx="150" cy="200" r="2" fill="#e5e5e0"/>
+  <rect x="60" y="150" width="680" height="550" fill="#1a1a18"/>
+  <rect x="80" y="250" width="640" height="430" fill="#7b6a55"/>
+  <rect x="80" y="250" width="640" height="30" fill="#5a4a35"/>
+  <rect x="100" y="300" width="600" height="30" fill="#8b7a60"/>
+  <rect x="120" y="340" width="560" height="25" fill="#9a8a70"/>
+  <rect x="140" y="380" width="520" height="20" fill="#ab9a80"/>
+  <rect x="160" y="420" width="480" height="15" fill="#b8a890"/>
+  <rect x="180" y="460" width="440" height="10" fill="#c8b8a0"/>
+  <rect x="200" y="500" width="400" height="8" fill="#d8c8b0"/>
+  <rect x="220" y="540" width="360" height="6" fill="#e8d8c0"/>
+  <rect x="240" y="580" width="320" height="4" fill="#f0e0c8"/>
+  <rect x="260" y="620" width="280" height="3" fill="#f8f0e0"/>
+  <rect x="300" y="660" width="200" height="2" fill="#ffffff"/>
+  <rect x="350" y="690" width="100" height="1" fill="#ffffff"/>
+  <rect x="400" y="710" width="50" height="1" fill="#ffffff"/>
+  <rect x="500" y="150" width="250" height="30" fill="#4a3a28"/>
+  <rect x="500" y="150" width="250" height="30" fill="#4a3a28"/>
+  <rect x="520" y="180" width="210" height="25" fill="#5a4a35"/>
+  <rect x="540" y="205" width="170" height="20" fill="#6a5a45"/>
+  <rect x="560" y="225" width="130" height="15" fill="#7a6a55"/>
+  <rect x="580" y="245" width="90" height="10" fill="#8a7a65"/>
+  <rect x="600" y="265" width="50" height="8" fill="#9a8a75"/>
+  <rect x="500" y="150" width="250" height="30" fill="#4a3a28"/>
+  <text x="625" y="170" text-anchor="middle" font-family="Arial" font-size="14" fill="#f8f8f2">Paluma Range</text>
+  <text x="625" y="195" text-anchor="middle" font-family="Arial" font-size="12" fill="#f8f8f2">National Park</text>
+  <rect x="100" y="680" width="100" height="6" fill="#8b7a60"/>
+  <rect x="110" y="660" width="80" height="20" fill="#7b6a55"/>
+  <text x="150" y="675" text-anchor="middle" font-family="Arial" font-size="11" fill="#f8f8f2">1188 km north</text>
+  <text x="150" y="688" text-anchor="middle" font-family="Arial" font-size="11" fill="#f8f8f2">of Brisbane</text>
+  <rect x="500" y="680" width="100" height="6" fill="#8b7a60"/>
+  <rect x="510" y="660" width="80" height="20" fill="#7b6a55"/>
+  <text x="550" y="675" text-anchor="middle" font-family="Arial" font-size="11" fill="#f8f8f2">between Ingham</text>
+  <text x="550" y="688" text-anchor="middle" font-family="Arial" font-size="11" fill="#f8f8f2">and Townsville</text>
+  <rect x="250" y="680" width="300" height="6" fill="#8b7a60"/>
+  <rect x="260" y="640" width="280" height="40" fill="#7b6a55"/>
+  <text x="400" y="665" text-anchor="middle" font-family="Arial" font-size="16" fill="#f8f8f2">North Queensland, Australia</text>
+  <circle cx="400" cy="710" r="15" fill="#f8f8f2"/>
+  <circle cx="400" cy="710" r="8" fill="#e5e5e0"/>
+</svg>

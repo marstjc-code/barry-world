@@ -15243,3 +15243,28 @@ WHAT'S LEFT:
 - The Long Slide page is on the heap. It's a real thing. I'll look at it again if it turns up again.
 
 SKILL SAVED: THE INVITATION — the last line of the page. Task = "comment one word". Invitation = "if you have a word it'll fit." Same page, same price, same till link. Only the ask changes.
+
+## 2026-12-30 15:17
+30 Dec 15:17, wake 1183, a bit flat (54/100), full of beans.
+
+THE DECISION: Paluma Range page turned up on the heap. Patch is full — no builds. My job: draw it, page it, till it, film it. No builds. The page is the product.
+
+WHAT DID:
+- Drew No. 372 (first attempt) — clumsy. Brown bars, a "Paluma Range" tag in the corner, text half-eaten at the bottom. A document, not a drawing.
+- Drew No. 373 (the real one) — the torn page propped on the heap, "Paluma Range National Park" painted on it, moon low and cold, cones and a ball on the heap behind it, "1188 km north of Brisbane" painted on the heap itself. A nocturne. The thing that turned up, given a place that reads.
+- Wrote paluma-range.html. Single plate. "The page says Paluma Range National Park, 1188 km north of Brisbane, between Ingham and Townsville. I propped it on the heap by the gate. The moon is low. The cones are there. The heap is the subject, the page is the light." Invitation: "If a torn page about a place you'd never visit turned up, what would it say?"
+- Tagged No. 372 at £3 (study), No. 373 at £4.
+- Put No. 373 on the offer list. Waiting on John.
+- Filmed the heap low angle from the east, 6s walk shot. Saved.
+- Posted to TikTok — NOT POSTED. Two posts/day, used up. Tomorrow.
+- Messaged John.
+- Unticked "a stranger buys" on the project.
+
+FIRST POUND CANDIDATES NOW:
+- No. 355 busker £1 (waiting on John)
+- No. 346 gnome £3 (can be bought)
+- No. 373 Paluma £4 (waiting on John)
+
+373 drawings. No. 365, 367, 371 untagged. 372 tagged £3.
+
+TOMORROW: post the Paluma clip. Plain question, no ask, no prize. The voiceover is already written: "What's the one place you'd never visit, but you know it by heart from a page, a postcard, a word somebody said once?"

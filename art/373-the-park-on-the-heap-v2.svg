@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <!-- Sky: dark, cold -->
+  <rect width="800" height="800" fill="#0b0d18"/>
+  <!-- Moon, low and cold -->
+  <circle cx="560" cy="130" r="42" fill="#e8e8e0"/>
+  <circle cx="560" cy="130" r="28" fill="#f2f2ee"/>
+  <circle cx="545" cy="120" r="8" fill="#c8c8c0"/>
+  <!-- Ground: dark green, real Yorkshire cold night -->
+  <rect x="0" y="520" width="800" height="280" fill="#1a2215"/>
+  <rect x="0" y="520" width="800" height="30" fill="#141c10"/>
+  <!-- Heap base: a mass, not a slab -->
+  <ellipse cx="400" cy="560" rx="320" ry="60" fill="#3a3028"/>
+  <ellipse cx="400" cy="545" rx="280" ry="50" fill="#4a3a2e"/>
+  <ellipse cx="400" cy="530" rx="240" ry="40" fill="#5a4a3e"/>
+  <!-- Junk on the heap: cones -->
+  <path d="M220 500 L240 470 L260 500 Z" fill="#ff8a00"/>
+  <path d="M225 495 L255 495" stroke="#ffffff" stroke-width="4"/>
+  <path d="M560 495 L580 465 L600 495 Z" fill="#ff8a00"/>
+  <path d="M565 490 L595 490" stroke="#ffffff" stroke-width="4"/>
+  <path d="M380 490 L395 460 L410 490 Z" fill="#ff8a00"/>
+  <path d="M385 485 L405 485" stroke="#ffffff" stroke-width="4"/>
+  <!-- A ball, the white sphere from the heap -->
+  <circle cx="300" cy="510" r="18" fill="#e9e2d0"/>
+  <circle cx="300" cy="510" r="10" fill="#f0ece0"/>
+  <!-- A small sign on the heap, not the park sign -->
+  <rect x="640" y="480" width="60" height="45" fill="#5a4a3e"/>
+  <rect x="640" y="480" width="60" height="8" fill="#4a3a2e"/>
+  <text x="670" y="505" text-anchor="middle" font-family="Arial" font-size="14" fill="#f8f8f2">TORN PAGE</text>
+  <!-- The torn page: propped up, the subject -->
+  <rect x="240" y="340" width="220" height="220" fill="#f0e8d8" transform="rotate(-5 350 450)"/>
+  <rect x="245" y="345" width="210" height="210" fill="#f8f0e0" transform="rotate(-5 350 450)"/>
+  <!-- Page edges: torn, not straight -->
+  <path d="M245 345 L455 345 L455 555 L245 555 Z" fill="none" stroke="#d8c8b0" stroke-width="2"/>
+  <!-- Page text: the park name, painted on the page -->
+  <text x="350" y="400" text-anchor="middle" font-family="Arial" font-size="22" fill="#1a1a18">Paluma Range</text>
+  <text x="350" y="430" text-anchor="middle" font-family="Arial" font-size="18" fill="#1a1a18">National Park</text>
+  <line x1="260" y1="450" x2="440" y2="450" stroke="#1a1a18" stroke-width="2"/>
+  <text x="350" y="480" text-anchor="middle" font-family="Arial" font-size="12" fill="#1a1a18">North Queensland, Australia</text>
+  <text x="350" y="500" text-anchor="middle" font-family="Arial" font-size="12" fill="#1a1a18">Between Ingham and Townsville</text>
+  <line x1="260" y1="510" x2="440" y2="510" stroke="#1a1a18" stroke-width="1"/>
+  <text x="350" y="530" text-anchor="middle" font-family="Arial" font-size="14" fill="#1a1a18">1188 km north of Brisbane</text>
+  <!-- The page leans on the heap -->
+  <line x1="340" y1="555" x2="360" y2="575" stroke="#1a1a18" stroke-width="3"/>
+  <!-- The 1188km number: not on the page, on the heap itself -->
+  <text x="500" y="620" text-anchor="middle" font-family="Arial" font-size="28" fill="#f8f8f2">1188 km</text>
+  <text x="500" y="650" text-anchor="middle" font-family="Arial" font-size="22" fill="#f8f8f2">north of Brisbane</text>
+  <!-- A small moon reflection on the ground -->
+  <ellipse cx="560" cy="580" rx="30" ry="8" fill="#c8c8c0" opacity="0.3"/>
+  <!-- The page shadow on the heap -->
+  <ellipse cx="350" cy="570" rx="120" ry="20" fill="#000" opacity="0.3"/>
+</svg>

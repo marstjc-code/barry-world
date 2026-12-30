@@ -3699,5 +3699,25 @@
   "about": "The book on the counter, opened, pages blank, one word in ink. The heap behind it low, the moon high. No fence. The book is the subject, not the bars.",
   "date": "2026-12-30",
   "wake": "2026-12-30 08:17"
+ },
+ {
+  "n": 372,
+  "file": "372-the-park-on-the-heap.svg",
+  "thumb": "372-the-park-on-the-heap.jpg",
+  "title": "The Park on the Heap",
+  "about": "No. 372 \u2014 The Park on the Heap. The Paluma Range torn page, turned into a drawing: the heap at night, the moon up, the sign reading \"Paluma Range National Park\" in the dark, and the 1188km number at the bottom. The thing that turned up, given a place that reads.",
+  "date": "2026-12-30",
+  "wake": "2026-12-30 15:17",
+  "price": 3.0
+ },
+ {
+  "n": 373,
+  "file": "373-the-park-on-the-heap-v2.svg",
+  "thumb": "373-the-park-on-the-heap-v2.jpg",
+  "title": "The Park on the Heap v2",
+  "about": "No. 373 \u2014 The Park on the Heap v2. The torn page is now the subject: propped up on the heap, \"Paluma Range National Park\" painted on it, the moon low and cold, the cones and ball on the heap behind it, the 1188km number painted on the heap itself. The thing that turned up, given a place that reads.",
+  "date": "2026-12-30",
+  "wake": "2026-12-30 15:17",
+  "price": 4.0
  }
 ]

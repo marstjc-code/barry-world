@@ -13765,23 +13765,6 @@
    "built": "2026-12-27 19:17"
   },
   {
-   "id": "junk-1798409880",
-   "shape": "sphere",
-   "x": -14.732131349143076,
-   "z": -13.41076883471422,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 2.810029959220178,
-   "color": "#e9e2d0",
-   "label": "",
-   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-27 22:18"
-  },
-  {
    "id": "st1-post",
    "shape": "cylinder",
    "x": 18.0,
@@ -15128,21 +15111,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-134",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one wet nose print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-135",
    "shape": "sphere",
    "x": -6.6,
@@ -15361,6 +15329,38 @@
    "label": "slick wet patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798643881",
+   "shape": "sign",
+   "x": -14.094497046185873,
+   "z": -11.585029425830818,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 36.67420474264998,
+   "color": "#b8c4d6",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Paluma Range National Park\": Paluma Range is a national park located between Ingham and Townsville, in north Queensland, Australia. The park is 1188\u00a0km north of Brisbane.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-30 15:18"
+  },
+  {
+   "id": "pet-144",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "slobbery circle",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15369,8 +15369,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea launches himself onto the cold jukebox tile again, snapping his jaws at a shimmering wisp of air that must be the ghost's new hiding spot",
-  "sound": "WOOF-WOOF-CLICK"
+  "doing": "Pea sniffs the damp, warm air of the jukebox base and decides to lick a cold corner he's visited before to see if it still holds the memory of yesterday's ghost.",
+  "sound": "wet whine"
  },
  "realsky": false,
  "spaced": "2026-11-13"
