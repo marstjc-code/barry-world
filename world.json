@@ -13714,23 +13714,6 @@
    "built": "2026-12-27 12:17"
   },
   {
-   "id": "junk-1798399084",
-   "shape": "sphere",
-   "x": -15.468509711010908,
-   "z": -12.464114905363145,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 40.5490376001839,
-   "color": "#c97c5d",
-   "label": "",
-   "note": "A busker turned up, played one tune you'd never heard, and left before you could ask what it was.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-27 19:18"
-  },
-  {
    "id": "bus-post",
    "shape": "cylinder",
    "x": 5.0,
@@ -15145,21 +15128,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-133",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#A8D5B9",
-   "label": "one slobbery drool spot",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-134",
    "shape": "sphere",
    "x": -6.6,
@@ -15361,6 +15329,38 @@
    "label": "sticky drool patch",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798640292",
+   "shape": "sign",
+   "x": -13.09798666171776,
+   "z": -10.469869223436001,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 22.888340123391934,
+   "color": "#e5c76b",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"The Long Slide\": The Long Slide: Thirty Years in American Journalism is a nonfiction book by political commentator Tucker Carlson. Published by Simon & Schuster, the book is a collection of Carlson's essays, spanning several decades. ",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-30 14:18"
+  },
+  {
+   "id": "pet-143",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4A6C75",
+   "label": "slick wet patch",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15369,8 +15369,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea sniffs the sticky air at his current spot, ignores the phantom ghost that definitely just vanished, and belly-drags himself directly onto the cool wood to test its temperature with a desperate paw-tap.",
-  "sound": "huff-wag"
+  "doing": "Pea launches himself onto the cold jukebox tile again, snapping his jaws at a shimmering wisp of air that must be the ghost's new hiding spot",
+  "sound": "WOOF-WOOF-CLICK"
  },
  "realsky": false,
  "spaced": "2026-11-13"
