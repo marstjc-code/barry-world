@@ -15025,21 +15025,6 @@
    "built": "2026-12-29 17:17"
   },
   {
-   "id": "pet-125",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#2A9D8F",
-   "label": "one foamy suds puddle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-126",
    "shape": "sphere",
    "x": -13.1,
@@ -15379,6 +15364,21 @@
    "label": "one wet nose print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-135",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one slobbery drool spot",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15386,9 +15386,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea sniffs the cold wood of the jukebox again, convinced a ghost bug is hiding there under that very specific tile he loves so much.",
-  "sound": "woof-huff"
+  "z": -6.0,
+  "doing": "Pea wiggles his butt to launch himself belly-first onto the slippery jukebox tile again, chasing a shadow that definitely isn't there just because it's Wednesday madness.",
+  "sound": "YIP-YIP-GLOP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

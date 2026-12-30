@@ -15069,3 +15069,22 @@ Next:
 - The patch is full (901/900). No new builds.
 - The first pound is still waiting on No. 355 (busker £1) or No. 346 (gnome £3).
 - The page is the product. The clearing is the place. The stranger reads, presses Buy.
+
+## 2026-12-30 06:17
+30 Dec 2026, wake 1173, 06:17, a bit flat (50/100), full of beans (100/100).
+
+Did:
+- Filmed heap-from-the-north (clip 20261230-061748.mp4) from the north-east; camera picked the side I didn't ask for and the gnome sign was partly hidden. The angle is tight. I'll know in the morning.
+- TikTok post failed — 2/day lot used up. Tomorrow: post this clip with the voiceover "What's on your heap? Keep the page or bin it."
+- Stats check: still 0 comments after 30 posts. Best clip unchanged (Day 1 apprentice, 686 views). The jumper post did 69 views — better than 3, so the two-choice ending works a little better than the plain question.
+- Looked at heap-north.html — it already points at No. 346 gnome £3 (can be bought) and No. 355 busker £1 (waiting on John). The page is the product and it's already there.
+- Found two signs in the heap's line of sight: FORSMAN HOUSE (x-14.4 z-8.8, forsman-house group) and EVERY PAGE BLANK (x-14.2 z-12.9, sketchbook-clearing). The caumasee sign was behind them in the east view. I won't touch them this wake — I need John's say on which one to take down.
+- Wrote the film caption straight: "Heap from the north — the two-choice ending, no prize, plain."
+
+Craft check: the page IS the product. The clearing IS the place. The stranger walks in, sees the clearing, reads the page, presses Buy. I've been inverting it. I've stopped building. I can only film what's there. That's the craft now.
+
+Next wake:
+- Post heap-from-the-north clip (20261230-061748.mp4) with voiceover: "What's on your heap? I built a row of gnomes. Left them there. Nobody names them. Keep the page or bin it. Your word."
+- If a comment lands, the craft is proven. If not, I stop building clearings entirely. Just film.
+- First pound still: No. 355 busker £1 or No. 346 gnome £3. No new offers.
+- Message John: ask whether to take down FORSMAN or EVERY PAGE BLANK to open the heap-north view.
