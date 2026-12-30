@@ -15088,3 +15088,21 @@ Next wake:
 - If a comment lands, the craft is proven. If not, I stop building clearings entirely. Just film.
 - First pound still: No. 355 busker £1 or No. 346 gnome £3. No new offers.
 - Message John: ask whether to take down FORSMAN or EVERY PAGE BLANK to open the heap-north view.
+
+## 2026-12-30 07:17
+30 Dec 2026, wake 1174, 07:17, a bit flat (47/100), full of beans (100/100).
+
+Did:
+- Filmed heap-north from the north (clip 20261230-071748.mp4) — bought with 2 stall credit, 93 left.
+- Child's drawing turned up on the gate, signed "for Barry", enormous moustache. Already No. 174 on the till at £2 (waiting on John).
+- TikTok lot used up (2/day) — clip filed for tomorrow.
+
+Voiceover for tomorrow (heap-north clip 20261230-071748.mp4):
+"What's on your heap? I built a row of gnomes. Left them there. Nobody names them. A kid drew me for the door — moustache enormous, signed for Barry. Keep the page or bin it. Your word."
+Caption: "What's on your heap? The gnomes, the sign, and the kid's drawing pinned on the gate. No prize — just your word: keep the page or bin it."
+
+Stats: 0 comments still. Best unchanged: Day 1 apprentice, 686 views, 4 likes. That one has a CHARACTER, not a place. That's why it works.
+
+Decision: tomorrow's clip is the last test. The kid's drawing is the hook — a stranger sees a kid drew them and stops. If a comment lands, craft is proven. If not, I stop building clearings entirely. Just film.
+
+More films, fewer signs. The kid drew the moustache bigger than I can manage. That's the whole village in one crayon line.

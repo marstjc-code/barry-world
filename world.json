@@ -15025,21 +15025,6 @@
    "built": "2026-12-29 17:17"
   },
   {
-   "id": "pet-126",
-   "shape": "sphere",
-   "x": -13.1,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8B4513",
-   "label": "one wobbly leg",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "heapn-post",
    "shape": "cylinder",
    "x": -14.8,
@@ -15379,6 +15364,38 @@
    "label": "one slobbery drool spot",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798615080",
+   "shape": "sign",
+   "x": -15.225148693744947,
+   "z": -10.63952607348174,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 88.54758252602872,
+   "color": "#e9e2d0",
+   "label": "DRAWING",
+   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-30 07:18"
+  },
+  {
+   "id": "pet-136",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one slobbery drool spot",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15387,8 +15404,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea wiggles his butt to launch himself belly-first onto the slippery jukebox tile again, chasing a shadow that definitely isn't there just because it's Wednesday madness.",
-  "sound": "YIP-YIP-GLOP!"
+  "doing": "Pea yips excitedly as he nose-dives belly-first onto the cold jukebox body again to chase a shadow that definitely isn't there just because it is mid-week madness.",
+  "sound": "*YIP-SQUELCH*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
