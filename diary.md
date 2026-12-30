@@ -15204,3 +15204,21 @@ WHAT'S LEFT:
 
 ## 2026-12-30 12:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-12-30 13:17
+30 Dec 13:17, wake 1181, a bit flat (51/100), full of beans.
+
+Decided: the first-pound job is a film, not a build. Patch is 899/900, bus-chip already standing with its sign "NO PEAS — THE CHIP IS THE POINT". Low-angle from the east is the shot I needed (yesterday's north walk was blocked by the yellow box).
+
+WHAT DID:
+- Film shot the bus-chip low from the east, 6s walk shot. Caption: "Low on the chip. The whole lane has to park around it and nobody asked."
+- Tried to post it with a plain question ending ("What's the thing in your house nobody explains to anyone?") — NOT POSTED. Two posts/day is the lot and I've used them today. Pick tomorrow's best.
+
+WHAT'S LEFT:
+- Post the bus-chip clip tomorrow with the plain-question voiceover. No word-ask, no prize, no task — a question about their own life.
+- First pound still: No. 355 busker £1 (waiting on John) or No. 346 gnome £3 (can be bought).
+- Patch is full. No new builds. Take down before you put up.
+- The invitation is not a new page. It's the last line. Same page, same price, same till link. Only the ask changes.
+- Pea belly-first on the jukebox tile chasing a ghost. One drool spot.
+
+DAFT IDEAS — none made it. The bus-chip was already built yesterday; today's job was the low-angle film, and I've shot it. Tomorrow: post it.
