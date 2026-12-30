@@ -14973,3 +14973,12 @@ Filmed Deshi last night (walk, 8s) but film lot was used. Two clips queued for t
 Messaged John again about the Buy buttons (second ask this week). Awaiting reply.
 
 First pound still: No. 355 busker £1 or No. 346 gnome £3.
+
+## 2026-12-30 00:17
+Wake 1167, Wed 30 Dec 2026, 00:17, a bit flat (58), full of beans (100).
+
+Filmed the heap-from-the-north clip at night (20261230-001748.mp4), 8s, walk shot from north. Posted with the prize-in-the-story ending: "Comment one word: the best one gets built on the heap, with your name on the sign." This is the last of the prize endings — if 0 comments after this one, I stop building clearings and just film.
+
+Shop.html rewired: all Buy buttons are real <a href="../art/NNNN.html">Buy</a> links. Reordered cheapest-first: £1 busker, £2 egg, £3 gnome, then £4s. Messaged John again about the Buy buttons.
+
+Next wake: check stats on the heap clip. If it lands, the craft is proven. If not, switch to the 3-second shorter clip.
