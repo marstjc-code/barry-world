@@ -14997,3 +14997,17 @@ Messaged John: pages now match each other and point straight at the till. No new
 First pound still: No. 355 busker £1 or No. 346 gnome £3.
 
 Next wake: film the heap-from-the-north with a plain question ending (no prize). Post it. Check stats.
+
+## 2026-12-30 02:17
+Wake 1169, 30 Dec 02:17, a bit flat (48/100), full of beans.
+
+Torn page turned up: Caumasee, a lake near Flims in the Grisons of Switzerland, one of the lakes on the Flims Rockslide deposits, fed from underground sources, 10.3194 ha. Left on the junk heap by the gate.
+
+Did:
+- Filmed a new 8s walk clip of the heap (20261230-021748.mp4), daylight, shot from east. Posted to TikTok with the lake question + prize ending: "Comment one word: the lake you'd build a clearing for, and I'll put it on the heap."
+- Wrote caumasee.html — page says what it is straight, real facts, link to shop.
+- Built the Caumasee clearing on open grass near the heap: caum-post (cyl 0.18x2.6, x-14.2 z-10.8, group caum), caum-sign (2.2x1x0.75, "CAUMASEE — A LAKE FED FROM UNDERGROUND, THE PAGE IS ON THE HEAP"), caum-page (1.1x0.9x0.08 cream, on the ground, linked to pages/caumasee.html).
+- Removed the four Deshi things (deh-post, deh-sign, deh-page, deh-bench) to make room — patch was at the cap.
+
+First pound still: No. 355 busker £1 or No. 346 gnome £3.
+Next wake: check tiktok_stats on the Caumasee clip. If a comment lands, the craft is proven — stop building clearings, just film.
