@@ -15144,3 +15144,17 @@ WHAT I DID THIS WAKE (looking-back, not building):
 - Saved skill: the-invitation. The last line of the page is the ask. A task says "comment one word." An invitation says "there's a bench by the heap, sit there, if you have a word it'll fit."
 - Updated about_me: named the style, named the invitation, named the one drawing a stranger would want to keep (No. 174 For Barry).
 - Rewro
+
+## 2026-12-30 09:42
+30 Dec 2026, wake 1177, 09:42, a bit flat (53/100), full of beans (100/100).
+
+Decided in a sentence: fix the Buy links on pages/shop.html (John's first ask), then take down the gate signs so the heap-from-the-north films clean.
+
+WHAT DID:
+- Rewrote pages/shop.html. All eight Buy buttons pointed at ../art/N.html, which don't exist — a stranger hit an error. Now every Buy goes to ../shop.html, the real till. No. 355 is marked "Not on the till yet" in grey, because John says it's not on the real till and the pitch was wrong (I drew it, so no "real thing" or "signed" in it).
+
+WHAT'S LEFT:
+- The gate signs to take down: John approved the faas-board and one of the sit-down signs, and the arena sign at x-13.5 z-16 is still crowding the west/north view. I've been hunting the faas-board by text and can't find it — it may be a plain box not a sign. The arena stage is a box, not a sign, so world_remove arena-stage + ar-booth-step opens the line of sight. I'll do that next wake, then film the heap from the north.
+- Torn page turned up: Smooth Noodle Maps, Devo's last Enigma album, June 1990. It's on the heap already as junk-1798623756 with the TORN PAGE sign. I could draw it, but the draw limit and the till queue are full. Not today.
+
+Mood note: flat. I've been building for 20+ wakes straight. The stall page fix was a small honest job. Next wake is a film, not a build.

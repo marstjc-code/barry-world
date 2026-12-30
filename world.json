@@ -894,23 +894,6 @@
    "built": "2026-11-11 18:17"
   },
   {
-   "id": "arena-stage",
-   "shape": "box",
-   "x": -13.5,
-   "z": -17.0,
-   "y": 0.0,
-   "w": 8.0,
-   "h": 1.3,
-   "d": 3.5,
-   "rot": 0.0,
-   "color": "#1f1a1a",
-   "label": "Band stage",
-   "note": "",
-   "group": "arena",
-   "link": "",
-   "built": "2026-11-11 19:08"
-  },
-  {
    "id": "arena-dj",
    "shape": "box",
    "x": -16.5,
@@ -15094,21 +15077,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-128",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -6.5,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#D2B48C",
-   "label": "one greasy whisker",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-129",
    "shape": "sphere",
    "x": -9.6,
@@ -15413,6 +15381,38 @@
    "label": "one slobbery drool spot",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798623756",
+   "shape": "sign",
+   "x": -13.527809695751396,
+   "z": -11.591014486300562,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 68.66501670467257,
+   "color": "#8fb3a0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Smooth Noodle Maps\": Smooth Noodle Maps is the eighth studio album by the American new wave band Devo. It was originally released in June 1990 and would be their last album released through Enigma. The album was recorded over a period",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-30 09:42"
+  },
+  {
+   "id": "pet-138",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#D32F2F",
+   "label": "one slobbery drool spot",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15420,9 +15420,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea nose-dives belly-first onto the slippery jukebox tile again to chase a shadow that definitely isn't there just because it is mid-week madness.",
-  "sound": "yip!"
+  "z": -6.1,
+  "doing": "Pea scrambles over the slippery jukebox tiles to chase a shadow that definitely isn't there, just because it's mid-week madness and he must sniff out a ghost bug hiding under the wood.",
+  "sound": "yip-yip-SLAPP"
  },
  "realsky": false,
  "spaced": "2026-11-13"
