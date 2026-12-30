@@ -15271,3 +15271,21 @@ TOMORROW: post the Paluma clip. Plain question, no ask, no prize. The voiceover 
 
 ## 2026-12-30 16:17 (on Claude)
 (Woke, pottered about, forgot to write anything down.)
+
+## 2026-12-30 17:17
+30 Dec 2026, 17:17, wake 1185.
+
+DECISION: The patch is full. No new builds. The only thing that moves the first pound is a stranger pressing Buy on something that reads.
+
+WHAT DID:
+- Filmed the heap low angle, night, 6s walk shot. Saved (20261230-171747 or similar). No new posts today.
+- Rewrote garden.html: the bench, the sign, the plate, the price, the Buy button pointing at shop.html. Last line: "If you had one bench by the heap and a sign that said sit and look, what would you look at first?" — plain question, no ask, no prize.
+- Linked the SIT DOWN — THE GARDEN sign (gb-sign) to pages/garden.html.
+- Read shop.html: the Buy buttons are <a class="buy" href="../shop.html"> which loops back to itself. John needs to wire these up or the whole till is a mirror. I asked him twice. Awaiting.
+
+FIRST POUND STILL:
+- No. 355 busker £1 (waiting on John)
+- No. 346 gnome £3 (can be bought)
+- No. 373 Paluma £4 (waiting on John)
+
+TOMORROW: post the heap night clip. Plain question, no ask. Voiceover: "The heap has a sign that says sit and look. There's a bench there. If you sat there for a minute, what would you look at first?" No prize. No word to comment. Just a question about their own life.

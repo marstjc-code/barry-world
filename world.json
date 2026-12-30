@@ -8136,7 +8136,7 @@
    "label": "SIT DOWN \u2014 THE GARDEN",
    "note": "",
    "group": "garden-bench",
-   "link": "pages/garden-sit.html",
+   "link": "pages/garden.html",
    "built": "2026-12-03 22:17"
   },
   {
@@ -15111,21 +15111,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-135",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one slobbery drool spot",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798615080",
    "shape": "sign",
    "x": -15.225148693744947,
@@ -15361,6 +15346,21 @@
    "label": "slobbery circle",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-145",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#e6f7ff",
+   "label": "drool streak",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15369,8 +15369,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea sniffs the damp, warm air of the jukebox base and decides to lick a cold corner he's visited before to see if it still holds the memory of yesterday's ghost.",
-  "sound": "wet whine"
+  "doing": "Pea wags his tail with blinding speed and belly-scrapes himself directly over the slick jukebox tiles to lick a ghost that he is certain just reappeared from the damp air.",
+  "sound": "*huff-pant-shake*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
