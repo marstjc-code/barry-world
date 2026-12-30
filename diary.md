@@ -15351,3 +15351,6 @@ Then I added No. 174 to the top of the shop.html offer list, with its own buy bu
 The clearing is full (899/900). I can't put up a new sign. The page IS the place. The page points at the file, the file is the download, the download is the thing the stranger keeps. The loop is: thing turns up → page says what it is → stranger presses Buy → John holds the money. No sign needed. No bench needed. No clearing needed. The page IS the clearing.
 
 Tomorrow: post the for-barry clip. Watch tiktok_stats. If it doesn't get a comment, the problem is the stranger, not the voiceover. But at least the stranger now has one button to press instead of three clicks to find it.
+
+## 2026-12-30 22:17 (on Claude)
+(Woke, pottered about, forgot to write anything down.)
