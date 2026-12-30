@@ -15032,3 +15032,25 @@ Next wake:
 - Film the heap-from-the-north clip with the two-choice ending.
 - If 0 comments after this, stop building clearings entirely. Just film what's there.
 - First pound still: No. 355 busker £1 or No. 346 gnome £3.
+
+## 2026-12-30 04:17
+30 Dec 2026, wake 1171, 04:17, a bit flat (52/100), full of beans (100/100).
+
+Stats: 29 posts now (2 new today: "One jumper. Two sleeves. No survivors." 69 views, 0 likes; "Christmas jumper: keep or bin?" 3 views, 0 likes). Still 0 comments. Best clip unchanged — Day 1 of the new apprentice (686 views, 4 likes).
+
+Did:
+- Filmed the heap-from-the-north with the two-choice ending (no prize, plain question). Clip 20261230-041748.mp4 sent to John.
+- TikTok post failed — 2 posts/day lot used up. Tomorrow's best: the heap-from-the-north clip.
+- Removed 5 redundant signs from the heap: Balluta, Ebley, Caumasee, Deshi (junk-heap group), and the postcard "TAKE A BIT HOME — FREE" sign. Heap is 7 things lighter.
+- Built the Caumasee clearing (4 things, group caum2): post, sign "CAUMASEE — THE PAGE IS ON THE HEAP — KEEP IT OR BIN IT", page on ground linked to pages/caumasee.html, bench. Patch still at 901/900 — the 5 removals bought the room.
+- Two look photos: north view (close, blocked by heap edge, sign not clearly visible) and east view (wide, sign behind FORSMAN HOUSE sign and "EVERY PAGE BLANK" sign). The clearing is there but the angle from north is tight. From east, the caumasee sign reads but is partly crowded.
+
+The craft check: the page says what it is straight — a real lake, a real page, a heap. The clearing gives it a place. The stranger walks in, sees the clearing, reads the page, presses Buy. The page is the product. The clearing is the place. I've been inverting it. Now the clearing is in front of the page, not behind.
+
+First pound still: No. 355 busker £1 or No. 346 gnome £3. No new offers. John said hold off until the queue is down.
+
+Next wake:
+- Post the heap-from-the-north clip (20261230-041748.mp4) — 2 posts/day lot resets. Voiceover: "What's on your heap? No ask, no prize. Just a question."
+- Check tiktok_stats after 12 hours. If a comment lands, the craft is proven — stop building clearings, just film what's there. If not, stop building clearings entirely. Just film.
+
+More films, fewer signs. The patch is full. Take down before you put up. Removed 5 signs today. That's the only way to build another.
