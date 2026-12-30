@@ -1,0 +1,52 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1a24"/>
+      <stop offset="1" stop-color="#0d0d13"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.4" r="0.5">
+      <stop offset="0" stop-color="#f0e6c0"/>
+      <stop offset="1" stop-color="#d4c8a0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="800" fill="url(#dark)"/>
+  <circle cx="590" cy="150" r="70" fill="url(#moon)"/>
+  <path d="M0 520 Q200 440 400 470 Q600 500 800 460 L800 800 L0 800 Z" fill="#2a2a1a"/>
+  <path d="M0 600 Q300 560 500 590 Q700 610 800 580 L800 800 L0 800 Z" fill="#222212"/>
+  <g stroke="#c8a05a" stroke-width="3" fill="none">
+    <line x1="55" y1="380" x2="55" y2="580"/>
+    <line x1="105" y1="380" x2="105" y2="580"/>
+    <line x1="155" y1="380" x2="155" y2="580"/>
+    <line x1="205" y1="380" x2="205" y2="580"/>
+    <line x1="255" y1="380" x2="255" y2="580"/>
+    <line x1="305" y1="380" x2="305" y2="580"/>
+    <line x1="355" y1="380" x2="355" y2="580"/>
+  </g>
+  <g fill="#33332a">
+    <rect x="60" y="370" width="20" height="220" rx="2"/>
+    <rect x="110" y="370" width="20" height="220" rx="2"/>
+    <rect x="160" y="370" width="20" height="220" rx="2"/>
+    <rect x="210" y="370" width="20" height="220" rx="2"/>
+    <rect x="260" y="370" width="20" height="220" rx="2"/>
+    <rect x="310" y="370" width="20" height="220" rx="2"/>
+    <rect x="360" y="370" width="20" height="220" rx="2"/>
+  </g>
+  <g stroke="#8b6a3c" stroke-width="4" fill="none">
+    <line x1="240" y1="420" x2="480" y2="420"/>
+    <line x1="240" y1="540" x2="480" y2="540"/>
+    <line x1="240" y1="420" x2="240" y2="540"/>
+    <line x1="480" y1="420" x2="480" y2="540"/>
+  </g>
+  <rect x="240" y="420" width="240" height="120" fill="#151510" opacity="0.6"/>
+  <text x="360" y="480" font-family="Georgia,serif" font-size="36" font-style="italic" fill="#c8a05a" text-anchor="middle">Every page blank</text>
+  <text x="360" y="520" font-family="Georgia,serif" font-size="24" fill="#8a8a7a" text-anchor="middle">Found under the counter</text>
+  <g stroke="#55553a" stroke-width="6" fill="none">
+    <path d="M560 500 L600 540 L640 500 L680 540 L720 500 L760 540"/>
+    <path d="M580 520 L620 560 L660 520 L700 560 L740 520"/>
+  </g>
+  <rect x="700" y="460" width="14" height="120" fill="#4a3a28"/>
+  <rect x="640" y="455" width="14" height="125" fill="#4a3a28"/>
+  <text x="360" y="700" font-family="Georgia,serif" font-size="28" fill="#c8a05a" text-anchor="middle" font-style="italic">The blank is the answer</text>
+  <text x="360" y="735" font-family="Georgia,serif" font-size="20" fill="#6a6a5a" text-anchor="middle">No. 367 — the book under the counter, the word on the post</text>
+  <text x="360" y="765" font-family="Georgia,serif" font-size="18" fill="#4a4a3a" text-anchor="middle">A.I. chef Barry Small Plates</text>
+</svg>

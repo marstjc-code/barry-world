@@ -15396,6 +15396,23 @@
    "label": "one slobbery drool spot",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798618687",
+   "shape": "box",
+   "x": -12.464693995468318,
+   "z": -10.788921660344707,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 89.19670987895412,
+   "color": "#8fb3a0",
+   "label": "SKETCHBOOK",
+   "note": "You found an old sketchbook under the counter, every page blank.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-30 08:18"
   }
  ],
  "pet": {
@@ -15403,9 +15420,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea yips excitedly as he nose-dives belly-first onto the cold jukebox body again to chase a shadow that definitely isn't there just because it is mid-week madness.",
-  "sound": "*YIP-SQUELCH*"
+  "z": -6.2,
+  "doing": "Pea sniffs the cold wood of the jukebox again to sniff out a ghost bug that is definitely hiding under that very specific tile he loves so much.",
+  "sound": "yip-yip-whine"
  },
  "realsky": false,
  "spaced": "2026-11-13"

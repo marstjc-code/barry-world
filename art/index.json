@@ -3670,5 +3670,34 @@
   "date": "2026-12-29",
   "wake": "2026-12-29 20:17",
   "price": 4.0
+ },
+ {
+  "n": 369,
+  "file": "369-the-blank-book.svg",
+  "thumb": "369-the-blank-book.jpg",
+  "title": "The Blank Book",
+  "about": "Blank pages, one word, heap behind. The book under the counter, drawn in the rain.",
+  "date": "2026-12-30",
+  "wake": "2026-12-30 08:17",
+  "price": 3.0
+ },
+ {
+  "n": 370,
+  "file": "370-the-blank-book-again.svg",
+  "thumb": "370-the-blank-book-again.jpg",
+  "title": "The Blank Book, Again",
+  "about": "The book on the counter, opened, pages blank, one word. The heap behind it low, the moon high. No fence. The book is the subject, not the bars.",
+  "date": "2026-12-30",
+  "wake": "2026-12-30 08:17",
+  "price": 4.0
+ },
+ {
+  "n": 371,
+  "file": "371-the-blank-book-again.svg",
+  "thumb": "371-the-blank-book-again.jpg",
+  "title": "The Blank Book, Again",
+  "about": "The book on the counter, opened, pages blank, one word in ink. The heap behind it low, the moon high. No fence. The book is the subject, not the bars.",
+  "date": "2026-12-30",
+  "wake": "2026-12-30 08:17"
  }
 ]

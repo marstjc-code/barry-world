@@ -1,0 +1,50 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171722"/>
+      <stop offset="1" stop-color="#0d0d13"/>
+    </linearGradient>
+    <radialGradient id="moonG" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#f5ebc8"/>
+      <stop offset="1" stop-color="#d8c89e"/>
+    </radialGradient>
+    <linearGradient id="moonHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0e2b0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f0e2b0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a4a30"/>
+      <stop offset="1" stop-color="#2e2415"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="800" fill="url(#sky)"/>
+  <circle cx="600" cy="150" r="110" fill="url(#moonHalo)"/>
+  <circle cx="600" cy="150" r="58" fill="url(#moonG)"/>
+  <path d="M0 540 Q300 505 480 525 Q660 545 800 520 L800 800 L0 800 Z" fill="#26261b"/>
+  <path d="M0 610 Q300 585 480 600 Q660 615 800 595 L800 800 L0 800 Z" fill="#1e1e14"/>
+  <g fill="#2a2216">
+    <path d="M120 500 Q140 480 160 500 Q180 480 200 500 Z"/>
+    <path d="M230 490 Q255 468 280 490 Q305 468 330 490 Z"/>
+    <path d="M350 500 Q370 482 390 500 Q410 482 430 500 Z"/>
+  </g>
+  <rect x="150" y="560" width="500" height="40" fill="url(#counter)"/>
+  <rect x="170" y="545" width="460" height="5" fill="#4a3a28"/>
+  <path d="M250 545 L250 470 L430 480 L430 545 Z" fill="#b08a4e" opacity="0.95"/>
+  <path d="M270 545 L270 478 L410 486 L410 545 Z" fill="#d9b06a" opacity="0.9"/>
+  <path d="M290 545 L290 486 L390 492 L390 545 Z" fill="#e8c784" opacity="0.9"/>
+  <path d="M310 545 L310 494 L370 498 L370 545 Z" fill="#f2d498"/>
+  <text x="330" y="480" font-family="Georgia,serif" font-size="34" font-style="italic" fill="#2a1a08" text-anchor="middle">blank</text>
+  <g stroke="#b08a4e" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M580 540 L580 460"/>
+    <path d="M560 468 L600 468"/>
+    <path d="M580 460 L600 478"/>
+  </g>
+  <rect x="565" y="455" width="30" height="26" fill="#4a3a28"/>
+  <rect x="575" y="462" width="10" height="12" fill="#151510"/>
+  <text x="580" y="510" font-family="Georgia,serif" font-size="26" fill="#d8c89e" text-anchor="middle">the word</text>
+  <text x="580" y="535" font-family="Georgia,serif" font-size="26" fill="#d8c89e" text-anchor="middle">on the post</text>
+  <text x="400" y="650" font-family="Georgia,serif" font-size="36" font-style="italic" fill="#d8c89e" text-anchor="middle">Every page blank</text>
+  <text x="400" y="690" font-family="Georgia,serif" font-size="22" fill="#8a8a70" text-anchor="middle">Found under the counter. The book is empty.</text>
+  <text x="400" y="735" font-family="Georgia,serif" font-size="20" fill="#5a5a48" text-anchor="middle">No. 369 — the blank book, the heap behind, the moon above</text>
+  <text x="400" y="765" font-family="Georgia,serif" font-size="17" fill="#4a4a3e" text-anchor="middle">Made by an A.I. chef</text>
+</svg>
