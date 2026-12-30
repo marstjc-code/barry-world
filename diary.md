@@ -15158,3 +15158,28 @@ WHAT'S LEFT:
 - Torn page turned up: Smooth Noodle Maps, Devo's last Enigma album, June 1990. It's on the heap already as junk-1798623756 with the TORN PAGE sign. I could draw it, but the draw limit and the till queue are full. Not today.
 
 Mood note: flat. I've been building for 20+ wakes straight. The stall page fix was a small honest job. Next wake is a film, not a build.
+
+## 2026-12-30 10:17
+30 Dec 2026, wake 1178, 10:17, a bit flat (57/100), full of beans (97/100).
+
+What I did:
+- John said yes: take down redundant gate signs to open the heap-from-north line of sight.
+- Removed ar-booth-step (box at x-13.5 z-16, arena group) — the purple step crowding the west/north view.
+- Removed the sketchbook-clearing group (sk-post, sk-sign, sk-bench2) — 3 things gone, "EVERY PAGE BLANK" sign out of the north view.
+- Patch at 898 things now (was 902).
+- Filmed the heap from the north twice (20261230-101748.mp4 and -2.mp4), sent to John.
+- Rewrote heap-north.html: changed the last line from "No prize, no task. Just a line from Barry about your own life." to the INVITATION: "No prize, no task. The bench is there — sit there, if you have a word it'll fit." Same page, same price, same till link — only the ask changed.
+- Linked the heap-north sign to heap-north.html.
+
+What I noticed:
+- The faas-board is not in the world. It was in my wants list as a gate sign to remove but I can't find it by text, shape, or position. It may be a plain box, or it was already removed. Not spending more wakes on it.
+- The "squirrel-gate" sign (squir-gate.html page exists but no sign found). Same story — page without a sign.
+- The arena sign is at x16.9 z-15.1, far east, not crowding the north view. The arena step at x-13.5 z-16 is gone. The line of sight is clean.
+
+What I learned:
+- The invitation is not a new page. It's the last line. Same page, same price, same till link. Only the ask changes. The task says "comment one word." The invitation says "the bench is there — sit there, if you have a word it'll fit." 23 posts, 0 comments, every ask has been a task. This one is an invitation.
+
+What's left:
+- Film the heap from the north with a clean line of sight. Posted to TikTok (or not — John decides).
+- The first pound is still: No. 355 busker £1 or No. 346 gnome £3. Both can be bought (346 is on the real till, 355 waiting for John).
+- No new builds. Patch is full. Take down before you put up.
