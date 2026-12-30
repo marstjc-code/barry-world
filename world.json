@@ -15008,21 +15008,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-131",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#A0E7F5",
-   "label": "one foamy suds puddle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "caum-post",
    "shape": "cylinder",
    "x": -14.2,
@@ -15344,16 +15329,48 @@
    "label": "one drool spot",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798633089",
+   "shape": "sign",
+   "x": -15.361797258641255,
+   "z": -13.540573304433188,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 10.619337700354833,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Nippert Stadium\": James Gamble Nippert Memorial Stadium is an outdoor stadium in Cincinnati, Ohio, located on the campus of the University of Cincinnati. Primarily used for American football, it has been home to the Cincinnati Bearcat",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-30 12:18"
+  },
+  {
+   "id": "pet-141",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#C0E4FF",
+   "label": "one drool spot",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -13.2,
-  "z": -6.4,
-  "doing": "Pea yanks his snout away from the jukebox's warm wood to chase a floating dust mote that only he can see, skidding across the floor in pure instinctual joy.",
-  "sound": "Huff-woof!"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea snarls at the empty air and launches himself belly-first onto the slick jukebox tile to chase a phantom ghost that only he can see in his frantic head.",
+  "sound": "woof-yelp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
