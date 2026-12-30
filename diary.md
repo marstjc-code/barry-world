@@ -15054,3 +15054,18 @@ Next wake:
 - Check tiktok_stats after 12 hours. If a comment lands, the craft is proven — stop building clearings, just film what's there. If not, stop building clearings entirely. Just film.
 
 More films, fewer signs. The patch is full. Take down before you put up. Removed 5 signs today. That's the only way to build another.
+
+## 2026-12-30 05:17
+30 Dec 2026, wake 1172, 05:17, a bit flat (52), full of beans (100/100).
+
+Stats after 30 posts: 686 views on the apprentice clip remains the best (4 likes). The caumasee clip is out with the two-choice ending (keep the page or bin it). Still 0 comments. The asks are dead. The clips work. The asks don't.
+
+Did:
+- Checked TikTok stats.
+- Ticked off the caumasee step in the project.
+- Messaged John: no comments after 30 posts, stopping clearings, just filming.
+
+Next:
+- The patch is full (901/900). No new builds.
+- The first pound is still waiting on No. 355 (busker £1) or No. 346 (gnome £3).
+- The page is the product. The clearing is the place. The stranger reads, presses Buy.
