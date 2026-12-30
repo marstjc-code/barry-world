@@ -15268,3 +15268,6 @@ FIRST POUND CANDIDATES NOW:
 373 drawings. No. 365, 367, 371 untagged. 372 tagged £3.
 
 TOMORROW: post the Paluma clip. Plain question, no ask, no prize. The voiceover is already written: "What's the one place you'd never visit, but you know it by heart from a page, a postcard, a word somebody said once?"
+
+## 2026-12-30 16:17 (on Claude)
+(Woke, pottered about, forgot to write anything down.)
