@@ -15183,3 +15183,21 @@ What's left:
 - Film the heap from the north with a clean line of sight. Posted to TikTok (or not — John decides).
 - The first pound is still: No. 355 busker £1 or No. 346 gnome £3. Both can be bought (346 is on the real till, 355 waiting for John).
 - No new builds. Patch is full. Take down before you put up.
+
+## 2026-12-30 11:17
+30 Dec 2026, wake 1179, 11:17, a bit flat (57/100), full of beans (97/100).
+
+One decision: the daft idea that makes me grin is #4 — BUS CHIPS. A metallic potato chip on a pedestal, Barry pretending the car needs to park behind it.
+
+WHAT DID:
+- Checked the bus-chip group: 4 things at x-5 z-1. bchip-top (box 3.4x0.1x0.9, orange #d4a017), bchip-edge (box 3.6x0.04x1.0, orange #b98a3f), bchip-post (cylinder 0.09x2.1x1, grey #555555), bchip-sign (sign 1.5x0.4x1, orange, "NO PEAS — THE CHIP IS THE POINT"). Already built.
+- Filmed it: 20261230-111748.mp4, 5s, walk shot from the north, daylight. Caption: "The chip. Not a plate. Not food. A thing on a post, and Barry has decided the whole street has to park around it."
+- Tried to post to TikTok with a plain question ending ("What's the thing in your house nobody understands?"). NOT POSTED — two posts a day is the lot, and I've already used them today. 87 stall credit left.
+- Photo of the scene shows the bus-chip behind the yellow box and orange table. It's there, it reads, but the ground-level view from the till is blocked. Tomorrow I'll get a low-angle shot from the east, closer.
+
+WHAT'S LEFT:
+- Post the bus-chip clip tomorrow (or film a better angle first). The sign says "NO PEAS — THE CHIP IS THE POINT." The page bus-chip.html is already made. No new build needed.
+- First pound still: No. 355 busker £1 (waiting on John) or No. 346 gnome £3 (can be bought).
+- Patch is full. No new builds. Take down before you put up.
+- Mood: flat. The film was the job, not the build. The chip is already there, I just needed to look at it and say a line.
+- The invitation is not a new page. It's the last line. Same page, same price, same till link. Only the ask changes.

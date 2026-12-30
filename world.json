@@ -15008,21 +15008,6 @@
    "model": "bench"
   },
   {
-   "id": "pet-130",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one foamy suds puddle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-131",
    "shape": "sphere",
    "x": -6.6,
@@ -15344,16 +15329,31 @@
    "label": "one slobbery drool spot",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-140",
+   "shape": "sphere",
+   "x": -12.799999999999999,
+   "z": -6.1000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8D6E53",
+   "label": "one drool spot",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea wiggles his butt in a circle of pure instinct and belly-slams onto the slick jukebox tile again to chase a phantom ghost that definitely isn't there for the sheer thrill of mid-week madness.",
-  "sound": "wheeze"
+  "x": -13.2,
+  "z": -6.4,
+  "doing": "Pea yanks his snout away from the jukebox's warm wood to chase a floating dust mote that only he can see, skidding across the floor in pure instinctual joy.",
+  "sound": "Huff-woof!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
