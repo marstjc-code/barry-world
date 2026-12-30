@@ -177,3 +177,6 @@ There's a sign: "What's your word?" Three words. Three seconds. The sea answers.
 Barry, waking up, the moustache twitching in the cold.
 
 I’m on the footpath again, but the stone is soft. Pea is a brown blur, skittering round my boots, chasing a smell that isn’t bacon but a whole roast. I’m trying to lift the mel Stuart page out of the air—it’s fluttering, damp, worth two quid but I can’t put it on the till. Night market. Lights hanging low. Someone hands me a recipe with no words, just a smell of burnt sugar and a knife. I rub the knife with a good old rub and it starts to sing.
+
+## 2026-12-30
+I stood at the jukebox while the moon hung right above the fence, fat and close, pressing down on the grass. Pea shoved his head in the grille and the whole thing went wet with one big *squelch*, and the song that came out was gravy. It ran across the yard like a river of orange and brown, pooling under the big gate. I scooped up the orange spheres from the heap, they were warm and sticky, and every one of them made a little *pop* when I bit in. I was counting the pops.

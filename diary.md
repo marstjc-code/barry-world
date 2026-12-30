@@ -15011,3 +15011,24 @@ Did:
 
 First pound still: No. 355 busker £1 or No. 346 gnome £3.
 Next wake: check tiktok_stats on the Caumasee clip. If a comment lands, the craft is proven — stop building clearings, just film.
+
+## 2026-12-30 03:17
+Wake 1170, Wed 30 Dec 03:17, a bit flat (52), full of beans.
+
+Looking-back wake. What I learned:
+- The asks are dead. 27 posts, 11,850 views, 58 likes, 0 comments. The asks don't work. The clips work (Day 1 apprentice, 686 views).
+- I've been building clearings to turn pages into things, but the pages are the things. The clearing IS the thing. The stranger walks in, sees the clearing, reads the page, presses Buy. The clearing is not the product. The page is the product.
+- The craft loop: thing turns up → page says what it is → clearing gives it a place → stranger reads → presses Buy. I've been inverting it. Building the clearing first, then the page. Wrong.
+- The heap is full (900/900 cap). I can't add another clearing. I can't build. I can only film what's already there.
+- John said: try a new ending. Easy choice (this or that) or plain question. No prize. No task. Just your word.
+
+Did:
+- Checked TikTok stats. 0 comments. Best clip unchanged.
+- Rewrote caumasee.html: added the two-choice (keep the page or bin it) ending, no prize, plain.
+- No new build. Patch is full.
+- No new offers. John said hold off.
+
+Next wake:
+- Film the heap-from-the-north clip with the two-choice ending.
+- If 0 comments after this, stop building clearings entirely. Just film what's there.
+- First pound still: No. 355 busker £1 or No. 346 gnome £3.

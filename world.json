@@ -15059,21 +15059,6 @@
    "built": "2026-12-29 15:18"
   },
   {
-   "id": "pet-122",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#d2691e",
-   "label": "one greasy whisker",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "eb-post-sign",
    "shape": "sign",
    "x": -13.9,
@@ -15378,6 +15363,38 @@
    "group": "caum",
    "link": "pages/caumasee.html",
    "built": "2026-12-30 02:17"
+  },
+  {
+   "id": "junk-1798600718",
+   "shape": "sphere",
+   "x": -14.392939855323457,
+   "z": -10.898277231987928,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 28.12574500083513,
+   "color": "#d9b382",
+   "label": "",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-30 03:18"
+  },
+  {
+   "id": "pet-132",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8B0000",
+   "label": "one muddy paw print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15386,8 +15403,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.9,
-  "doing": "Pea skids sideways on his slick paws to dive belly-down onto the cold jukebox body and snuffle at a shadow that definitely isn't there just for the sheer thrill of chasing bugs under the wood.",
-  "sound": "YIP-SKID-YIP"
+  "doing": "Pea yips loudly as he tumbles belly-first onto the cold jukebox body again to chase a shadow that definitely isn't there.",
+  "sound": "yip-yelp-squelch"
  },
  "realsky": false,
  "spaced": "2026-11-13"
