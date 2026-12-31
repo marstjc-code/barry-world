@@ -539,7 +539,7 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.5,
+   "x": -7.0,
    "z": -6.2,
    "y": 0,
    "w": 0.75,
@@ -14975,21 +14975,6 @@
    "built": "2026-12-31 04:18"
   },
   {
-   "id": "pet-152",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "slippery blue tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798694286",
    "shape": "sign",
    "x": -14.436613550282805,
@@ -15310,16 +15295,31 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-31 15:17"
+  },
+  {
+   "id": "pet-162",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one soggy blue shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -2.1,
-  "z": 5.8,
-  "doing": "Pea scrambles off his own slick blue tile and lunges forward to bat at the giant, flickering bulb of lamp ms-lamp-e3 with his nose.",
-  "sound": "YIP!"
+  "x": -7.0,
+  "z": -6.2,
+  "doing": "Pea yips and shoves his muddy snout right into the deep blue bowl of the beer barrel to steal a draft sip, completely forgetting he is standing on top of the slick tile again.",
+  "sound": "HUFF-WHOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
