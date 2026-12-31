@@ -98,7 +98,7 @@
    "id": "df31",
    "shape": "box",
    "x": -7.0,
-   "z": -8.5,
+   "z": -5.9,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -14907,21 +14907,6 @@
    "built": "2026-12-30 15:18"
   },
   {
-   "id": "pet-144",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "slobbery circle",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-145",
    "shape": "sphere",
    "x": -6.6,
@@ -15263,23 +15248,6 @@
    "built": "2026-12-31 05:17"
   },
   {
-   "id": "doro-sign",
-   "shape": "sign",
-   "x": -14.2,
-   "z": -11.0,
-   "y": 2.3,
-   "w": 2.4,
-   "h": 1.0,
-   "d": 0.2,
-   "rot": 0.0,
-   "color": "#e5c76b",
-   "label": "ANGELS NEVER DIE \u2014 THE PAGE IS ON THE HEAP",
-   "note": "",
-   "group": "",
-   "link": "",
-   "built": "2026-12-31 05:17"
-  },
-  {
    "id": "doro-page",
    "shape": "box",
    "x": -14.2,
@@ -15328,6 +15296,38 @@
    "label": "muddy paw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "standing-shoe-sign",
+   "shape": "sign",
+   "x": -14.2,
+   "z": -11.0,
+   "y": 2.3,
+   "w": 3.4,
+   "h": 1.0,
+   "d": 0.2,
+   "rot": 0.0,
+   "color": "#2a1a0a",
+   "label": "THE STANDING SHOE \u2014 Mavis's LEFT FOOT, 12 FEET",
+   "note": "",
+   "group": "doro-clearing",
+   "link": "",
+   "built": "2026-12-31 06:17"
+  },
+  {
+   "id": "pet-154",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one slick blue tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15336,8 +15336,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.9,
-  "doing": "Pea bounces wildly with a low whine to nose the cool tile where that giant chair once sat, desperate to chase the phantom scent of barrel-aged beer still lingering in the air.",
-  "sound": "Yip-yorp!"
+  "doing": "Pea spins in a dizzying circle with a low whine to chase the phantom scent of barrel-aged beer that haunts this exact spot, desperate to find the chair he dragged away earlier and claim its cold, stone throne once more.",
+  "sound": "Whoom-whinny-yip!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
