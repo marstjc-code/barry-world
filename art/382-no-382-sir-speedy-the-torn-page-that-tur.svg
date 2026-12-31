@@ -1,0 +1,30 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="g1" cx="0.5" cy="0.35" r="0.9">
+<stop offset="0" stop-color="#2a2733"/><stop offset="1" stop-color="#0c0c14"/>
+</radialGradient>
+<radialGradient id="g2" cx="0.4" cy="0.4" r="0.7">
+<stop offset="0" stop-color="#7a2d21"/><stop offset="1" stop-color="#2b0f0a"/>
+</radialGradient>
+</defs>
+<rect width="800" height="800" fill="url(#g1)"/>
+<g transform="translate(400,360) rotate(-6)">
+<path d="M-170,-200 L170,-200 L170,220 Q168,235 150,240 L-148,240 Q-168,238 -170,222 Z" fill="#e9e2d0"/>
+<path d="M-170,-200 L-88,-200 L-96,-260 Z" fill="#cfc7b8"/>
+<path d="M-170,-200 L-170,-128 L-44,-128 L-128,-128 L-128,-200 L-170,-200 Z" fill="url(#g2)"/>
+<g stroke="#a39b8c" stroke-width="3">
+<path d="M-150,-200 L-150,140" fill="none"/>
+<path d="M-150,-118 L130,-118" fill="none"/>
+</g>
+<path d="M-130,-172 L-40,-172 M-130,-140 L-40,-140 M-130,-108 L-40,-108" stroke="#8b6f55" stroke-width="3"/>
+</g>
+<circle cx="265" cy="235" r="9" fill="#3a2e24"/>
+<circle cx="560" cy="515" r="6" fill="#2e2620"/>
+<g font-family="Georgia,serif">
+<text x="400" y="640" font-size="42" fill="#e8dcc4" text-anchor="middle" font-weight="bold">SIR SPEEDY</text>
+<text x="400" y="682" font-size="20" fill="#a39b8c" text-anchor="middle">a torn page from the heap — 1968, Mission Viejo</text>
+</g>
+<g stroke="#6b6458" stroke-width="1">
+<path d="M400,360 L400,430 M430,390 L490,390 M370,390 L310,390" stroke-dasharray="3 5" opacity="0.6"/>
+</g>
+</svg>

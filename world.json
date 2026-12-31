@@ -14754,23 +14754,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1798618687",
-   "shape": "box",
-   "x": -12.464693995468318,
-   "z": -10.788921660344707,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 89.19670987895412,
-   "color": "#8fb3a0",
-   "label": "SKETCHBOOK",
-   "note": "You found an old sketchbook under the counter, every page blank.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-30 08:18"
-  },
-  {
    "id": "junk-1798623756",
    "shape": "sign",
    "x": -13.527809695751396,
@@ -14866,26 +14849,11 @@
    "d": 0.05,
    "rot": 49.41733612144048,
    "color": "#d9b382",
-   "label": "TORN PAGE",
+   "label": "SIR SPEEDY (1968) \u2014 TORN PAGE ON THE HEAP",
    "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Name of the Game (Badfinger song)\": \"Name of the Game\" is the sixth track from power pop band Badfinger's 1971 album, Straight Up. The song was written by Pete Ham.",
    "group": "junk-heap",
-   "link": "",
+   "link": "pages/speedy.html",
    "built": "2026-12-30 22:18"
-  },
-  {
-   "id": "pet-149",
-   "shape": "sphere",
-   "x": -7.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0055FF",
-   "label": "slippery blue tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1798676280",
@@ -15259,6 +15227,38 @@
    "label": "one slippery cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798719460",
+   "shape": "sign",
+   "x": -13.791005495486411,
+   "z": -12.719013913974223,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 41.709216431600865,
+   "color": "#e9e2d0",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Sir Speedy\": Sir Speedy is a printing and marketing services company headquartered in Mission Viejo, California, United States. \n Founded in 1968, the company has nearly 600 franchises in 13 countries.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-31 12:17"
+  },
+  {
+   "id": "pet-159",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0f1827",
+   "label": "one slippery cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15266,9 +15266,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea yaps loudly and lunges low to nose-bump the cold jukebox body that just appeared in his way, completely ignoring the fact he's standing right on top of his own abandoned stone again.",
-  "sound": "YAP-WOOF!"
+  "z": -5.9,
+  "doing": "Pea yips sharply and shoves his wet nose hard against the cold jukebox body, completely ignoring the fact he's crushing the slick blue tile he just dropped there again.",
+  "sound": "yip-yip-CRASH"
  },
  "realsky": false,
  "spaced": "2026-11-13"

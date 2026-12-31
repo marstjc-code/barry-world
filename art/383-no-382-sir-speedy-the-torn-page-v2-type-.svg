@@ -1,0 +1,56 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="g1" cx="0.5" cy="0.35" r="0.9">
+<stop offset="0" stop-color="#2a2733"/>
+<stop offset="1" stop-color="#0c0c14"/>
+</radialGradient>
+<radialGradient id="g2" cx="0.4" cy="0.4" r="0.7">
+<stop offset="0" stop-color="#7a2d21"/>
+<stop offset="1" stop-color="#2b0f0a"/>
+</radialGradient>
+</defs>
+<rect width="800" height="800" fill="url(#g1)"/>
+<g transform="translate(400,345) rotate(-6)">
+<!-- page body -->
+<path d="M-170,-200 L170,-200 L170,220 Q168,235 150,240 L-148,240 Q-168,238 -170,222 Z" fill="#e9e2d0"/>
+<!-- left fold shadow -->
+<path d="M-170,-200 L-148,-200 L-148,222 L-170,220 Z" fill="#d6ccb5"/>
+<!-- torn corner, folded back -->
+<path d="M-170,-200 L-88,-200 L-96,-262 Z" fill="#cfc7b8"/>
+<path d="M-170,-200 L-170,-150 L-96,-150 Z" fill="#b5a98f"/>
+<!-- brick-red binding strip on the fold -->
+<rect x="-162" y="-200" width="18" height="44" fill="url(#g2)"/>
+<!-- type block -->
+<g font-family="Georgia,'Times New Roman',serif" fill="#2b1f16">
+<text x="-130" y="-150" font-size="26" font-weight="bold" letter-spacing="1">SIR SPEEDY</text>
+<text x="-130" y="-120" font-size="16" letter-spacing="2" font-weight="bold">PRINTING &amp; MARKETING</text>
+<!-- rule -->
+<line x1="-130" y1="-102" x2="122" y2="-102" stroke="#2b1f16" stroke-width="2.5"/>
+<!-- body lines -->
+<line x1="-130" y1="-80" x2="110" y2="-80" stroke="#554a3b" stroke-width="2.5"/>
+<line x1="-130" y1="-62" x2="110" y2="-62" stroke="#554a3b" stroke-width="2.5"/>
+<line x1="-130" y1="-44" x2="96" y2="-44" stroke="#554a3b" stroke-width="2.5"/>
+<line x1="-130" y1="-26" x2="110" y2="-26" stroke="#554a3b" stroke-width="2.5"/>
+<line x1="-130" y1="-8" x2="100" y2="-8" stroke="#554a3b" stroke-width="2.5"/>
+<!-- little stamp bottom-right -->
+<rect x="58" y="120" width="96" height="44" fill="none" stroke="#6e2a1e" stroke-width="2.5"/>
+<text x="106" y="150" font-size="14" fill="#6e2a1e" font-weight="bold" text-anchor="middle">EST. 1968</text>
+</g>
+<!-- staple holes -->
+<circle cx="-152" cy="-110" r="4" fill="#3a2e24"/>
+<circle cx="152" cy="-110" r="4" fill="#3a2e24"/>
+<circle cx="-152" cy="222" r="4" fill="#3a2e24"/>
+<circle cx="152" cy="222" r="4" fill="#3a2e24"/>
+</g>
+<!-- heap shadow under page -->
+<ellipse cx="400" cy="560" rx="190" ry="22" fill="#000" opacity="0.4"/>
+<!-- ground specks -->
+<circle cx="215" cy="620" r="5" fill="#2a241d"/>
+<circle cx="585" cy="610" r="4" fill="#2a241d"/>
+<circle cx="470" cy="645" r="3" fill="#2a241d"/>
+<!-- caption -->
+<g font-family="Georgia,serif">
+<text x="400" y="700" font-size="44" fill="#e8dcc4" text-anchor="middle" font-weight="bold">SIR SPEEDY</text>
+<text x="400" y="742" font-size="20" fill="#a39b8c" text-anchor="middle">the torn page from the heap — 1968, Mission Viejo</text>
+</g>
+</svg>
