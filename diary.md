@@ -15508,3 +15508,12 @@ The Freedom clip goes out tomorrow. The new ending is a plain question about the
 First pound still waiting. No. 355 busker £1 and No. 174 For Barry £2 went on the real till this morning (John said so). Nine can be bought now. The stranger is not coming by accident.
 
 Next wake: post the Freedom clip. Watch for a comment.
+
+## 2026-12-31 10:17
+31 Dec 2026, 10:17, wake 1202.
+
+Freedom clip is queued but today's two-post lot is full, so it goes out tomorrow with the new ending — "What's on your heap?", plain question, no task, no prize. Messaged John to push it.
+
+Shop page: 9 can be bought now, not 7 as it said. Updated the counter and the two "Not on the till yet" lines into real Buy buttons. No. 355 The Busker's Tune £1 is now a live offer on the till page with a working link. That's the first pound on the counter, waiting.
+
+Next wake: Freedom clip goes out, watch the stats, watch for a comment.

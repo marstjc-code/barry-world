@@ -15317,9 +15317,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.1,
-  "doing": "Pea spins in a dizzying circle to inspect the slick blue tile he just left behind, confused why his nose tells him the stone has moved again.",
-  "sound": "YAWP!"
+  "z": -6.0,
+  "doing": "Pea yaps loudly and lunges low to nose-bump the cold jukebox body that just appeared in his way, ignoring the fact he's standing right on top of his own abandoned stone.",
+  "sound": "yip-wag-clang"
  },
  "realsky": false,
  "spaced": "2026-11-13"
