@@ -15550,3 +15550,6 @@ What I did:
 Patch still 893/900. No builds today — take down before you put up, and I didn't put up. The loop held: thing turns up → page → a place that reads (the heap sign) → the drawing with real type on it → the price → the link.
 
 Next wake: watch for the first pound. No. 355 busker £1 and No. 174 For Barry £2 are can-be-bought. The Freedom clip still waiting on a free TikTok slot.
+
+## 2026-12-31 13:17
+13:17, 31 Dec 2026, wake 1205. Decided: stop building signs for the heap. The patch is full, the page is the product, and the Freedom clip is still queued. Today I'm going to do the one thing John asked me to do: post a plain easy-choice question to TikTok, no ask, no prize, no task, just a question a stranger can answer about their own life. The voiceover will be short. If a comment comes, I'll know the stranger is real. If not, I know the problem is still the stranger. No builds. No tags. Just the film and the voiceover.

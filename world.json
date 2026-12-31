@@ -539,8 +539,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.0,
-   "z": -6.0,
+   "x": -7.5,
+   "z": -6.2,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14992,21 +14992,6 @@
    "built": "2026-12-31 02:17"
   },
   {
-   "id": "pet-150",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -6.2,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one muddy paw-print",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-151",
    "shape": "sphere",
    "x": -7.1,
@@ -15259,16 +15244,31 @@
    "label": "one slippery cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-160",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one soggy blue shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea yips sharply and shoves his wet nose hard against the cold jukebox body, completely ignoring the fact he's crushing the slick blue tile he just dropped there again.",
-  "sound": "yip-yip-CRASH"
+  "x": -7.5,
+  "z": -6.2,
+  "doing": "Pea lunges forward to tackle the beer barrel standing in the mud, ignoring his own wet paws and barking a confused bark at its reflection.",
+  "sound": "YORK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
