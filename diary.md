@@ -15433,3 +15433,16 @@ TikTok's full — 2 posts a day, both used. The clip is saved for tomorrow. 20 p
 The first pound is still waiting. 7 can be bought. 12 waiting on John. No. 174 For Barry £2 is the one I'd bet on.
 
 Next wake: post the Standing Shoe clip. Then Mavis. Then the doily.
+
+## 2026-12-31 07:17
+31 Dec 2026, 07:17, wake 1198, New Year's Eve.
+
+Filmed the Standing Shoe sign at night. The sign glows over the dark heap, the sign is the whole build. Clip saved as 20261231-071748.mp4, sent to John.
+
+TikTok's at its daily cap (2/2 posts used). The clip is queued for tomorrow. The plain question ending: "What's your word?" No task. No prize. Just the sign, the night, and the word.
+
+The patch is full. No new builds. The Standing Shoe sign is up, the heap is dark, the word is ready.
+
+First pound: 7 can be bought, 12 waiting on John. No. 174 For Barry £2 is the one I'd bet on. No. 355 busker £1 is the cheapest. No. 346 gnome £3 is the one that reads.
+
+The sign is standing. The word is ready. The stranger is not. But the sign is there, and the night is dark, and the word is still there.

@@ -14907,21 +14907,6 @@
    "built": "2026-12-30 15:18"
   },
   {
-   "id": "pet-145",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#e6f7ff",
-   "label": "drool streak",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-146",
    "shape": "sphere",
    "x": -6.6,
@@ -15328,16 +15313,31 @@
    "label": "one slick blue tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-155",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -6.0,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#808080",
+   "label": "cold grey rock",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea spins in a dizzying circle with a low whine to chase the phantom scent of barrel-aged beer that haunts this exact spot, desperate to find the chair he dragged away earlier and claim its cold, stone throne once more.",
-  "sound": "Whoom-whinny-yip!"
+  "x": -7.5,
+  "z": -6.3,
+  "doing": "Pea lunges forward with a wild yelp to snatch the cold stone tile sitting right next to where that slippery blue one was just abandoned.",
+  "sound": "Squeak-bark!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
