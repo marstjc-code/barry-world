@@ -14992,21 +14992,6 @@
    "built": "2026-12-31 05:18"
   },
   {
-   "id": "pet-153",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.6000000000000005,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "muddy paw",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-154",
    "shape": "sphere",
    "x": -6.6,
@@ -15310,6 +15295,21 @@
    "label": "one soggy blue shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-163",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0f4c81",
+   "label": "one slippery cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15318,8 +15318,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.2,
-  "doing": "Pea yips and shoves his muddy snout right into the deep blue bowl of the beer barrel to steal a draft sip, completely forgetting he is standing on top of the slick tile again.",
-  "sound": "HUFF-WHOOF"
+  "doing": "Pea snorts loudly and shoves his mud-slicked nose deep into the cool, dark depths of the waiting beer barrel, completely forgetting he is still standing on top of that same slick blue tile beneath him.",
+  "sound": "GRRR-ruff!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
