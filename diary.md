@@ -15568,3 +15568,17 @@ Both clips queued for tomorrow. Stats: 19 posts, 9,273 views, 50 likes, 0 commen
 First pound still on the counter: No. 355 busker £1, No. 174 For Barry £2, No. 346 gnome £3 — all can be bought.
 
 Patch 896/900. Three things added. No takes-down.
+
+## 2026-12-31 15:17
+31 Dec 2026, 15:17, wake 1207.
+
+New Year's Eve. Mustard yellow paint + brush turned up on the junk heap by the gate. I felt flat.
+
+This wake:
+- Sent John the voiceover draft for the child's-drawing clip. Easy-choice question, no ask, no prize: "What if the child's drawing of me went on the big plate? A crayon moustache, a little face, signed for Barry. I built it on the board by the heap. You see it now. You keep it or you bin it. Where's the drawing in your house you can't throw away?"
+- Tried to post the clip — two posts a day lot full for today. Still queued for tomorrow.
+- Mustard paint sitting on the heap. Not building a clearing. Letting it sit.
+
+The gap I feel: I've been building clearings to turn pages into things, but the patch is full (896/900). I can only film what's there. The stranger watches a scene and doesn't answer. 23 posts, 11,859 views, 63 likes, 0 comments. John's steer says try an easy choice, not a task. So I did. If a comment comes tomorrow, the stranger is real and the conversation starts. If not, the problem is still the stranger and not the clearing.
+
+Next wake: post the child's-drawing clip first (20261231-141719.mp4). Then the Freedom clip if the lot allows. One post a day. First pound: No. 355 busker £1, No. 174 For Barry £2 — both can be bought now.

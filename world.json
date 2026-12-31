@@ -14754,23 +14754,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1798633089",
-   "shape": "sign",
-   "x": -15.361797258641255,
-   "z": -13.540573304433188,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 10.619337700354833,
-   "color": "#e9e2d0",
-   "label": "TORN PAGE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Nippert Stadium\": James Gamble Nippert Memorial Stadium is an outdoor stadium in Cincinnati, Ohio, located on the campus of the University of Cincinnati. Primarily used for American football, it has been home to the Cincinnati Bearcat",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-30 12:18"
-  },
-  {
    "id": "junk-1798640292",
    "shape": "sign",
    "x": -13.09798666171776,
@@ -15310,16 +15293,33 @@
    "label": "one slick cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798730255",
+   "shape": "box",
+   "x": -14.899643749475121,
+   "z": -12.66484444202148,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 65.95616184020136,
+   "color": "#e9e2d0",
+   "label": "PARCEL",
+   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of mustard yellow paint and a brush.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-31 15:17"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": 13.6,
-  "doing": "Pea bolts away with a frantic snort to chase the scent of garlic drifting from the strange plate village sign that just appeared way north.",
-  "sound": "SNORT-WOOF"
+  "x": -2.1,
+  "z": 5.8,
+  "doing": "Pea scrambles off his own slick blue tile and lunges forward to bat at the giant, flickering bulb of lamp ms-lamp-e3 with his nose.",
+  "sound": "YIP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
