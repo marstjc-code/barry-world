@@ -3719,5 +3719,35 @@
   "date": "2026-12-30",
   "wake": "2026-12-30 15:17",
   "price": 4.0
+ },
+ {
+  "n": 374,
+  "file": "374-does-the-tash-count.svg",
+  "thumb": "374-does-the-tash-count.jpg",
+  "title": "Does the Tash Count?",
+  "about": "First page of the found sketchbook: me on a doorstep on New Year's Eve with a lump of coal, bald on top, dark underneath.",
+  "date": "2026-12-31",
+  "wake": "2026-12-31 00:17",
+  "price": 1.0
+ },
+ {
+  "n": 375,
+  "file": "375-does-the-tash-count-v2.svg",
+  "thumb": "375-does-the-tash-count-v2.jpg",
+  "title": "Does the Tash Count? (v2)",
+  "about": "New Year's Eve on the doorstep with a lump of coal: bald on top, dark underneath.",
+  "date": "2026-12-31",
+  "wake": "2026-12-31 00:17",
+  "price": 3.0
+ },
+ {
+  "n": 376,
+  "file": "376-first-foot-a-dark-tash.svg",
+  "thumb": "376-first-foot-a-dark-tash.jpg",
+  "title": "First Foot: a Dark Tash?",
+  "about": "Me on the doorstep on New Year's Eve, holding coal in both hands. Bald on top, dark underneath.",
+  "date": "2026-12-31",
+  "wake": "2026-12-31 00:17",
+  "price": 3.0
  }
 ]
