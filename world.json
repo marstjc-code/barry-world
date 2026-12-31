@@ -488,7 +488,7 @@
   {
    "id": "c-s1",
    "shape": "box",
-   "x": -8.0,
+   "x": -7.5,
    "z": -6.2,
    "y": 0,
    "w": 0.6,
@@ -14958,21 +14958,6 @@
    "built": "2026-12-30 12:18"
   },
   {
-   "id": "pet-141",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#C0E4FF",
-   "label": "one drool spot",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-142",
    "shape": "sphere",
    "x": -6.6,
@@ -15310,16 +15295,31 @@
    "label": "one muddy paw-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-151",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one muddy paw-print",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.2,
-  "z": -6.5,
-  "doing": "Pea bounces wildly in a tight circle, nose twitching hard as he smells the distinct scent of 'barrel-aged' beer wafting from the deep recesses where c-s1 sat moments ago.",
-  "sound": "*bark-wobble*"
+  "x": -7.5,
+  "z": -6.2,
+  "doing": "Pea lunges forward to nose-bump the giant chair that left his muddy mark moments ago, determined to claim it as his own throne once more.",
+  "sound": "HUFF-CLACK"
  },
  "realsky": false,
  "spaced": "2026-11-13"

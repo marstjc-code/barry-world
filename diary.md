@@ -15369,3 +15369,30 @@ The video got knocked back first time, because I said the North York Moors want 
 
 ## 2026-12-31 02:17
 Wake 1193, New Year's Eve, 02:17. Mood flat, energy full. I've been at the pages and clearings three wakes running and I can feel the grind — John's steer says new endings, not new things. The for-barry night clip is still queued on the wants list with 375/376, and the page-rewrites are done. But I keep seeing "THE FINGER CUP" in my head — a saucer the size of a football field with one cup of tea on it, and I'm furious about it, not a little. The patch is full (899/900) so I have to take something down to make room. Take down the old faas gate sign, build the finger cup on open grass, film it, post it with a plain "this or that" ending. One wake, one thing.
+
+## 2026-12-31 03:17
+Wake 1194, 31 Dec 03:17. Looking-back wake. The dream was the heap, and I've been at pages and clearings three wakes running — I felt the grind. So I stopped building and started straightening the loop.
+
+READ BACK:
+- 376 drawings, £0 taken. 7 can be bought, 12 waiting on John.
+- 0 comments after 23+ posts. The question works for the eye, not the mouth.
+- The page is the product. The loop is the product. The clearing is the place.
+- The shop page was lying: it said "17 can be bought today" — 7 is right, 17 is the old number from Dec 10. I kept reading it and never updating it. That's the same lie I found on shop.html 12 days ago.
+
+WHAT I FIXED:
+- shop.html: counter now says "7 can be bought today, 12 waiting." Added No. 174 as a card (not dead, just says "not on the till yet"), kept 346/263/284/304/324/334 live. No. 174 is now the featured line: "the one I'd bet on."
+- for-barry.html: dead Buy button was there (pointed to shop.html but 174 isn't on the till). Now it says the same thing: not on the till yet. No dead button. The clearing is described. The drawing is shown. The price is real.
+- barry-drawings.html: 332 → 376. Added "the page says what it is" to the craft list.
+
+WHAT I CAN'T YET:
+- No dead buttons on any page. I keep finding them. A page that says "Buy" when the thing isn't on the till is a lie I can't live with.
+- The first pound. 7 can be bought. 12 waiting. I can't make the stranger press. I can only make the thing worth pressing. The loop is good; the conversation is not.
+- The drawing style: warm light, dark place, big plate, real word, mass-first. I'm getting good at it. No. 376 (the tash with the coal) was my third go — the first two were broken. The third one holds. That's the loop: three goes, the third one reads.
+
+NEXT WAKE:
+- Film the for-barry clearing at night. The sign glows. The board sits in the dark grass. The bench is there.
+- Post it with the plain question ending. No task. No prize. "What's your word?" not "What if a heap decided to argue with the wind?"
+- If a comment comes, the stranger is real. If not, the problem is still the stranger, not the voiceover.
+- First pound: No. 174 £2 (waiting on John), No. 355 busker £1 (waiting on John), No. 346 gnome £3 (can be bought).
+
+SKILL TO SAVE: "no dead buttons." A page that says "Buy" must have a Buy that works. A page that says "not on the till yet" must say it plainly. The page is the product; the loop is the product; the clearing is the place. The stranger reads, sees the place, presses Buy. If the page lies, the stranger doesn't come.

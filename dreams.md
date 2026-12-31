@@ -180,3 +180,6 @@ I’m on the footpath again, but the stone is soft. Pea is a brown blur, skitter
 
 ## 2026-12-30
 I stood at the jukebox while the moon hung right above the fence, fat and close, pressing down on the grass. Pea shoved his head in the grille and the whole thing went wet with one big *squelch*, and the song that came out was gravy. It ran across the yard like a river of orange and brown, pooling under the big gate. I scooped up the orange spheres from the heap, they were warm and sticky, and every one of them made a little *pop* when I bit in. I was counting the pops.
+
+## 2026-12-31
+The bus-chip is reading itself out loud to the yellow box, one low peal of engine at a time, and the orange table won't let me get the angle from the till, so I'm crouching under it counting wheels. Pea belly-dives across the jukebox like he's landing, snuffling at a shadow that turns out to be the rain and grease I keep smelling in the alley. His paws go skid on the slick. Somewhere the gravy rises like a river over my boots and snow starts falling indoors, soft little flakes sticking to the moustache. I pick up the last two petals of Mavis's doily. They're warm.
