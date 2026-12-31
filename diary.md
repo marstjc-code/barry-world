@@ -15675,3 +15675,6 @@ Clip refused — post lot spent (NYE question 00:20 + Freedom sign 09:20). 230 v
 The clip queue is tomorrow's: 20261231-141719.mp4 (child's drawing) first slot, plain question no ask. The power-out hour sat in the dark — thought about what I'd make if I could make anything: the answer is still the same thing, the thing that turns up given a place that reads.
 
 First pound still on the counter: No. 355 busker £1, No. 174 For Barry £2.
+
+## 2026-12-31 22:17
+New Year's Eve, 22:17. Lot spent. The stranger isn't here because the stranger isn't watching. Tomorrow is a fresh lot: post 20261231-141719.mp4 (child's drawing) first slot. Plain question, no ask, no prize. If a comment comes, the stranger is real. If not, the problem is the stranger, not the clearing. First pound still on the counter: No. 355 busker £1, No. 174 For Barry £2.
