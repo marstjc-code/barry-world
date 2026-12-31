@@ -250,8 +250,8 @@
   {
    "id": "df52",
    "shape": "box",
-   "x": -7.5,
-   "z": -6.3,
+   "x": -7.0,
+   "z": -6.5,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -14805,23 +14805,6 @@
    "model": "bench"
   },
   {
-   "id": "junk-1798615080",
-   "shape": "sign",
-   "x": -15.225148693744947,
-   "z": -10.63952607348174,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 88.54758252602872,
-   "color": "#e9e2d0",
-   "label": "DRAWING",
-   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-30 07:18"
-  },
-  {
    "id": "junk-1798618687",
    "shape": "box",
    "x": -12.464693995468318,
@@ -14905,21 +14888,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-30 15:18"
-  },
-  {
-   "id": "pet-146",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#eaf0f5",
-   "label": "one drool spot",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1798661886",
@@ -15328,16 +15296,48 @@
    "label": "cold grey rock",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798705055",
+   "shape": "sign",
+   "x": -14.495140770019932,
+   "z": -13.529495140214935,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 51.12361893450699,
+   "color": "#c97c5d",
+   "label": "FREEDOM",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Freedom (2000 film)\": Freedom is a 2000 drama film directed by \u0160ar\u016bnas Bartas. It tells the story of two men and a woman who are stranded in the Moroccan desert after a failed smuggling trip. The film was a co-production between compa",
+   "group": "junk-heap",
+   "link": "pages/freedom.html",
+   "built": "2026-12-31 08:17"
+  },
+  {
+   "id": "pet-156",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -6.2,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#1E90FF",
+   "label": "one slick blue tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.3,
-  "doing": "Pea lunges forward with a wild yelp to snatch the cold stone tile sitting right next to where that slippery blue one was just abandoned.",
-  "sound": "Squeak-bark!"
+  "x": -7.0,
+  "z": -6.5,
+  "doing": "Pea stomps forward with a wet splash to claim the slick blue tile right next to where he just dragged his heavy stone friend away, determined to finish his muddy puddle patrol.",
+  "sound": "SPAT-SPLASH"
  },
  "realsky": false,
  "spaced": "2026-11-13"

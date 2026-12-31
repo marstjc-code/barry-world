@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+<radialGradient id="moon" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#eef1f4"/>
+<stop offset="100%" stop-color="#8a96a8"/>
+</radialGradient>
+<radialGradient id="pageGlow" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#f6ead4" stop-opacity="1"/>
+<stop offset="70%" stop-color="#f6ead4" stop-opacity="0.4"/>
+<stop offset="100%" stop-color="#f6ead4" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#c9d0e0" stop-opacity="0.5"/>
+<stop offset="100%" stop-color="#c9d0e0" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="heap" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#3a2c1c"/>
+<stop offset="100%" stop-color="#1a140c"/>
+</linearGradient>
+</defs>
+<!-- cold night sky -->
+<rect width="800" height="800" fill="#0b0d18"/>
+<!-- stars -->
+<g fill="#c9d0e0" opacity="0.7">
+<circle cx="95" cy="70" r="2"/><circle cx="210" cy="130" r="1.5"/><circle cx="320" cy="95" r="2.5"/>
+<circle cx="430" cy="150" r="1.5"/><circle cx="560" cy="110" r="2"/><circle cx="680" cy="175" r="1.5"/>
+<circle cx="725" cy="260" r="2"/><circle cx="160" cy="250" r="1.5"/><circle cx="500" cy="60" r="1.5"/>
+</g>
+<!-- cold moon, bigger, top right -->
+<circle cx="630" cy="150" r="85" fill="url(#moon)"/>
+<circle cx="630" cy="150" r="140" fill="url(#moonGlow)"/>
+<g fill="#6a7888" opacity="0.5">
+<circle cx="605" cy="125" r="10"/><circle cx="655" cy="175" r="8"/><circle cx="645" cy="135" r="5"/><circle cx="620" cy="185" r="4"/>
+</g>
+<!-- big heap mound filling lower half -->
+<path d="M 90 560 Q 180 430 300 460 T 460 420 T 620 460 T 710 500 L 740 640 L 60 640 Z" fill="url(#heap)"/>
+<!-- heap front face -->
+<path d="M 120 580 Q 220 500 330 520 T 490 495 T 640 520 T 700 550 L 720 640 L 90 640 Z" fill="#241a0f"/>
+<!-- rusted heap texture / mounds -->
+<g fill="#3e2e1c" opacity="0.55">
+<ellipse cx="250" cy="560" rx="36" ry="12"/>
+<ellipse cx="370" cy="545" rx="28" ry="9"/>
+<ellipse cx="500" cy="555" rx="32" ry="11"/>
+<ellipse cx="600" cy="575" rx="26" ry="9"/>
+<ellipse cx="180" cy="590" rx="22" ry="7"/>
+</g>
+<!-- desert dune nod: a pale sand streak on the heap (the Moroccan desert) -->
+<path d="M 150 560 Q 300 540 430 552 T 640 565" stroke="#d8c39a" stroke-width="3" fill="none" opacity="0.35"/>
+<!-- torn page on the heap: BIG, bright, torn edge, warm light pooling -->
+<g transform="rotate(-7 350 500)">
+<!-- strong warm glow behind/under the page -->
+<ellipse cx="350" cy="545" rx="150" ry="45" fill="url(#pageGlow)"/>
+<rect x="295" y="455" width="130" height="115" fill="#f3e6cf"/>
+<!-- jagged torn top edge -->
+<path d="M 295 455 L 315 466 L 332 452 L 352 464 L 372 450 L 392 462 L 415 452 L 425 458 L 425 570 L 295 570 Z" fill="#f8efe0"/>
+<!-- torn bottom edge small notch -->
+<path d="M 340 570 L 350 560 L 360 570 L 370 558 L 380 570" fill="#0b0d18"/>
+<!-- page text lines (the film) -->
+<g fill="#7a6750">
+<rect x="315" y="472" width="85" height="4" rx="2"/>
+<rect x="315" y="488" width="70" height="4" rx="2"/>
+<rect x="315" y="504" width="90" height="4" rx="2"/>
+<rect x="315" y="520" width="65" height="4" rx="2"/>
+<rect x="315" y="536" width="80" height="4" rx="2"/>
+</g>
+</g>
+<!-- sign post to the ground, with the word FREEDOM (bigger, reads) -->
+<g>
+<rect x="505" y="360" width="18" height="250" fill="#4a3a28"/>
+<!-- sign board, slate blue -->
+<rect x="440" y="360" width="230" height="58" fill="#7f9aa8" stroke="#2a2218" stroke-width="4"/>
+<!-- FREEDOM text, big, bold -->
+<text x="555" y="392" font-family="Georgia,serif" font-size="44" font-weight="bold" fill="#f5e9d7" text-anchor="middle" letter-spacing="3">FREEDOM</text>
+<!-- sub line -->
+<text x="555" y="410" font-family="Georgia,serif" font-size="15" fill="#d8c2a8" text-anchor="middle" letter-spacing="3">A FILM — 2000</text>
+</g>
+<!-- moon's cold light on the heap -->
+<ellipse cx="560" cy="540" rx="55" ry="14" fill="#b9c2d0" opacity="0.28"/>
+<ellipse cx="330" cy="560" rx="40" ry="12" fill="#b9c2d0" opacity="0.22"/>
+<!-- dark grass tufts in the foreground, bigger -->
+<g fill="#1a2418">
+<path d="M 150 640 L 158 612 L 166 638 L 174 616 L 182 640 Z"/>
+<path d="M 250 645 L 260 610 L 270 643 L 280 618 L 290 645 Z"/>
+<path d="M 470 645 L 480 608 L 490 643 L 500 620 L 510 645 Z"/>
+<path d="M 560 640 L 570 610 L 578 638 L 588 614 L 596 640 Z"/>
+<path d="M 660 640 L 670 608 L 680 638 L 690 612 L 698 640 Z"/>
+</g>
+</svg>
