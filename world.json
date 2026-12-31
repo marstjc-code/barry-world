@@ -14770,21 +14770,6 @@
    "built": "2026-12-31 02:17"
   },
   {
-   "id": "pet-155",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -6.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#808080",
-   "label": "cold grey rock",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-156",
    "shape": "sphere",
    "x": -6.6,
@@ -15411,6 +15396,38 @@
    "label": "one scuff-marked blue shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798751860",
+   "shape": "sphere",
+   "x": -14.933748925543261,
+   "z": -12.90195067168783,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 33.490097054144194,
+   "color": "#c97c5d",
+   "label": "",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-31 21:17"
+  },
+  {
+   "id": "pet-165",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one scuffed blue shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15419,8 +15436,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea wiggles his rear end in a desperate scramble to balance on the slick tiles before diving straight at Barry's boots with a frantic tongue lunge.",
-  "sound": "WOOF-HUFF-THWACK"
+  "doing": "Pea yanks his wet nose out of the cool beer barrel and immediately headbutts a loose cobalt tile on the floor that keeps bumping him, sending it skittering away.",
+  "sound": "YIP-THUMP-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"
