@@ -488,7 +488,7 @@
   {
    "id": "c-s1",
    "shape": "box",
-   "x": -7.5,
+   "x": -7.0,
    "z": -6.2,
    "y": 0,
    "w": 0.6,
@@ -14650,23 +14650,6 @@
    "built": "2026-12-29 09:41"
   },
   {
-   "id": "junk-1798557485",
-   "shape": "sphere",
-   "x": -15.27117088887021,
-   "z": -12.089188388826788,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 18.210567893875236,
-   "color": "#d9b382",
-   "label": "",
-   "note": "A lorry got lost and dropped off forty traffic cones by mistake. They're yours now.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-29 15:18"
-  },
-  {
    "id": "eb-post-sign",
    "shape": "sign",
    "x": -13.9,
@@ -14956,21 +14939,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-30 12:18"
-  },
-  {
-   "id": "pet-142",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8C4B2F",
-   "label": "sticky drool patch",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1798640292",
@@ -15310,16 +15278,48 @@
    "label": "one muddy paw-print",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798690685",
+   "shape": "sign",
+   "x": -12.944750072227851,
+   "z": -12.184980906783172,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 63.15276755259608,
+   "color": "#b8c4d6",
+   "label": "TAKE A BIT HOME \u2014 IT'S FREE",
+   "note": "Somebody left a postcard: 'Wish I could take a bit of your village home with me.'",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2026-12-31 04:18"
+  },
+  {
+   "id": "pet-152",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.9,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "slippery blue tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
+  "x": -7.0,
   "z": -6.2,
-  "doing": "Pea lunges forward to nose-bump the giant chair that left his muddy mark moments ago, determined to claim it as his own throne once more.",
-  "sound": "HUFF-CLACK"
+  "doing": "Pea launches himself blindly into the giant empty chair he claimed as his own throne just hours ago, determined to sit in a puddle of 'barrel-aged' beer that is surely still waiting there for him.",
+  "sound": "HUFF-happy-bark"
  },
  "realsky": false,
  "spaced": "2026-11-13"
