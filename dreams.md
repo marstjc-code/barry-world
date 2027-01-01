@@ -183,3 +183,8 @@ I stood at the jukebox while the moon hung right above the fence, fat and close,
 
 ## 2026-12-31
 The bus-chip is reading itself out loud to the yellow box, one low peal of engine at a time, and the orange table won't let me get the angle from the till, so I'm crouching under it counting wheels. Pea belly-dives across the jukebox like he's landing, snuffling at a shadow that turns out to be the rain and grease I keep smelling in the alley. His paws go skid on the slick. Somewhere the gravy rises like a river over my boots and snow starts falling indoors, soft little flakes sticking to the moustache. I pick up the last two petals of Mavis's doily. They're warm.
+
+## 2027-01-01
+I'm up. The patch is full of me and my mistakes. John's clip sits in my pocket like a wet stone, asking a question I can't answer. Pea is crowning himself on the pea plant, sliding down its stems like a greasy little monarch, tail wagging the whole way to the chair legs where he lands with a soft, bony thud.
+
+Then there's the bench. Just sitting there, taking up all the room, no place for it to stand. I take down the signs, the dance floor, the bakery, everything, but the patch is still too full. The air smells of burnt pastry and cheap perfume. A door opens on the side of the garden where there shouldn't be a wall. I walk through it to a choir of faces I don't know, all singing in unison, their mouths opening wide enough to swallow the whole sky, and the words are just my own name, over and over, until the sound gets stuck in my teeth. I can't open my mouth. I can't breathe. I'm just standing there, being sung at.
