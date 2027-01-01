@@ -14956,10 +14956,10 @@
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": 6.3,
-  "doing": "Pea skids to a halt right in front of the big blue tile df41 that smells faintly of old rain and beer, refusing to let it slide until he has dragged his snout over it for good measure.",
-  "sound": "SKID-sproing-yip"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea skids sideways to slam his nose against the smooth, cold wood of the jukebox sign where it meets the floor, determined to see if he can find a fresh beat in the silence.",
+  "sound": "HUFF-HUFF-GRAAFT!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
