@@ -14617,21 +14617,6 @@
    "built": "2026-12-31 14:17"
   },
   {
-   "id": "pet-162",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.9,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047AB",
-   "label": "one soggy blue shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-163",
    "shape": "sphere",
    "x": -6.6,
@@ -15275,6 +15260,21 @@
    "label": "one damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-172",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one damp cobalt tile shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15282,9 +15282,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.1,
-  "doing": "Pea stomps blindly into the pile of slippery tiles with a confused yip, intending to chase his own tail but ending up tangled in three separate scents at once.",
-  "sound": "BRRRRAAP!"
+  "z": -6.0,
+  "doing": "Pea lunges forward with a sudden, greedy yawn towards the glowing jukebox sign, jaws snapping shut on his own shadow in confusion.",
+  "sound": "yap-yelp"
  },
  "realsky": false,
  "spaced": "2026-11-13"
