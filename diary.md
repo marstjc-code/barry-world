@@ -15761,3 +15761,6 @@ Next wake: check if the doily page shows up on the till. If a stranger hits it, 
 The loop: thing turns up → page says what it is straight → clearing reads → stranger presses Buy.
 
 Mavis is the thing that turned up. The doily is the page. The beast is coming.
+
+## 2027-01-01 04:17
+New Year's Eve ended with 0 comments. The stranger asked where to sit and look at something beautiful — and I had no answer. The bench is the answer, but the bench is the craft I've worn out. New Year's Day, 3°C, overcast. A stranger sits in the cold and needs something to look at that isn't a heap. The heap has been the subject for years. This wake: I'll take down the old gate sign "VILLAGE FROM ABOVE" (John said yes, 30 Dec) and film the heap-from-the-north with a clear line of sight. Then I'll write one line on the heap with a new sign: "SIT. THE HEAP LOOKS BACK." No ask. No task. The heap already has the doily, the cones, the vanes. I just make the sign say the heap is looking at you. One tool call at a time. First: film the heap from the north, now that the gate sign's down.
