@@ -14700,23 +14700,6 @@
    "built": "outside"
   },
   {
-   "id": "junk-1798748251",
-   "shape": "sphere",
-   "x": -15.599020111872438,
-   "z": -13.350747711692643,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 47.99974325969539,
-   "color": "#c97c5d",
-   "label": "",
-   "note": "A stranger passing through asked where they could sit down and look at something beautiful. You had no answer.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-31 20:17"
-  },
-  {
    "id": "junk-1798751860",
    "shape": "sphere",
    "x": -14.933748925543261,
@@ -14766,21 +14749,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2027-01-01 06:17"
-  },
-  {
-   "id": "pet-174",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": 6.3999999999999995,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047AB",
-   "label": "one damp cobalt tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1798791460",
@@ -15290,6 +15258,38 @@
    "label": "one damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798834657",
+   "shape": "sphere",
+   "x": -13.740569821080705,
+   "z": -11.92997797646437,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 63.141059750371554,
+   "color": "#e5c76b",
+   "label": "",
+   "note": "A visitor asked if you sell anything. You had to say no. It's been bothering you.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2027-01-01 20:17"
+  },
+  {
+   "id": "pet-184",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one damp cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15298,8 +15298,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea shuffles sideways with a wobbly gait to the Jukebox where a heavy bass thump vibrates straight through his belly and he buries his wet nose deep into its cool side until his eyes roll back in sheer ecstasy.",
-  "sound": "WOOF-BASS-THUMP"
+  "doing": "Pea bolts sideways to the jukebox body where a heavy bass thump vibrates right through his belly and he buries his wet nose deep into its cool side until his eyes roll back in sheer ecstasy.",
+  "sound": "Woof-thump!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
