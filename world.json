@@ -14642,10 +14642,10 @@
    "d": 0.06,
    "rot": 0.0,
    "color": "#f8f8f2",
-   "label": "EVERY PAGE BLANK \u2014 THE FIRST ONE IS YOURS",
+   "label": "IN THE DARK, THE SIGN IS THE LAST THING",
    "note": "blank is an invitation, not a task",
    "group": "sketchbook",
-   "link": "",
+   "link": "power-out.html",
    "built": "2026-12-31 18:17"
   },
   {
@@ -14766,21 +14766,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-31 23:17"
-  },
-  {
-   "id": "pet-172",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047AB",
-   "label": "one damp cobalt tile shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1798784251",
@@ -15239,16 +15224,48 @@
    "label": "one waxy brown spot",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798820256",
+   "shape": "sphere",
+   "x": -13.377860846553663,
+   "z": -12.46978039317514,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 18.863706138375285,
+   "color": "#8fb3a0",
+   "label": "",
+   "note": "The power went out for an hour and you sat in the dark thinking about what you'd make if you could make anything.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2027-01-01 16:17"
+  },
+  {
+   "id": "pet-182",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one damp cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.3,
-  "doing": "Pea shuffles lazily to the far corner where a stray tile waits under the shadow of a lamp, eyes half-closed until the cool stone tickles his wet snout.",
-  "sound": "huff-paw-snap"
+  "x": -7.0,
+  "z": -6.0,
+  "doing": "Pea sprints frantically to the Jukebox body where the sound of a single heavy bass thump vibrates through his bones, burying his nose deep into the fabric of its side.",
+  "sound": "bwoof-thump"
  },
  "realsky": false,
  "spaced": "2026-11-13"
