@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+<radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#f4d9a0"/>
+<stop offset="0.55" stop-color="#c9b37a"/>
+<stop offset="1" stop-color="#5a4a2a" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="pool" cx="0.5" cy="0.3" r="0.5">
+<stop offset="0" stop-color="#f4d9a0"/>
+<stop offset="0.45" stop-color="#d8a84a" stop-opacity="0.35"/>
+<stop offset="1" stop-color="#0b0d18" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="plate" cx="0.5" cy="0.35" r="0.75">
+<stop offset="0" stop-color="#f0e6d6"/>
+<stop offset="0.65" stop-color="#d8c4a0"/>
+<stop offset="1" stop-color="#7a684c"/>
+</radialGradient>
+</defs>
+<rect width="800" height="800" fill="#0b0d18"/>
+<g fill="#1e2a34">
+<ellipse cx="120" cy="760" rx="160" ry="20"/>
+<ellipse cx="420" cy="762" rx="210" ry="22"/>
+<ellipse cx="700" cy="758" rx="150" ry="20"/>
+</g>
+<circle cx="140" cy="150" r="75" fill="url(#moon)"/>
+<circle cx="660" cy="110" r="6" fill="#e8d8c0"/>
+<circle cx="700" cy="75" r="4" fill="#d8c8a0"/>
+<circle cx="110" cy="210" r="4" fill="#d8c8a0"/>
+<g transform="translate(600 470)">
+<g fill="#0e151d" opacity="0.7">
+<circle cx="0" cy="0" r="285"/>
+<circle cx="0" cy="-40" r="265"/>
+<circle cx="0" cy="-75" r="245"/>
+<circle cx="0" cy="-110" r="225"/>
+</g>
+</g>
+<g transform="translate(600 470)" stroke="#26323d" stroke-width="3" opacity="0.6">
+<line x1="-60" y1="290" x2="40" y2="50"/>
+<line x1="10" y1="290" x2="120" y2="60"/>
+<line x1="100" y1="290" x2="210" y2="70"/>
+<line x1="180" y1="290" x2="270" y2="90"/>
+</g>
+<ellipse cx="600" cy="760" rx="260" ry="24" fill="#1a100a"/>
+<circle cx="600" cy="705" r="240" fill="#4a3a28"/>
+<circle cx="600" cy="705" r="230" fill="#5a4a38"/>
+<circle cx="600" cy="700" r="175" fill="url(#plate)" stroke="#8a7a5e" stroke-width="6"/>
+<ellipse cx="600" cy="700" rx="150" ry="40" fill="#3a2a1a" opacity="0.35"/>
+<ellipse cx="600" cy="698" rx="120" ry="28" fill="#1a1a18" opacity="0.4"/>
+<ellipse cx="600" cy="695" rx="85" ry="18" fill="#f0e6d6" opacity="0.3"/>
+<g transform="translate(560 505) rotate(-12)">
+<rect x="-100" y="-130" width="200" height="260" fill="#f5f0e4" stroke="#4a3a28" stroke-width="2"/>
+<rect x="-70" y="-100" width="140" height="36" fill="#151a22" opacity="0.9"/>
+<rect x="-70" y="-44" width="140" height="26" fill="#151a22" opacity="0.45"/>
+<rect x="-70" y="-12" width="120" height="24" fill="#151a22" opacity="0.45"/>
+<rect x="-70" y="22" width="130" height="22" fill="#151a22" opacity="0.35"/>
+<rect x="-70" y="60" width="100" height="20" fill="#151a22" opacity="0.35"/>
+<path d="M-100 -130 L100 -130 L100 130 L50 128 L54 116 L44 130 L20 112 L24 98 L14 114 L-10 98 L-14 82 L-24 102 L-45 120 L-50 112 L-44 126 L-70 140 L-76 132 L-70 144 L-100 128 Z" fill="#f5f0e4"/>
+</g>
+<line x1="115" y1="455" x2="115" y2="655" stroke="#3a2a1a" stroke-width="6"/>
+<line x1="90" y1="655" x2="140" y2="655" stroke="#3a2a1a" stroke-width="6"/>
+<line x1="85" y1="650" x2="145" y2="650" stroke="#1a1a18" stroke-width="6"/>
+<rect x="100" y="455" width="150" height="44" fill="#1a1a18"/>
+<rect x="106" y="461" width="138" height="32" fill="none" stroke="#8b5a3c" stroke-width="2"/>
+<text x="175" y="486" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#f4d9a0" letter-spacing="1">SEBEVILLE</text>
+<g>
+<path d="M145 585 C 132 570 118 574 112 588 L 118 600 C 108 608 92 602 88 590 L 102 584 C 110 572 128 570 140 580 C 148 586 152 594 144 600 Z" fill="#2a231e"/>
+<circle cx="120" cy="584" r="16" fill="#2a231e"/>
+<circle cx="138" cy="588" r="16" fill="#2a231e"/>
+<circle cx="150" cy="598" r="14" fill="#2a231e"/>
+<circle cx="160" cy="608" r="14" fill="#2a231e"/>
+</g>
+<g transform="translate(128 590)">
+<circle cx="0" cy="0" r="5" fill="#f0e6d6"/>
+<circle cx="0" cy="0" r="2.5" fill="#0b0d18"/>
+<circle cx="18" cy="4" r="4.5" fill="#f0e6d6"/>
+<circle cx="18" cy="4" r="2" fill="#0b0d18"/>
+</g>
+<path d="M138 612 C 145 618 152 618 158 612" stroke="#2a1a0e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="150" cy="608" r="5" fill="#2a1a0e"/>
+<circle cx="150" cy="608" r="2.5" fill="#f0e6d6"/>
+<line x1="138" y1="625" x2="162" y2="625" stroke="#8b5a3c" stroke-width="5" stroke-linecap="round"/>
+<circle cx="150" cy="627" r="5" fill="#e8c37a"/>
+<circle cx="150" cy="627" r="2.5" fill="#f0e6d6"/>
+<g transform="translate(720 250)">
+<path d="M0 0 C -8 -12 2 -18 10 -16 C 18 -14 20 -4 14 2 C 6 8 -6 6 -8 -2 Z" fill="#2a231e" opacity="0.7"/>
+<circle cx="0" cy="-6" r="10" fill="#2a231e"/>
+<circle cx="14" cy="-4" r="10" fill="#2a231e"/>
+<circle cx="22" cy="2" r="9" fill="#2a231e"/>
+<circle cx="8" cy="-14" r="9" fill="#2a231e"/>
+</g>
+<circle cx="720" cy="-10" r="3" fill="#f0e6d6"/>
+<circle cx="732" cy="-8" r="3" fill="#f0e6d6"/>
+<path d="M726 4 L 718 12" stroke="#8b5a3c" stroke-width="3" stroke-linecap="round"/>
+</svg>

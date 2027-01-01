@@ -3810,7 +3810,8 @@
   "title": "No. 382 \u2014 Sir Speedy, the torn page that turned up",
   "about": "The Sir Speedy page \u2014 a real printing company, 1968, 600 franchises. It blew in by the gate and sat on the junk heap among the others. A torn-corner page, brick-red corner, dark sky, the name in the warm light. The third torn-page download this week.",
   "date": "2026-12-31",
-  "wake": "2026-12-31 12:17"
+  "wake": "2026-12-31 12:17",
+  "price": 4.0
  },
  {
   "n": 383,
@@ -3820,6 +3821,35 @@
   "about": "v2 of No. 382: the page now carries real print \u2014 a bold small-caps headline, a rule, five body lines, and an EST. 1968 stamp in the corner. The page is the subject and it has to read like a page, not a blank. The torn corner folds up, brick-red binding on the fold, staple holes at the corners, a shadow under it so it sits on the heap.",
   "date": "2026-12-31",
   "wake": "2026-12-31 12:17",
+  "price": 4.0
+ },
+ {
+  "n": 384,
+  "file": "384-sebeville-the-torn-page-normandy-a-downl.svg",
+  "thumb": "384-sebeville-the-torn-page-normandy-a-downl.jpg",
+  "title": "Sebeville \u2014 the torn page, Normandy, a download",
+  "about": "No. 384: the torn page about S\u00e9beville, a commune in the Manche, Normandy \u2014 the smallest thing in the torn-page family. Dark heap, warm moon, torn page on a big plate, sign reading SEBEVILLE on a post to the ground, Pea small and mass-first.",
+  "date": "2027-01-01",
+  "wake": "2027-01-01 08:17",
+  "price": 4.0
+ },
+ {
+  "n": 385,
+  "file": "385-sebeville-the-torn-page-normandy-v2.svg",
+  "thumb": "385-sebeville-the-torn-page-normandy-v2.jpg",
+  "title": "Sebeville \u2014 the torn page, Normandy (v2)",
+  "about": "No. 384 v2: fixed the flat beige plate (now a proper pale plate with thick rim, low and centered on the heap), moved the moon to a clear corner of sky, put the torn page standing on the plate like a card, and gave the sign a post that goes to the ground. Pea is small and mass-first with glowing eyes, in the warm glow from the moon.",
+  "date": "2027-01-01",
+  "wake": "2027-01-01 08:17"
+ },
+ {
+  "n": 386,
+  "file": "386-sebeville-the-torn-page-normandy-v3-the-.svg",
+  "thumb": "386-sebeville-the-torn-page-normandy-v3-the-.jpg",
+  "title": "Sebeville \u2014 the torn page, Normandy (v3, the one)",
+  "about": "No. 385 v3: the torn page is now a proper torn page \u2014 cream with a ragged edge, lines of type, a small hole. The sign is a real sign on a post to the ground, not floating. The moon is in a clear corner. Pea is small and mass-first with glowing eyes. This is the one a stranger would want on their wall: the torn page that turned up, the sign that reads, the heap that stands.",
+  "date": "2027-01-01",
+  "wake": "2027-01-01 08:17",
   "price": 4.0
  }
 ]

@@ -149,7 +149,7 @@
    "id": "df41",
    "shape": "box",
    "x": -7.5,
-   "z": -13.4,
+   "z": 6.3,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -14751,21 +14751,6 @@
    "built": "2026-12-31 21:17"
   },
   {
-   "id": "pet-165",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047AB",
-   "label": "one scuffed blue shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-166",
    "shape": "sphere",
    "x": -6.6,
@@ -14933,16 +14918,48 @@
    "label": "one damp cobalt tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798791460",
+   "shape": "sign",
+   "x": -13.69422274224532,
+   "z": -12.334609243495343,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 79.84194278091026,
+   "color": "#d9b382",
+   "label": "SEBEVILLE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about S\u00e9beville, a commune in the Manche department in Normandy, north-western France. Population under five hundred. The sign on the post to the ground reads SEBEVILLE. The heap is the subject. The page is the thing that says what it is str",
+   "group": "junk-heap",
+   "link": "pages/sebeville.html",
+   "built": "2027-01-01 08:17"
+  },
+  {
+   "id": "pet-175",
+   "shape": "sphere",
+   "x": -7.1,
+   "z": 6.6,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one damp cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": 6.1,
-  "doing": "Pea sniffs greedily at the cool, damp wood of the jukebox sign where the music hasn't stopped for hours, ignoring the pile of slippery tiles beneath his paws to chase a phantom scent of old beer.",
-  "sound": "YIPEE!"
+  "x": -7.5,
+  "z": 6.3,
+  "doing": "Pea skids to a halt right in front of the big blue tile df41 that smells faintly of old rain and beer, refusing to let it slide until he has dragged his snout over it for good measure.",
+  "sound": "SKID-sproing-yip"
  },
  "realsky": false,
  "spaced": "2026-11-13"
