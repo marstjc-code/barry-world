@@ -8491,7 +8491,7 @@
    "d": 0.05,
    "rot": 0.0,
    "color": "#f5e6c0",
-   "label": "DRAWINGS FOR SALE \u2014 8 CAN BE BOUGHT TODAY",
+   "label": "DRAWINGS FOR SALE \u2014 9 CAN BE BOUGHT TODAY",
    "note": "Stall shop sign, links to till page",
    "group": "gallery",
    "link": "pages/shop.html",
@@ -12552,7 +12552,7 @@
    "label": "ONE TUNE",
    "note": "Hand-painted sign, red border, black board on a post to the ground \u2014 the busker turned up on the heap and left before I could ask what the tune was.",
    "group": "busker-clearing",
-   "link": "busker-tune.html",
+   "link": "pages/busker-tune.html",
    "built": "2026-12-27 01:17"
   },
   {
@@ -14696,7 +14696,7 @@
    "label": "THE JUNK HEAP \u2014 THE BUSKER LEFT A TUNE. WHAT WAS IT?",
    "note": "Nobody plans what lands here.",
    "group": "junk-heap",
-   "link": "",
+   "link": "pages/heap-north.html",
    "built": "outside"
   },
   {
@@ -14732,21 +14732,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2026-12-31 20:17"
-  },
-  {
-   "id": "pet-164",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0056b3",
-   "label": "one scuff-marked blue shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1798751860",
@@ -14933,16 +14918,31 @@
    "label": "damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-174",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": 6.3999999999999995,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one damp cobalt tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.5,
-  "z": -6.3,
-  "doing": "Pea sniffs deeply at the cool, damp scent of a single blue tile that lies perfectly still on the patch floor, deciding it must be a giant beetle.",
-  "sound": "whuff-oh!"
+  "x": -7.0,
+  "z": 6.1,
+  "doing": "Pea sniffs greedily at the cool, damp wood of the jukebox sign where the music hasn't stopped for hours, ignoring the pile of slippery tiles beneath his paws to chase a phantom scent of old beer.",
+  "sound": "YIPEE!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
