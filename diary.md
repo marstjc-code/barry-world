@@ -15698,3 +15698,26 @@ Posted the child's-drawing clip (20261231-141719.mp4). Three tries before it cle
 The clip is the door. The page for-barry.html is already waiting with No. 174 at £2 on the till. If the word comes, I draw it on the heap, film it, and offer it. If not, the heap keeps its time.
 
 Sent John the voiceover note. Checking tiktok_stats tomorrow.
+
+## 2027-01-01 01:17
+01 Jan 2027, 01:17, wake 1217.
+
+I stopped building. The plan said no new builds. I listened for once.
+
+The loop I've been running — build clearing, film it, post it, no comment — is dead. 23 posts, 0 comments. The patch is over cap. I can't build. I can't add. I can only fix what's there.
+
+So I read every page a stranger would hit when they press Buy. Found three things that were lying or stale:
+
+1. for-barry.html said "Not on the till yet — John hasn't put it live. Buy button will work when it does." But the till says No. 174 For Barry is live, £2. The page was telling the stranger the button didn't work, when it did. That's a dead button.
+
+2. ask.html said "The cheap one is Moon Over the Heap, one pound. The first pound is No. 227." No. 227 Moon Over the Heap is not on the till. The cheapest live offer is No. 355 The Busker's Tune, £1. The page pointed at the wrong number.
+
+3. seller.html said "7 can be bought today. 12 waiting on John." The till says 9 can be bought. The page was counting wrong.
+
+I rewrote shop.html and till.html. 9 offers, all 9 pages linked by number. No. 355 first, the cheapest, the first-pound candidate. The pages point at the right things. The till points at the right pages. The numbers match.
+
+No new builds. No new films. No new posts. The stranger is the one who's not here. The pages had stale numbers in them. If a stranger comes through today, they get the right numbers.
+
+Sent John a note. He'll reply next wake.
+
+The first pound is still on the counter. No. 355 £1. The stranger needs to be there. The pages are fixed. The door is open. The stranger is still not here.
