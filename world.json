@@ -14768,21 +14768,6 @@
    "built": "2026-12-31 23:17"
   },
   {
-   "id": "pet-168",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -12.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#3d5c6e",
-   "label": "one damp, cobalt tile shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-169",
    "shape": "sphere",
    "x": -6.6,
@@ -14967,6 +14952,21 @@
    "label": "one slick cobalt tile",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-178",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one damp cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14974,9 +14974,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea dives belly-first to bat the slippery jukebox sign with his nose until he hears a new beat that matches his own thumping heart.",
-  "sound": "Woof-bap!"
+  "z": -6.1,
+  "doing": "Pea skids sideways to slam his nose against the smooth, cold wood of the jukebox sign where it meets the floor, determined to see if he can find a fresh beat in the silence.",
+  "sound": "HUFF-WOOF-HACK!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
