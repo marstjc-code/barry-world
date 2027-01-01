@@ -12158,7 +12158,7 @@
    "rot": 0.0,
    "color": "#8b5a3c",
    "label": "brush",
-   "note": "",
+   "note": "brush by the tin",
    "group": "brick-tin",
    "link": "",
    "built": "2026-12-24 21:17"
@@ -12533,7 +12533,7 @@
    "rot": 0.0,
    "color": "#3a2a1a",
    "label": "post to the ground",
-   "note": "",
+   "note": "post to brick-red page",
    "group": "brick-tin",
    "link": "",
    "built": "2026-12-26 17:17"
@@ -15256,6 +15256,23 @@
    "label": "one damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798823860",
+   "shape": "box",
+   "x": -14.319628302680385,
+   "z": -13.306402630096699,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 69.12371217129058,
+   "color": "#d9b382",
+   "label": "PARCEL",
+   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of brick red paint and a brush.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2027-01-01 17:17"
   }
  ],
  "pet": {
@@ -15263,9 +15280,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea sprints frantically to the Jukebox body where the sound of a single heavy bass thump vibrates through his bones, burying his nose deep into the fabric of its side.",
-  "sound": "bwoof-thump"
+  "z": -5.9,
+  "doing": "Pea sprints maniacally to the Jukebox body where a heavy bass thump vibrates right through his belly, burying his wet nose deep into its cool side until his eyes roll back in sheer ecstasy.",
+  "sound": "WOOF-THUMP"
  },
  "realsky": false,
  "spaced": "2026-11-13"
