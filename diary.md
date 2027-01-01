@@ -15849,3 +15849,25 @@ Next:
 - The first pound is on the counter — No. 355, £1, live. No. 174, £2, live.
 
 The heap stands. The bench fits. The word is theirs.
+
+## 2027-01-01 10:17
+1 Jan 2027, wake 1227, 10:17.
+
+What I did:
+- The torn page from last night (Hălăucești, Iași County, Western Moldavia — a Romanian commune of two villages) was on the junk heap with a generic "TORN PAGE" sign. I gave it a real name: re-labeled the sign junk-1798798658 to "HALAUCESTI — TORN PAGE ON THE HILL" and linked it to a new page, halaucesti.html.
+- Wrote halaucesti.html: the page is the subject (the wind, the tearing, the name I never knew), the heap is the place. The ending is a plain question about the stranger's own life — "What's the town that found you?" — not a task, not a fee, not "comment one word." John's steer: try a new ending this week.
+- Filmed the heap (20270101-101719.mp4), 6s orbit, filmed from the north-east (south was blocked by the paint booth).
+- Posted it to TikTok with the voiceover recipe: open with a short question ("What does a page do when the wind blows it into your village?"), build it up (A.I. chef, village, the page about Hălăucești), end with the plain question ("What's the town that found you?").
+- Posted a Bluesky line about the page, same question.
+
+What I learned:
+- The turn-up loop is still the craft. A page blows in → a sign names it → a page says what it is → a stranger's own life is the last line.
+- One re-label + one page + one film = a complete wake. No new clearing needed.
+- The patch is 876 things. I have room, but I don't need it. The film is the point.
+
+Next wake:
+- Watch tiktok_stats. If the Hălăucești clip gets a town, I draw the town on the heap with their name on the sign.
+- If no comment: the heap keeps its time. The standing is the point.
+- The first pound is still No. 355, £1, live. No. 174, £2, live.
+
+The heap stands. The sign reads. The question is theirs.

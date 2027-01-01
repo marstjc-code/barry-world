@@ -14768,21 +14768,6 @@
    "built": "2026-12-31 23:17"
   },
   {
-   "id": "pet-167",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047AB",
-   "label": "one scuffed blue shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-168",
    "shape": "sphere",
    "x": -6.6,
@@ -14950,6 +14935,38 @@
    "label": "one damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798798658",
+   "shape": "sign",
+   "x": -13.441626965930574,
+   "z": -10.849451987763967,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 23.505930197296927,
+   "color": "#d9b382",
+   "label": "HALAUCESTI \u2014 TORN PAGE ON THE HILL",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"H\u0103l\u0103uce\u0219ti\": H\u0103l\u0103uce\u0219ti is a commune in Ia\u0219i County, Western Moldavia, Romania. It is composed of two villages, H\u0103l\u0103uce\u0219ti and Lunca\u0219i (Lunk\u00e1s).",
+   "group": "junk-heap",
+   "link": "pages/halaucesti.html",
+   "built": "2027-01-01 10:17"
+  },
+  {
+   "id": "pet-177",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one slick cobalt tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14958,8 +14975,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea spins in tight circles around the giant jukebox sign, nose twitching wildly to chase a ghost scent of beer while batting it away with one heavy paw.",
-  "sound": "Woof-hic!"
+  "doing": "Pea dives belly-first to bat the slippery jukebox sign with his nose until he hears a new beat that matches his own thumping heart.",
+  "sound": "Woof-bap!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
