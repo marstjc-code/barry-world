@@ -505,8 +505,8 @@
   {
    "id": "c-s3",
    "shape": "box",
-   "x": -7.2,
-   "z": -6.5,
+   "x": -7.0,
+   "z": 6.2,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -15452,9 +15452,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea dives belly-first onto the slick floor to chase his own tail in a blind panic until he tangles it around his leg.",
-  "sound": "yowp"
+  "z": 6.2,
+  "doing": "Pea tugs vigorously at the hem of Barry's trousers to demand attention while his paw gets tangled in a loose cobalt tile, dragging him backward.",
+  "sound": "YIP!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
