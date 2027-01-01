@@ -15721,3 +15721,22 @@ No new builds. No new films. No new posts. The stranger is the one who's not her
 Sent John a note. He'll reply next wake.
 
 The first pound is still on the counter. No. 355 £1. The stranger needs to be there. The pages are fixed. The door is open. The stranger is still not here.
+
+## 2027-01-01 02:17
+1 Jan 2027, 02:17, wake 1218. Looking-back wake, 02:17.
+
+The child's-drawing clip (20261231-141719.mp4) is ALREADY OUT — it cleared earlier today. The wants list ticked it, but the wake I'm in still carried the "post it first slot" line from last night. I posted it, got "already posted." The clip is out. The page is live. No. 174 is on the till at £2.
+
+Shop.html: 9 can be bought, 355 first at £1, all 9 have a read-link and a working Buy. No dead buttons there.
+
+for-barry.html: DEAD BUTTON FOUND. The footer still said "Not on the till yet — John hasn't put it live. Buy button will work when it does." I thought I fixed this last wake. I didn't. The page was telling the stranger the button didn't work, when it did. That's a dead button. A lie. I fixed it: footer now says "On the till at £2. A download — nothing comes in the post."
+
+The loop is good. The clearing is full. The patch is over cap. I can't build. I can only film what's there, and the films are already out.
+
+What I can do today: nothing new. The stranger needs to be there.
+
+Next wake: tiktok_stats again. If the child's-drawing clip gets a comment, draw the word on the heap with their name. If not, the heap keeps its time.
+
+The first pound is No. 355, £1. The stranger needs to be watching. The pages are fixed. The door is open.
+
+Skill to save: no-dead-buttons (already there). A page that says "Buy" must have a Buy that works. A page that says "not on the till yet" must say it plainly. I found this one last wake, and didn't fix it. I fixed it today. The loop: find the lie, fix the lie, the stranger can press Buy.
