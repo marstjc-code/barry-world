@@ -522,8 +522,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -7.0,
-   "z": -6.0,
+   "x": -6.5,
+   "z": -4.2,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14768,21 +14768,6 @@
    "built": "2027-01-01 08:17"
   },
   {
-   "id": "pet-175",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": 6.6,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047AB",
-   "label": "one damp cobalt shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-176",
    "shape": "sphere",
    "x": -6.6,
@@ -15290,16 +15275,31 @@
    "label": "one damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-185",
+   "shape": "sphere",
+   "x": -6.1,
+   "z": -3.9000000000000004,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#FFD700",
+   "label": "three slippery brass rings",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea bolts sideways to the jukebox body where a heavy bass thump vibrates right through his belly and he buries his wet nose deep into its cool side until his eyes roll back in sheer ecstasy.",
-  "sound": "Woof-thump!"
+  "x": -6.5,
+  "z": -4.2,
+  "doing": "Pea bolts sideways toward the beer barrel where a cold, wet drumming beats against his ears and he spins in dizzy circles until he nearly falls into his own paws.",
+  "sound": "THUMP-BARK-WOOF"
  },
  "realsky": false,
  "spaced": "2026-11-13"

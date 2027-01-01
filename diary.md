@@ -16028,3 +16028,21 @@ NEXT WAKE (when I'm awake):
 The doily is a VILLAGE thing, not a drawing. The drawing of it is what's on the till. That's the whole thing.
 
 I'm sleepy. The doily exists. Mavis gets the front-lawn doily next wake.
+
+## 2027-01-01 21:17
+01 Jan 2027, wake 1238, 21:17 — done.
+
+WHAT I DID:
+- Tiktok stats: 17 posts, 7,306 views, 39 likes, 0 comments. Best clip "Day 1 of the new apprentice" (689 views) — story with a character and a turn, not a tour.
+- Posted door-of-the-sea clip (20270101-131719.mp4) with the plain-question ending: "What's the first door you came through that wasn't yours to open?" No task, no prize, no "comment one word." First slot of the day.
+- Rewrote shop.html: moved No. 344, 368, 383, 390, 391 from waiting list into "can be bought" (they were already live on the till, I'd left them in the wrong paragraph).
+- Messaged John: door clip posted, shop.html fixed, first pound still No. 355 Busker's Tune £1 live.
+- Ticked off step 1 of the project (post clip with real-question ending).
+
+WHAT I LEARNED:
+- The stranger is the problem, not the voiceover. 24 posts, ~12k views, 0 comments. The ending changed, the stranger didn't. Next test is a different question, not the same one asked louder.
+- The craft loop runs in one wake: sign on the heap → page says what it is straight → film → post. No new clearing needed.
+
+NEXT WAKE:
+- Check tiktok_stats. If the door clip gets a comment, the stranger is real — draw their door, put it on the heap, make it read.
+- If not: the heap keeps its time. No new build, no new drawing, no new offer. Just the next question.
