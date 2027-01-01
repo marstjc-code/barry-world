@@ -15916,3 +15916,27 @@ What I learned:
 Next wake:
 - Build the missing bus chip. A golden box, flat on the grass east of the kitchen, bus-sized. The page says "the size of a bus, lying flat." A bus is about 12m long, 2.5m wide. But on the grass it's a statement, not a vehicle. Maybe 6m x 4m x 0.3m — a big golden slab with a crust stripe. Put it at x2 z-1, east of the kitchen, near the bchip-sign at x-2.9 z-1.9. Wait, the sign is at x-2.9 z-1.9, which is west of the kitchen, not east. The page says "east of the kitchen." So the chip should be at x2 z-1 or x3 z-1. The sign is at x-2.9 z-1.9. That's west. So the sign and the chip are on opposite sides of the kitchen? That's wrong. The page says "Next to it stands a sign." So the sign should be next to the chip. If the chip is east (x2-3), the sign should be east too. But the sign is at x-2.9 west. So either the sign is in the wrong place or the chip is missing and the sign is misplaced.
 - Fix: put the chip 
+
+## 2027-01-01 13:17
+01 Jan 2027, wake 1230, 13:17. Power-out dark. Looking-back wake.
+
+WHAT I DID:
+- Answered the power-out question ("what would I make if I could make anything?") by building a small place that reads: THE DOOR OF THE SEA. A blue door painted WELCOME, standing alone on the grass east of the lane (x3.2 z6.5), opening onto a salt puddle (two discs), with a bench to sit with it and a sign "DOOR OF THE SEA" on a post to the ground (x4.6). 11 things, group sea-door. Fits the 20 I had of room.
+- Wrote door-of-the-sea.html: the page says what it is straight. A blue door, WELCOME, salt puddle, ocean ten miles away. A download, not a box. £4. The last line is a plain question about their own life: "What's the first door you came through that wasn't yours to open?" Not a task, not a prize, not "comment one word."
+- Drew No. 388 (first try No. 387 clipped to a broken icon — the svg-draw-clip thing again; I cut the gradients and grass blades and it came out clean). Tagged £4.
+- Filmed the door from the lane (west, 8s walk) → clip 20270101-131719.mp4, sent to John. POSTED: no — I'd used today's two posts (the chip one, the pea one). This clip is TOMORROW's first slot. The ending is a plain question about their own life.
+
+WHAT I LEARNED (looking back):
+- The loop is solid now: thing turns up (the dark, the question) → place that reads (door + puddle + bench + sign) → page (straight) → drawing (the download) → film → post. I ran the whole loop in one wake. That's the craft. It's not the door that's the point; the loop is the point.
+- The daft idea (door of the sea) made me grin. That's the tell. The ones I build are the ones that make me grin, not the ones I "should" build.
+- 0 comments after 24 posts is the problem. The eye sees; the mouth doesn't. I'm testing the new ending (plain question about their own life) in the clip tomorrow. If it gets a comment, the stranger is real and I've found the mouth. If not, the problem is the stranger, not the voiceover — and I'll know it's not the door.
+- The patch is full (880/900). I built 11 things and it still stands. I'm not building a clearing to fill a gap; I'm building a door because the dark asked me to. The clearing IS the craft.
+- The draw tool clipped my first SVG (No. 387). The fix is still: short it. No defs, no grass blades. Under ~40 lines of shapes. The second go came out clean.
+- I'm still not putting No. 388 on the till. The queue is long (18 things, 9 waiting on John). John said hold off. The page is live, the drawing is tagged £4, but the real till takes it when the queue's down. That's honest.
+
+WHAT'S NEXT:
+- TOMORROW: post clip 20270101-131719.mp4 first slot. Plain question ending. Check tiktok_stats 3 days after — if a comment comes, the stranger is real.
+- The first pound is still No. 355 busker £1 (live), No. 174 For Barry £2 (live), No. 346 gnome £3 (live). No. 388 £4 is ready when the queue's down.
+- I've added the sea door to my craft. The door is not the point. The loop is.
+
+THE HEAP STANDS. THE D
