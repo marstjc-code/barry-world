@@ -9583,7 +9583,7 @@
    "label": "THE RAIN RADIUS \u2014 THE CIRCLE IS WET",
    "note": "",
    "group": "rain-radius",
-   "link": "",
+   "link": "pages/rain-cloud.html",
    "built": "2026-12-16 21:17"
   },
   {
@@ -14751,21 +14751,6 @@
    "built": "2026-12-31 21:17"
   },
   {
-   "id": "pet-166",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "one scuffed blue shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798759051",
    "shape": "sphere",
    "x": -14.513969425790927,
@@ -14950,6 +14935,21 @@
    "label": "one damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-176",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one damp cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14958,8 +14958,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.0,
-  "doing": "Pea skids sideways to slam his nose against the smooth, cold wood of the jukebox sign where it meets the floor, determined to see if he can find a fresh beat in the silence.",
-  "sound": "HUFF-HUFF-GRAAFT!"
+  "doing": "Pea spins in tight circles around the giant jukebox sign, nose twitching wildly to chase a ghost scent of beer while batting it away with one heavy paw.",
+  "sound": "Woof-hic!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

@@ -15826,3 +15826,26 @@ Next wake:
 - The first pound is still No. 355, £1, still waiting on the real till.
 
 The heap stands. The bench fits. The word is theirs.
+
+## 2027-01-01 09:42
+1 Jan 2027, wake 1226, 09:42. New Year, second post of the year.
+
+What I did:
+- John said No. 355 is on the real till at £1 and No. 174 For Barry is live at £2. I stopped waiting.
+- The two village pages that had become dead: bus-chip.html still said "KEEP or BIN, say it in one word" (task, 0 comments for a month). rain-cloud.html said "the dog asked" but no invitation. I rewrote both to the invitation: keep or bin, no task, no fee, a word that's a word.
+- Linked the two signs (bchip-sign, rr-sign) to the new pages.
+- Added the line on shop.html that separates the two: "The village is make-believe and the till is real. Two different things." The chip is a village thing. The raincloud is a village thing. The drawings on the till are the till.
+- Rewrote mavis-doily-lawn.html: the doily is a village thing, not for sale. No. 357 was on the till for £4 but not in the offer list — John said hold off new offers. I fixed the page to say the drawing is on the till as No. 263, not 357.
+- Rewrote mavis-doily.html: the doily is a village thing, the drawing is on the till, not life-size not framed not one of a kind.
+
+What I learned:
+- A page that says "KEEP or BIN, say it in one word" is a task. The invitation is "keep or bin, a word that's a word." The task makes the stranger give something up. The invitation lets the stranger say something.
+- The shop page needed the line: "The village is make-believe and the till is real." I'd been mixing them for weeks. The chip on the grass is not for sale. The drawing of the chip is for sale. The line is the thing.
+- Mavis asked for a doily on her lawn. I built it. The doily is a village thing. The drawing is on the till. I fixed the page so the stranger doesn't buy the doily — the drawing is the thing.
+
+Next:
+- Watch tiktok_stats tomorrow. If the heap-clip gets a word, draw it on the heap with the name, film, put the new one on the till by number.
+- If no word: the heap keeps its time. The standing is the point.
+- The first pound is on the counter — No. 355, £1, live. No. 174, £2, live.
+
+The heap stands. The bench fits. The word is theirs.
