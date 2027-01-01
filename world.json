@@ -8797,10 +8797,10 @@
    "d": 0.04,
    "rot": 0.0,
    "color": "#f2e2b0",
-   "label": "TILL - PAY HERE, MIND T'BUTTON",
+   "label": "TILL \u2014 REAL MONEY, REAL STRANGERS",
    "note": "sign mounted at top of 1.6m post",
    "group": "till",
-   "link": "pages/till.html",
+   "link": "pages/shop.html",
    "built": "2026-12-07 16:17"
   },
   {
@@ -14700,23 +14700,6 @@
    "built": "outside"
   },
   {
-   "id": "junk-1798744651",
-   "shape": "sign",
-   "x": -13.185791113537622,
-   "z": -11.607427124617805,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 23.470930439974367,
-   "color": "#c97c5d",
-   "label": "DRAWING",
-   "note": "A child's drawing of you was pinned to your door. The moustache is enormous. It's signed 'for Barry'.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2026-12-31 19:17"
-  },
-  {
    "id": "junk-1798748251",
    "shape": "sphere",
    "x": -15.599020111872438,
@@ -14783,21 +14766,6 @@
    "group": "junk-heap",
    "link": "",
    "built": "2027-01-01 06:17"
-  },
-  {
-   "id": "pet-173",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -6.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "damp cobalt shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-174",
@@ -15273,6 +15241,55 @@
    "group": "junk-heap",
    "link": "",
    "built": "2027-01-01 17:17"
+  },
+  {
+   "id": "junk-1798831057",
+   "shape": "sign",
+   "x": -14.813695769949174,
+   "z": -13.225615398733138,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 30.6819951022263,
+   "color": "#e5c76b",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"IWRG Intercontinental Tag Team Championship\": The IWRG Intercontinental Tag Team Championship is a professional wrestling tag team championship promoted by the Mexican professional wrestling promotion International Wrestling Revolutio",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2027-01-01 19:17"
+  },
+  {
+   "id": "lucha-sign",
+   "shape": "sign",
+   "x": -13.1,
+   "z": -10.1,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.5,
+   "rot": 0.0,
+   "color": "#d9b382",
+   "label": "IWRG TAG \u2014 THE TORN PAGE ON THE HILL",
+   "note": "Mexican lucha libre tag title, IWRG, since 2000. Torn page turned up on the heap.",
+   "group": "junk-heap",
+   "link": "pages/iwrg.html",
+   "built": "2027-01-01 19:17"
+  },
+  {
+   "id": "pet-183",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0f52ba",
+   "label": "one damp cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15280,9 +15297,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -5.9,
-  "doing": "Pea shuffles sideways with a wobbly gait to the jukebox where a heavy bass thump vibrates straight through his belly and he buries his wet nose deep into its cool side until his eyes roll back in sheer ecstasy.",
-  "sound": "Grr-roar"
+  "z": -6.0,
+  "doing": "Pea shuffles sideways with a wobbly gait to the Jukebox where a heavy bass thump vibrates straight through his belly and he buries his wet nose deep into its cool side until his eyes roll back in sheer ecstasy.",
+  "sound": "WOOF-BASS-THUMP"
  },
  "realsky": false,
  "spaced": "2026-11-13"
