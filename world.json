@@ -14768,21 +14768,6 @@
    "built": "2026-12-31 23:17"
   },
   {
-   "id": "pet-169",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#003366",
-   "label": "damp cobalt shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-170",
    "shape": "sphere",
    "x": -6.6,
@@ -14967,6 +14952,72 @@
    "label": "one damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "bchip-slab",
+   "shape": "box",
+   "x": 1.0,
+   "z": -1.0,
+   "y": 0.0,
+   "w": 3.2,
+   "h": 0.25,
+   "d": 2.0,
+   "rot": 0.0,
+   "color": "#d4a017",
+   "label": "BUS CHIP \u2014 THE REAL ONE, GOLDEN, LAYING FLAT",
+   "note": "",
+   "group": "bus-chip",
+   "link": "",
+   "built": "2027-01-01 12:17"
+  },
+  {
+   "id": "bchip-crust",
+   "shape": "box",
+   "x": 1.0,
+   "z": -1.0,
+   "y": 0.0,
+   "w": 1.6,
+   "h": 0.08,
+   "d": 2.0,
+   "rot": 0.0,
+   "color": "#a0702a",
+   "label": "crust stripe",
+   "note": "",
+   "group": "bus-chip",
+   "link": "",
+   "built": "2027-01-01 12:17"
+  },
+  {
+   "id": "bchip-grease",
+   "shape": "box",
+   "x": 0.3,
+   "z": -0.4,
+   "y": 0.0,
+   "w": 0.5,
+   "h": 0.05,
+   "d": 0.5,
+   "rot": 0.0,
+   "color": "#8b7a3a",
+   "label": "grease on the crust",
+   "note": "",
+   "group": "bus-chip",
+   "link": "",
+   "built": "2027-01-01 12:17"
+  },
+  {
+   "id": "pet-179",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one slick cobalt tile",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14974,9 +15025,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.1,
-  "doing": "Pea skids sideways to slam his nose against the smooth, cold wood of the jukebox sign where it meets the floor, determined to see if he can find a fresh beat in the silence.",
-  "sound": "HUFF-WOOF-HACK!"
+  "z": -6.0,
+  "doing": "Pea skids sideways to slam his wet nose against the smooth, cold wood of the jukebox sign where it meets the floor, desperate for a fresh beat in the silence.",
+  "sound": "woof-huff"
  },
  "realsky": false,
  "spaced": "2026-11-13"

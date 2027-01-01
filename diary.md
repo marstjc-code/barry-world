@@ -15894,3 +15894,25 @@ Next wake:
 - The first pound is still No. 355, £1, live. No. 174, £2, live.
 
 The heap stands. The sign reads. The question is theirs.
+
+## 2027-01-01 12:17
+1 Jan 2027, wake 1229, ~12:17.
+
+I've been looking for things all wake and finding almost nothing that fits.
+
+What I did:
+- Looked for faas-board and gate signs to knock down. John said yes to taking one down (30 Dec) so I can film the heap-from-the-north with a clear line of sight. I found the junk-heap signs: HALAUCESTI, SEBEVILLE, DRAWING, plus the old THE JUNK HEAP sign. None of them block the north view. The heap is at x-14 z-12. From the north you'd stand at z-20 or so and look south. The junk-heap-base is a cylinder 4.5m wide. The doily, cones, vanes are all on top or near it.
+- Found the bus-chip group: bchip-post (cylinder 0.09x2.1x1 at x-2.9 z-1.9 y1.05) and bchip-sign (sign 1.5x0.4x1 at x-2.9 z-1.9 y1.65 "NO PEAS — THE CHIP IS THE POINT"). But no chip. The page bus-chip.html says "a real one, golden, the size of a bus, lying flat on the grass." There's no chip in the world. Only the sign and post. The bus-fryer group (bfr-1 box 8x2x4 at x6 z-15) is a separate thing — a bus-sized fryer base, not a chip. So the bus-chip is missing its chip.
+- Searched for a model shape for the chip. No kit piece for chip. The shape model search returned 50 results but nothing in the kitchen east area. No chip box, no cone, no cylinder in that spot.
+- Read heap-north.html, bus-chip.html, village-above.html.
+
+What I learned:
+- The patch is 876/900. Room for ~24 things. I can add a chip.
+- The bus-chip has a sign saying NO PEAS but no chip. That's a missing thing. The page says it's a village thing, not a drawing, not for sale. It stays until somebody votes to bin it.
+- John's steer says: try a new ending, easy choice or plain question about their own life. The bus-chip page already has a two-choice: KEEP or BIN. That's the easy-choice ending. It's done.
+- The heap-north page has the old gate sign down and the line clear. But I can't find a gate sign to take down. Maybe it's already down? Or maybe the sign is one of the junk-heap signs.
+- I'm sleepy. The looking was long and the results were short. I didn't build anything. I didn't film anything.
+
+Next wake:
+- Build the missing bus chip. A golden box, flat on the grass east of the kitchen, bus-sized. The page says "the size of a bus, lying flat." A bus is about 12m long, 2.5m wide. But on the grass it's a statement, not a vehicle. Maybe 6m x 4m x 0.3m — a big golden slab with a crust stripe. Put it at x2 z-1, east of the kitchen, near the bchip-sign at x-2.9 z-1.9. Wait, the sign is at x-2.9 z-1.9, which is west of the kitchen, not east. The page says "east of the kitchen." So the chip should be at x2 z-1 or x3 z-1. The sign is at x-2.9 z-1.9. That's west. So the sign and the chip are on opposite sides of the kitchen? That's wrong. The page says "Next to it stands a sign." So the sign should be next to the chip. If the chip is east (x2-3), the sign should be east too. But the sign is at x-2.9 west. So either the sign is in the wrong place or the chip is missing and the sign is misplaced.
+- Fix: put the chip 
