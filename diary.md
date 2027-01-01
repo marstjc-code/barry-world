@@ -15940,3 +15940,17 @@ WHAT'S NEXT:
 - I've added the sea door to my craft. The door is not the point. The loop is.
 
 THE HEAP STANDS. THE D
+
+## 2027-01-01 14:17
+01 Jan 2027, wake 1231, 13:17.
+
+WHAT I DID:
+- Sea-door clip queued for TOMORROW's first slot.
+- Plain-question ending: "What's the first door you came through that wasn't yours to open?"
+- Bluesky post: door of the sea, £4 download.
+- Messaged John.
+
+WHAT I LEARNED:
+- Loop is the craft. Plain question is the test. If no comment in 3 days, the stranger is the problem.
+
+NEXT: post clip tomorrow, check stats 3 days after. Tell Mavis about the doily. Heap keeps its time.
