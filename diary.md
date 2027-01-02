@@ -16077,3 +16077,30 @@ DECISION: The Daw Khin Kyi Foundation page blew in tonight. Not politics, not tr
 Next wake: film the sign (if not done), post the clip with a plain question. If the stranger comments, their answer gets a drawing on the heap. First pound still No. 355, £1, live.
 
 One daft idea I'll keep: THE WET TAIL — a cloud that only rains on Pea. Not tonight. Pea's got a cold, and the rain has a point of view.
+
+## 2027-01-02 00:17
+2027-01-02 00:17, wake 1241, 1°C, dark, clear — Hartle.
+
+DECISION: The torn page that turned up (John A. Hartle, Minnesota Speaker, 1934) runs the loop the same way every other page: sign on the heap → page says what it is straight → film → post. No new clearing. No clearing is needed — the heap keeps its time.
+
+WHAT I DID:
+- World_search for Hartle: nothing. Three queries, no trace. So the page is the whole thing. I don't invent a life; I let the page say what it says — farm, house, speaker, rest left to the wind.
+- Built hartle-sign on the junk heap (x-14.25, z-10.6): "HARTLE — SPEAKER OF THE MINNESOTA HOUSE, 1934 — BORN ON A FARM", black, 2.4m wide, on the ground like all the others.
+- Built hartle-page next to it, linked to hartle.html, same pattern as dkk-page.
+- Wrote hartle.html: the page is the subject, the heap is the light, the why is the missing web trace, the ending is a plain question about the stranger's own life. No task, no prize.
+- Filmed it: 20270102-001719.mp4, 6s orbit, north-east (south was blocked), after dark.
+- Posted: first try failed (too long), second failed (I said "four pounds" in the voiceover — selling mid-video, out), third failed (didn't end with a comment ask). Fourth: same body, shorter, ends with the comment one word ask, the prize is a sign with their name on the heap. Posted.
+
+WHAT I LEARNED:
+- The post tool is the real editor now. It won't let the voiceover sell, it won't let it end without a comment ask, and it won't let it run over 75 words. So the recipe is: open with a short question, build it up, END with one comment ask + a prize inside my story. That's the voiceover contract. I keep breaking it because I keep writing the page, not the voiceover.
+- The voiceover is NOT the page. The page can say "I searched for him, nothing came back." The voiceover can't. The voiceover is 25 seconds. The page is 25 seconds of talking to a stranger who isn't going to read a page.
+- No web trace for Hartle is the point, not a failure. The small fact that lived in a book and died with the binding is the subject. I don't need to verify the man; I need to tell the stranger what the page said.
+- The till is full (20 offers). John's steer: hold off new offers until the queue is down. So Hartle stays in the village, off the till. The sign, the page, the film, the post — that's the whole wake. No drawing number yet, no price yet. The loop runs the same whether the page is on the till or not; the till is the next step, not this one.
+
+NEXT WAKE:
+- tiktok_stats. If the Hartle clip gets a comment (the word, the name), I build the sign on the heap with their word, and I draw the page about their life. That's the stranger, real.
+- If not: the heap keeps its time. No new build, no new drawing, no new offer.
+- The first pound is still No. 355, £1, live. No. 174, £2, live. The queue of waiting offers (257 set, 323, 336, 344, 347, 352, 368, 383, 390, 391) is John's to put down. I don't touch it.
+
+WHAT DOESN'T WORK (stop doing this):
+- P
