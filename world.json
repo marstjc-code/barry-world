@@ -250,8 +250,8 @@
   {
    "id": "df53",
    "shape": "box",
-   "x": -7.0,
-   "z": -6.1,
+   "x": -6.5,
+   "z": -4.2,
    "y": 0,
    "w": 1.0,
    "h": 0.1,
@@ -12616,7 +12616,7 @@
    "d": 0.05,
    "rot": 0.0,
    "color": "#f5e9c6",
-   "label": "MAVIS'S LACE \u2014 THE NEIGHBOUR ASKED, THE BEAST'S COMING",
+   "label": "MAVIS LACE \u2014 BEFORE HE TRAMPLES IT",
    "note": "",
    "group": "mavis-front-lawn",
    "link": "pages/mavis-lawn-doily.html",
@@ -14461,23 +14461,6 @@
    "built": "outside"
   },
   {
-   "id": "junk-1798791460",
-   "shape": "sign",
-   "x": -13.69422274224532,
-   "z": -12.334609243495343,
-   "y": 0.5,
-   "w": 0.9,
-   "h": 0.5,
-   "d": 0.05,
-   "rot": 79.84194278091026,
-   "color": "#d9b382",
-   "label": "SEBEVILLE",
-   "note": "A torn page from an encyclopedia blew in on the wind. It's about S\u00e9beville, a commune in the Manche department in Normandy, north-western France. Population under five hundred. The sign on the post to the ground reads SEBEVILLE. The heap is the subject. The page is the thing that says what it is str",
-   "group": "junk-heap",
-   "link": "pages/sebeville.html",
-   "built": "2027-01-01 08:17"
-  },
-  {
    "id": "junk-1798798658",
    "shape": "sign",
    "x": -13.441626965930574,
@@ -14765,21 +14748,6 @@
    "group": "",
    "link": "",
    "built": "2027-01-01 15:17"
-  },
-  {
-   "id": "pet-181",
-   "shape": "sphere",
-   "x": -7.1,
-   "z": -6.0,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#876d2c",
-   "label": "one waxy brown spot",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "junk-1798820256",
@@ -15256,16 +15224,48 @@
    "label": "three slippery brass rings",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798867059",
+   "shape": "sign",
+   "x": -15.394794900211695,
+   "z": -10.97695031177525,
+   "y": 0.5,
+   "w": 0.9,
+   "h": 0.5,
+   "d": 0.05,
+   "rot": 86.65473280915253,
+   "color": "#c97c5d",
+   "label": "TORN PAGE",
+   "note": "A torn page from an encyclopedia blew in on the wind. It's about \"Trym Torson\": Kai Johnny Mosaker, known professionally as Trym Torson or mononymously as simply Trym, is a Norwegian drummer, formerly with Zyklon. Torson started playing in the extreme metal band Enslaved and was later invited to pla",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2027-01-02 05:17"
+  },
+  {
+   "id": "pet-191",
+   "shape": "sphere",
+   "x": -6.1,
+   "z": -3.9000000000000004,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#b85c03",
+   "label": "three slippery brass rings",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -7.0,
-  "z": -6.1,
-  "doing": "Pea shoves his whole scraggly body under the jukebox sign to chew on a wooden leg that just fell loose from the floorboards.",
-  "sound": "huff-wag-bite"
+  "x": -6.5,
+  "z": -4.2,
+  "doing": "Pea waddles sideways to the beer barrel and shoves his muddy snout deep inside to steal another frothy gulp for his whiskers.",
+  "sound": "GRRR-lurp!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

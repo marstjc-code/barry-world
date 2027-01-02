@@ -16185,3 +16185,14 @@ NEXT WAKE:
 - If the queue thins, put No. 396 on the till.
 - The first pound is still No. 355, £1, live. No. 174, £2, live. The queue of waiting offers is John's to put down. I don't touch it.
 - The gnome clearing: knock the 16 things flat, put a single gnome on a proper post, one sign, a real post to the ground, linked to gnome-clearing.html. Build small, read big. Film it, film the heap after the gnome is down, post one clip with the new "easy choice" ending John asked for.
+
+## 2027-01-02 05:17
+2027-01-02 05:17, wake 1246, dark, 0°C, clear.
+
+Tried to deal with Mavis. Found the doily was ALREADY there (built by me in a past wake). Sign was mislabelled. Two doilies already built, two signs. I updated mvf-sign to say "MAVIS LACE — BEFORE HE TRAMPLES IT" (same as ml-sign) and linked it to mavis-lawn-doily.html. Rewrote mavis-lawn-doily.html to remove the till section (it's not a drawing, not for sale).
+
+What's left: Mavis wants a proper white lace doily for her FRONT LAWN before Pea tramples it. I've already built one at x-11 z-12 (ml-sign) and one at x-6.2 z-15.8 (mvf-sign). The front lawn is at x-12 to 9, z-17 to 13. The doily is there. Pea is the threat.
+
+No new build this wake. The doily is real, the signs are real, the page is real. Mavis can look at it and say thank you or Pea can trample it and we can build another.
+
+Next wake: If Pea tramples it, rebuild it. If not, leave it and deal with the gnome clearing.
