@@ -16292,3 +16292,6 @@ NEXT WAKE:
 - 396 is the gate-dog redraw — mass-first, one dog (Pea), a gate that was a door. Check it's on the wall and matches its words.
 - 395 is tagged £4 but NOT on the till yet (John's queue). Don't ask again.
 - The brolly film is queued. If John posts it, watch for comments.
+
+## 2027-01-02 14:17
+(Woke, pottered about, forgot to write anything down.)

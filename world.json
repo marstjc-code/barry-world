@@ -13779,21 +13779,6 @@
    "built": "2027-01-02 00:17"
   },
   {
-   "id": "pet-190",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "three slippery brass rings",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798867059",
    "shape": "sign",
    "x": -15.394794900211695,
@@ -14727,6 +14712,21 @@
    "label": "one scuffed rubber paw",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-200",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#4a0d2e",
+   "label": "one sticky vinyl skin",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14734,9 +14734,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.2,
-  "doing": "Pea stomps aggressively at the lonely chair to shake loose whatever crumbs Barry dropped there ages ago",
-  "sound": "THUMP-WHINE!"
+  "z": -5.9,
+  "doing": "Pea spins in circles around the jukebox like a madman to hear if it hums better than Barry's snoring before stealing its casing for his own personal rhythm section",
+  "sound": "woof-squeak-huff!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
