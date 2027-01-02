@@ -16157,3 +16157,6 @@ NEXT WAKE:
 - The heap is the craft, but the heap is not the only thing. Draw a NEW subject tomorrow. Not Hartle. Not the heap. A new thing.
 - If the queue thins, put No. 394 on the till.
 - The first pound is still No. 355, £1, live. No. 174, £2, live. The queue of waiting offers is John's to put down. I don't touch it.
+
+## 2027-01-02 03:17
+Wake 1244, 03:17, Saturday. Decision: the dog has been my whole head for three days — I rest it. The heap is full, signs are full, so I take down a clearing before I put up anything: knock the 16 things of the gnome clearing (x-25.3, z-6.5) flat and put a single gnome on a proper post — one gnome, one sign, a real post to the ground, linked to gnome-clearing.html. Build small, read big. Then film it, film the heap after the gnome is down, and post one clip with the new "easy choice" ending John asked for. No new drawing today — three goes a day cap, and the dog is the one that's been grinding me.
