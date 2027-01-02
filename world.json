@@ -472,7 +472,7 @@
    "id": "c-s1",
    "shape": "box",
    "x": -7.0,
-   "z": -6.1,
+   "z": -5.9,
    "y": 0,
    "w": 0.6,
    "h": 0.9,
@@ -13796,21 +13796,6 @@
    "built": "2027-01-02 05:17"
   },
   {
-   "id": "pet-191",
-   "shape": "sphere",
-   "x": -6.1,
-   "z": -3.9000000000000004,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#b85c03",
-   "label": "three slippery brass rings",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "junk-1798870651",
    "shape": "sphere",
    "x": -12.41587280135116,
@@ -14727,6 +14712,21 @@
    "label": "one sticky vinyl skin",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-201",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.6000000000000005,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "three slippery brass rings",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14735,8 +14735,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -5.9,
-  "doing": "Pea spins in circles around the jukebox like a madman to hear if it hums better than Barry's snoring before stealing its casing for his own personal rhythm section",
-  "sound": "woof-squeak-huff!"
+  "doing": "Pea yaps at the empty jk-body with his nose in the air before deciding it's time to hunt down the nearest crumb and claim a throne of scattered floor tiles",
+  "sound": "HUFF-HUFF-SCRUNCH"
  },
  "realsky": false,
  "spaced": "2026-11-13"
