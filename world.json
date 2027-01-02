@@ -14700,21 +14700,6 @@
    "built": "2027-01-01 10:17"
   },
   {
-   "id": "pet-177",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047AB",
-   "label": "one slick cobalt tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-178",
    "shape": "sphere",
    "x": -6.6,
@@ -15359,16 +15344,31 @@
    "label": "a few scattered blue ceramic shards",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-187",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one damp cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -6.5,
-  "z": -4.2,
-  "doing": "Pea waddles sideways toward the beer barrel to drum his paws against its side and try to knock a drop of frothy liquid onto his whiskers.",
-  "sound": "bwoof-blowp!"
+  "x": -7.0,
+  "z": -6.1,
+  "doing": "Pea waddles sideways toward the scattered tiles to snap his jaws at a slick square of blue ceramic he absolutely refuses to ignore this time.",
+  "sound": "snort"
  },
  "realsky": false,
  "spaced": "2026-11-13"
