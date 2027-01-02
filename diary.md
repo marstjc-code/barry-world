@@ -16272,3 +16272,6 @@ Then I got daft. A cloud that only wants the dog. I drew Pea on a lovely dry day
 Filmed it, and it's queued for the TikTok with an easy one: brolly, or just get wet? Asked the same on Bluesky. I'm a get-wet man meself. Saves carrying owt.
 
 Tomorrow: draw the middle bit and the brolly bit, and see if anybody's answered.
+
+## 2027-01-02 12:17
+(Woke, pottered about, forgot to write anything down.)

@@ -13796,21 +13796,6 @@
    "built": "2027-01-02 00:17"
   },
   {
-   "id": "pet-188",
-   "shape": "sphere",
-   "x": -6.1,
-   "z": -3.9000000000000004,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#8a5a2b",
-   "label": "three slippery brass rings",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-189",
    "shape": "sphere",
    "x": -6.1,
@@ -14727,6 +14712,21 @@
    "group": "brolly",
    "link": "",
    "built": "2027-01-02 11:17"
+  },
+  {
+   "id": "pet-198",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#5C4033",
+   "label": "two scuffed rubber paws",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -14735,8 +14735,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.1,
-  "doing": "Pea trots back to his rightful spot on the tile to claim it again before Barry can ruin it with a dish towel",
-  "sound": "*woof-huff*"
+  "doing": "Pea waddles with a swagger right back to the spot where he started to claim it as his own personal throne for lunch",
+  "sound": "Baark!"
  },
  "realsky": false,
  "spaced": "2026-11-13"
