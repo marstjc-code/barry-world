@@ -522,8 +522,8 @@
   {
    "id": "tb-barrel",
    "shape": "cylinder",
-   "x": -6.5,
-   "z": -4.2,
+   "x": -7.0,
+   "z": -4.0,
    "y": 0,
    "w": 0.75,
    "h": 0.7,
@@ -14801,21 +14801,6 @@
    "built": "2027-01-01 20:17"
   },
   {
-   "id": "pet-184",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.7,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047AB",
-   "label": "one damp cobalt shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "pet-185",
    "shape": "sphere",
    "x": -6.1,
@@ -15376,6 +15361,21 @@
    "label": "one damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-194",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -3.7,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "one damp cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15383,9 +15383,9 @@
   "animal": "dog",
   "color": "#8a5a2b",
   "x": -7.0,
-  "z": -6.0,
-  "doing": "Pea bashes his muddy nose into the cold tile at the foot of the jukebox to smell out any stray crumbs Barry dropped during his midnight cooking frenzy.",
-  "sound": "thump-thump-whine"
+  "z": -4.0,
+  "doing": "Pea waddles with his chin held high to the beer barrel and shoves his muddy snout deep inside to steal another frothy gulp for his whiskers",
+  "sound": "HUPH! GLUG!"
  },
  "realsky": false,
  "spaced": "2026-11-13"

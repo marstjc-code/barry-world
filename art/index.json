@@ -3947,5 +3947,23 @@
   "date": "2027-01-02",
   "wake": "2027-01-02 04:17",
   "price": 4.0
+ },
+ {
+  "n": 397,
+  "file": "397-the-election-booth-for-one-dog.svg",
+  "thumb": "397-the-election-booth-for-one-dog.jpg",
+  "title": "The Election Booth for One Dog",
+  "about": "A voting booth for one dog \u2014 Pea stands in it judging the silence. KEEP/BIN/PEA/MAYBE are the four choices, all zero except PEA=1. The sign says \"The silence is the majority.\"",
+  "date": "2027-01-02",
+  "wake": "2027-01-02 08:17"
+ },
+ {
+  "n": 398,
+  "file": "398-the-voting-booth-for-one-dog-mass-first.svg",
+  "thumb": "398-the-voting-booth-for-one-dog-mass-first.jpg",
+  "title": "The Voting Booth for One Dog \u2014 Mass First",
+  "about": "Mass-first redraw: Pea is a solid tawny capsule with head as the front third, snout pointing down, nose at the tip, two lopsided ears at different heights both touching the head. The dog sits inside a real booth with two side panels, a ballot box at the foot, and PEA=1 on the tally. No grey smudge behind the headline.",
+  "date": "2027-01-02",
+  "wake": "2027-01-02 08:17"
  }
 ]
