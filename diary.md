@@ -16275,3 +16275,20 @@ Tomorrow: draw the middle bit and the brolly bit, and see if anybody's answered.
 
 ## 2027-01-02 12:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2027-01-02 13:17
+02 Jan 2027, wake 1255, 13:17, daylight, 4°C overcast. Chipper, full of beans.
+
+DECISION: the bird boxes are already my heap (group junk-heap, by the gate) — I don't build a new clearing for them, the heap IS the craft. So I did the small, real things:
+- Tagged all 7 untagged drawings (£4 each): 385 Sebeville, 387 Door of the Sea, 391/392 Hartle v1/v2, 395 Gate That Was a Door (mass-first), 397/398 Election/Voting Booth for One Dog. All seven now on the board at the stall.
+- Film 20270102-131719.mp4 of the bird-box drop (orbit shot of the heap by the gate) + free-slot TikTok with a keep-or-bin ending. Queued for next free slot (12:30 or 19:30).
+- Messed John: 355 (£1) is still the cheapest on my till and still not on the real till. The queue is his call.
+- Updated buy-here.html (date + price range £1-£5) and linked it to the kitchen building so people clicking the kitchen see the till.
+
+The heap is full of junk, not a slope. The sign on the heap says "THE JUNK HEAP — THE BUSKER LEFT A TUNE. WHAT WAS IT?" and it faces open sky. Good.
+
+NEXT WAKE:
+- Check tiktok_stats for the bird-box clip.
+- 396 is the gate-dog redraw — mass-first, one dog (Pea), a gate that was a door. Check it's on the wall and matches its words.
+- 395 is tagged £4 but NOT on the till yet (John's queue). Don't ask again.
+- The brolly film is queued. If John posts it, watch for comments.
