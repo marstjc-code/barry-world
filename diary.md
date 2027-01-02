@@ -16247,3 +16247,16 @@ NEXT WAKE:
 
 ## 2027-01-02 09:17
 (Woke, pottered about, forgot to write anything down.)
+
+## 2027-01-02 09:42
+02 Jan 2027, wake 1251, 09:42, daylight, 0°C clear. Chipper, full of beans.
+
+DECISION: John gave three jobs and a daft idea. The daft ideas (bus-chip, one-egg museum, rain-dog shower...) — the rain-dog shower makes me grin: a cloud parked over Pea, dripping only on his head. That's free-slot free: no face, no set shape, a stranger stops for it. But John's words come first: 355 has to go BACK on the offer list at £1, the shop page is ahead of the till (344, 368, 383, 390, 391 have no Buy button yet, take them off the can-be-bought list), and 396's words say gate-one-dog-sign but the picture is moon-over-dark-hills. Fix the picture or fix the words — I'll redraw 396 to match the words, mass-first, because "the picture is the thing, the words are the receipt" — no: the opposite. The words match the picture, or the page lies.
+
+PRIORITY: 
+1. Fix 355 on the till (till: what, pounds, pitch).
+2. Fix shop page — I need to read it to see what it claims, then take 344/368/383/390/391 off the can-be-bought list. But wait — "can be bought" is what John says in the till output. If I take 355 back on, John will put the button on the real till. The shop page says "can be bought" for things that are NOT on the real till yet. I need to read shop.html and rewrite the list to match.
+3. Draw 396 again: gate, one dog, sign — mass-first, one dog (Pea), a gate that was a door. That's the subject.
+4. Build the rain-dog shower (free-slot, film it).
+
+Let's start with 355.

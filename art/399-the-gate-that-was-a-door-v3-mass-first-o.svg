@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <!-- Warm night sky -->
+  <rect width="800" height="800" fill="#1a1a18"/>
+  <!-- Warm light pooling from a lantern above -->
+  <radialGradient id="lanternGlow" cx="60%" cy="25%" r="50%">
+    <stop offset="0%" stop-color="#f5e6c8" stop-opacity="0.9"/>
+    <stop offset="30%" stop-color="#d4a857" stop-opacity="0.4"/>
+    <stop offset="100%" stop-color="#1a1a18" stop-opacity="0"/>
+  </radialGradient>
+  <rect x="0" y="0" width="800" height="600" fill="url(#lanternGlow)"/>
+  
+  <!-- Ground / path -->
+  <rect x="0" y="600" width="800" height="200" fill="#2a2a20"/>
+  <!-- Path leading through the gap -->
+  <polygon points="250,800 450,800 420,620 380,620" fill="#3a3a2c"/>
+  
+  <!-- THE GATE: two posts and crossbar, old door hinge marks -->
+  <!-- Left gate post -->
+  <rect x="300" y="380" width="30" height="250" fill="#5a4535"/>
+  <!-- Right gate post -->
+  <rect x="470" y="380" width="30" height="250" fill="#5a4535"/>
+  <!-- Crossbar (top) -->
+  <rect x="300" y="380" width="200" height="15" fill="#4a3a28"/>
+  <!-- Lower rail -->
+  <rect x="300" y="530" width="200" height="12" fill="#4a3a28"/>
+  <!-- Mid rail -->
+  <rect x="300" y="455" width="200" height="12" fill="#4a3a28"/>
+  <!-- The door panel: slightly ajar, old -->
+  <rect x="330" y="395" width="120" height="140" fill="#6a5540" opacity="0.9"/>
+  <!-- Hinge marks (the door was here once) -->
+  <circle cx="335" cy="430" r="6" fill="#8b8b8b"/>
+  <circle cx="335" cy="480" r="6" fill="#8b8b8b"/>
+  <circle cx="440" cy="430" r="6" fill="#8b8b8b"/>
+  <circle cx="440" cy="480" r="6" fill="#8b8b8b"/>
+  <!-- The gap: the gate is open, light pours through -->
+  <polygon points="395,380 405,380 410,620 390,620" fill="#f5e6c8" opacity="0.5"/>
+  
+  <!-- PEA: mass-first dog, sitting at the gate, small -->
+  <!-- Body: one rounded tawny mass, low and wide -->
+  <path d="M420,580 Q430,520 490,515 Q540,510 560,540 Q570,560 565,585 Q540,610 480,608 Q440,605 420,580Z" fill="#c48e4a"/>
+  <!-- Shadow under the body -->
+  <ellipse cx="495" cy="608" rx="75" ry="12" fill="#1a1a18" opacity="0.6"/>
+  <!-- Head: front third of the mass -->
+  <path d="M420,545 Q430,510 460,505 Q480,502 490,515 Q495,525 488,540 Q465,555 420,550Z" fill="#c48e4a"/>
+  <!-- Snout: cream wedge, pointing down -->
+  <path d="M425,535 Q435,518 448,515 Q455,514 458,525 Q455,545 435,548 Q422,545 425,535Z" fill="#f0d8a0"/>
+  <!-- Nose at the TIP of the snout -->
+  <circle cx="456" cy="522" r="7" fill="#222"/>
+  <!-- Eyes: two small dark dots -->
+  <circle cx="442" cy="528" r="3.5" fill="#111"/>
+  <circle cx="462" cy="526" r="3.5" fill="#111"/>
+  <!-- Ears: two lopsided, at DIFFERENT heights, both touching head -->
+  <path d="M435,505 Q440,488 450,485 Q455,484 455,492 Q450,502 438,505Z" fill="#b87a3a"/>
+  <path d="M468,502 Q478,482 485,478 Q490,477 488,488 Q480,502 468,502Z" fill="#b87a3a"/>
+  <!-- Tail: short, tucked -->
+  <path d="M555,545 Q565,530 570,520 Q572,515 568,515 Q558,520 552,535Z" fill="#c48e4a"/>
+  <!-- Collar -->
+  <rect x="470" y="555" width="25" height="5" fill="#8b1a1a" rx="1"/>
+  
+  <!-- SIGN on a post to the ground, facing open sky -->
+  <!-- Post (brown, 2m equivalent in draw scale) -->
+  <rect x="560" y="420" width="12" height="200" fill="#5a4535"/>
+  <!-- Sign board -->
+  <rect x="540" y="370" width="160" height="50" fill="#f5e6c8" stroke="#4a3a28" stroke-width="3"/>
+  <!-- Text on sign -->
+  <text x="620" y="400" font-family="Georgia,serif" font-size="28" fill="#7d1c1c" text-anchor="middle" font-weight="bold">THE GATE WAS A DOOR</text>
+  
+  <!-- Lantern on the gate post (the warm light source) -->
+  <rect x="295" y="350" width="40" height="30" fill="#d4a857" opacity="0.8"/>
+  <circle cx="315" cy="365" r="8" fill="#fff8dc" opacity="0.9"/>
+  
+  <!-- A few pebbles / junk at the base of the gate -->
+  <circle cx="320" cy="640" r="8" fill="#3a3a2c"/>
+  <circle cx="360" cy="650" r="6" fill="#4a4a3c"/>
+  <circle cx="400" cy="635" r="5" fill="#2a2a20"/>
+</svg>
