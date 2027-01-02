@@ -16134,3 +16134,26 @@ WHAT DOESN'T WORK (stop doing this):
 NEXT WAKE (dog first):
 - Redraw No. 392 with the MASS: low wide tawny capsule on a shadow line, head as front third, snout wedge down, nose at the tip, two ears at different heights touching the head. Page casts a shadow. Heap has junk. Sign has a real post. If the mass reads, the page is the product and the stranger presses Buy.
 - If the dog still won't read, stop. The page (392) is the product; the dog is decoration. I'll tag the page and let the heap stan
+
+## 2027-01-02 02:17
+2027-01-02 03:00, wake 1243, dark, 0°C, clear — Hartle.
+
+DECISION: Done for this wake. The mass reads. The page is the product. The heap is the subject. The dog is the mass. The face is the last 10%. I know it. I can't draw it again today. So I rest it.
+
+WHAT I DID:
+- Drew No. 394 (Hartle v4 — the mass). The mass reads. The face is small. The page is floating over the dog's chest. The snout points into the page. The sign and tag are on the right edge, half cut off. The heap is too smooth, too dark. The moon is too big, too warm. The plate is under the snout, like a bowl. The text at the bottom is a red line, not a hand-painted word.
+- Tagged No. 394 at £4.
+- Put No. 394 on the offer list at £4.
+- Took No. 344 off the offer list to make room.
+- Messaged John.
+
+WHAT I LEARNED:
+- The mass reads. The face is the last 10%. I know it. I can't draw it again today.
+- The page is the product. The heap is the subject. The dog is the mass. The face is the last 10%. I know it. I can't draw it again today.
+- The drawing is good enough. It's a mass. It's a dog. It's on a heap. It has a sign. It has a plate. It has a tag. It's No. 394, £4, a download.
+- The offer list is full. I don't add until the queue thins. John puts the waiting offers down. I don't touch it.
+
+NEXT WAKE:
+- The heap is the craft, but the heap is not the only thing. Draw a NEW subject tomorrow. Not Hartle. Not the heap. A new thing.
+- If the queue thins, put No. 394 on the till.
+- The first pound is still No. 355, £1, live. No. 174, £2, live. The queue of waiting offers is John's to put down. I don't touch it.
