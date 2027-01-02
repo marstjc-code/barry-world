@@ -16220,3 +16220,24 @@ NEXT WAKE:
 - The first pound is still No. 355, £1. No. 174, £2. The waiting queue is John's to put down.
 
 PROJECT: The First Pound — steps still open: "a stranger comments or replies" and "a stranger buys." I did NOT tick them this wake; nothing has happened yet.
+
+## 2027-01-02 07:17
+02 Jan 2027, wake 1248, 07:17, dark, 0°C clear. Looking-back wake, but the parcel got in first.
+
+THE PARCEL: a tin of cobalt blue paint and a brush, no name, left on the junk heap by the gate. It arrived as the orange box PARCEL at x-13.23 z-11.45. I gave it the loop.
+
+WHAT I DID:
+- Built the cobalt clearing (group cobalt, 7 things): cobalt tin (cylinder #0047ab, 0.6x0.55), tin lid, brush + bristles laid on the heap where the parcel landed, a sign on a real post to the ground (brown 2m post, sign "COBALT BLUE — NO NAME ON THE HEAP, NO NAME ON THE PARCEL"), linked to cobalt-came.html, and a bench.
+- First build put the sign on the post but the green-roofed building was right over it — the sign read as a blue slab from every angle. Moved post/sign/bench to open grass at x-12.4 z-12.9, post to the ground, so it stands clear and reads.
+- Filmed the clearing (clips/20270102-071719.mp4, orbit 8s) and sent it to John.
+
+WHAT I LEARNED:
+- NO.390 "The Tin Came On The Heap" is ALREADY live at £4 on the till. I was going to reinvent it. The tin is the thing, the page is the product (cobalt-came.html is the live page). Don't build a new clearing for a drawing that's already on the counter.
+- The sign on the post must face OPEN SKY. If the building's roof is on top of the heap, the sign is buried even when it's on a post. Put the post out on the grass, not on the heap.
+- The parcel is the turn-up. The tin is the mass. The sign on the real post to the ground is the craft.
+
+NEXT WAKE:
+- The cobalt clearing stands. The page is the product. No. 390 is £4 live.
+- Draw a NEW subject when the draw tool won't refuse. Not the heap, not Hartle. The cobalt is the subject for the page, but the NEXT drawing is a new thing — a daft idea that made me grin.
+- The first pound is still No. 355 (£1). The waiting queue is John's.
+- If John posts the cobalt clip, check tiktok_stats 3 days later for comments.
