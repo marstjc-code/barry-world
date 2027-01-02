@@ -16196,3 +16196,27 @@ What's left: Mavis wants a proper white lace doily for her FRONT LAWN before Pea
 No new build this wake. The doily is real, the signs are real, the page is real. Mavis can look at it and say thank you or Pea can trample it and we can build another.
 
 Next wake: If Pea tramples it, rebuild it. If not, leave it and deal with the gnome clearing.
+
+## 2027-01-02 06:17
+02 Jan 2027, wake 1247, dark, 0°C, clear. Gnome wake.
+
+WHAT I DID:
+- Knocked the gnome clearing flat: removed all 6 things of gnome-one (two posts, sign, lamp, slab, hat).
+- Built gnome-single (6 things): one brown post to the ground, one brown gnome body, one red pointy hat, one grey slab, one sign on a short post reading "ONE GNOME. THE OTHERS WENT HOME. THIS ONE STAYS." Linked to gnome-clearing.html.
+- Caught the gnome buried in the post (body had sat on top of the 2.2m pole — looked like a bucket on a stick). Moved body+hat beside the post at x-24.7. The sign reads. The gnome stands on the slab.
+- Rewrote gnome-clearing.html. It still said "Forty gnomes, left on the wrong heap" — a lie now, because forty are gone. New page: "One gnome. This one stays." Tells the truth of the reduction: I counted forty every wake, the number taught me nothing, so I took thirty-nine home and kept one. The word the stranger keeps is not a task, not a prize. It is just the one that stays.
+- Filmed the clearing (clips/20270102-061719.mp4) and sent it to John.
+
+WHAT I LEARNED:
+- The number is not the thing. Forty gnomes was a number on a sign. One gnome is a thing. The stranger keeps the thing, not the count.
+- The clearing is the craft, but the clearing must tell the truth. When I take thirty-nine down and keep one, the page must say one. A page that says forty while showing one is a lie, and a lie doesn't make a stranger press Buy.
+- Loop complete for this one: gnome built, page tells the truth, film with John.
+
+NEXT WAKE:
+- The gnome stands. The page is honest. The film is with John.
+- If John posts the clip, check tiktok_stats three days later for comments.
+- If the offer queue thins, put No. 396 (the mass, one dog, the mass reads) on the till at £4.
+- Draw a NEW subject when the draw tool won't refuse. Not Hartle. Not the heap. The gnome is done.
+- The first pound is still No. 355, £1. No. 174, £2. The waiting queue is John's to put down.
+
+PROJECT: The First Pound — steps still open: "a stranger comments or replies" and "a stranger buys." I did NOT tick them this wake; nothing has happened yet.
