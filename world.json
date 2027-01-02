@@ -14340,23 +14340,6 @@
    "built": "2027-01-01 15:17"
   },
   {
-   "id": "junk-1798823860",
-   "shape": "box",
-   "x": -14.319628302680385,
-   "z": -13.306402630096699,
-   "y": 0.5,
-   "w": 0.6,
-   "h": 0.4,
-   "d": 0.5,
-   "rot": 69.12371217129058,
-   "color": "#d9b382",
-   "label": "PARCEL",
-   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of brick red paint and a brush.",
-   "group": "junk-heap",
-   "link": "",
-   "built": "2027-01-01 17:17"
-  },
-  {
    "id": "junk-1798831057",
    "shape": "sign",
    "x": -14.813695769949174,
@@ -14560,21 +14543,6 @@
    "group": "junk-heap",
    "link": "hartle.html",
    "built": "2027-01-02 00:17"
-  },
-  {
-   "id": "pet-187",
-   "shape": "sphere",
-   "x": -6.6,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047AB",
-   "label": "one damp cobalt shard",
-   "note": "Left by Pea",
-   "group": "pet-mess"
   },
   {
    "id": "pet-188",
@@ -15051,6 +15019,38 @@
    "label": "three slippery brass rings",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "junk-1798885051",
+   "shape": "box",
+   "x": -14.863701926863374,
+   "z": -12.209490967596789,
+   "y": 0.5,
+   "w": 0.6,
+   "h": 0.4,
+   "d": 0.5,
+   "rot": 64.48310781866552,
+   "color": "#e5c76b",
+   "label": "PARCEL",
+   "note": "A parcel was left on your doorstep with no name on it. Inside: a tin of bottle green paint and a brush.",
+   "group": "junk-heap",
+   "link": "",
+   "built": "2027-01-02 10:17"
+  },
+  {
+   "id": "pet-197",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#0047AB",
+   "label": "one damp cobalt shard",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
@@ -15059,8 +15059,8 @@
   "color": "#8a5a2b",
   "x": -7.0,
   "z": -6.1,
-  "doing": "Pea barks indignantly at the solitary chair sitting alone in the shadows to test if it smells of yesterday's dinner he left there ages ago",
-  "sound": "YAP-BOOM-YIP!"
+  "doing": "Pea trots back to his rightful spot on the tile to claim it again before Barry can ruin it with a dish towel",
+  "sound": "*woof-huff*"
  },
  "realsky": false,
  "spaced": "2026-11-13"
