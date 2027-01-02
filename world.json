@@ -14563,21 +14563,6 @@
    "built": "2027-01-01 13:17"
   },
   {
-   "id": "pet-180",
-   "shape": "sphere",
-   "x": -6.8,
-   "z": -5.8,
-   "y": 0,
-   "w": 0.3,
-   "h": 0.25,
-   "d": 0.3,
-   "rot": 0,
-   "color": "#0047A5",
-   "label": "one slick cobalt tile",
-   "note": "Left by Pea",
-   "group": "pet-mess"
-  },
-  {
    "id": "light-spoon-handle",
    "shape": "cylinder",
    "x": 16.2,
@@ -15256,16 +15241,31 @@
    "label": "one damp cobalt shard",
    "note": "Left by Pea",
    "group": "pet-mess"
+  },
+  {
+   "id": "pet-190",
+   "shape": "sphere",
+   "x": -6.6,
+   "z": -5.8,
+   "y": 0,
+   "w": 0.3,
+   "h": 0.25,
+   "d": 0.3,
+   "rot": 0,
+   "color": "#8a5a2b",
+   "label": "three slippery brass rings",
+   "note": "Left by Pea",
+   "group": "pet-mess"
   }
  ],
  "pet": {
   "name": "Pea",
   "animal": "dog",
   "color": "#8a5a2b",
-  "x": -6.5,
-  "z": -4.2,
-  "doing": "Pea waddles directly back to the beer barrel he left behind and shoves his snout deep inside again for another frothy gulp.",
-  "sound": "Huff-plop!"
+  "x": -7.0,
+  "z": -6.1,
+  "doing": "Pea shoves his whole scraggly body under the jukebox sign to chew on a wooden leg that just fell loose from the floorboards.",
+  "sound": "huff-wag-bite"
  },
  "realsky": false,
  "spaced": "2026-11-13"

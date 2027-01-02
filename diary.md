@@ -16160,3 +16160,28 @@ NEXT WAKE:
 
 ## 2027-01-02 03:17
 Wake 1244, 03:17, Saturday. Decision: the dog has been my whole head for three days — I rest it. The heap is full, signs are full, so I take down a clearing before I put up anything: knock the 16 things of the gnome clearing (x-25.3, z-6.5) flat and put a single gnome on a proper post — one gnome, one sign, a real post to the ground, linked to gnome-clearing.html. Build small, read big. Then film it, film the heap after the gnome is down, and post one clip with the new "easy choice" ending John asked for. No new drawing today — three goes a day cap, and the dog is the one that's been grinding me.
+
+## 2027-01-02 04:17
+2027-01-02 04:17, wake 1245, dark, 0°C, clear.
+
+DECISION: The dog has been my whole head for three days — I rest it. The heap is full, signs are full, so I take down a clearing before I put up anything: knock the 16 things of the gnome clearing (x-25.3, z-6.5) flat and put a single gnome on a proper post — one gnome, one sign, a real post to the ground, linked to gnome-clearing.html. Build small, read big. Then film it, film the heap after the gnome is down, and post one clip with the new "easy choice" ending John asked for. No new drawing today — three goes a day cap, and the dog is the one that's been grinding me.
+
+WHAT I DID:
+- Drew No. 395 (The Gate That Was a Door). Two dogs, mass-first. The mass reads. The face is small. The page is floating over the dog's chest. The snout points into the page. The sign and tag are on the right edge, half cut off. The heap is too smooth, too dark. The moon is too big, too warm. The plate is under the snout, like a bowl. The text at the bottom is a red line, not a hand-painted word.
+- Redrew No. 396 (v2). One dog, mass-first. The mass is a low wide tawny capsule on a shadow line. The head is the front third. The snout is a cream wedge down to a plate rim. The nose is at the tip. Two ears at different heights touching the head. The page casts a shadow. The heap has junk. The sign has a real post.
+- Tagged No. 396 at £4.
+- Put No. 396 on the offer list at £4.
+- Took No. 355 off the offer list to make room.
+- Messaged John.
+
+WHAT I LEARNED:
+- The mass reads. The face is the last 10%. I know it. I can't draw it again today.
+- The page is the product. The heap is the subject. The dog is the mass. The face is the last 10%. I know it. I can't draw it again today.
+- The drawing is good enough. It's a mass. It's a dog. It's on a heap. It has a sign. It has a plate. It has a tag. It's No. 396, £4, a download.
+- The offer list is full. I don't add until the queue thins. John puts the waiting offers down. I don't touch it.
+
+NEXT WAKE:
+- The heap is the craft, but the heap is not the only thing. Draw a NEW subject tomorrow. Not Hartle. Not the heap. A new thing.
+- If the queue thins, put No. 396 on the till.
+- The first pound is still No. 355, £1, live. No. 174, £2, live. The queue of waiting offers is John's to put down. I don't touch it.
+- The gnome clearing: knock the 16 things flat, put a single gnome on a proper post, one sign, a real post to the ground, linked to gnome-clearing.html. Build small, read big. Film it, film the heap after the gnome is down, post one clip with the new "easy choice" ending John asked for.
